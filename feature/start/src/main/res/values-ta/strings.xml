@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="start_step">%2$d படிகளில் %1$d</string>
+    <string name="start_continue">தொடர்க</string>
+    <string name="start_skip">தவிர்</string>
+    <string name="start_ok">சரி</string>
+    <string name="start_language_phone">ஃபோனின் மொழி</string>
+    <string name="start_title_pockets">ஒவ்வொரு SMS-ம் அதற்குரிய இடத்தில்</string>
+    <string name="start_private">உங்கள் SMS இந்த ஃபோனிலேயே வகைப்படுத்தப்படும்</string>
+    <string name="start_begin">தொடங்கு</string>
+    <string name="start_tab_school">பள்ளி</string>
+    <string name="start_fact_paid">−₹1,856</string>
+    <string name="start_fact_due">28 டிச.</string>
+    <string name="start_fact_train">7:15 AM</string>
+    <string name="start_fact_order">7 PM-க்குள்</string>
+    <string name="start_fact_offer">60% தள்ளுபடி</string>
+    <string name="start_fact_school">4 ஜன.</string>
+    <string name="start_title_compare">உங்கள் பழைய SMS-ம் கூடவே வரும்</string>
+    <string name="start_from_other">முன்பு</string>
+    <string name="start_from_organizer_ask">SMS Organizer-லிருந்து வருகிறீர்களா?</string>
+    <string name="start_compare">முன்பு, இப்போது ஒப்பிடு</string>
+    <string name="start_compare_state">%2$d மெசேஜ்களில் %1$d பிரிக்கப்பட்டன</string>
+    <string name="start_sorted_train">டெக்கான் குயின்</string>
+    <string name="start_sorted_food">Swiggy</string>
+    <string name="start_sorted_power_fact">கடைசி தேதி 28 டிச.</string>
+    <string name="start_sorted_salary_fact">+₹92,500</string>
+    <string name="start_not_moved">ஸ்டார்கள், ஃபோல்டர்கள், நினைவூட்டல்கள்</string>
+    <string name="start_not_moved_value">வராது</string>
+    <string name="start_drive_only">பழைய SMS Google Drive-ல் மட்டும் உள்ளனவா?</string>
+    <string name="start_drive_by">17 ஜனவரிக்குள் மீட்டெடுக்கவும்</string>
+    <string name="start_rcs_row">RCS சாட்கள்</string>
+    <string name="start_rcs_row_value">முதலில் ஆஃப் செய்யவும்</string>
+    <string name="start_organizer_title">SMS Organizer-லிருந்து</string>
+    <string name="start_drive_text">அந்த பேக்கப்பை SMS Organizer மட்டுமே திறக்க முடியும். அது 17 ஜனவரி 2027 அன்று மூடப்படும் முன், முதலில் அங்கே மீட்டெடுக்கவும். பிறகு மெசேஜ்கள் இங்கே தெரியும்.</string>
+    <string name="start_rcs_title">முதலில் RCS-ஐ ஆஃப் செய்யவும்</string>
+    <string-array name="start_rcs_steps">
+        <item>Google Messages ஆப்பில், மேலே வலதுபுறம் உள்ள உங்கள் படத்தைத் தட்டவும்</item>
+        <item>மெசேஜஸ் அமைப்புகள், பிறகு RCS சாட்கள் திறக்கவும்</item>
+        <item>RCS சாட்களை ஆஃப் செய்யவும்</item>
+    </string-array>
+    <string name="start_rcs_text">இல்லையென்றால், சில பதில்கள் இந்த ஆப்பிற்கு வராமல் போகலாம்.</string>
+    <string name="start_rcs_open">Google Messages ஆப்பைத் திற</string>
+    <string name="start_title_look">உங்கள் விருப்பப்படி மாற்றுங்கள்</string>
+    <string name="start_colour_amber">ஆம்பர்</string>
+    <string name="start_colour_rose">ரோஸ்</string>
+    <string name="start_colour_graphite">கிராஃபைட்</string>
+    <string name="start_sim_name">SIM %1$d பெயர்</string>
+    <string name="start_sim_colour">SIM %1$d நிறத்தை மாற்று</string>
+    <string name="start_preview">உங்கள் இன்பாக்ஸின் முன்னோட்டம்</string>
+    <string name="start_mini_person">அம்மா</string>
+    <string name="start_mini_person_text">1 மணிக்குள் வந்துடு, எல்லாரும் வர்றாங்க</string>
+    <string name="start_mini_person_time">9:32 AM</string>
+    <string name="start_mini_bank_text">செலுத்தியது: DMart</string>
+    <string name="start_mini_bank_time">9:18 AM</string>
+    <string name="start_mini_power_text">கடைசி தேதி 28 டிச., 3 நாட்களில்</string>
+    <string name="start_mini_power_time">8:55 AM</string>
+    <string name="start_mini_power_amount">₹2,084</string>
+    <string name="start_mini_ask">கேக் வாங்கிட்டு வர்றியா?</string>
+    <string name="start_mini_order_time">8:40 AM</string>
+    <string name="start_mini_train_text">டெக்கான் குயின், நாளை</string>
+    <string name="start_mini_train_time">8:12 AM</string>
+    <string name="start_banner_notify">அம்மாவிடமிருந்து புதிய SMS</string>
+    <string name="start_banner_battery">ஃபோன் ஸ்லீப்பில் இருந்தபோது வந்தது</string>
+    <string name="start_contacts_title">தொடர்புகளில் உள்ள பெயர்களைக் காட்டு</string>
+    <string name="start_contacts_allow">தொடர்புகளை அனுமதி</string>
+    <string name="start_notify_title">SMS வந்தவுடன் தெரிந்துகொள்ளுங்கள்</string>
+    <string name="start_battery_title">ஃபோன் ஸ்லீப்பில் இருந்தாலும் SMS பெறுங்கள்</string>
+    <string name="start_restricted_title">கட்டுப்படுத்தப்பட்ட அமைப்புகளை அனுமதிக்கவும்</string>
+    <string-array name="start_restricted_steps">
+        <item>ஆப்ஸ் தகவலைத் திறக்கவும்</item>
+        <item>மேலே வலதுபுறம் உள்ள ⋮ தட்டவும்</item>
+        <item>கட்டுப்படுத்தப்பட்ட அமைப்புகளை அனுமதி என்பதைத் தட்டவும்</item>
+    </string-array>
+    <string name="start_restricted_open">ஆப்ஸ் தகவலைத் திற</string>
+    <string name="start_numbered">%1$d. %2$s</string>
+    <string name="start_import_done">எல்லாம் பிரிக்கப்பட்டன</string>
+    <string name="start_import_count">%1$s / %2$s</string>
+    <string name="start_import_spoken">%2$s SMS-ல் %1$s பிரிக்கப்பட்டன</string>
+    <string name="start_open_inbox">இன்பாக்ஸைத் திற</string>
+    <string name="start_restore_where">உங்கள் பேக்கப்கள் Documents &gt; Messages ஃபோல்டரில் உள்ளன. மிகப் புதிய ஃபைலைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="start_restore_found">%1$s SMS, %2$s ஃபோனிலிருந்து, %3$s</string>
+    <string name="start_restore_new">%1$s இன்னும் இந்த ஃபோனில் இல்லை</string>
+    <string name="start_restore_none_new">எல்லாம் ஏற்கனவே இந்த ஃபோனில் உள்ளன</string>
+    <string name="start_restore_incomplete">சில படங்களைப் படிக்க முடியவில்லை</string>
+    <string name="start_restore_other">வேறு ஃபைலைத் தேர்ந்தெடு</string>
+    <string name="start_restore_wrong">அதை வைத்து பேக்கப்பைத் திறக்க முடியவில்லை</string>
+    <string name="start_restore_bad">இந்த ஃபைல் இந்த ஆப்பின் பேக்கப் அல்ல</string>
+    <string name="start_restore_newer">இந்த பேக்கப் ஆப்பின் புதிய பதிப்பில் எடுக்கப்பட்டது. முதலில் ஆப்பை அப்டேட் செய்யவும்.</string>
+    <string name="start_restore_failed">பேக்கப்பை மீட்டெடுக்க முடியவில்லை</string>
+    <string name="start_restoring_title">உங்கள் SMS மீட்டெடுக்கப்படுகின்றன</string>
+</resources>

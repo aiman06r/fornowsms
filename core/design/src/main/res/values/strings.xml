@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Texts that several modules use. Every module reads them from here; no module keeps a copy of its own. -->
+
+    <string name="common_account">Account</string>
+    <string name="common_account_credit_card">Credit card</string>
+    <!-- A kind of bank account. -->
+    <string name="common_account_current">Current</string>
+    <string name="common_account_debit_card">Debit card</string>
+    <string name="common_account_loan">Loan</string>
+    <string name="common_account_savings">Savings</string>
+    <string name="common_account_wallet">Wallet</string>
+    <string name="common_all">All</string>
+    <string name="common_allow">Allow</string>
+    <string name="common_allow_notifications">Allow notifications</string>
+    <string name="common_already_here">Already here</string>
+    <string name="common_also_restore_my_look_and_settings">Also restore my look and settings</string>
+    <string name="common_locks_need_screen_lock">This phone has no screen lock, so anyone can open what you locked</string>
+    <!-- The name of a shop, person or company: "Always for Airtel". -->
+    <string name="common_always_for">Always for %1$s</string>
+    <string name="common_amount">Amount</string>
+    <!-- 1: amount, 2: shop. "₹2,499 at Amazon". -->
+    <string name="common_amount_at">%1$s at %2$s</string>
+    <string name="common_amount_hidden">Amount hidden</string>
+    <string name="common_appointment">Appointment</string>
+    <!-- The action: put into the archive. -->
+    <string name="common_archive">Archive</string>
+    <!-- The place where archived chats are, not the action. -->
+    <string name="common_archive_place">Archive</string>
+    <!-- When a balance was true. 1: a time or a day: "As of 4:10 PM", "As of yesterday", "As of 12 Dec". -->
+    <string name="common_as_of">As of %1$s</string>
+    <string name="common_audio">Audio</string>
+    <!-- Follows the phone or the time of day. -->
+    <string name="common_auto">Auto</string>
+    <string name="common_available">Available</string>
+    <string name="common_back">Back</string>
+    <string name="common_backup_has_password">This backup has a password</string>
+    <!-- The money in an account now. -->
+    <string name="common_balance">Balance</string>
+    <string name="common_balances">Balances</string>
+    <string name="common_bill">Bill</string>
+    <string name="common_bin">Bin</string>
+    <!-- The action. -->
+    <string name="common_block">Block</string>
+    <string name="common_bus">Bus</string>
+    <!-- The latest time or day, as it is written inside a sentence: "By 7 PM", "By tomorrow, 7 PM", "By 28 Dec". -->
+    <string name="common_by_time">By %1$s</string>
+    <!-- The action. -->
+    <string name="common_call">Call</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_category">Category</string>
+    <string name="common_category_bills">Bills</string>
+    <string name="common_category_insurance">Insurance</string>
+    <string name="common_category_offers">Offers</string>
+    <string name="common_category_orders">Orders</string>
+    <string name="common_category_other">Other</string>
+    <string name="common_category_otp">OTP</string>
+    <string name="common_category_personal">Personal</string>
+    <string name="common_category_salary">Salary</string>
+    <string name="common_category_services">Services</string>
+    <string name="common_category_spam">Spam</string>
+    <string name="common_category_transactions">Transactions</string>
+    <string name="common_category_travel">Travel</string>
+    <string name="common_chat_look">Chat look</string>
+    <string name="common_choose">Choose</string>
+    <string name="common_choose_a_file">Choose a file</string>
+    <!-- Read aloud: closes what is open, such as a large code. -->
+    <string name="common_close">Close</string>
+    <!-- A one-time code. -->
+    <string name="common_code">Code</string>
+    <string name="common_code_ticket">Code ticket</string>
+    <string name="common_colour_blue">Blue</string>
+    <string name="common_colour_green">Green</string>
+    <string name="common_colour_teal">Teal</string>
+    <string name="common_colour_violet">Violet</string>
+    <string name="common_confirm_it_is_you">Confirm it is you</string>
+    <string name="common_contact_card">Contact card</string>
+    <string name="common_copied">Copied</string>
+    <string name="common_copy">Copy</string>
+    <string name="common_copy_code">Copy code</string>
+    <string name="common_copy_pnr">Copy PNR</string>
+    <string name="common_correct_the_details">Correct the details</string>
+    <string name="common_daily">Daily</string>
+    <string name="common_date">Date</string>
+    <!-- 1: day, 2: time. "Tomorrow by 7 PM". -->
+    <string name="common_day_by_time">%1$s by %2$s</string>
+    <!-- A bill that is late. -->
+    <plurals name="common_days_late">
+        <item quantity="one">%1$d day late</item>
+        <item quantity="other">%1$d days late</item>
+    </plurals>
+    <!-- Days until an offer ends or another app closes. -->
+    <plurals name="common_days_left">
+        <item quantity="one">%1$d day left</item>
+        <item quantity="other">%1$d days left</item>
+    </plurals>
+    <string name="common_delete">Delete</string>
+    <string name="common_delivery_code">Delivery code</string>
+    <!-- 1: the code that the courier asks for. Also read aloud, digit by digit. -->
+    <string name="common_delivery_code_number">Delivery code %1$s</string>
+    <string name="common_developer_options">Developer Options</string>
+    <string name="common_done">Done</string>
+    <string name="common_dual_sim">Dual SIM</string>
+    <!-- The date by which a bill must be paid. -->
+    <string name="common_due">Due</string>
+    <!-- 1: a day. "Due 2 Jan". -->
+    <string name="common_due_on">Due %1$s</string>
+    <!-- The Enter key of the keyboard sends the message. -->
+    <string name="common_enter_key_sends">Enter key sends</string>
+    <!-- What a reminder is, when its message gives no name. -->
+    <string name="common_event">Event</string>
+    <string name="common_file">File</string>
+    <string name="common_film">Film</string>
+    <string name="common_fix">Fix</string>
+    <string name="common_flight">Flight</string>
+    <string name="common_google_drive">Google Drive</string>
+    <string name="common_hide_codes_in_list">Hide codes in the list</string>
+    <string name="common_home_layout">Home layout</string>
+    <!-- A length of time, not "ago". -->
+    <plurals name="common_hours">
+        <item quantity="one">%1$d h</item>
+        <item quantity="other">%1$d h</item>
+    </plurals>
+    <!-- A length of time: "3 h 10 min". -->
+    <string name="common_hours_minutes">%1$d h %2$d min</string>
+    <string name="common_language">Language</string>
+    <!-- Today is the last day: of an offer, or before the app SMS Organizer closes. -->
+    <string name="common_last_day">Last day</string>
+    <!-- In place of the words of a message while its chat, or Money, is locked. -->
+    <string name="common_locked">Locked</string>
+    <string name="common_look">Look</string>
+    <string name="common_looking_on_drive">Looking on Google Drive</string>
+    <string name="common_mark_all_read">Mark all read</string>
+    <!-- The button on a reminder: "I did it". Not the button that closes a page. -->
+    <string name="common_mark_done">Done</string>
+    <string name="common_ignore">Ignore</string>
+    <string name="common_ignored">Ignored</string>
+    <string name="common_mark_paid">Mark as paid</string>
+    <string name="common_mark_delivered">Mark as delivered</string>
+    <string name="common_message">Message</string>
+    <!-- The page and the word. The name of the app is app_name in name.xml and is not translated. -->
+    <string name="common_messages">Messages</string>
+    <!-- A length of time, not "ago". -->
+    <plurals name="common_minutes">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <string name="common_mode_black">Black</string>
+    <string name="common_mode_dark">Dark</string>
+    <!-- The opposite of dark. -->
+    <string name="common_mode_light">Light</string>
+    <string name="common_money">Money</string>
+    <!-- With the button "Unlock". -->
+    <string name="common_money_is_locked">Money is locked</string>
+    <string name="common_monthly">Monthly</string>
+    <!-- Opens a menu. -->
+    <string name="common_more">More</string>
+    <string name="common_move">Move</string>
+    <string name="common_move_down">Move down</string>
+    <string name="common_move_up">Move up</string>
+    <string name="common_moves_categories">Categories, sorted again</string>
+    <string name="common_moves_drive_question">Messages only in its Google Drive backup?</string>
+    <string name="common_moves_facts">Bills, trips and balances, read again</string>
+    <string name="common_moves_not">Does not move</string>
+    <string name="common_moves_not_own">Stars, own folders and own reminders</string>
+    <string name="common_moves_sms">All SMS on this phone</string>
+    <string name="common_mute">Mute</string>
+    <string name="common_name">Name</string>
+    <string name="common_name_or_number">Name or number</string>
+    <string name="common_never">Never</string>
+    <string name="common_new_message">New message</string>
+    <string name="common_new_reminder">New reminder</string>
+    <!-- An answer: the bill is not paid. -->
+    <string name="common_no">No</string>
+    <string name="common_no_backup_on_drive">No backup found on Google Drive</string>
+    <string name="common_no_balance_yet">No balance yet</string>
+    <string name="common_no_date">No date</string>
+    <string name="common_no_internet_connection">No internet connection</string>
+    <string name="common_no_messages_yet">No messages yet</string>
+    <!-- The backup may use Wi-Fi only, and there is none now -->
+    <string name="common_no_wifi_connection">No Wi-Fi connection</string>
+    <string name="common_not_default_app">Not your default SMS app</string>
+    <string name="common_not_now">Not now</string>
+    <string name="common_not_spam">Not spam</string>
+    <string name="common_not_sure">Not sure</string>
+    <string name="common_nothing_found">Nothing found</string>
+    <string name="common_off">Off</string>
+    <string name="common_on_my_way">On my way</string>
+    <string name="common_on_the_day">On the day</string>
+    <string name="common_open_settings">Open settings</string>
+    <!-- The bill is paid (a state). -->
+    <string name="common_paid">Paid</string>
+    <!-- Two facts in one line: day and time, or a name and a fact, such as "Tomorrow, 6:20 AM" or "Bills, 28 Dec". Change the comma only. -->
+    <string name="common_pair">%1$s, %2$s</string>
+    <!-- The state of a parcel, not of a train. -->
+    <string name="common_parcel_delayed">Delayed</string>
+    <!-- The state of a parcel, not of a message. -->
+    <string name="common_parcel_delivered">Delivered</string>
+    <string name="common_parcel_on_the_way">On the way</string>
+    <!-- A step of a parcel. -->
+    <string name="common_parcel_ordered">Ordered</string>
+    <string name="common_parcel_out">Out for delivery</string>
+    <string name="common_parcel_packed">Packed</string>
+    <string name="common_parcel_returned">Returned</string>
+    <string name="common_parcel_shipped">Shipped</string>
+    <string name="common_parcels">Parcels</string>
+    <string name="common_password_or_recovery_key">Password or recovery key</string>
+    <!-- A payment of which the bank does not say if the money came or went. -->
+    <string name="common_payment">Payment</string>
+    <string name="common_payment_failed">Failed</string>
+    <string name="common_payment_pending">Pending</string>
+    <!-- A payment or a reminder that is still to come. -->
+    <string name="common_payment_upcoming">Upcoming</string>
+    <!-- A size: "130%". -->
+    <string name="common_percent">%1$d%%</string>
+    <string name="common_photo">Photo</string>
+    <!-- The action: keep a chat on top. -->
+    <string name="common_pin">Pin</string>
+    <string name="common_pinned">Pinned</string>
+    <!-- 1: the number of a train booking. PNR stays in Latin letters. -->
+    <string name="common_pnr_number">PNR %1$s</string>
+    <string name="common_preset_aurora">Aurora</string>
+    <string name="common_preset_classic">Classic</string>
+    <string name="common_preset_compact">Compact</string>
+    <string name="common_preset_material">Material You</string>
+    <string name="common_preset_own">Your own</string>
+    <!-- The action: put into Spam. -->
+    <string name="common_put_in_spam">Spam</string>
+    <string name="common_reading_the_file">Reading the file</string>
+    <string name="common_received">Received</string>
+    <string name="common_recycle_bin">Recycle bin</string>
+    <!-- 1: a time. "Remind me at 12:15 PM". -->
+    <string name="common_remind_at">Remind me at %1$s</string>
+    <string name="common_remind_me">Remind me</string>
+    <string name="common_reminders">Reminders</string>
+    <!-- Read aloud. 1: a file, person, number or word. -->
+    <string name="common_remove_named">Remove %1$s</string>
+    <string name="common_remove_star">Remove star</string>
+    <!-- Puts settings back to the start. -->
+    <string name="common_reset">Reset</string>
+    <string name="common_restore">Restore</string>
+    <string name="common_restore_a_backup">Restore a backup</string>
+    <!-- Two places of a journey: "Pune to Mumbai". -->
+    <string name="common_route">%1$s to %2$s</string>
+    <string name="common_same_as_app">Same as app</string>
+    <!-- Send with the SIM that was used last in this chat. -->
+    <string name="common_same_sim">Same SIM</string>
+    <string name="common_save">Save</string>
+    <!-- The list of messages that are sent later. -->
+    <string name="common_scheduled_list">Scheduled</string>
+    <string name="common_search">Search</string>
+    <string name="common_seat">Seat</string>
+    <string name="common_seats">Seats</string>
+    <!-- Read by TalkBack for a long press: "Double-tap and hold to Select". It chooses this chat or message. -->
+    <string name="common_select">Select</string>
+    <string name="common_sender">Sender</string>
+    <string name="common_set_default_app">Set as default SMS app</string>
+    <!-- A small button: make this the default SMS app. -->
+    <string name="common_set_default_short">Set</string>
+    <string name="common_settings">Settings</string>
+    <string name="common_settings_imported">Settings imported</string>
+    <string name="common_shortcuts">Shortcuts</string>
+    <string name="common_show">Show</string>
+    <string name="common_sign_in_to_drive_again">Sign in to Google Drive again</string>
+    <string name="common_sim">SIM</string>
+    <!-- 1: the place of the SIM in the phone, 1 or 2. "SIM 1". -->
+    <string name="common_sim_slot">SIM %1$d</string>
+    <string name="common_sms_access_is_off">SMS access is off</string>
+    <string name="common_sorting_your_sms">Sorting your SMS</string>
+    <!-- The action. -->
+    <string name="common_star">Star</string>
+    <!-- The list of all messages with a star. -->
+    <string name="common_starred_list">Starred</string>
+    <string name="common_tabs_and_categories">Tabs and categories</string>
+    <string name="common_text_size">Text size</string>
+    <!-- A time of day. -->
+    <string name="common_time">Time</string>
+    <!-- 1: a length of time. "1 h 20 min left". -->
+    <string name="common_time_left">%1$s left</string>
+    <string name="common_to_pay">To pay</string>
+    <!-- Stands alone or begins a line. "_inside": inside a sentence. -->
+    <string name="common_today">Today</string>
+    <!-- Inside a sentence: "Due 25 Dec, today". -->
+    <string name="common_today_inside">today</string>
+    <!-- Stands alone or begins a line. "_inside": inside a sentence. -->
+    <string name="common_tomorrow">Tomorrow</string>
+    <!-- Inside a sentence: "Send tomorrow, 6:00 PM". -->
+    <string name="common_tomorrow_inside">tomorrow</string>
+    <string name="common_train">Train</string>
+    <string name="common_trip_arriving">Arriving</string>
+    <string name="common_trip_cancelled">Cancelled</string>
+    <!-- The state of a journey. -->
+    <string name="common_trip_confirmed">Confirmed</string>
+    <string name="common_trip_new_time">New time</string>
+    <!-- A train ticket without a seat yet. -->
+    <string name="common_trip_waiting_list">Waiting list</string>
+    <string name="common_trips">Trips</string>
+    <string name="common_try_again">Try again</string>
+    <string name="common_try_our_expense_tracker">Try our expense tracker</string>
+    <string name="common_undo">Undo</string>
+    <string name="common_unlock">Unlock</string>
+    <!-- The button below the password of a backup: unlocks the file. -->
+    <string name="common_unlock_file">Open</string>
+    <!-- Title of the phone's own fingerprint or PIN question. -->
+    <string name="common_unlock_money">Unlock Money</string>
+    <string name="common_unmute">Unmute</string>
+    <string name="common_unpin">Unpin</string>
+    <!-- The number of unread messages. -->
+    <plurals name="common_unread_count">
+        <item quantity="one">%1$d unread</item>
+        <item quantity="other">%1$d unread</item>
+    </plurals>
+    <!-- The messages that nobody has read yet, not the action. -->
+    <string name="common_unread_messages">Unread</string>
+    <string name="common_video">Video</string>
+    <!-- The place in the waiting list of a train: "Waiting list 12". -->
+    <string name="common_waiting_list_number">Waiting list %1$s</string>
+    <string name="common_warn_before_links">Warn before links</string>
+    <string name="common_weekly">Weekly</string>
+    <string name="common_yesterday">Yesterday</string>
+
+    <!-- What to change on the phones of each maker, so that messages arrive while the phone sleeps. Names of pages and switches: as this phone maker writes them in the language. %1$s is the name of the app. -->
+    <string-array name="common_steps_xiaomi">
+        <item>Turn on Autostart for %1$s</item>
+        <item>Open App info, Battery saver, and choose No restrictions</item>
+        <item>Open recent apps, hold %1$s and lock it</item>
+    </string-array>
+    <string-array name="common_steps_samsung">
+        <item>Open App info, Battery, and choose Unrestricted</item>
+        <item>Open Battery, Background usage limits, and add %1$s to Never sleeping apps</item>
+    </string-array>
+    <string-array name="common_steps_vivo">
+        <item>Turn on Autostart for %1$s</item>
+        <item>Open Battery, Background power consumption, and allow %1$s</item>
+        <item>Open recent apps and lock %1$s</item>
+    </string-array>
+    <string-array name="common_steps_oppo">
+        <item>Turn on Auto launch for %1$s</item>
+        <item>Open App info, Battery usage, and allow background activity</item>
+        <item>Open recent apps and lock %1$s</item>
+    </string-array>
+    <string-array name="common_steps_huawei">
+        <item>Open App launch and turn off automatic control for %1$s</item>
+        <item>Allow Auto-launch, Secondary launch and Run in background</item>
+    </string-array>
+    <string-array name="common_steps_transsion">
+        <item>Open Phone Master and turn on Autostart for %1$s</item>
+        <item>Open App info, Battery, and choose Unrestricted</item>
+    </string-array>
+    <string-array name="common_steps_other">
+        <item>Open App info, Battery, and choose Unrestricted</item>
+        <item>Turn off Pause app activity if unused</item>
+    </string-array>
+
+    <!-- %1$s is the code. Spoken by TalkBack. -->
+    <string name="design_copy_code">Copy %1$s</string>
+    <string name="design_copied_code">Copied %1$s</string>
+    <string name="design_open_message">Open the message</string>
+    <string name="design_clear">Clear</string>
+    <!-- %1$s is the name of a filter. Spoken by TalkBack. -->
+    <string name="design_clear_name">Clear %1$s</string>
+    <string name="design_reorder">Reorder</string>
+    <!-- "_inside": inside a sentence, as in "Send tomorrow, 6:00 PM". The others stand alone or begin a line. -->
+    <string name="design_yesterday_inside">yesterday</string>
+    <!-- Shown when a change could not be stored, because the phone has no space left. -->
+    <string name="design_phone_full">The phone is full, so nothing was changed</string>
+    <string name="design_later_time">Pick a later time</string>
+    <string name="design_previous_month">Previous month</string>
+    <string name="design_next_month">Next month</string>
+    <string name="design_hour">Hour</string>
+    <string name="design_minute">Minute</string>
+    <string name="design_step_up">%1$s up</string>
+    <string name="design_step_down">%1$s down</string>
+    <string name="design_cat_food">Food</string>
+    <string name="design_cat_education">Education</string>
+    <string name="design_cat_health">Health</string>
+    <string name="design_cat_entertainment">Entertainment</string>
+    <string name="design_cat_shopping">Shopping</string>
+    <string name="design_cat_groceries">Groceries</string>
+    <string name="design_cat_fuel">Fuel</string>
+    <string name="design_cat_recharge">Recharge</string>
+    <string name="design_cat_upi">UPI</string>
+    <string name="design_cat_transfer">Transfer</string>
+    <string name="design_cat_emi_loan">EMI/Loan</string>
+    <string name="design_cat_rent">Rent</string>
+    <string name="design_cat_cash">Cash</string>
+    <string name="design_cat_gifts_rewards">Gifts &amp; Rewards</string>
+    <string name="design_cat_refund">Refund</string>
+    <string name="design_cat_cashback">Cashback</string>
+    <string name="design_cat_part_time_work">Part-time Work</string>
+    <string name="design_cat_commission">Commission</string>
+    <string name="design_cat_interest">Interest</string>
+    <string name="design_cat_sip_investment">SIP/Investment</string>
+    <string name="design_cat_business">Business</string>
+    <string name="design_cat_pets">Pets</string>
+    <string name="design_cat_gas">Gas</string>
+    <string name="design_cat_electricity">Electricity</string>
+    <string name="design_cat_internet">Internet</string>
+    <string name="design_cat_subscriptions">Subscriptions</string>
+    <string name="design_cat_fitness">Fitness</string>
+    <string name="design_cat_personal_care">Personal care</string>
+    <string name="design_cat_kids">Kids</string>
+    <string name="design_cat_household">Household</string>
+    <string name="design_cat_repairs">Repairs</string>
+    <string name="design_cat_clothing">Clothing</string>
+    <string name="design_cat_electronics">Electronics</string>
+    <string name="design_cat_taxi">Taxi</string>
+    <string name="design_cat_medical">Medical</string>
+    <string name="design_cat_donations">Donations</string>
+    <string name="design_cat_taxes">Taxes</string>
+    <string name="design_cat_coffee">Coffee</string>
+    <string name="design_cat_sports">Sports</string>
+    <string name="design_cat_gold">Gold</string>
+    <!-- The language of this file as a tag: "en" here, "hi" in values-hi. Dates follow it. Translate it to the tag, never to a word. -->
+    <string name="design_language">en</string>
+</resources>

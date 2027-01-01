@@ -1,0 +1,124 @@
+# More sentences, written while the reader was built.
+## en
+OTP~AX-MEDIFY-S~code=583102~583102 is your OTP for Kartio. Order 88120345 will be placed after this.
+OTP~JD-STRMLY-S~code=471960~OTP for your order 88120345 is 471960. Do not tell it to anyone.
+OTP~BP-ZIPRID-S~code=306915~Txn of INR 2,499.00 on card xx7731 at PETALBOX. OTP 306915, valid 10 mins. Call 18002094400 if not you.
+OTP~VK-PORTLX-S~code=662018~Dear customer, 662018 is the OTP for Rs.5000.00 transfer to A/C XX2290. Ref 771203.
+OTP~CP-PAYLOX-S~code=9034~Your PIN to open the Fitpod gym door is 9034.
+OTP~TX-KARTIO-S~code=740215~Reset password? Your code: 740215
+OTP~JM-JOBNST-S~code=115098~To verify your identity, enter the code 115098 on the screen.
+OTP~VM-ORCHBK-S~code=852460~We got a request to sign in to your Portlx account. Code: 852460. If it was not you, ignore this.
+OTP~AX-MEDIFY-S~code=407731~Security check: 407731. Orchid Bank
+OTP~JD-STRMLY-S~code=923106~Verify 923106 to go on with your Zipride account.
+OTP~BP-ZIPRID-S~code=638820~Someone is adding a new device. Allow it with 638820.
+OTP~VK-PORTLX-S~code=270519~Finish setting up your account. Enter 270519.
+OTP~CP-PAYLOX-S~code=5061~5061 is all you need to sign in to Mealzo.
+OTP~TX-KARTIO-S~code=948713~Read this number on your screen and type it in the app: 948713
+OTP~JM-JOBNST-S~code=384402~Your account is nearly ready. Type 384402 and you are done.
+OTP~VM-ORCHBK-S~code=791530~Ticket booking: to confirm it is you, enter 791530. PNR will come later.
+OTP~AX-MEDIFY-S~code=126684~Approve login? 126684
+OTP~JD-STRMLY-S~code=550971~Use 550971 as your one-time password to view your statement for card 4410.
+OTP~BP-ZIPRID-S~code=813347~813347 -- your Streamly sign-in. Expires at 6:20 pm.
+OTP~VK-PORTLX-S~code=677205~Delivery address changed. If you did it, confirm with 677205.
+OTP~CP-PAYLOX-S~code=902614~To stop your old SIM and start the new one, enter 902614.
+OTP~TX-KARTIO-S~code=463190~Your loan offer is waiting. Verify your number with 463190.
+OTP~JM-JOBNST-S~code=719058~719-058 is your WhatsApp code. Don't share it.
+OTP~VM-ORCHBK-S~code=48201~Telegram code: 48201. You can also tap on this link to log in: https://t.me/login/48201
+OTP~AX-MEDIFY-S~code=335718~G-335718 is your Google verification code.
+OTP~JD-STRMLY-S~code=QX482P~QX482P is your Steam guard code.
+OTP~BP-ZIPRID-S~code=205583~Tax portal: your EVC is 205583.
+OTP~VK-PORTLX-S~code=618894~Scan failed? Enter this by hand: 618894.
+OTP~CP-PAYLOX-S~code=730962~You are paying Rs 1,240 to JALNGR for bill 20931177. Enter 730962 to allow it.
+ORDER~TX-PAYLOX-S~code=-~Order 88120345 confirmed! It reaches you on 28 Dec.
+ORDER~JM-CLINIQ-S~code=-~Your parcel with ID 4410923 is at the hub. Enter this ID in the app to follow it.
+SERVICE~VM-ORCHBK-S~code=-~SR 882910 is closed. Reply 1 if happy, 2 if not.
+SERVICE~AX-JALNGR-S~code=-~Your new PIN for card 4410 was set at 1612 hrs.
+TRANSACTION~JD-GOVLNK-S~code=-~A/c 4410 debited Rs 2350 at 1720 on 24-12-26. Ref 635910.
+OFFER~BP-KARTIO-P~code=-~Use code SAVE100 to get Rs 100 off your next ride.
+OFFER~VK-ZIPSHP-S~code=-~Use WELCOME50 on your first order. T&C apply.
+APPOINTMENT~CP-MEALZO-S~code=-~Your booking 550971 with Dr Rao is confirmed for 28 Dec, 5 pm.
+SERVICE~TX-PAYLOX-S~code=-~Call 1912 if the lights go off in your area.
+SERVICE~JM-CLINIQ-S~code=-~Forward spam calls to 1909 and help us stop them.
+SERVICE~VM-ORCHBK-S~code=-~Application 88120345 is approved. Visit the branch to sign the papers.
+TRAVEL~AX-JALNGR-S~code=-~Flight 6E 2041 boards at gate 14. Seat 12F.
+SERVICE~JD-GOVLNK-S~code=-~Your form number is 771203. Keep it for the exam day.
+ORDER~BP-KARTIO-S~code=-~Rider Sunil, vehicle MH12AB4417, is near you. Order 90341.
+SERVICE~VK-ZIPSHP-S~code=-~Roll number 550971: your result is out. Check on the school site.
+SERVICE~CP-MEALZO-S~code=-~Water will come at 1830 today in sector 4402.
+TRANSACTION~TX-PAYLOX-S~code=-~You sent Rs 5000 to 9000012345. UPI ref 635910284712.
+SERVICE~JM-CLINIQ-S~code=-~Dear parent, ID card 5061 of Aarav is ready. Collect it from room 12.
+## hinglish
+OTP~VM-ORCHBK-S~code=482075~Aapka OTP 482075 hai, order 88120345 ke liye.
+OTP~AX-MEDIFY-S~code=619340~Card se payment karne ke liye OTP 619340 dalein. Kisi se share na karein.
+OTP~JD-STRMLY-S~code=350827~Verify karne ke liye 350827 dalo.
+OTP~BP-ZIPRID-S~code=7718~Gym ka gate kholne ke liye 7718 dabaye.
+OTP~VK-PORTLX-S~code=964102~Code 964102 hai. Portal par daal kar form bharein.
+OTP~CP-PAYLOX-S~code=208836~Kya aap login kar rahe hain? Haan to 208836 daaliye.
+OTP~TX-KARTIO-S~code=571493~571493 daale bina account nahi khulega.
+OTP~JM-JOBNST-S~code=830265~Naya PIN set karna hai to 830265 use kijiye.
+OTP~VM-ORCHBK-S~code=146970~SIM badalne ka number 146970 hai, dukaandaar ko mat batana.
+OTP~AX-MEDIFY-S~code=905318~Wallet mein paise daalne ke liye 905318 confirm karein.
+SERVICE~JD-GOVLNK-S~code=-~Aapka form number 771203 hai, exam ke din saath laayein.
+ORDER~BP-KARTIO-S~code=-~Rider ko order 90341 batana, Rs 240 dena hai.
+SERVICE~VK-ZIPSHP-S~code=-~1912 par call karein agar light nahi hai.
+APPOINTMENT~CP-MEALZO-S~code=-~Booking 550971 pakki hai, 28 Dec shaam 5 baje.
+## hi
+OTP~TX-KARTIO-S~code=392751~आपका ओटीपी 392751 है। ऑर्डर 88120345 के लिए।
+OTP~JM-JOBNST-S~code=847206~खाते में लॉगिन करने हेतु 847206 अंकित करें।
+OTP~VM-ORCHBK-S~code=610938~क्या आप लॉगिन कर रहे हैं? हाँ तो 610938 डालें।
+OTP~AX-MEDIFY-S~code=253417~सिम बदलने के लिए 253417 का इस्तेमाल करें।
+OTP~JD-STRMLY-S~code=904682~भुगतान को मंज़ूरी देने के लिए 904682 दर्ज कीजिए।
+OTP~BP-ZIPRID-S~code=735190~कोड 735190 है। पोर्टल पर डालकर फ़ॉर्म भरें।
+SERVICE~VK-ZIPSHP-S~code=-~आपका फ़ॉर्म नंबर 771203 है, परीक्षा के दिन साथ लाएँ।
+APPOINTMENT~CP-MEALZO-S~code=-~बुकिंग 550971 पक्की है, 28 दिसंबर शाम 5 बजे।
+SERVICE~TX-PAYLOX-S~code=-~बिजली न हो तो 1912 पर कॉल करें।
+TRANSACTION~JM-CLINIQ-S~code=-~खाता 4410 से ₹2350 निकले। संदर्भ 635910।
+## mr
+OTP~VM-ORCHBK-S~code=418370~तुमचा ओटीपी 418370 आहे. ऑर्डर 88120345 साठी.
+OTP~AX-MEDIFY-S~code=926053~सिम बदलण्यासाठी 926053 वापरा.
+OTP~JD-STRMLY-S~code=507814~तुम्ही लॉगिन करत आहात का? हो तर 507814 टाका.
+OTP~BP-ZIPRID-S~code=683529~पैसे पाठवण्यास मान्यता देण्यासाठी 683529 नोंदवा.
+SERVICE~VK-ZIPSHP-S~code=-~तुमचा फॉर्म क्रमांक 771203 आहे, परीक्षेला आणा.
+SERVICE~CP-MEALZO-S~code=-~वीज नसेल तर 1912 वर फोन करा.
+## gu
+OTP~TX-KARTIO-S~code=274961~તમારો ઓટીપી 274961 છે. ઓર્ડર 88120345 માટે.
+OTP~JM-JOBNST-S~code=830417~સિમ બદલવા માટે 830417 વાપરો.
+OTP~VM-ORCHBK-S~code=659208~શું તમે લોગિન કરો છો? હા તો 659208 નાખો.
+SERVICE~AX-JALNGR-S~code=-~તમારો ફોર્મ નંબર 771203 છે, પરીક્ષામાં લાવજો.
+SERVICE~JD-GOVLNK-S~code=-~વીજળી ન હોય તો 1912 પર ફોન કરો.
+## bn
+OTP~BP-ZIPRID-S~code=540827~আপনার ওটিপি 540827। অর্ডার 88120345-এর জন্য।
+OTP~VK-PORTLX-S~code=916382~সিম বদলাতে 916382 ব্যবহার করুন।
+OTP~CP-PAYLOX-S~code=703415~আপনি কি লগইন করছেন? হ্যাঁ হলে 703415 দিন।
+SERVICE~TX-PAYLOX-S~code=-~আপনার ফর্ম নম্বর 771203, পরীক্ষার দিন আনবেন।
+SERVICE~JM-CLINIQ-S~code=-~বিদ্যুৎ না থাকলে 1912 নম্বরে ফোন করুন।
+## pa
+OTP~VM-ORCHBK-S~code=385602~ਤੁਹਾਡਾ ਓਟੀਪੀ 385602 ਹੈ। ਆਰਡਰ 88120345 ਲਈ।
+OTP~AX-MEDIFY-S~code=742190~ਸਿਮ ਬਦਲਣ ਲਈ 742190 ਵਰਤੋ।
+OTP~JD-STRMLY-S~code=169573~ਕੀ ਤੁਸੀਂ ਲੌਗਇਨ ਕਰ ਰਹੇ ਹੋ? ਹਾਂ ਤਾਂ 169573 ਪਾਓ।
+SERVICE~BP-KARTIO-S~code=-~ਤੁਹਾਡਾ ਫਾਰਮ ਨੰਬਰ 771203 ਹੈ, ਪ੍ਰੀਖਿਆ ਵਾਲੇ ਦਿਨ ਲਿਆਓ।
+SERVICE~VK-ZIPSHP-S~code=-~ਬਿਜਲੀ ਨਾ ਹੋਵੇ ਤਾਂ 1912 'ਤੇ ਫ਼ੋਨ ਕਰੋ।
+## ta
+OTP~CP-PAYLOX-S~code=627418~உங்கள் ஓடிபி 627418. ஆர்டர் 88120345 க்காக.
+OTP~TX-KARTIO-S~code=953061~சிம் மாற்ற 953061 ஐப் பயன்படுத்தவும்.
+OTP~JM-JOBNST-S~code=480276~நீங்கள் உள்நுழைகிறீர்களா? ஆம் எனில் 480276 உள்ளிடவும்.
+SERVICE~VM-ORCHBK-S~code=-~உங்கள் படிவ எண் 771203, தேர்வு நாளில் கொண்டு வரவும்.
+SERVICE~AX-JALNGR-S~code=-~மின்சாரம் இல்லை என்றால் 1912 க்கு அழைக்கவும்.
+## te
+OTP~JD-STRMLY-S~code=814635~మీ ఓటీపీ 814635. ఆర్డర్ 88120345 కోసం.
+OTP~BP-ZIPRID-S~code=297043~సిమ్ మార్చడానికి 297043 వాడండి.
+OTP~VK-PORTLX-S~code=560812~మీరు లాగిన్ అవుతున్నారా? అవును అయితే 560812 ఎంటర్ చేయండి.
+SERVICE~CP-MEALZO-S~code=-~మీ ఫారం నంబర్ 771203, పరీక్ష రోజు తీసుకురండి.
+SERVICE~TX-PAYLOX-S~code=-~కరెంటు లేకపోతే 1912 కు ఫోన్ చేయండి.
+## kn
+OTP~JM-JOBNST-S~code=438165~ನಿಮ್ಮ ಒಟಿಪಿ 438165. ಆರ್ಡರ್ 88120345 ಗಾಗಿ.
+OTP~VM-ORCHBK-S~code=860729~ಸಿಮ್ ಬದಲಿಸಲು 860729 ಬಳಸಿ.
+OTP~AX-MEDIFY-S~code=315470~ನೀವು ಲಾಗಿನ್ ಆಗುತ್ತಿದ್ದೀರಾ? ಹೌದು ಎಂದರೆ 315470 ಹಾಕಿ.
+SERVICE~JD-GOVLNK-S~code=-~ನಿಮ್ಮ ಫಾರ್ಮ್ ಸಂಖ್ಯೆ 771203, ಪರೀಕ್ಷೆಯ ದಿನ ತನ್ನಿ.
+SERVICE~BP-KARTIO-S~code=-~ವಿದ್ಯುತ್ ಇಲ್ಲದಿದ್ದರೆ 1912 ಗೆ ಕರೆ ಮಾಡಿ.
+## ml
+OTP~VK-PORTLX-S~code=672954~നിങ്ങളുടെ ഒടിപി 672954 ആണ്. ഓർഡർ 88120345 ന്.
+OTP~CP-PAYLOX-S~code=184037~സിം മാറ്റാൻ 184037 ഉപയോഗിക്കുക.
+OTP~TX-KARTIO-S~code=591862~നിങ്ങൾ ലോഗിൻ ചെയ്യുകയാണോ? അതെ എങ്കിൽ 591862 നൽകുക.
+SERVICE~JM-CLINIQ-S~code=-~നിങ്ങളുടെ ഫോം നമ്പർ 771203 ആണ്, പരീക്ഷയ്ക്ക് കൊണ്ടുവരിക.
+SERVICE~VM-ORCHBK-S~code=-~കറന്റ് ഇല്ലെങ്കിൽ 1912 ലേക്ക് വിളിക്കുക.

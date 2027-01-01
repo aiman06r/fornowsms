@@ -1,0 +1,772 @@
+# Words and phrases that the rules look for. "[tag]" starts a list, phrases are separated by "|".
+# Latin words match whole words only; put * at the end to allow more letters ("deliver*").
+# Indian scripts match from the start of a word, so endings such as "ओटीपीचा" also match.
+# Put "!" at the end of a short Indian word that must stand alone ("से!").
+
+[otp.word]
+otp | o.t.p | otps | one time password | one-time password | one time passcode | one-time passcode | one-time code | one time code | one time pin | one-time pin | onetime password | verification code | verification no | verification pin | security code | login code | log-in code | sign-in code | signin code | sign in code | authentication code | authorization code | authorisation code | auth code | access code | passcode | 2fa code | activation code | registration code | validation code | confirm code | verify code | dynamic password | temporary password | mfa code | your code is | your pin is | is your code | is your verification | code to verify | code to log in | code to login | code to sign in | otp code
+ओटीपी | ओ.टी.पी | ओटिपी | वन टाइम पासवर्ड | वन-टाइम पासवर्ड | सत्यापन कोड | वेरिफिकेशन कोड | पडताळणी कोड | लॉगिन कोड | सुरक्षा कोड | एकवेळ पासवर्ड | एक बार का पासवर्ड | पासकोड
+ઓટીપી | ઓ.ટી.પી | વન ટાઇમ પાસવર્ડ | વન ટાઈમ પાસવર્ડ | ચકાસણી કોડ | વેરિફિકેશન કોડ | લૉગિન કોડ | સુરક્ષા કોડ
+ஓடிபி | ஒடிபி | ஓ.டி.பி | ஓடீபி | ஒருமுறை கடவுச்சொல் | ஒரு முறை கடவுச்சொல் | ஒரு முறை கடவுச்சொல்லை | சரிபார்ப்புக் குறியீடு | சரிபார்ப்பு குறியீடு | உள்நுழைவு குறியீடு | பாதுகாப்பு குறியீடு
+ఓటీపీ | ఓటిపి | ఒటిపి | ఓ.టి.పి | వన్ టైమ్ పాస్‌వర్డ్ | వన్ టైమ్ పాస్వర్డ్ | ధృవీకరణ కోడ్ | ధ్రువీకరణ కోడ్ | వెరిఫికేషన్ కోడ్ | లాగిన్ కోడ్ | భద్రతా కోడ్
+ওটিপি | ও.টি.পি | ওয়ান টাইম পাসওয়ার্ড | যাচাইকরণ কোড | ভেরিফিকেশন কোড | লগইন কোড | নিরাপত্তা কোড | যাচাই কোড
+ಒಟಿಪಿ | ಓಟಿಪಿ | ಒ.ಟಿ.ಪಿ | ಒಂದು ಬಾರಿಯ ಪಾಸ್‌ವರ್ಡ್ | ಒನ್ ಟೈಮ್ ಪಾಸ್‌ವರ್ಡ್ | ಪರಿಶೀಲನಾ ಕೋಡ್ | ಪರಿಶೀಲನೆ ಕೋಡ್ | ವೆರಿಫಿಕೇಶನ್ ಕೋಡ್ | ಲಾಗಿನ್ ಕೋಡ್ | ಭದ್ರತಾ ಕೋಡ್
+ഒടിപി | ഒ.ടി.പി | ഒറ്റത്തവണ പാസ്‌വേഡ് | ഒറ്റത്തവണ പാസ്‌വേർഡ് | വൺ ടൈം പാസ്‌വേഡ് | പരിശോധനാ കോഡ് | സ്ഥിരീകരണ കോഡ് | വെരിഫിക്കേഷൻ കോഡ് | ലോഗിൻ കോഡ് | സുരക്ഷാ കോഡ്
+ਓਟੀਪੀ | ਓ.ਟੀ.ਪੀ | ਵਨ ਟਾਈਮ ਪਾਸਵਰਡ | ਤਸਦੀਕ ਕੋਡ | ਪੁਸ਼ਟੀਕਰਨ ਕੋਡ | ਵੈਰੀਫਿਕੇਸ਼ਨ ਕੋਡ | ਲੌਗਇਨ ਕੋਡ | ਸੁਰੱਖਿਆ ਕੋਡ
+código de verificación | codigo de verificacion | code de vérification | code de verification | code de sécurité | bestätigungscode | verifizierungscode | sicherheitscode | kode verifikasi | kode otp | mã xác minh | mã xác thực | mã otp | doğrulama kodu | dogrulama kodu | código de verificação | codigo de verificacao | código de acceso | codice di verifica | verificatiecode | verifieringskod | kod weryfikacyjny | код подтверждения | код | 验证码 | 驗證碼 | 認証コード | 確認コード | 인증번호 | رمز التحقق | رمز التأكيد | รหัส otp | รหัสยืนยัน
+एक-बारगी पासवर्ड | एकल पासवर्ड | પ્રમાણીકરણ કોડ | ஒற்றைமுறை கடவுச்சொல் | এককালীন পাসওয়ার্ড | একবারের পাসওয়ার্ড | এককালীন কোড | ಒಂದು ಬಾರಿ ಪಾಸ್‌ವರ್ಡ್ | ಏಕಕಾಲಿಕ ಪಾಸ್‌ವರ್ಡ್ | ഒറ്റത്തവണ കോഡ് | ਇੱਕ ਵਾਰ ਦਾ ਪਾਸਵਰਡ
+tan | pushtan | mtan | sms-tan | kodunuz | kodunuzu | onay kodu | código de seguridad | clave dinámica | token de acceso | código de segurança | codice otp | codice di sicurezza | code de confirmation | kode keamanan | kod pengesahan | tac | otp-код
+einmalkennwort | einmalcode | einmalpasswort | einmal-passwort | einmal-code | code à usage unique | mot de passe à usage unique | código único | contraseña de un solo uso | senha de uso único | tek kullanımlık şifre | jednorazowy kod | jednorazowe hasło | eenmalige code | engångskod
+ଓଟିପି | ଓ.ଟି.ପି | ସତ୍ୟାପନ କୋଡ | ଯାଞ୍ଚ କୋଡ | অ'টিপি | অটিপি | এবাৰৰ পাছৱৰ্ড | او ٹی پی | اوٹی پی | تصدیقی کوڈ | ویریفکیشن کوڈ | ओटिपी | प्रमाणीकरण कोड
+tu clave es | su clave es | clave es | tu código es | su código es | es tu código | es su código | es el código | code de validation | code de connexion | votre code est | est votre code | anmeldecode | ist ihr code | ist dein code | ihr code lautet | codice di accesso | il tuo codice | seu código | é o seu código | je code is | uw code is | kode rahasia | adalah kode | şifreniz | güvenlik kodu | kod autoryzacyjny | twój kod | nambari ya siri | رمز الدخول | كلمة المرور لمرة واحدة | کوڈ ہے | ओटिपी कोड | verification code is
+
+[otp.code]
+code | pin | password | codes | कोड | पिन | पासवर्ड | કોડ | પિન | பின் | குறியீடு | கடவுச்சொல் | కోడ్ | పిన్ | কোড | পিন | ಕೋಡ್ | ಪಿನ್ | കോഡ് | പിൻ | ਕੋਡ | ਪਿੰਨ | código | codigo | kode | kod | mã
+କୋଡ | ପିନ | কোড | কʼড | کوڈ | پن
+
+[otp.warn]
+do not share | don't share | dont share | never share | not to share | do not disclose | don't disclose | never disclose | not share | share na kare | share na karein | share mat kar* | share mat kijiye | kisi ko na batayein | kisi ko na bataye | kisi se share | kisi ke sath share | kunalahi sangu naka | share karu naka | किसी से साझा न | किसी के साथ साझा न | साझा न करें | शेयर न करें | किसी को न बताएं | कोणाशीही शेअर करू नका | शेअर करू नका | कोणालाही सांगू नका | शेर न करें | શેર કરશો નહીં | શેર ન કરો | કોઈને કહેશો નહીં | பகிர வேண்டாம் | பகிராதீர்கள் | யாருக்கும் சொல்ல வேண்டாம் | షేర్ చేయవద్దు | చెప్పవద్దు | పంచుకోవద్దు | শেয়ার করবেন না | জানাবেন না | ಹಂಚಿಕೊಳ್ಳಬೇಡಿ | ಶೇರ್ ಮಾಡಬೇಡಿ | പങ്കിടരുത് | ഷെയർ ചെയ്യരുത് | പങ്കുവയ്ക്കരുത് | ਸਾਂਝਾ ਨਾ ਕਰੋ | ਸ਼ੇਅਰ ਨਾ ਕਰੋ | no lo compartas | ne le partagez pas | jangan bagikan | nicht weitergeben
+niemals weitergeben | nicht weiter | ne partagez | ne communiquez | no comparta | não compartilhe | jangan kongsi | jangan berikan | kimseyle paylaşmayın | paylasmayin
+किसी को न दें | न बताएं | कोणालाही देऊ नका | सांगू नका | આપશો નહીં | કોઈને ન આપો | கொடுக்க வேண்டாம் | சொல்லாதீர்கள் | ఇవ్వవద్దు | ఎవరికీ | কাউকে দেবেন না | কাউকে বলবেন না | ಯಾರಿಗೂ | ಹೇಳಬೇಡಿ | ನೀಡಬೇಡಿ | ആരോടും | പറയരുത് | നൽകരുത് | ਕਿਸੇ ਨੂੰ ਨਾ | ਨਾ ਦੱਸੋ
+କାହାକୁ କୁହନ୍ତୁ ନାହିଁ | କାହାକୁ ଦିଅନ୍ତୁ ନାହିଁ | ସେୟାର କରନ୍ତୁ ନାହିଁ | কাকো নক'ব | কাকো নকব | কাকো নিদিব | শ্বেয়াৰ নকৰিব | کسی کو نہ بتائیں | کسی کو مت بتائیں | شیئر نہ کریں | شیئر مت کریں | कसैलाई नभन्नु
+
+[otp.delivery]
+delivery code | delivery otp | delivery pin | delivery verification code | delivery confirmation code | otp for delivery | code for delivery | pin for delivery | otp to receive | code to receive your | otp to the delivery | otp with the delivery | otp with delivery | code with the delivery | code with delivery | code to the delivery | code to delivery | otp to delivery | pin with the delivery | pin with delivery | with the courier | with courier | with our delivery | to our delivery | to the courier | to courier | with the rider | to the rider | delivery agent | delivery partner | delivery executive | delivery boy | delivery associate | delivery person | at the door | at doorstep | happy code | delivery otp hai | डिलीवरी ओटीपी | डिलीवरी कोड | डिलिव्हरी कोड | डिलिव्हरी ओटीपी | ડિલિવરી કોડ | ડિલિવરી ઓટીપી | டெலிவரி குறியீடு | டெலிவரி ஓடிபி | డెలివరీ కోడ్ | డెలివరీ ఓటీపీ | ডেলিভারি কোড | ডেলিভারি ওটিপি | ಡೆಲಿವರಿ ಕೋಡ್ | ಡೆಲಿವರಿ ಒಟಿಪಿ | ഡെലിവറി കോഡ് | ഡെലിവറി ഒടിപി | ਡਿਲੀਵਰੀ ਕੋਡ | ਡਿਲੀਵਰੀ ਓਟੀਪੀ | open box delivery
+code au livreur | code de livraison | kod odbioru | pickup code | collection code | locker code | parcel locker | open the locker | at the gate | delivery partner ko | delivery boy ko | delivery agent ko | rider ko | डिलीवरी पार्टनर | डिलीवरी एजेंट | डिलीवरी बॉय | डिलिव्हरी पार्टनर | डिलिव्हरी एजंट | डिलिव्हरी बॉय | दरवाजे पर | दारात | ડિલિવરી પાર્ટનર | ડિલિવરી એજન્ટ | ડિલિવરી બોય | டெலிவரி நபர் | டெலிவரி பார்ட்னர் | டெலிவரி ஏஜென்ட் | డెలివరీ పార్ట్‌నర్ | డెలివరీ ఏజెంట్ | డెలివరీ బాయ్ | ডেলিভারি পার্টনার | ডেলিভারি এজেন্ট | ডেলিভারি বয় | ಡೆಲಿವರಿ ಪಾರ್ಟ್ನರ್ | ಡೆಲಿವರಿ ಏಜೆಂಟ್ | ಡೆಲಿವರಿ ಬಾಯ್ | ಗೇಟ್‌ನಲ್ಲಿ | ഡെലിവറി പാർട്ണർ | ഡെലിവറി ഏജന്റ് | ഡെലിവറി ബോയ് | ਡਿਲੀਵਰੀ ਪਾਰਟਨਰ | ਡਿਲੀਵਰੀ ਏਜੰਟ | ਡਿਲੀਵਰੀ ਬੁਆਏ
+
+[otp.ride]
+start your ride | start the ride | start your trip | start the trip | ride otp | trip otp | to begin your ride | share with driver | share with your driver | share with captain | with the captain | with the driver | to your driver | to the driver | start ride | with your captain
+ride shuru | trip shuru | ride start | ride code | share pin | driver ko | captain ko | राइड | राईड | ड्राइवर को | कैप्टन को | चालकाला | ड्रायव्हरला | રાઇડ | ડ્રાઇવરને | ரைடு | பயணத்தை தொடங்க | ஓட்டுநரிடம் | டிரைவரிடம் | రైడ్ | డ్రైవర్‌కు | డ్రైవర్కు | রাইড | ড্রাইভারকে | চালককে | ರೈಡ್ | ಚಾಲಕನಿಗೆ | ಡ್ರೈವರ್‌ಗೆ | റൈഡ് | ഡ്രൈവറോട് | ഡ്രൈവർക്ക് | ਰਾਈਡ | ਡਰਾਈਵਰ ਨੂੰ
+
+[otp.valid]
+valid | validity | expire | expires | expiring | expiry | within | वैध | मान्य | માન્ય | செல்லுபடி | చెల్లుబాటు | বৈধ | মেয়াদ | ಮಾನ್ಯ | സാധുത | സാധു | ਵੈਧ | válido | valide | gültig | berlaku
+
+[unit.second]
+sec | secs | second | seconds | सेकंड | सेकेंड | સેકન્ડ | வினாடி | సెకన్ | সেকেন্ড | ಸೆಕೆಂಡ್ | സെക്കൻഡ് | ਸਕਿੰਟ
+[unit.minute]
+min | mins | minute | minutes | minuts | minutos | minuten | menit | minit | phút | dakika | мин* | 分 | 분 | मिनट | मिनिट | मिनिटे | मिनिटां | મિનિટ | நிமிட | నిమిష | మినిట్ | মিনিট | ನಿಮಿಷ | മിനിറ്റ് | മിനിട്ട് | ਮਿੰਟ | دقائق | دقيقة
+dk | minuti | menit | minut | minuty
+ମିନିଟ | মিনিট | منٹ
+
+[unit.hour]
+hr | hrs | hour | hours | ghante | ghanta | taas | घंटे | घंटा | तास | કલાક | மணி நேர | గంటల్లో | ঘন্টা | ঘণ্টা | ಗಂಟೆಗಳ | മണിക്കൂർ | ਘੰਟੇ
+ଘଣ୍ଟା | گھنٹے | گھنٹہ
+
+[unit.day]
+day | days | din | divas | दिन | दिवस | દિવસ | நாட்கள் | రోజుల | দিনের | ದಿನ | ദിവസ | ਦਿਨ
+ଦିନ | দিন | دن
+
+[purpose.login]
+login | log in | log-in | logging in | sign in | signin | sign-in | signing in | लॉगिन | लॉग इन | લૉગિન | உள்நுழை | లాగిన్ | লগইন | লগ ইন | ಲಾಗಿನ್ | ലോഗിൻ | ਲੌਗਇਨ | ਲਾਗਇਨ | iniciar sesión | connexion
+login ke liye | log in to | iniciar | entrar | anmeldung | giriş | প্রবেশ | প্রবেশের | ಲಾಗಿನ್‌ಗೆ | സൈൻ ഇൻ | સાઇન-ઇન | સાઇન ઇન | साइन इन | साइन-इन | ਸਾਈਨ ਇਨ | సైన్ ఇన్ | உள்நுழைவு | লগ-ইন
+bei der anmeldung | anmelden | connexion | iniciar sesión | giriş | logowanie | masuk | लॉगइन
+
+[purpose.signup]
+register | registration | registering | sign up | signup | sign-up | create your account | create account | new account | activate your account | पंजीकरण | नोंदणी | રજીસ્ટ્રેશન | பதிவு | రిజిస్ట్రేషన్ | নিবন্ধন | ನೋಂದಣಿ | രജിസ്ട്രേഷൻ | ਰਜਿਸਟ੍ਰੇਸ਼ਨ
+[purpose.reset]
+reset | forgot password | change password | change your password | set new password | password change | reset your password | पासवर्ड रीसेट | पासवर्ड बदल
+[purpose.pay]
+transaction | txn | trxn | payment | purchase | pay | paying | fund transfer | funds transfer | transfer | online spend | ecom | e-com | लेनदेन | भुगतान | व्यवहार | पेमेंट | ચુકવણી | વ્યવહાર | பரிவர்த்தனை | கட்டணம் | లావాదేవీ | చెల్లింపు | লেনদেন | পেমেন্ট | ವಹಿವಾಟು | ಪಾವತಿ | ഇടപാട് | പേയ്മെന്റ് | ਲੈਣ-ਦੇਣ | ਭੁਗਤਾਨ
+überweisung | paiement | pago | pagamento | islem | işlem | pembayaran | mandate | autopay
+
+[purpose.beneficiary]
+add beneficiary | adding beneficiary | add payee | adding payee | beneficiary addition | new payee | beneficiary
+[purpose.upi]
+upi registration | upi pin | set upi | upi id | device binding | bhim registration
+[purpose.kyc]
+aadhaar | aadhar | e-kyc | ekyc | kyc | e-sign | esign | आधार | આધાર | ஆதார் | ఆధార్ | আধার | ಆಧಾರ್ | ആധാർ | ਆਧਾਰ
+[purpose.verify]
+verify your mobile | verify your number | verify mobile | mobile verification | verify your phone | phone verification | verify your account | verify your email | number verification | verifying your mobile
+
+[txn.debit]
+debited | debit | debits | dr | deducted | withdrawn | wdl | spent | spend of | paid | sent | charged | charge of | purchase of | purchase at | purchased | used at | used for | used on | has been used | transferred to | transferred from your | trf to | txn of | trxn of | transaction of | payment of | payment to | paid to | transfer to | transferred | auto-debited | autodebited | cash withdrawal | withdrawal | money sent | you've paid | you paid | successfully paid | payment successful | recharge successful | recharge of | nikal gaye | nikale gaye | kat gaye | kate gaye | kaat liye | debit hue | debit hua | debit ho gaye | debit zale | bheje | डेबिट | निकाले गए | निकाला गया | काटे गए | भुगतान किया | भुगतान सफल | खर्च | वजा झाले | वजा करण्यात | काढले | काढण्यात | दिले | ડેબિટ | ઉપાડ | ચૂકવ્યા | કપાયા | டெபிட் | பற்று வைக்க | எடுக்கப்பட்ட | கழிக்கப்பட்ட | செலுத்தப்பட்ட | డెబిట్ | విత్‌డ్రా | చెల్లించ | কেটে | ডেবিট | তোলা হয়েছে | প্রদান | ಡೆಬಿಟ್ | ಕಡಿತ | ಪಾವತಿಸಲಾ | ഡെബിറ്റ് | പിൻവലി | കുറച്ചു | ਡੈਬਿਟ | ਕੱਟੇ ਗਏ | ਕਢਵਾਏ
+transaction with | you made a | made a transaction | purchase with | you spent | was charged | has been charged | tapped | used on | auto-debited | cash wdl | abgebucht | belastet | bezahlt | débité | paiement de | achat de | compra de | compra por | pagaste | pago de | cargo de | debitado | pagamento de | addebito | pagato | pembelian | dibayar | didebit | harcama | ödeme yapıldı | zapłacono | obciążono | płatność | 支払い | お支払い | ご利用 | 결제 | 출금 | списание | покупка | umelipa | umetuma
+kiye gaye | cut gaye | cut hue | kharch hue | kharch hua | अदा किए | भेजे गए | खर्च हुए | पाठवले | कापले | भरले | ચૂકવાયા | ચૂકવાઈ | ખર્ચ | મોકલ્યા | செலவு | அனுப்பப்பட்டது | செலுத்தினீர்கள் | ఖర్చు | పంపారు | చెల్లించారు | কাটা হয়েছে | খরচ | পাঠানো হয়েছে | পরিশোধ করা হয়েছে | ಖರ್ಚು | ಪಾವತಿ ಮಾಡಲಾಗಿದೆ | ಕಳುಹಿಸಲಾಗಿದೆ | ചെലവ | ചെലവായി | പണമടച്ചു | അയച്ചു | നൽകി | ਖਰਚ | ਭੇਜੇ ਗਏ | ਭੁਗਤਾਨ ਕੀਤਾ
+sip instalment of | sip installment of | sip of | sip purchase | withdrawal of | निकासी | निकाली | खर्च हुआ | काटा गया | कट गए | पैसे काढले | रोख काढ | ઉપાડ્યા | ઉપાડવામાં | કાપવામાં આવ્યા | பணம் எடுக்க | பிடித்தம் செய்யப்பட்ட | ఉపసంహరి | తీసుకున్నారు | కట్ అయింది | উত্তোলন | তোলা হল | কেটে নেওয়া হয়েছে | ಹಿಂಪಡೆ | ಡ್ರಾ ಮಾಡಲಾಗಿದೆ | ಕಡಿತಗೊಳಿಸಲಾಗಿದೆ | പിൻവലിച്ചു | പിൻവലിക്കപ്പെട്ടു | ഡെബിറ്റായി | ਕਢਵਾਈ | ਨਿਕਾਸੀ | ਕਢਵਾਉਣ | ਕੱਟੀ ਗਈ
+contactless | attempt to send | attempt to pay | tap and pay | tap & pay
+kartenzahlung | überweisung an | prélèvement | paiement carte | vous avez payé | pagaste | has pagado | cargo por | retiro de | você pagou | compra aprovada | débito de | hai pagato | anda telah membayar | pembayaran ke | transfer ke | ödediniz | harcama yapıldı | zapłacono kartą | betaling aan | betaald bij | شراء | đã thanh toán | thanh toán | ชำระ | списано | umelipia
+କଟିଛି | କଟାଯାଇଛି | କଟିଗଲା | ଡେବିଟ | ଖର୍ଚ୍ଚ ହୋଇଛି | কৰ্তন | কটা হৈছে | খৰচ হৈছে | উলিওৱা হৈছে | کٹ گئے | کاٹے گئے | کاٹ لیے گئے | کی ادائیگی ہوئی | ادا کیے گئے | خرچ ہوئے | نکالے گئے | ڈیبٹ
+
+[txn.credit]
+credited | credit of | cr | received | deposited | deposit of | received from | added to your | added to wallet | refunded | reversed | jama | jama hue | jama hua | credit hue | credit hua | jama zale | mile hai | prapt | loaded | जमा | क्रेडिट | प्राप्त | मिले | મળ્યા | જમા | ક્રેડિટ | வரவு | கிரெடிட் | பெறப்பட்ட | జమ | క్రెడిట్ | అందుకున్న | জমা | ক্রেডিট | পেয়েছেন | ಜಮಾ | ಕ್ರೆಡಿಟ್ | ಸ್ವೀಕರಿಸ | ക്രെഡിറ്റ് | നിക്ഷേപി | ലഭിച്ചു | ਜਮ੍ਹਾ | ਜਮਾ | ਕ੍ਰੈਡਿਟ | ਪ੍ਰਾਪਤ
+recebido | recibido | recibiste | recebeu | gutgeschrieben | gutschrift | eingegangen | reçu | crédité | virement reçu | ricevuto | accreditato | diterima | dikreditkan | masuk | yatırıldı | hesabınıza | otrzymano | wpłynęło | 入金 | 입금 | зачисление | поступление | umepokea
+aaye hai | aaye hain | aa gaye | jama kiye | jama kar diye | मिला है | मिले हैं | मिळाले | जमा झाले | જમા થયા | வந்துள்ளது | சேர்க்கப்பட்ட | జమ అయ్యాయి | జమ అయింది | జమ చేయబడ | জমা হয়েছে | ಜಮೆ | ಜಮಾ ಆಗಿದೆ | ക്രെഡിറ്റായി | വരവ് വച്ചു | ਜਮ੍ਹਾਂ
+मिली है | प्राप्त हुई | मिळाली | प्राप्त झाले | પ્રાપ્ત | મળી છે | பெற்றுள்ள | வந்தது | స్వీకరించ | వచ్చాయి | వచ్చింది | పొందారు | পাওয়া গেছে | পাওয়া গিয়েছে | এসেছে | জমা পড়েছে | ಬಂದಿದೆ | ಸ್ವೀಕೃತ | ലഭിച്ചിട്ടുണ്ട് | ജമയായി | ਮਿਲੇ | ਆਏ ਹਨ
+అందింది | అందాయి
+recd | rcvd | has reached your | reached your account | came into | आ गया | आ गई | आ गए | आ गये | आया है | बँकेत जमा | આવ્યા | આવ્યો | આવી ગયા | சேர்ந்தது | சேர்ந்துள்ளது | చేరింది | చేరాయి | చేరిన | ঢুকেছে | ঢুকল | ಸೇರಿದೆ | ಸೇರಿವೆ | എത്തി | വന്നു | ਆ ਗਈ | ਆ ਗਿਆ | ਆ ਗਏ | aa gaya | aa gayi | aaya hai
+pix de | um pix
+überweisung von | virement de | te ha enviado | ha recibido | transferencia recibida | você recebeu | recebeu uma transferência | hai ricevuto | anda menerima | transfer dari | hesabınıza geldi | ontvangen van | إيداع | đã nhận | ได้รับ | зачислено | umepokea
+ଜମା | କ୍ରେଡିଟ | জমা হৈছে | জমা কৰা | جمع ہو | جمع ہوئے | جمع کر | موصول ہوئے | موصول ہوئی | کریڈٹ
+
+[txn.failed]
+failed | declined | unsuccessful | not successful | could not be processed | couldn't be processed | could not process | was not processed | not processed | is rejected | was rejected | been rejected | has been declined | insufficient balance | insufficient funds | insufficient fund | low balance | not completed | could not be completed | bounced | returned unpaid | dishonoured | dishonored | asafal | fail ho | fail hua | fail zala | fail hui | असफल | विफल | अयशस्वी | फेल | નિષ્ફળ | தோல்வி | విఫల | ব্যর্থ | ವಿಫಲ | പരാജയ | ਅਸਫਲ | ਅਸਫ਼ਲ | ਫੇਲ੍ਹ
+abgelehnt | fehlgeschlagen | refusé | échoué | rechazada | rechazado | recusada | recusado | gagal | ditolak | reddedildi | başarısız | odrzucona | rifiutata | fail ho gaya | fail ho gayi | nahi hua | असफल रहा | नाकारल | અસફળ | நிராகரிக்கப்பட்ட | தோல்வியடைந்தது | తిరస్కరించ | বাতিল হয়েছে | অসফল | ತಿರಸ್ಕರಿಸ | നിരസിച്ചു | ਰੱਦ ਕੀਤਾ
+ବିଫଳ | বিফল | ناکام
+
+[txn.pending]
+pending | in process | under process | is being processed | processing | in progress | awaiting | will be credited | will be refunded | will reflect | initiated | will get credited | on hold | requested | request of | has requested | collect request | requesting | लंबित | प्रलंबित | પેન્ડિંગ | நிலுவையில் | పెండింగ్ | মুলতুবি | ಬಾಕಿ ಇದೆ | ਬਕਾਇਆ ਹੈ
+[txn.request]
+has requested | requested money | requested payment | collect request | is requesting | requesting rs | requesting inr | money request | has requested rs | requesting ₹ | payment request
+is requesting money | money requested | ने पैसे मांगे | ने पैसे मागितले
+requested ₹ | requested inr | भुगतान अनुरोध | पेमेंट रिक्वेस्ट | પેમેન્ટ રિક્વેસ્ટ | பணம் கோரியுள்ள | చెల్లింపు అభ్యర్థన | টাকা চেয়েছেন | ಪಾವತಿ ವಿನಂತಿ | പണം ആവശ്യപ്പെട്ടു | ਪੇਮੈਂਟ ਰਿਕਵੈਸਟ
+asks you for | asked you for | wants rs | wants you to pay | is asking you | has asked you | money from you | maange hain | mange hain | maang rahe | mang rahe | maang raha | mang raha | maang rahi | मांगे हैं | मांग रहे | मांग रहा | मांग रही | मागत आहे | मागितले आहेत | મંગાવ્યા | માગ્યા | માંગ્યા | માંગી રહ્યા | চেয়েছেন | চাইছেন | ਮੰਗੇ ਹਨ | ਮੰਗ ਰਹੇ | ਮੰਗ ਰਿਹਾ | கேட்டுள்ளார் | கேட்கிறார் | అడిగారు | అడుగుతున్నారు | కోరారు | ಕೇಳಿದ್ದಾರೆ | ಕೇಳುತ್ತಿದ್ದಾರೆ | ചോദിച്ചു | ചോദിക്കുന്നു | ആവശ്യപ്പെട്ടു | te pide | vous demande | bittet dich um | bittet sie um | ti chiede | meminta
+
+[txn.upcoming]
+will be debited | will be deducted | will be auto-debited | will be auto debited | will be charged | to be debited | shall be debited | is scheduled | scheduled for | scheduled on | due for debit | upcoming debit | upcoming payment | upcoming mandate | upcoming autopay | will be processed on | will renew | auto-renew* | will be presented | please maintain | maintain sufficient | ensure sufficient | debit hoga | debit honge | kat jayenge | kata jayega | डेबिट किया जाएगा | डेबिट होंगे | डेबिट होगा | वजा केले जातील | डेबिट केले जातील | ડેબિટ થશે | டெபிட் செய்யப்படும் | డెబిట్ అవుతుంది | డెబిట్ చేయబడుతుంది | ডেবিট করা হবে | ಡೆಬಿಟ್ ಆಗಲಿದೆ | ಡೆಬಿಟ್ ಮಾಡಲಾಗುವುದು | ഡെബിറ്റ് ചെയ്യും | ਡੈਬਿਟ ਕੀਤੇ ਜਾਣਗੇ | ਡੈਬਿਟ ਹੋਣਗੇ
+scheduled autopay | will process | will be renewed | will auto-renew | auto debit on | will be auto-paid | wird abgebucht | sera débité | se cobrará | será debitado | akan didebit | kata jayega | kat jayega | katenge | kaat liye jayenge | auto-debit hoga | debit ho jayega | काटे जाएंगे | कटेंगे | कट जाएंगे | कापले जातील | वजा होतील | डेबिट होतील | કપાશે | કાપવામાં આવશે | ડેબિટ થવાના | கழிக்கப்படும் | பிடித்தம் செய்யப்படும் | డెబిట్ కానుంది | కట్ అవుతుంది | మినహాయించబడుతుంది | কাটা হবে | কেটে নেওয়া হবে | ডেবিট হবে | ಕಡಿತವಾಗಲಿದೆ | ಕಡಿತಗೊಳ್ಳಲಿದೆ | ಕಡಿತ ಮಾಡಲಾಗುವುದು | ಡೆಬಿಟ್ ಆಗುತ್ತದೆ | ഈടാക്കും | ഡെബിറ്റ് ആകും | കുറയ്ക്കും | ਕੱਟੇ ਜਾਣਗੇ | ਕੱਟ ਲਏ ਜਾਣਗੇ
+will get debited | will be collected | would be debited | is due for auto debit | auto-debit is due | काटी जाएगी | काट ली जाएगी | काटा जाएगा | काटे जाएँगे | कटेगी | कटेगा | ली जाएगी | डेबिट की जाएगी | डेबिट हो जाएगी | कापली जाईल | कापला जाईल | वजा केली जाईल | वजा होईल | वजा होणार | डेबिट होईल | डेबिट केली जाईल | डेबिट होणार | કાપવામાં આવનાર | કપાઈ જશે | કપાશે | ડેબિટ કરવામાં આવશે | ડેબિટ થનાર | કપાનાર | எடுக்கப்படும் | பற்று வைக்கப்படும் | டெபிட் ஆகும் | வசூலிக்கப்படும் | கழிக்கப்பட உள்ள | డెబిట్ చేయబడుతుంది | కట్ చేయబడుతుంది | తీసివేయబడుతుంది | వసూలు చేయబడుతుంది | డెబిట్ అవ్వనుంది | কেটে নেওয়া হবে | কাটা যাবে | কেটে যাবে | ডেবিট করা হবে | ডেবিট হয়ে যাবে | ಕಡಿತಗೊಳಿಸಲಾಗುತ್ತದೆ | ಕಡಿತಗೊಳಿಸಲಾಗುವುದು | ಕಡಿತವಾಗುತ್ತದೆ | ಡೆಬಿಟ್ ಮಾಡಲಾಗುತ್ತದೆ | ಕಡಿತಗೊಳ್ಳುತ್ತದೆ | ಕಟ್ ಆಗುತ್ತದೆ | ഡെബിറ്റ് ചെയ്യപ്പെടും | ഈടാക്കുന്നതാണ് | പിടിക്കും | കുറയും | ਕੱਟੀ ਜਾਵੇਗੀ | ਕੱਟਿਆ ਜਾਵੇਗਾ | ਕੱਟ ਲਈ ਜਾਵੇਗੀ | ਕੱਟੇਗੀ | ਡੈਬਿਟ ਹੋਵੇਗੀ | ਡੈਬਿਟ ਕੀਤੀ ਜਾਵੇਗੀ | स्वचालित रूप से काट | आपोआप कापल | આપમેળે કપા | தானாக கழிக்க | ఆటోమేటిక్‌గా కట్ | স্বয়ংক্রিয়ভাবে কাটা | ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಕಡಿತ | സ്വയമേവ ഈടാക്ക | ਆਪਣੇ ਆਪ ਕੱਟ
+to execute on | will execute on | will be executed | to be executed | instruction of | standing instruction for | is set for | will go out on
+
+[txn.refund]
+refund | refunded | refund of | reversed | reversal | credited back | रिफंड | રિફંડ | ரீஃபண்ட் | రీఫండ్ | রিফান্ড | ರಿಫಂಡ್ | റീഫണ്ട് | ਰਿਫੰਡ
+reverse | reverse ho | wapas kiye | wapas aa | wapas credit | wapas jama | paise wapas | rebate credited | erstattet | erstattung | remboursé | remboursement | reembolso | rimborso | pengembalian | iade | रिवर्सल | वापस जमा | वापस कर दिए | लौटा दिए | परतावा | परत जमा | परत केले | રિવર્સલ | પરત જમા | પરત કર્યા | திரும்ப வரவு | திருப்பி | திரும்ப செலுத்தப்பட்ட | ரிவர்சல் | తిరిగి జమ | రివర్సల్ | వాపసు | ফেরত | রিভার্সাল | ಮರಳಿ ಜಮಾ | ಮರುಪಾವತಿ | ರಿವರ್ಸಲ್ | ಹಿಂತಿರುಗಿಸ | തിരികെ | തിരിച്ച് | റിവേഴ്സൽ | ਵਾਪਸ ਜਮ੍ਹਾ | ਰਿਵਰਸਲ | ਵਾਪਸ ਕਰ
+மீண்டும் வரவு | திரும்பப் பெறப்பட்ட | திரும்ப வரவு | తిరిగి జమ | తిరిగి క్రెడిట్ | ফেরত জমা | ফেরত ক্রেডিট | ಮರಳಿ ಜಮಾ | തിരികെ ക്രെഡിറ്റ് | തിരികെ ജമാ | ਵਾਪਸ ਜਮ੍ਹਾਂ | ਵਾਪਸ ਕ੍ਰੈਡਿਟ | પરત જમા | परत जमा | वापस जमा | wapas credit | reverse ho kar
+
+[txn.cashback]
+cashback credited | cashback of | cashback received | cashback has been | cashback added | received cashback | won cashback | received a cashback | cashback earned
+[txn.balance]
+avl bal | avbl bal | avail bal | aval bal | avlbal | available balance | available bal | total bal | total avail.bal | avail.bal | bal | balance | balance is | clr bal | clear balance | closing balance | current balance | avl balance | a/c bal | updated balance | new balance | net bal | net available balance | avl.bal | bal. | बैलेंस | बैलन्स | शेष | शिल्लक | उपलब्ध शेष | બેલેન્સ | બાકી રકમ | இருப்பு | బ్యాలెన్స్ | మిగిలిన | ব্যালেন্স | ব্যালান্স | ಬ್ಯಾಲೆನ್ಸ್ | ಶಿಲ್ಕು | ബാലൻസ് | ਬੈਲੇਂਸ | ਬਕਾਇਆ
+kontostand | neuer kontostand | solde | saldo | saldo atual | saldo actual | baki | bakiye | bakiyeniz | nuovo saldo | 残高 | 잔액 | баланс | salio | new balance is | balance: | bacha hai | baki hai | बचा है | शेष राशि | बाकी शिल्लक | બાકી બેલેન્સ | மீதம் | మిగులు | অবশিষ্ট | ಉಳಿದ ಬ್ಯಾಲೆನ್ಸ್ | ಉಳಿಕೆ | ബാക്കി തുക | ਬਾਕੀ ਬੈਲੇਂਸ
+closing | closing balance | closing bal | balance now | new balance | left in account
+ବାଲାନ୍ସ | ବାକି | ବଳକା | বেলেঞ্চ | বাকী ধন | بیلنس | باقی رقم | بقیہ رقم | موجودہ بیلنس
+
+[txn.limit]
+avl limit | avl lmt | available limit | avail limit | avbl lmt | available credit limit | credit limit | avl cr limit | limit | lmt | avl credit limit | avl. limit | avl.limit | available credit
+remaining credit | credit left | credit remaining | available credit
+
+[txn.mandate]
+mandate registered | mandate created | mandate has been | mandate is successfully | autopay registered | autopay activated | autopay set up | autopay has been set | autopay cancelled | mandate revoked | mandate cancelled | upi-mandate | upi mandate | e-mandate | standing instruction | si registered | nach mandate | autopay is active
+[txn.account]
+a/c | ac | acct | account | acc | a/c no | acct no | account no | savings account | khate | khata | khatyat | khatyatun | khate se | wallet | खाता | खाते | खात्यातून | खात्यात | खातं | ખાતા | ખાતામાં | கணக்கு | கணக்கில் | ఖాతా | অ্যাকাউন্ট | একাউন্ট | অ্যাকাউন্টে | ಖಾತೆ | അക്കൗണ്ട് | ਖਾਤਾ | ਖਾਤੇ
+konto | compte | cuenta | conta | rekening | hesap | karte | carte | tarjeta | cartão | checking | savings | chequing | current account
+bank mein | bank me | बँकेत | बैंक में | खात्यात | बचत खाते | হিসাবে | mobile wallet | in account
+അക്കൗണ്ടി | കണക്കി | கணக்கி
+ଖାତା | আকাউণ্ট | একাউণ্ট | জমাখাতা | اکاؤنٹ | کھاتے | کھاتہ | کھاتا
+अकाउंट | अकाऊंट | एकाउंट | એકાઉન્ટ | અકાઉન્ટ | ખાતે | அக்கவுண்ட் | அக்கவுண்ட்டில் | అకౌంట్ | ಅಕೌಂಟ್ | ਅਕਾਊਂਟ | ଆକାଉଣ୍ଟ
+
+[txn.yours]
+your a/c | your ac | your acct | your account | ur a/c | your wallet | your bank account | your savings | your card | aapke khate | apke khate | tumchya khatyat | aapke a/c | आपके खाते | तुमच्या खात्यात | आपल्या खात्यात | your upi | your hdfc | your icici | your sbi | your axis | your kotak
+[instr.upi]
+upi | vpa | bhim | upi ref | upi/p2m | upi/p2a | यूपीआई | युपीआय | યુપીઆઈ | யுபிஐ | యూపీఐ | ইউপিআই | ಯುಪಿಐ | യുപിഐ | ਯੂਪੀਆਈ
+pix
+ୟୁପିଆଇ | ইউপিআই | یو پی آئی
+
+[instr.credit]
+credit card | creditcard | cc | cr card | rupay credit | क्रेडिट कार्ड | ক্রেডিট কার্ড | கிரெடிட் கார்டு | క్రెడిట్ కార్డ్ | ક્રેડિટ કાર્ડ | ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ | ക്രെഡിറ്റ് കാർഡ് | ਕ੍ਰੈਡਿਟ ਕਾਰਡ
+[instr.debit]
+debit card | debitcard | dc | atm card | डेबिट कार्ड | ডেবিট কার্ড | டெபிட் கார்டு | డెబిట్ కార్డ్ | ડેબિટ કાર્ડ | ಡೆಬಿಟ್ ಕಾರ್ಡ್ | ഡെബിറ്റ് കാർഡ് | ਡੈਬਿਟ ਕਾਰਡ
+[instr.card]
+card | card ending | card no | कार्ड | કાર્ડ | கார்டு | కార్డ్ | কার্ড | ಕಾರ್ಡ್ | കാർഡ് | ਕਾਰਡ
+କାର୍ଡ | কাৰ্ড | کارڈ
+
+[instr.atm]
+atm | cash withdrawal | withdrawn | cash wdl | एटीएम | એટીએમ | ஏடிஎம் | ఏటీఎం | এটিএম | ಎಟಿಎಂ | എടിഎം | ਏਟੀਐਮ
+[instr.neft]
+neft
+[instr.imps]
+imps
+[instr.rtgs]
+rtgs
+[instr.nach]
+nach | ach | ecs | autopay | auto-pay | auto pay | e-mandate | mandate | standing instruction | autodebit | auto debit | auto-debit
+ach instruction | ach
+
+[instr.wallet]
+wallet | paytm balance | amazon pay balance | gift card balance
+m-pesa | mpesa | gcash | paypay | grabpay | fastag | fast tag | alipay | venmo | cash app | gopay | ovo | touch n go | फास्टैग | फास्टॅग | ફાસ્ટેગ | ஃபாஸ்டேக் | ఫాస్టాగ్ | ফাস্ট্যাগ | ಫಾಸ್ಟ್‌ಟ್ಯಾಗ್ | ഫാസ്ടാഗ് | ਫਾਸਟੈਗ
+mobile wallet
+
+[instr.netbanking]
+netbanking | net banking | internet banking | imobile | yono
+[instr.cheque]
+cheque | chq | check no
+
+[bill.word]
+bill | bills | invoice | statement | e-statement | stmt | premium | emi | instalment | installment | dues | fee | fees | rent | recharge due | plan expires | renewal | subscription fee | property tax | maintenance bill | challan | rental | बिल | बिजली बिल | वीज बिल | वीजबिल | वीजबील | बील | देयक | प्रीमियम | हप्ता | शुल्क | फीस | बकाया राशि | બિલ | પ્રીમિયમ | પ્રીમીયમ | હપ્તો | பில் | கட்டணம் | பிரீமியம் | బిల్లు | బిల్ | ప్రీమియం | ఫీజు | বিল | প্রিমিয়াম | কিস্তি | ಬಿಲ್ | ಪ್ರೀಮಿಯಂ | ಶುಲ್ಕ | ബിൽ | ബില്ല് | പ്രീമിയം | ਬਿੱਲ | ਪ੍ਰੀਮੀਅਮ | ਫੀਸ
+rechnung | facture | factura | fatura | faturanız | tagihan | bil | bil elektrik | rachunek | bolletta | conta de | boleto | energy bill | council tax | subscription | plan validity | policy | पॉलिसी | पालिसी | टैक्स | मालमत्ता कर | संपत्ति कर | किस्त | પોલિસી | வரி | பாலிசி | பிரீமியத்தை | పాలసీ | పన్ను | పాలసి | পলিসি | ಪಾಲಿಸಿ | ತೆರಿಗೆ | പോളിസി | നികുതി | ਪਾਲਿਸੀ | ਟੈਕਸ | ਕਿਸ਼ਤ
+recharge with | recharge before | recharge now | recharge by | recharge today | recharge to avoid | plan of | cylinder | refill booking | society maintenance | tax due | school fee | tuition fee | गैस सिलेंडर | गैस सिलिंडर | सिलेंडर | ईएमआई | लोन की किस्त | पानी का बिल | मेंटेनेंस | रिचार्ज | गॅस सिलेंडर | गॅस सिलिंडर | सिलिंडर | ईएमआय | कर्जाचा हप्ता | पाणीपट्टी | घरपट्टी | गॅस बिल | फी! | ગેસ સિલિન્ડર | સિલિન્ડર | ઈએમઆઈ | ઇએમઆઇ | ઈ.એમ.આઈ | લોનનો હપ્તો | પાણીવેરો | વેરો | ફી! | રિચાર્જ | સ્ટેટમેન્ટ | கேஸ் சிலிண்டர் | சிலிண்டர் | எரிவாயு | இஎம்ஐ | ஈஎம்ஐ | தவணை | சொத்து வரி | குடிநீர் கட்டணம் | பள்ளி கட்டணம் | ரீசார்ஜ் | அறிக்கை | గ్యాస్ సిలిండర్ | సిలిండర్ | ఈఎంఐ | ఇఎంఐ | వాయిదా | ఆస్తి పన్ను | నీటి బిల్లు | రీఛార్జ్ | స్టేట్‌మెంట్ | গ্যাস সিলিন্ডার | সিলিন্ডার | ইএমআই | সম্পত্তি কর | জলের বিল | ফি! | রিচার্জ | স্টেটমেন্ট | ಗ್ಯಾಸ್ ಸಿಲಿಂಡರ್ | ಸಿಲಿಂಡರ್ | ಇಎಂಐ | ಕಂತು | ಆಸ್ತಿ ತೆರಿಗೆ | ನೀರಿನ ಬಿಲ್ | ರೀಚಾರ್ಜ್ | ಸ್ಟೇಟ್‌ಮೆಂಟ್ | ഗ്യാസ് സിലിണ്ടർ | സിലിണ്ടർ | ഇഎംഐ | തവണ | കെട്ടിട നികുതി | വെള്ളക്കരം | ഫീസ് | റീചാർജ് | സ്റ്റേറ്റ്മെന്റ് | ਗੈਸ ਸਿਲੰਡਰ | ਸਿਲੰਡਰ | ਈਐਮਆਈ | ਪ੍ਰਾਪਰਟੀ ਟੈਕਸ | ਪਾਣੀ ਦਾ ਬਿੱਲ | ਰੀਚਾਰਜ | ਸਟੇਟਮੈਂਟ
+tax demand | property tax demand | library fee | hostel fee | term fee | mess fee | tuition notice | card summary | संपत्ति कर | मालमत्ता कर | મિલકત વેરો | ਜਾਇਦਾਦ ਟੈਕਸ | ಆಸ್ತಿ ತೆರಿಗೆ | വസ്തു നികുതി | సంపత్తి పన్ను | জমির কর
+policy renewal | premium due | subscription renews | society dues | maintenance charges | maintenance dues | outstanding dues | loan emi | credit card bill | pack expires | plan validity | validity ends | electricity charges | water charges | house tax | road tax | licence fee | license fee | exam fee | course fee | bijli ka bill | bill bhar* | kist | stromrechnung | gasrechnung | versicherung | beitrag | mensualité | loyer | cotisation | recibo | cuota | mensualidad | mensalidade | bolletta | cicilan | taksit | rechnungsbetrag | huur | factuur | czynsz | 請求 | お支払期限 | 청구 | счет | оплата счета | hóa đơn | ใบแจ้งหนี้ | फाइन | दंडाची रक्कम
+ବିଲ୍ | ବିଲ! | বিল! | بل
+
+[bill.due]
+due date | due on | due by | is due | are due | due for payment | payment due | payable by | payable on | pay by | pay before | pay on or before | on or before | to be paid by | last date | amount due | total due | amt due | due amt | total amt due | due amount | amount payable | outstanding | total amount due | tot due | min due | falls due | falling due | due in | due today | due tomorrow | due dt | overdue | past due | please pay | kindly pay | pay your | pay now | pay immediately | bharein | bhar dein | jama karein | bill bhara | bharna hai | due hai | due ahe | due: | due | arrears | dues of | देय | देय तिथि | अंतिम तिथि | आखिरी तारीख | भुगतान करें | जमा करें | शेवटची तारीख | अंतिम तारीख | अंतिम मुदत | भरा | भरावे | भरणा करा | मुदत | છેલ્લી તારીખ | ચૂકવો | ભરો | ભરવાની | ચુકવણી કરો | நிலுவை | கடைசி தேதி | செலுத்த வேண்டிய | செலுத்தவும் | கட்டவும் | చివరి తేదీ | చెల్లించండి | గడువు | পরিশোধ করুন | শেষ তারিখ | জমা দিন | বকেয়া | ಕೊನೆಯ ದಿನಾಂಕ | ಪಾವತಿಸಿ | ಕೊನೆಯ ದಿನ | ಬಾಕಿ | അവസാന തീയതി | അടയ്ക്കുക | അടയ്ക്കേണ്ട | കുടിശ്ശിക | ਆਖਰੀ ਤਾਰੀਖ | ਆਖ਼ਰੀ ਤਾਰੀਖ | ਅਦਾ ਕਰੋ | ਭਰੋ | ਬਕਾਇਆ
+fällig | fällig am | zahlbar bis | échéance | à payer avant | vence | vencimento | vencimiento | fecha límite | jatuh tempo | sebelum | perlu dijelaskan | son ödeme | son ödeme tarihi | termin płatności | scadenza | last date hai | jama kar dein | bhar dijiye | bharne ki | bachne ke liye | due on or before
+भरना है | भरना होगा | देय है | थकबाकी | भरायचा | भरायचे | भरणे | ભરી દો | ભરવાનું | અંતિમ તારીખ | બાકી છે | செலுத்தப்பட வேண்டும் | கட்ட வேண்டும் | நிலுவைத் தேதி | చెల్లించాలి | కట్టాలి | ఆఖరి తేదీ | দিতে হবে | পরিশোধ করতে হবে | জমা দিতে হবে | শেষ দিন | ಪಾವತಿಸಬೇಕು | ಕಟ್ಟಬೇಕು | ಅಂತಿಮ ದಿನಾಂಕ | അടക്കേണ്ടതാണ് | അടയ്ക്കണം | അടയ്ക്കേണ്ടതാണ് | അടക്കുക | അവസാന ദിവസം | ਭਰਨਾ ਹੈ | ਭਰਨੀ ਹੈ | ਜਮ੍ਹਾ ਕਰਵਾਓ | ਅੰਤਿਮ ਮਿਤੀ
+recharge now | recharge before | recharge with | recharge by | recharge today | recharge to avoid | भुगतान कर दें | भुगतान करना है | चुकाएं | चुकाना है | भर दें | भरणे आवश्यक | भरायची | पैसे द्या | ભરવાનો છે | ભરવાની છે | ભરવાનું છે | ભરી દેશો | ચૂકવવાની | ચૂકવવાનો | ચૂકવવાના | બાકી | நிலுவையில் | கட்டணம் செலுத்த | செலுத்த வேண்டும் | செலுத்தி விடவும் | చెల్లించాల్సిన | చెల్లించవలసిన | బకాయి | కట్టండి | প্রদেয় | দেয় তারিখ | দেওয়ার শেষ | পরিশোধের শেষ | টাকা দিন | জমা করুন | ಪಾವತಿಸಬೇಕಾದ | ಕಟ್ಟಬೇಕಾದ | ಪಾವತಿ ಮಾಡಿ | ಕಟ್ಟಿ! | അടയ്‌ക്കേണ്ട | അടയ്ക്കാനുള്ള | അടയ്ക്കാൻ | പണം നൽകുക | അടക്കാൻ | ਭੁਗਤਾਨ ਕਰੋ | ਭੁਗਤਾਨਯੋਗ | ਭਰਨ ਦੀ | ਭਰਿਆ ਜਾਵੇ | ਜਮ੍ਹਾਂ ਕਰਵਾ
+unpaid | remains unpaid | settle by | settle before | settle your dues | lapses on | lapses unless | will lapse | unless premium | due next week | due this week | tax demand | चुकाएं | चुका दें | जमा करें | भरणे | भरावी | ચૂકવશો | ચૂકવી દેશો | ભરશો | கட்டுங்கள் | செலுத்துங்கள் | చెల్లించండి | మార్చిలోగా | লাগবে | মধ্যে দিন | ಕಟ್ಟಿರಿ | ಒಳಗೆ ಕಟ್ಟ | ಪಾವತಿಸಿರಿ | നൽകണം | ഒടുക്കണം | അടയ്ക്കൂ | ਤੱਕ ਦਿਓ | ਜਮ੍ਹਾ ਕਰੋ | jama karein | jama kare
+renew before | renew by | due shortly | falling due on | payment by | pay online by | ends on | last day to pay | due within | deposit by | deposit before | deposit up to | deposit upto | kindly clear | please clear | bezahlen bis | bis spätestens | zu zahlen | date limite | à régler | à payer | antes del | paga antes | pagar até | pague até | entro il | bayar sebelum | son tarih | do zapłaty | betaal voor | 期限 | 기한
+ସୁଦ୍ଧା | ଶେଷ ତାରିଖ | পৰিশোধ কৰক | অন্তিম তাৰিখ | ادا کریں | آخری تاریخ | واجب الادا
+
+[bill.min]
+minimum due | min due | minimum amount due | min amt due | min amount due | minimum amt due | min. due | min. amt due | minimum payment | mad | minimum
+न्यूनतम | न्यूनतम देय | किमान | किमान देय रक्कम | लघुत्तम | લઘુત્તમ | લઘુત્તમ રકમ | ન્યૂનતમ | குறைந்தபட்ச | குறைந்தபட்ச தொகை | కనీస | కనీస బకాయి | ন্যূনতম | ন্যূনতম বকেয়া | সর্বনিম্ন | ಕನಿಷ್ಠ | ಕನಿಷ್ಠ ಬಾಕಿ | കുറഞ്ഞ | കുറഞ്ഞ തുക | മിനിമം | ਘੱਟੋ-ਘੱਟ | ਘੱਟੋ ਘੱਟ | mindestbetrag | pago mínimo | pagamento mínimo
+
+[bill.total]
+total due | total amount due | total amt due | tot due | tot amt due | amount due | amt due | outstanding | total outstanding | bill amount | bill of | bill amt | total payable | amount payable | payable amount | due amount | premium of | emi of | emi amount | net payable | total: | statement balance | tad
+कुल देय | कुल बकाया | कुल राशि | कुल देय राशि | एकूण देय | एकूण देय रक्कम | एकूण रक्कम | કુલ બાકી | કુલ રકમ | કુલ બાકી રકમ | மொத்த நிலுவை | மொத்த தொகை | మొత్తం బకాయి | మొత్తం | মোট বকেয়া | মোট | ಒಟ್ಟು ಬಾಕಿ | ಒಟ್ಟು | ആകെ തുക | ആകെ കുടിശ്ശിക | ആകെ | ਕੁੱਲ ਬਕਾਇਆ | ਕੁੱਲ | montant de | gesamtbetrag | total a pagar | berjumlah
+
+[bill.generated]
+bill generated | bill has been generated | bill is generated | bill for | bill of | bill amount | statement generated | statement has been generated | statement is ready | statement for | statement is generated | your electricity bill | your statement | bill dated | new bill | latest bill | is issued against | has been issued against | has been raised | is raised
+[bill.paid]
+payment received | received payment | received your payment | payment has been received | payment is received | payment of | thank you for your payment | thank you for the payment | thanks for your payment | bill paid | bill payment successful | successfully paid | has been paid | paid successfully | payment successful | payment credited | been received towards | received towards | bill has been paid | payment is successful | भुगतान प्राप्त | भुगतान सफल | पेमेंट मिळाले | भरणा झाला | बिल भरले
+credited toward your | credited towards your | payment credited to your card | thank you for paying | भुगतान मिल गया | भुगतान प्राप्त हुआ | पेमेंट मिल गया | payment mil gaya | payment mil gayi | भरणा मिळाला | पेमेंट प्राप्त झाले | ચુકવણી મળી | ચુકવણી પ્રાપ્ત | கட்டணம் பெறப்பட்டது | செலுத்தியதற்கு நன்றி | చెల్లింపు అందింది | చెల్లింపు స్వీకరించ | পেমেন্ট পাওয়া গেছে | পেমেন্ট গৃহীত | ಪಾವತಿ ಸ್ವೀಕರಿಸಲಾಗಿದೆ | ಪಾವತಿ ಸ್ವೀಕೃತ | പേയ്മെന്റ് ലഭിച്ചു | അടച്ചതിന് നന്ദി | ਭੁਗਤਾਨ ਮਿਲ | ਭੁਗਤਾਨ ਪ੍ਰਾਪਤ | zahlung erhalten | paiement reçu | pago recibido
+payment has posted | payment posted | बिल का भुगतान हो गया | बिल जमा हो गया | बिलाचे पेमेंट झाले | बिल भरल्याबद्दल | બિલ ભરાઈ ગયું | બિલની ચુકવણી થઈ | பில் கட்டணம் பெறப்பட்ட | பணம் பெறப்பட்டது | பில் செலுத்தப்பட்டது | கட்டணம் வெற்றிகரமாக | కట్టినందుకు | చెల్లింపు విజయవంత | బిల్లు చెల్లించబడింది | বিল পরিশোধ হয়েছে | বিল জমা হয়েছে | ಬಿಲ್ ಪಾವತಿಸಲಾಗಿದೆ | ಪಾವತಿ ಯಶಸ್ವಿ | ಪಾವತಿಸಿದ್ದಕ್ಕೆ | പേയ്‌മെന്റ് ലഭിച്ചു | ബിൽ അടച്ചു | പേയ്മെന്റ് വിജയ | ਬਿੱਲ ਭਰ ਦਿੱਤਾ | ਬਿੱਲ ਜਮ੍ਹਾਂ | भरल्याबद्दल | भुगतान के लिए धन्यवाद | भरने के लिए धन्यवाद | ભરવા બદલ આભાર | ચૂકવવા બદલ આભાર | ચુકવણી બદલ આભાર | ਭਰਨ ਲਈ ਧੰਨਵਾਦ | ਭੁਗਤਾਨ ਲਈ ਧੰਨਵਾਦ | செலுத்தியதற்கு | చెల్లించినందుకు | পরিশোধের জন্য ধন্যবাদ | পরিশোধ করার জন্য ধন্যবাদ | ಪಾವತಿಸಿದ್ದಕ್ಕಾಗಿ | ಪಾವತಿಗಾಗಿ ಧನ್ಯವಾದ | അടച്ചതിന് നന്ദി
+we received | we have received
+zahlungseingang | paiement enregistré | hemos recibido su pago | pagamento recebido | pembayaran diterima | ödemeniz alındı
+
+[bill.card]
+credit card statement | card statement | statement for card | card ending | your card | credit card | statement of your | creditcard
+क्रेडिट कार्ड | ક્રેડિટ કાર્ડ | கிரெடிட் கார்டு | క్రెడిట్ కార్డ్ | ক্রেডিট কার্ড | ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ | ക്രെഡിറ്റ് കാർഡ് | ਕ੍ਰੈਡਿਟ ਕਾਰਡ
+
+[trip.train]
+train | trn | railway | rly | rail | chart prepared | irctc | rajdhani | shatabdi | vande bharat | duronto | express train | trn: | ट्रेन | गाड़ी संख्या | रेलवे | रेल्वे | गाडी क्र | ટ્રેન | ரயில் | రైలు | ট্রেন | ರೈಲು | ട്രെയിൻ | ਰੇਲ | ਟ੍ਰੇਨ
+ice | zug | tren | comboio | kereta api | tåg | shinkansen | 列車 | रेलगाड़ी | ரயிலில்
+zug | tren | trem | treno | kereta | pociąg | trein | поезд | 新幹線 | 기차
+ଟ୍ରେନ | ট্ৰেইন | ৰেল | ٹرین
+
+[trip.flight]
+flight | flt | boarding pass | web check-in | web checkin | web-checkin | check-in | airport | terminal | departure gate | gate | indigo | air india | akasa | spicejet | airlines | फ्लाइट | उड़ान | विमान | ફ્લાઇટ | விமானம் | ఫ్లైట్ | విమాన | ফ্লাইট | বিমান | ವಿಮಾನ | ഫ്ലൈറ്റ് | വിമാന | ਫਲਾਈਟ | ਉਡਾਣ | vuelo | flug
+vol | voo | penerbangan | uçuş | volo | lot | 便 | 運航
+flug | vol | vuelo | voo | volo | penerbangan | uçuş | vlucht | рейс | الرحلة | フライト | 항공편 | chuyến bay | เที่ยวบิน
+
+[trip.bus]
+bus | msrtc | ksrtc | redbus | boarding point | bus ticket | shivneri | volvo | sleeper bus | travels | st bus | बस | બસ | பேருந்து | బస్సు | বাস | ಬಸ್ | ബസ് | ਬੱਸ
+autobus | ônibus | coach service | volvo bus | setc | swift | வால்வோ | వోల్వో | ভলভো | ವೋಲ್ವೋ | വോൾവോ | ਵੋਲਵੋ | વોલ્વો | व्होल्वो | वोल्वो | शिवनेरी | गरुड | బస్ | பஸ்
+autobus | autobús | ônibus | flixbus | otobüs | autocarro
+
+[trip.cab]
+cab | taxi | driver | captain | your ride | ride | auto rickshaw | chauffeur | cab details | vehicle no | कैब | ड्राइवर | टॅक्सी | ड्रायव्हर | ડ્રાઇવર | டிரைவர் | డ్రైవర్ | ড্রাইভার | ಚಾಲಕ | ഡ്രൈവർ | ਡਰਾਈਵਰ
+cab arriving | rider | autorickshaw | uber | ola mini | कॅब | कार | કેબ | கேப் | క్యాబ్ | ক্যাব | ಕ್ಯಾಬ್ | കാബ് | ക്യാബ് | ਕੈਬ | வாகனம் | ਡਰਾਇਵਰ
+
+[trip.metro]
+metro | metro ticket | metro card | मेट्रो
+metro qr | water metro | subway | મેટ્રો | மெட்ரோ | మెట్రో | মেট্রো | ಮೆಟ್ರೋ | മെട്രോ | ਮੈਟਰੋ
+
+[trip.ship]
+ferry | cruise | ro-ro | roro | catamaran | फेरी बोट
+ferries | sailing | boat | jetty | बोट | नाव | ബോട്ട് | fähre | traversier
+
+[trip.pnr]
+pnr | pnr no | booking ref | पीएनआर | પીએનઆર | பிஎன்ஆர் | పిఎన్ఆర్ | পিএনআর | ಪಿಎನ್ಆರ್ | പിഎൻആർ | ਪੀਐਨਆਰ
+[trip.depart]
+dep | departs | departure | departing | depart | leaves | leaving | dep time | sch dep | std | boarding | boarding time | pickup | pick-up | pick up time | schedule | reporting time | doj | date of journey | journey date | travel date | dt of jrny | etd | प्रस्थान | सुटेल | सुटणार
+sailing | abfahrt | départ | salida | partida | kalkış | keberangkatan | departs at | new dep | expected dep | निकलेगी | રવાના | புறப்படும் | బయలుదేరు | ছাড়বে | ಹೊರಡು | പുറപ്പെട | ਰਵਾਨਾ
+abflug | abfahrtszeit | décolle | sale a las | embarque | embarquement | einsteigen | partenza | berangkat | odjazd | vertrek | отправление | 出発 | 출발 | khởi hành
+
+[trip.arrive]
+arr | arrives | arrival | arriving | arrive | sta | eta | reaches | reaching | drop | आगमन | पोहोचेल
+ankunft | arrivée | llegada | chegada | varış | पहुंचेगी | પહોંચશે | வந்தடையும் | చేరుకుంటుంది | পৌঁছাবে | ತಲುಪಲಿದೆ | എത്തും | ਪਹੁੰਚੇਗੀ
+
+[trip.confirmed]
+cnf | confirmed | booked | is confirmed | booking confirmed | ticket confirmed | कन्फर्म | पुष्टि | निश्चित
+is booked | ticket booked | tickets booked | assigned | is assigned | has been assigned | check-in is open | check-in open | confirm hai | confirm ho | pakka | bestätigt | confirmado | confirmada | confirmé | terkonfirmasi
+पक्की | पक्का | पक्के | बुक | तय | कन्फर्म्ड | પાકી | પાકું | કન્ફર્મ | બુક | உறுதி | முன்பதிவு செய்யப்பட்ட | కన్ఫర్మ్ | బుక్ | నిర్ధారణ | কনফার্ম | নিশ্চিত | বুক | ಖಚಿತ | ದೃಢ | ಬುಕ್ | ಕನ್ಫರ್ಮ್ | ഉറപ്പായി | സ്ഥിരീകരിച്ചു | ബുക്ക് | കൺഫേം | ਪੱਕੀ | ਪੱਕਾ | ਕਨਫਰਮ | ਬੁੱਕ
+
+[trip.waitlist]
+wl | waitlist | waiting list | gnwl | rlwl | pqwl | tqwl | wait list | waitlisted
+[trip.rac]
+rac
+[trip.cancelled]
+cancelled | canceled | cancellation | has been cancelled | रद्द | રદ | ரத்து | రద్దు | বাতিল | ರದ್ದು | റദ്ദാക്കി | ਰੱਦ
+annulé | cancelado | cancelada | storniert | fällt aus | dibatalkan | iptal | रद्द कर दी | रद्द हो गई | radd | cancel ho gayi | cancel ho gaya | ரத்து செய்யப்பட்ட | రద్దు చేయబడ
+ବାତିଲ | বাতিল | منسوخ
+
+[trip.delayed]
+delayed | running late | rescheduled | revised | late by | delay | new departure time | विलंब | देरी
+is running late | is late | late by | now departing | now departs | time changed | departure changed | verspätet | verspätung | retardé | retrasado | atrasado | time badal | der se | late chal rahi | देरी से | समय बदल | उशिरा | उशीर | वेळ बदल | મોડી | મોડું | સમય બદલ | தாமத | நேரம் மாற்ற | ఆలస్యం | సమయం మార | দেরি | বিলম্ব | সময় পরিবর্তন | ತಡ | ವಿಳಂಬ | ಸಮಯ ಬದಲ | വൈകി | വൈകു | സമയം മാറ്റ | ਲੇਟ | ਦੇਰੀ | ਸਮਾਂ ਬਦਲ | 変更
+ବିଳମ୍ବ | পলম | تاخیر | لیٹ
+
+[trip.arrived]
+has arrived | is arriving | arrived at | on the way to pick | reached your pickup | is on the way | is waiting
+is arriving | arriving in | pahunch rahi | pahunch raha | aa rahi hai | पहुँच रही | पहुंच रही | पहुँच रहा | पोहोचत | येत आहे | પહોંચી રહી | வந்து கொண்டிருக்கிறது | வந்தடையும் | చేరుకుంటోంది | পৌঁছচ্ছে | পৌঁছাবে | ತಲುಪುತ್ತಿದೆ | ಬರುತ್ತಿದೆ | എത്തുന്നു | എത്തും | ਪਹੁੰਚ ਰਹੀ | ਪਹੁੰਚ ਰਿਹਾ
+
+[event.film]
+movie | film | cinema | screen | show time | showtime | audi | multiplex | bookmyshow | pvr | inox | cinepolis | imax | 3d | m-ticket | मूवी | फिल्म | चित्रपट | सिनेमा | ફિલ્મ | திரைப்படம் | సినిమా | সিনেমা | ಸಿನಿಮಾ | സിനിമ | ਫਿਲਮ
+theatres | theaters | dolby | screening | film tickets | movie tickets | प्लाजा | सिनेमाघर | थिएटर | સિનેમા | சினிமாஸ் | தியேட்டர் | సినిమాస్ | థియేటర్ | সিনেমাস | হল! | ಚಿತ್ರಮಂದಿರ | ಚಿತ್ರ | തിയേറ്റർ | ਸਿਨੇਮਾ
+
+[event.table]
+table for | table is | reservation | your table | guests | pax | table booking | table reserved | dine-in | dineout | टेबल
+table for two | dineout | opentable | reservation confirmed | party of | ટેબલ | மேசை | டேபிள் | టేబుల్ | টেবিল | ಟೇಬಲ್ | ടേബിൾ | ਟੇਬਲ | tisch | mesa para
+टेबल | ટેબલ | टेबल बुक
+réservation pour | reserva para | tavolo | meja untuk | stolik | tafel voor | tisch für | ご予約 | table pour
+
+[event.doctor]
+appointment | appt | dr | dr. | doctor | clinic | consultation | checkup | check-up | opd | hospital | dentist | dental | vaccination | sample collection | lab test | blood test | follow-up visit | अपॉइंटमेंट | अपॉइन्टमेंट | डॉक्टर | डॉ! | भेटीची वेळ | એપોઇન્ટમેન્ટ | એપોઈન્ટમેન્ટ | ડૉ! | சந்திப்பு | அப்பாயிண்ட்மெண்ட் | மருத்துவர் | அப்பாயின்ட்மென்ட் | డాక్టర్ | అపాయింట్‌మెంట్ | অ্যাপয়েন্টমেন্ট | ডাক্তার | ডাঃ | ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ | ಡಾ! | ಡಾಕ್ಟರ್ | അപ്പോയിന്റ്മെന്റ് | അപ്പോയിന്റ്‌മെന്റ് | ഡോ! | ਅਪਾਇੰਟਮੈਂਟ | ਮੁਲਾਕਾਤ | ਡਾ! | cita médica
+appt id | screening | eye screening | root canal | scan | mri | sonography | physiotherapy | health check | health checkup | termin | rdv | rendez-vous | cita | consulta | randevu | janji temu | home collection | sample pickup | blood sample | रक्त | जांच | खून जांच | सैंपल | नमुना | રક્ત | લોહી | સેમ્પલ | રક્ત પરીક્ષણ | இரத்த | மாதிரி | ரத்த | రక్త | నమూనా | శాంపిల్ | রক্ত | নমুনা | ರಕ್ತ | ಮಾದರಿ | രക്ത | സാമ്പിൾ | ਖੂਨ | ਸੈਂਪਲ | डॉक्टर से | ડૉક્ટર | டாக்டர் | डॉक्टरांची | ഡോക്ടർ | ਡਾਕਟਰ | सल्ला | परामर्श
+आपका अपॉइंटमेंट | मुलाकात का समय | खून की जांच | ब्लड टेस्ट | टीकाकरण | दंत चिकित्स | डेंटिस्ट | तपासणी | भेट! | भेटीची | रक्त तपासणी | लसीकरण | दवाखान्या | મુલાકાત | બ્લડ ટેસ્ટ | લોહીની તપાસ | રસીકરણ | டாக்டருடனான | இரத்தப் பரிசோதனை | தடுப்பூசி | பரிசோதனை | రక్త పరీక్ష | టీకా | వైద్యుల | রক্ত পরীক্ষা | রক্ত সংগ্রহ | টিকা | নমুনা সংগ্রহ | ডাক্তারের | ರಕ್ತ ಪರೀಕ್ಷೆ | ಲಸಿಕೆ | ವೈದ್ಯ | രക്ത പരിശോധന | വാക്സിൻ | ഡോക്ടറുമായുള്ള | കൺസൾട്ടേഷൻ | ਖੂਨ ਦੇ ਟੈਸਟ | ਟੀਕਾ
+eye test | eye checkup | eye exam | hearing test
+রক্ত সংগ্রহের | প্যাথল্যাব | पैथोलॉजी | पॅथॉलॉजी | પેથોલોજી | பேத்தாலஜி | పాథాలజీ | ಪ್ಯಾಥಾಲಜಿ | പാത്തോളജി | ਪੈਥੋਲੋਜੀ
+arzttermin | zahnarzt | médecin | dentiste | dentista | médico | dottore | dokter | klinik | doktor | lekarz | wizyta | afspraak | huisarts | موعد | クリニック | 예약 | bác sĩ | lịch hẹn
+ଡାକ୍ତର | ଆପଏଣ୍ଟମେଣ୍ଟ | ডাক্তৰ | এপইণ্টমেণ্ট | ڈاکٹر | اپائنٹمنٹ
+
+[event.service]
+technician | engineer | service visit | service request | installation | servicing | service booking | service appointment | home service | inspection | professional will | pest control | ac service | ro service | deep cleaning | salon | test drive | site visit | service due | तकनीशियन | तंत्रज्ञ
+engineer visit | technician visit | repair visit | maintenance visit | visit is booked | happy code | home visit | repair ke liye | दुरुस्ती | सर्विस विजिट | सर्विस | इंजीनियर | इंजिनिअर | टेक्नीशियन | સર્વિસ | ટેકનિશિયન | એન્જિનિયર | சர்வீஸ் | பொறியாளர் | டெக்னீஷியன் | సర్వీస్ | టెక్నీషియన్ | ఇంజనీర్ | সার্ভিস | টেকনিশিয়ান | ইঞ্জিনিয়ার | ಸರ್ವೀಸ್ | ತಂತ್ರಜ್ಞ | ಟೆಕ್ನಿಶಿಯನ್ | ಎಂಜಿನಿಯರ್ | സർവീസ് | ടെക്നീഷ്യൻ | എഞ്ചിനീയർ | ਸਰਵਿਸ | ਟੈਕਨੀਸ਼ੀਅਨ | ਇੰਜੀਨੀਅਰ
+driving test | test slot | slot is booked | slot booked | vehicle service | bike service | car service | water purifier service | गाड़ी की सर्विस | गाडीची सर्व्हिसिंग | सर्व्हिस | सर्व्हिसिंग | सर्विसिंग | वाहन सर्विस
+
+[event.concert]
+concert | event | live show | stand-up | standup | comedy | workshop | webinar | seminar | match ticket | festival pass | entry pass | gate opens | gates open | venue | exam centre | exam center | interview | orientation | parent teacher meeting | parents meeting | ptm
+live concert | singh live | expo | conference | meetup | open house | counselling session | counseling session | screening test | biometric appointment | biometrics | passport appointment | psk | कॉन्सर्ट | कार्यक्रम | કોન્સર્ટ | કાર્યક્રમ | கச்சேரி | கான்சர்ட் | కచేరీ | కాన్సర్ట్ | কনসার্ট | ಕಾನ್ಸರ್ಟ್ | ಸಂಗೀತ | കച്ചേരി | കോൺസേർട്ട് | ਕੰਸਰਟ
+
+[event.booked]
+booking confirmed | is confirmed | confirmed | booked | scheduled | is scheduled | reserved | see you | reminder | booking id | booking | your booking | enjoy your | tickets | ticket | visit | visit on | निश्चित | पुष्टि | कन्फर्म | बुक | નક્કી | કન્ફર્મ | உறுதி | నిర్ధారిం | ఖరారు | নিশ্চিত | ದೃಢ | സ്ഥിരീകരി | ਪੱਕੀ | ਪੁਸ਼ਟੀ
+booked for | is booked | reservation confirmed | conf# | bestätigt | confirmé | confirmada | rappel | तय है | तय | बुक हुआ | बुक है | बुक झाले | निश्चित झाली | બુક થયું | નક્કી થઈ | உறுதி செய்யப்பட்ட | முன்பதிவு | బుక్ | కన్ఫర్మ్ | నిర్ధారణ | বুক হয়েছে | কনফার্ম | ಬುಕ್ | ಖಚಿತ | ബുക്ക് | ഉറപ്പിച്ചു | കൺഫേം | ਬੁੱਕ | ਕਨਫਰਮ | ਤੈਅ
+बुक | બુક | ബുക്ക് ചെയ്തു | নির্ধারিত
+तय हुई | बुक हो गई | बुक हो गया | आरक्षित | बुकिंग | ठरली | निश्चित केली | बुक झाली | આરક્ષિત | બુકિંગ | પુષ્ટિ | નિશ્ચિત | பதிவு செய்யப்பட்ட | நிர்ணயிக்க | బుకింగ్ | రిజర్వ్ | ধার্য | বুকিং | সংরক্ষিত | ಬುಕಿಂಗ್ | ಕಾಯ್ದಿರಿಸ | ನಿಗದಿ | ബുക്കിംഗ് | നിശ്ചയിച്ച | റിസർവ് | ਬੁਕਿੰਗ | ਰਾਖਵ | ਨਿਸ਼ਚਿਤ
+reserviert | ihre reservierung | réservée | votre réservation | su reserva | sua reserva | prenotazione | pemesanan | rezervasyon | potwierdzona | bevestigd | подтвержден* | 予約 | تأكيد
+
+[event.place]
+hospital | clinic | restaurant | cafe | hotel | mall | cinema | cinemas | multiplex | auditorium | stadium | hall | centre | center | school | branch
+
+# What a booking is (EventType). Only words that name the thing itself: "appointment" and "booked" say nothing here.
+[type.film]
+movie | movies | film | films | cinema | cinemas | multiplex | imax | m-ticket | show time | showtime | bookmyshow | pvr | inox | cinepolis | picture hall
+मूवी | फिल्म | फ़िल्म | चित्रपट | सिनेमा | सिनेमाघर | थिएटर | થિયેટર | ફિલ્મ | મૂવી | સિનેમા | திரைப்பட | சினிமா | தியேட்டர் | సినిమా | థియేటర్ | সিনেমা | ಸಿನಿಮಾ | ಚಿತ್ರಮಂದಿರ | സിനിമ | തിയേറ്റർ | ਫਿਲਮ | ਸਿਨੇਮਾ
+kino | kinokarte | cinéma | película | cine | filme | bioskop | sinema
+
+[type.show]
+concert | live show | comedy show | comedy night | stand-up | standup | open mic | theatre play | drama | musical | festival pass | fest | gig | match ticket | match tickets | stadium | exhibition | expo | circus | garba | garba night | kavi sammelan | mushaira | live concert
+कॉन्सर्ट | नाटक | कवि सम्मेलन | संगीत | कॉमेडी | गरबा | प्रदर्शनी | કોન્સર્ટ | નાટક | સંગીત | ગરબા | கச்சேரி | கான்சர்ட் | நாடக | కచేరీ | కాన్సర్ట్ | నాటక | কনসার্ট | নাটক | ಕಾನ್ಸರ್ಟ್ | ನಾಟಕ | ಸಂಗೀತ | കച്ചേരി | കോൺസേർട്ട് | നാടക | ਕੰਸਰਟ | ਨਾਟਕ
+konzert | concierto | concerto | konser | koncert
+
+[type.table]
+table for | table is | table at | your table | table booking | table reserved | table reservation | dine-in | dine in | dineout | dinner reservation | lunch reservation | restaurant reservation | restaurant booking | opentable | party of | table book
+टेबल | ટેબલ | மேசை | டேபிள் | టేబుల్ | টেবিল | ಟೇಬಲ್ | ടേബിൾ | ਟੇਬਲ
+tisch | mesa para | tavolo | stolik | tafel voor | meja untuk | table pour
+
+[type.doctor]
+doctor | dr | dr. | clinic | hospital | opd | dentist | dental | teeth cleaning | consultation | checkup | check-up | health check | vaccination | vaccine | booster dose | sample collection | blood sample | blood test | lab test | eye exam | eye test | eye check | physio | physiotherapy | follow-up visit | x-ray | mri | ct scan | ultrasound | sonography | dermatologist | cardiologist | orthopaedic | paediatrician | pediatrician | gynaecologist | surgeon | physician | dialysis | vet | daktar | aspatal | dawakhana | khoon ki jaanch | teeka | lasikaran
+डॉक्टर | डाक्टर | डॉ | डॉ. | अस्पताल | क्लिनिक | क्लीनिक | रुग्णालय | दवाखान | टीका | टीकाकरण | लसीकरण | वैक्सीन | खून की जांच | खून की जाँच | रक्त तपास | नमूना | नमुना | दंत | दांतों | डोळ्यांची | आंखों की | आँखों की | चिकित्सक | फिजियो
+ડૉ | ડો. | ડૉ. | ડોક્ટર | ડૉક્ટર | હોસ્પિટલ | ક્લિનિક | રસીકરણ | રસી! | લોહીની તપાસ | સોનોગ્રાફી | દાંતના | આંખના | દવાખાન
+டாக்டர் | மருத்துவ | கிளினிக் | தடுப்பூசி | ரத்த பரிசோதனை | இரத்த பரிசோதனை | ஸ்கேன் | கண் பரிசோதனை
+డాక్టర్ | డా. | వైద్య | ఆసుపత్రి | ఆస్పత్రి | హాస్పిటల్ | క్లినిక్ | టీకా | వ్యాక్సిన్ | రక్త పరీక్ష | కంటి పరీక్ష | దంత
+ডাক্তার | ডাঃ | ডা. | ডাক্তৰ | হাসপাতাল | চিকিৎস | ক্লিনিক | টিকা | ভ্যাকসিন | রক্ত পরীক্ষা | রক্তের | দাঁতের | চোখের | এমআরআই
+ಡಾಕ್ಟರ್ | ಡಾ. | ವೈದ್ಯ | ಆಸ್ಪತ್ರೆ | ಕ್ಲಿನಿಕ್ | ಲಸಿಕೆ | ರಕ್ತ ಪರೀಕ್ಷೆ | ಕಣ್ಣಿನ | ದಂತ
+ഡോക്ടർ | ഡോ. | ആശുപത്രി | ക്ലിനിക് | ക്ലിനിക്ക് | വാക്സിൻ | കുത്തിവെ | രക്ത പരിശോധന | രക്തപരിശോധന | ദന്ത
+ਡਾਕਟਰ | ਡਾ. | ਹਸਪਤਾਲ | ਕਲੀਨਿਕ | ਟੀਕਾ | ਟੀਕਾਕਰਨ | ਖੂਨ ਦੀ ਜਾਂਚ | ਦੰਦਾਂ | ਅੱਖਾਂ
+ଡାକ୍ତର | ହସ୍ପିଟାଲ | ଡାକ୍ତରଖାନା | ڈاکٹر | ہسپتال | کلینک
+arzt | arzttermin | zahnarzt | médecin | dentiste | dentista | médico | cita médica | dottore | dokter | klinik | doktor | lekarz | huisarts | موعد طبي | クリニック | bác sĩ
+
+[type.service]
+technician | engineer | mechanic | electrician | plumber | carpenter | service visit | service request | service booking | service appointment | service centre | service center | home service | vehicle service | car service | bike service | free service | workshop | ac service | ro service | purifier service | servicing | service due | installation | inspection | pest control | deep cleaning | home cleaning | repair | repair visit | maintenance visit | salon | saloon | haircut | hair cut | hair spa | spa | massage | facial | beauty parlour | parlour | test drive | site visit | happy code | gaadi ki service
+सर्विस | सर्व्हिस | सर्विसिंग | सर्व्हिसिंग | तकनीशियन | टेक्नीशियन | तंत्रज्ञ | मैकेनिक | मेकॅनिक | इंजीनियर | इंजिनिअर | दुरुस्ती | मरम्मत | सैलून | सलून | बाल कट | केस काप
+સર્વિસ | ટેકનિશિયન | એન્જિનિયર | મિકેનિક | રિપેર | સલૂન | வாகன சேவை | சர்வீஸ் | டெக்னீஷியன் | பொறியாளர் | மெக்கானிக் | பழுது | சலூன் | సర్వీస్ | టెక్నీషియన్ | ఇంజనీర్ | మెకానిక్ | సెలూన్
+সার্ভিস | টেকনিশিয়ান | ইঞ্জিনিয়ার | মেকানিক | মেরামত | সেলুন | ಸರ್ವೀಸ್ | ತಂತ್ರಜ್ಞ | ಟೆಕ್ನಿಶಿಯನ್ | ಎಂಜಿನಿಯರ್ | ದುರಸ್ತಿ | ಸಲೂನ್ | സർവീസ് | ടെക്നീഷ്യൻ | എഞ്ചിനീയർ | മെക്കാനിക് | സലൂൺ | ਸਰਵਿਸ | ਟੈਕਨੀਸ਼ੀਅਨ | ਇੰਜੀਨੀਅਰ | ਮਕੈਨਿਕ | ਮੁਰੰਮਤ | ਸੈਲੂਨ
+techniker | technicien | técnico | friseur | coiffeur | peluquería | teknisi | kuaför
+
+[type.meeting]
+meeting | interview | ptm | parent teacher | parent-teacher | parents meeting | parents' meeting | webinar | seminar | conference | workshop | orientation | meetup | open house | counselling session | counseling session | zoom call | video call | baithak
+बैठक | मीटिंग | साक्षात्कार | इंटरव्यू | मुलाखत | पीटीएम | पालक सभा | अभिभावक | वेबिनार | कार्यशाला | મીટિંગ | બેઠક | ઇન્ટરવ્યૂ | ઇન્ટરવ્યુ | વાલી મીટિંગ | પીટીએમ | கூட்டம் | நேர்காணல் | மீட்டிங் | సమావేశ | ఇంటర్వ్యూ | మీటింగ్
+সভা | বৈঠক | মিটিং | ইন্টারভিউ | সাক্ষাৎকার | ಸಭೆ | ಸಂದರ್ಶನ | ಮೀಟಿಂಗ್ | യോഗം | അഭിമുഖ | മീറ്റിംഗ് | ਮੀਟਿੰਗ | ਬੈਠਕ | ਇੰਟਰਵਿਊ
+vorstellungsgespräch | besprechung | entretien d'embauche | réunion | entrevista | reunión | riunione | colloquio | rapat | toplantı | spotkanie
+
+[order.word]
+order | orders | parcel | package | shipment | consignment | courier | awb | item | delivery | deliver | delivered | dispatched | tracking | pkg | ordr | product | ऑर्डर | पार्सल | पैकेज | डिलीवरी | डिलिव्हरी | ઓર્ડર | પાર્સલ | ડિલિવરી | ஆர்டர் | பார்சல் | டெலிவரி | ఆర్డర్ | పార్సిల్ | డెలివరీ | অর্ডার | পার্সেল | ডেলিভারি | ಆರ್ಡರ್ | ಪಾರ್ಸೆಲ್ | ಡೆಲಿವರಿ | ഓർഡർ | പാഴ്സൽ | പാഴ്‌സൽ | ഡെലിവറി | ਆਰਡਰ | ਪਾਰਸਲ | ਡਿਲੀਵਰੀ | pedido | colis | paket
+article | speed post | sendung | envío | encomenda | paczka | pacco | gönderi | kargo | kiriman | pesanan | bungkusan | 荷物 | 택배 | посылка | पार्सलची | पॅकेज | પેકેજ | பார்சல் | பேக்கேஜ் | పార్శిల్ | ప్యాకేజీ | প্যাকেজ | ಪ್ಯಾಕೇಜ್ | പാക്കേജ് | ਪੈਕੇਜ | medicines order | grocery order | courier no
+പാഴ്സൽ | പാർസൽ | പാര്‍സല്‍ | medicines | colis
+paket | lieferung | bestellung | livraison | commande | entrega | encomienda | ordine | spedizione | paket anda | siparişiniz | zamówienie | przesyłka | pakket | bestelling | заказ | شحنة | طلبك | 注文 | đơn hàng | พัสดุ
+ପାର୍ସଲ | ପାର୍ସେଲ | ଅର୍ଡର | ଡେଲିଭରି | পাৰ্চেল | অৰ্ডাৰ | ডেলিভাৰী | پارسل | آرڈر | ڈیلیوری
+
+[order.placed]
+order placed | order is placed | order confirmed | order is confirmed | order has been placed | order received | received your order | order has been received | successfully placed | order accepted | is being prepared | being packed | order no | thank you for your order | thanks for your order | thank you for ordering | thank you for shopping | order booked | confirmed your order | have your order | is placed | preparing your order | ऑर्डर मिल गया | ऑर्डर प्लेस | ऑर्डर मिळाली
+order confirm ho gaya | thanks for ordering | order booked | booked at | article booked | ऑर्डर कन्फर्म | ऑर्डर निश्चित | ऑर्डर स्वीकार | ઓર્ડર કન્ફર્મ | ઓર્ડર મળ્યો | ஆர்டர் உறுதி | ஆர்டர் பெறப்பட்டது | ఆర్డర్ కన్ఫర్మ్ | ఆర్డర్ అందింది | অর্ডার কনফার্ম | অর্ডার গৃহীত | ಆರ್ಡರ್ ಖಚಿತ | ಆರ್ಡರ್ ಸ್ವೀಕರಿಸಲಾಗಿದೆ | ഓർഡർ സ്ഥിരീകരിച്ചു | ഓർഡർ ലഭിച്ചു | ਆਰਡਰ ਕਨਫਰਮ
+is packed | has been packed | being packed | is being packed | packed and ready | ready to ship | ready to be shipped | ready for dispatch | पैक हो गया | पैक कर दिया | पॅक झाली | પેક થઈ | பேக் செய்யப்பட்ட | ప్యాక్ అయింది | প্যাক করা হয়েছে | ಪ್ಯಾಕ್ ಆಗಿದೆ | പായ്ക്ക് ചെയ്തു | ਪੈਕ ਹੋ
+
+[order.shipped]
+shipped | dispatched | in transit | has been shipped | left our | on its way | on the way | picked up by | has left | handed over to | with courier | reached your city | arrived at the hub | reached hub | nearest hub | has been picked | arriving | will be delivered | will arrive | expected delivery | expected by | shipped via | भेज दिया | पाठवली | पाठवले | रवाना | शिप | મોકલ | રવાના | அனுப்பப்பட்ட | పంపబడింది | షిప్ | পাঠানো | ಕಳುಹಿಸ | അയച്ചു | ਭੇਜ
+packed & shipped | ship ho gaya | ship ho gayi | bhej diya gaya | nikal chuka | rawana | est delivery | expected | versendet | unterwegs | expédié | en route | enviado | em trânsito | dikirim | kargoya verildi | wysłana | शिप हो गया | शिप हुआ | पाठवण्यात | पाठवलं | पाठवला | શિપ | મોકલવામાં | ஷிப் | அனுப்பப்பட்டது | షిప్ అయింది | పంపించ | শিপ | পাঠানো হয়েছে | ಶಿಪ್ | ರವಾನೆ | ಕಳುಹಿಸಲಾಗಿದೆ | ഷിപ്പ് | അയച്ചിട്ടുണ്ട് | ਸ਼ਿੱਪ | ਭੇਜਿਆ
+wurde versandt | a été expédié | ha sido enviado | foi enviado | è stato spedito | telah dikirim | yola çıktı | została nadana | is verzonden | отправлен | 発送 | đang giao
+ପଠାଯାଇଛି | ବାହାରିଛି | পঠোৱা হৈছে | روانہ | بھیج دیا
+
+[order.out]
+out for delivery | out-for-delivery | ofd | is out to deliver | will reach you today | arriving today | arrives today | delivery today | will be delivered today | delivery partner is on the way | is on the way to deliver | delivery executive is on the way | delivery partner is arriving | arriving in | reaching you | delivery ke liye nikal | delivery sathi nighal | aaj deliver | डिलीवरी के लिए निकल | डिलीवरी के लिए निकला | आज डिलीवर | डिलिव्हरीसाठी निघाल | डिलिव्हरीसाठी निघाली | ડિલિવરી માટે નીકળ | டெலிவரிக்கு | டெலிவரிக்காக | డెలివరీ కోసం బయలుదేర | డెలివరీకి బయలుదేర | ডেলিভারির জন্য বের | ডেলিভারির জন্য | ಡೆಲಿವರಿಗೆ ಹೊರಟ | ಡೆಲಿವರಿಗಾಗಿ | ഡെലിവറിക്ക് | ഡെലിവറിക്കായി | ਡਿਲੀਵਰੀ ਲਈ ਨਿਕਲ | ਡਿਲੀਵਰੀ ਲਈ
+en cours de livraison | in zustellung | wird heute zugestellt | en reparto | saiu para entrega | sedang diantar | dağıtıma çıktı | in consegna | w doręczeniu | mein aa raha hai | min mein pahunch | minutes away | czeka w paczkomacie | ready for pickup | ready to collect | waiting at the locker | आज पहुंचेगा | आज मिळेल | घेऊन येत आहे | मिनिटांत पोहोच | मिनट में पहुंच | मिनट में आ | મિનિટમાં આવી | મિનિટમાં પહોંચ | આજે ડિલિવર | நிமிடத்தில் வரும் | நிமிடங்களில் | இன்று டெலிவரி | నిమిషాల్లో | ఈరోజు డెలివరీ | মিনিটে পৌঁছ | মিনিটে আসছে | আজ ডেলিভারি | ನಿಮಿಷಗಳಲ್ಲಿ ಬರುತ್ತಿದೆ | ನಿಮಿಷಗಳಲ್ಲಿ ತಲುಪ | ಇಂದು ಡೆಲಿವರಿ | മിനിറ്റിൽ എത്തും | മിനിറ്റിനുള്ളിൽ | ഇന്ന് ഡെലിവറി | ਮਿੰਟਾਂ ਵਿੱਚ | ਮਿੰਟ ਵਿੱਚ ਪਹੁੰਚ | ਅੱਜ ਡਿਲੀਵਰ
+will reach you in | will reach in | arriving in | is arriving in | reaching in
+ଆଜି ପହଞ୍ଚିବ | ଆଜି ଡେଲିଭରି | আজি ডেলিভাৰী | আজি আহি পাব | آج پہنچے گا | آج ڈیلیور
+
+[order.delivered]
+delivered | has been delivered | was delivered | is delivered | successfully delivered | delivered successfully | handed to | left at your | deliver ho gaya | deliver ho gaya hai | delivery ho gayi | deliver zala | डिलीवर हो गया | डिलीवर कर दिया | डिलीवर किया गया | पहुंचा दिया | डिलिव्हर झाल | डिलिव्हर झाली | वितरित | ડિલિવર થઈ | ડિલિવર થયો | டெலிவரி செய்யப்பட்ட | வழங்கப்பட்ட | డెలివరీ అయింది | డెలివరీ చేయబడింది | డెలివర్ | ডেলিভারি হয়েছে | ডেলিভারি করা হয়েছে | ಡೆಲಿವರಿ ಆಗಿದೆ | ತಲುಪಿಸಲಾಗಿದೆ | ഡെലിവർ ചെയ്തു | ഡെലിവറി ചെയ്തു | ਡਿਲੀਵਰ ਹੋ ਗਿਆ | ਡਿਲੀਵਰ ਕਰ
+deliver kar diya | deliver ho chuka | deliver ho gayi | mil gaya hoga | zugestellt | livré | entregado | entregue | telah diterima | teslim edildi | dostarczona | consegnato | 配達完了 | 배송완료 | доставлен* | डिलीवर हो चुका | डिलीवर हुआ | पोहोचवले | पोहोचवला | पोहोचली | પહોંચાડી | ડિલિવરી થઈ ગઈ | ડિલિવર કરવામાં | டெலிவரி ஆனது | டெலிவரி முடிந்தது | డెలివరీ అయ్యింది | అందజేయబడింది | ডেলিভার হয়েছে | ডেলিভারি সম্পন্ন | ಡೆಲಿವರಿ ಮಾಡಲಾಗಿದೆ | ಡೆಲಿವರ್ ಆಗಿದೆ | ഡെലിവർ ആയി | ഡെലിവറി പൂർത്തിയായി | ਡਿਲੀਵਰ ਕੀਤਾ | ਡਿਲੀਵਰ ਹੋ ਚੁੱਕਾ
+ডেলিভার করা হয়েছে | ডেলিভার হয়ে গেছে | ডেলিভারি দেওয়া হয়েছে | পৌঁছে দেওয়া হয়েছে | सुपुर्द | डिलीवर की गई | वितरित केले | डिलिव्हर करण्यात | ડિલિવર થઈ ગયું | પહોંચાડવામાં આવ્યું | ડિલિવર થયું | டெலிவரி செய்துவிட்ட | ஒப்படைக்கப்பட்ட | అందించబడింది | డెలివర్ అయింది | డెలివరీ పూర్తయింది | ಡೆಲಿವರ್ ಮಾಡಲಾಗಿದೆ | ತಲುಪಿದೆ | ವಿತರಿಸಲಾಗಿದೆ | വിതരണം ചെയ്തു | എത്തിച്ചു | ਪਹੁੰਚਾ ਦਿੱਤਾ | ਡਿਲੀਵਰ ਹੋਇਆ
+wurde zugestellt | a été livré | ha sido entregado | foi entregue | è stato consegnato | telah sampai | teslim edilmiştir | zostało doręczone | is bezorgd | 配達しました | đã giao
+ଡେଲିଭରି ହୋଇଛି | ପହଞ୍ଚାଇ ଦିଆଗଲା | ডেলিভাৰী কৰা হৈছে | ڈیلیور ہو گیا | ڈیلیور کر دیا
+
+[order.notyet]
+will be delivered | to be delivered | not delivered | could not be delivered | couldn't be delivered | undelivered | be delivered | delivered by | delivered on or before | delivered today by | delivered tomorrow | delivered within | delivered in
+[order.delayed]
+delayed | delay in | running late | could not be delivered | couldn't deliver | could not deliver | unable to deliver | delivery attempt | attempted delivery | undelivered | not delivered | rescheduled | delivery failed | missed delivery | taking longer | delivery attempted | विलंब | देरी
+couldn't be delivered | delay ho | late ho | nahi ho paya | verzögert | retardé | retrasado | tertunda | gecikti | देरी से | डिलीवर नहीं हो | उशीर | વિલંબ | મોડું | தாமத | ఆలస్య | দেরি | বিলম্ব | ವಿಳಂಬ | ತಡವಾಗ | വൈകു | വൈകി | ਲੇਟ | ਦੇਰੀ
+
+[order.returned]
+return pickup | return request | returned | return has been | return is | has been returned | pickup for return | exchange request | order cancelled | order has been cancelled | order is cancelled | cancelled | refund for your return | picked up your return | rto | वापस | परत
+return picked up | was picked up for return | return to sender | returned to sender | return for | your return | return pickup | reached the seller | return complete | exchange pickup | रिटर्न | રિટર્ન | ரிட்டர்ன் | రిటర్న్ | রিটার্ন | ರಿಟರ್ನ್ | റിട്ടേൺ | ਰਿਟਰਨ | retoure | retour de votre colis | devolución
+
+[order.track]
+track | track here | track your | track at | tracking id | awb no | awb
+
+[offer.strong]
+% off | % discount | percent off | flat off | sale | mega sale | biggest sale | coupon | promo code | promocode | use code | apply code | with code | voucher code | get off | buy 1 get 1 | buy 2 get | buy one get one | bogo | bogof | free delivery | extra off | upto off | shop now | order now | book now | buy now | limited period | limited time | hurry | last chance | exclusive offer | special offer | festive offer | offer valid | offer ends | sale ends | sale is live | deal of the day | best deals | deals | discount | discounts | off up to | t&c | t&c apply | tnc | tncs | *t&c | cashback up to | cashback upto | up to cashback | earn up to | save up to | save upto | grab | don't miss | recharge now | exciting offers | complimentary | starting at | starting from | starts at | starting @ | new arrivals | unlock | उठाएं लाभ | ऑफर | छूट | सेल | सवलत | डिस्काउंट | ઑફર | ઓફર | છૂટ | સેલ | சலுகை | தள்ளுபடி | ఆఫర్ | తగ్గింపు | డిస్కౌంట్ | অফার | ছাড় | ডিসকাউন্ট | ಆಫರ್ | ರಿಯಾಯಿತಿ | ഓഫർ | കിഴിവ് | ഡിസ്കൗണ്ട് | ਆਫਰ | ਆਫ਼ਰ | ਛੋਟ | ਸੇਲ | rabatt | descuento | oferta | soldes
+% off* | off! | bonus added | promo balance | min spend | cash added | credited to your promo | % छूट | % की छूट | % सूट | % ડિસ્કાઉન્ટ | % છૂટ | % தள்ளுபடி | % తగ్గింపు | % ছাড় | % ರಿಯಾಯಿತಿ | % കിഴിവ് | % ਛੋਟ | सूट | कूपन | કૂપન | கூப்பன் | కూపన్ | কুপন | ಕೂಪನ್ | കൂപ്പൺ | ਕੂਪਨ | cupón | cupom | code promo | gutschein | kupon | promo | aktion | -% | discount code
+% rabatt | % de réduction | % de descuento | % de desconto | % indirim | % di sconto | % zniżki | diskon
+% rabatt | rabatt auf | gutschein | % de réduction | de réduction | soldes | % de descuento | descuento | % de desconto | desconto | % di sconto | sconto | % korting | korting | indirim | promocja | zniżk* | diskon
+complimentary | half price | at half price | months for free | month for free | months free | month free | pay for only | pay for just | free gift with | gift free
+rebajas | ausverkauf | saldi
+% off everything | sonderangebot | ausverkauf | jusqu'à -* | promoción | oferta | ofertas | promoção | offerta | promo spesial | indirimi | kampanya | promocja | aanbieding | скидка | скидки | خصم يصل | セール | クーポン | 할인 | khuyến mãi | giảm giá | ลดราคา
+ଛାଡ଼ | ରିହାତି | অফাৰ | ৰেহাই | رعایت | چھوٹ | ڈسکاؤنٹ | سیل
+
+[offer.weak]
+offer | offers | free | gift | gifts | deal | win | rewards | reward points | avail | visit store | cashback | upgrade | invite | explore | download the app | subscribe | enjoy | exclusive | special price | off | best price | lowest price | muft | मुफ्त | मोफत | फ्री | મફત | இலவச | ఉచిత | ফ্রি | বিনামূল্যে | ಉಚಿತ | സൗജന്യ | ਮੁਫ਼ਤ | ਮੁਫਤ
+उपहार | भेट मोफत | ભેટ | பரிசு | இலவசம் | బహుమతి | উপহার | ಉಡುಗೊರೆ | സമ്മാനം | ਤੋਹਫਾ | ਤੋਹਫ਼ਾ | त्योहार | सणानिमित्त | તહેવાર | பண்டிகை | పండగ | పండుగ | উৎসব | ಹಬ್ಬ | ഉത്സവ | ਤਿਉਹਾਰ | festive | terms apply | members earn
+at just | for just | just rs | only rs | hungry | half the price | half price | from just | new year offer | steal | bestseller | shop | treat yourself | you will love | book by
+is on us | on us | missing goa | seats are few | seats filling | you have 200 coins | coins waiting | easy emis | low rate | convert to emi | into 6 easy | get one free | third is
+
+[offer.code]
+use code | code | coupon code | promo code | coupon | apply | promocode | voucher code | using code | with code | use coupon | कोड | कूपन | કોડ | குறியீடு | కోడ్ | কোড | ಕೋಡ್ | കോഡ് | ਕੋਡ
+कूपन | કૂપન | கூப்பன் | కూపన్ | কুপন | ಕೂಪನ್ | കൂപ്പൺ | ਕੂਪਨ | code lagayein | gutscheincode | cupón | cupom
+कोड वापरा | কোড ব্যবহার | கோடு | கோட் | కోడ్ వాడండి | ಕೋಡ್ ಬಳಸಿ | കോഡ് ഉപയോഗി | gutschein-code | mit code | code promo | con el código | com o código
+
+[offer.until]
+valid till | valid until | valid upto | valid up to | valid thru | valid through | valid only till | valid for | offer ends | ends on | ends in | ends | expires on | expires | expiring | sale ends | till | until | offer valid | validity | last day | only today | today only | ends today | ends tonight | tak | तक | पर्यंत | सुधी | સુધી | வரை | వరకు | পর্যন্ত | ವರೆಗೆ | വരെ | ਤੱਕ
+tak valid | tak | before | gültig bis | jusqu'au | hasta | até | sampai | hingga | bis | ચાલશે
+gültig bis | nur bis | valable jusqu'au | jusqu'au | válido hasta | hasta el | válido até | até | valido fino al | geldig tot | berlaku hingga | sampai | ważne do
+
+[spam.loan]
+pre-approved loan | preapproved loan | pre approved loan | instant loan | personal loan | loan approved | loan offer | loan upto | loan up to | loan of rs | easy loan | no documents | without documents | no paperwork | low interest | loan in 5 min* | loan sanctioned | get loan | get a loan | cibil no issue | no cibil | bina document | loan chahiye | turant loan | loan lijiye | लोन | कर्ज | ऋण | લોન | கடன் | లోన్ | ঋণ | লোন | ಸಾಲ | വായ്പ | ਲੋਨ
+business loan | gold loan offer | low cibil | kam cibil | same day sanction | loans up to | loans upto | personal/business loan | check eligibility | बिना गारंटी | पर्सनल लोन | वैयक्तिक कर्ज | પર્સનલ લોન | தனிநபர் கடன் | పర్సనల్ లోన్ | ব্যক্তিগত ঋণ | ವೈಯಕ್ತಿಕ ಸಾಲ | വ്യക്തിഗത വായ്പ | ਪਰਸਨਲ ਲੋਨ | bina guarantee
+बिना कागज | बिना दस्तावेज | बिना सिबिल | तुरंत लोन | तत्काल लोन | लोन चाहिए | कागदपत्रांशिवाय | विनातारण | झटपट कर्ज | तात्काळ कर्ज | કાગળ વગર | દસ્તાવેજ વગર | તાત્કાલિક લોન | ગેરંટી વગર | ஆவணம் இல்லாமல் | உடனடி கடன் | சிபில் | పత్రాలు లేకుండా | తక్షణ లోన్ | తక్షణ రుణం | రుణం | সহজ ঋণ | তাৎক্ষণিক ঋণ | কাগজপত্র ছাড়া | ದಾಖಲೆ ಇಲ್ಲದೆ | ತ್ವರಿತ ಸಾಲ | ತಕ್ಷಣ ಸಾಲ | രേഖകളില്ലാതെ | ഉടൻ വായ്പ | ലോൺ | ਬਿਨਾਂ ਕਾਗਜ਼ | ਤੁਰੰਤ ਲੋਨ | ਕਰਜ਼ਾ
+poor credit | bad credit | business funding | quick funding | instant funding | instant cash | cash loan
+pinjaman | tanpa jaminan | dana cepat | préstamo | sin aval | prêt rapide | sofortkredit | prestito | empréstimo
+
+[spam.bet]
+casino | betting | bet now | satta | matka | teen patti | teenpatti | rummy | lottery ticket | jackpot | play & win | play and win | ipl win | cricket id | online id | betting id | aviator | color prediction | colour prediction | poker | free spins | bonus on first deposit | deposit bonus | सट्टा | मटका | रम्मी | રમી | ரம்மி | రమ్మీ
+क्रिकेट आईडी | सट्टेबाजी | कसीनो | કેસિનો | સટ્ટો | கேசினோ | சூதாட்ட | క్యాసినో | బెట్టింగ్ | ক্যাসিনো | জুয়া | বেটিং | ಕ್ಯಾಸಿನೋ | ಬೆಟ್ಟಿಂಗ್ | കാസിനോ | ബെറ്റിംഗ് | ਕੈਸੀਨੋ | ਸੱਟਾ
+दांव लगा | दाव लगा | दांव लगाएं | पैसे लावा | पैज लावा | जुगार | बेटिंग | ऑनलाइन आईडी | ऑनलाइन आयडी | ऑनलाईन आयडी | કેસિનો | દાવ લગાવ | સટ્ટા | ઓનલાઇન આઈડી | બેટિંગ | பந்தயம் | ஆன்லைன் ஐடி | பெட்டிங் | பந்தய | పందెం | ఆన్‌లైన్ ఐడీ | పందాలు | বাজি | অনলাইন আইডি | ಬೆಟ್! | ಜೂಜು | ಆನ್‌ಲೈನ್ ಐಡಿ | ಬಾಜಿ | വാതുവെ | ഓൺലൈൻ ഐഡി | ചൂതാട്ട | റമ്മി | ಸಟ್ಟಾ | ਸੱਟੇ | ਜੂਆ | ਆਨਲਾਈਨ ਆਈਡੀ
+horse racing | racing picks | racing tips | match prediction | betting tips | lucky wheel | spin the wheel | spin and win | play for cash | cash games
+
+[spam.job]
+work from home | part time job | part-time job | part time work | part-time work | earn daily | daily income | earn rs | earn ₹ | earn money | earn upto | earn 5000 | per day income | home based job | data entry job | hiring now | urgent hiring | online job | ghar baithe | ghar baithe kamaye | roz kamaye | paise kamaye | like youtube videos | like and subscribe | simple task | daily salary | घर बैठे | पैसे कमाएं | रोज कमाएं | घरबसल्या | કમાઓ | சம்பாதி | సంపాదిం | আয় করুন | ಗಳಿಸಿ | സമ്പാദി | ਕਮਾਓ
+पार्ट टाइम जॉब | पार्ट-टाइम | वर्क फ्रॉम होम | पार्ट टाईम | પાર્ટ ટાઇમ | વર્ક ફ્રોમ હોમ | பகுதி நேர வேலை | வீட்டிலிருந்தே | పార్ట్ టైమ్ | ఇంటి నుండి | পার্ট টাইম | ঘরে বসে | ಪಾರ್ಟ್ ಟೈಮ್ | ಮನೆಯಿಂದಲೇ | പാർട്ട് ടൈം | വീട്ടിലിരുന്ന് | ਪਾਰਟ ਟਾਈਮ | ਘਰ ਬੈਠੇ
+घर से काम | घर बैठे कमा | रोज़ कमाएं | हर दिन कमा | रोजाना कमा | दररोज कमवा | घरी बसून | कमवा | ઘરે બેઠા | રોજ કમા | வீட்டில் இருந்தே | தினமும் சம்பாதி | தினசரி வருமானம் | ఇంటి నుంచే | ఇంటి వద్ద నుండి | రోజూ సంపాది | প্রতিদিন আয় | বাড়ি থেকে কাজ | ঘরে বসেই | ದಿನಕ್ಕೆ ಗಳಿಸಿ | ಮನೆಯಿಂದ ಕೆಲಸ | ಮನೆಯಲ್ಲೇ ಕುಳಿತು | ദിവസവും സമ്പാദി | വീട്ടിലിരുന്നു | ਘਰੋਂ ਕੰਮ | ਰੋਜ਼ ਕਮਾਓ | ਰੋਜ਼ਾਨਾ ਕਮਾ
+typing job | typing jobs | typing work | typing gigs | home typing | typing se | home gigs | ask for vacancies | roz kamane | roz kamao | daily kamao | टाइपिंग | टायपिंग | रोज कमा | दररोज कमव | ટાઇપિંગ | ટાઇપ કરી | દરરોજ કમા | தட்டச்சு | தினமும் சம்பாதி | టైపింగ్ | రోజూ సంపాది | টাইপ করে | টাইপিং | দৈনিক আয় | দৈনিক আয় | ಟೈಪಿಂಗ್ | ದಿನವೂ ಗಳಿಸ | ടൈപ്പ് ചെയ്ത് | ടൈപ്പിംഗ് | ദിവസവും നേടാ | ਟਾਈਪ ਕਰ | ਟਾਈਪਿੰਗ | ਰੋਜ਼ ਕਮਾ
+daily from home | no investment | without investment | zero investment | part time income | extra income
+part time typing | typing from home | second income | side income | earn from home | earn from phone | k a month | no experience needed | copy paste job | copy paste work | daily payout | ghar se kamao | ghar se kamaye | part time kaam
+
+[spam.stock]
+stock tips | sure shot | intraday tips | multibagger | trading tips | guaranteed returns | guaranteed profit | double your money | jackpot call | btst | 100% profit | assured returns | high returns | crypto | forex | bitcoin | vip group | trading group | profit guaranteed | daily profit | free tips | ipo allotment guaranteed
+शेयर टिप्स | शेअर टिप्स | गारंटीड मुनाफा | શેર ટિપ્સ | பங்குச் சந்தை டிப்ஸ் | షేర్ టిప్స్ | শেয়ার টিপস | ಷೇರು ಟಿಪ್ಸ್ | ഓഹരി ടിപ്സ് | ਸ਼ੇਅਰ ਟਿਪਸ | target price | stock call | trading calls
+intraday | guadagna ogni giorno | investi | telegram group
+
+[spam.misc]
+weight loss | lose weight | sex | sexy | dating | chat with girls | hot girls | astrologer | vashikaran | black magic | plots for sale | plot at | plots at | flats at | 2bhk | 3bhk | villas | free recharge | enlarge | viagra | hair regrowth | baba ji | sasta loan
+matching profiles | matches waiting | matrimony | matrimonial | shaadi | bride | groom | rishta | biodata | kundli | horoscope | astrology | jyotish | guruji | guru ji | tantrik | study visa | work visa | visa guarantee | ielts | gated community | clear title | bungalow plots | na plots | lakhs onwards | site visit free | insurance quote | mis-sold | compensation | claim to check | grant available | missed call to vote | opinion poll | your opinion matters | free demo class | demo class | demo lecture | crash course | lifetime free credit card | lifetime free rupay | kpr rumah | cicilan mulai | crédito rápido | préstamo inmediato | sofortkredit
+विवाह | शादी | गुरुजी | ज्योतिष | तांत्रिक | वशीकरण | वधू-वर | स्थळे | प्लॉट | जमीन विक्री | वीज़ा | वीजा | સગાઈ | લગ્ન | જ્યોતિષ | ગુરુજી | પ્લોટ | વિઝા | திருமண | வரன்! | ஜோதிட | மனை | விசா | పెళ్లి | వివాహ | సంబంధాలు | జ్యోతిష | ప్లాట్లు | వీసా | বিবাহ | পাত্র | পাত্রী | জ্যোতিষ | তান্ত্রিক | ফ্ল্যাট | প্লট | ভিসা | ವಿವಾಹ | ವಧು! | ವರ! | ಜ್ಯೋತಿಷ | ನಿವೇಶನ | ವೀಸಾ | വിവാഹ | മാട്രിമോണി | ആലോചനകൾ | ജ്യോതിഷ | പ്ലോട്ട് | വിസ | ਵਿਆਹ | ਰਿਸ਼ਤ | ਜੋਤਿਸ਼ | ਪਲਾਟ | ਵੀਜ਼ਾ | ਵੀਜ਼ਾ
+instant quote | car insurance at | insurance at lowest | health insurance at | get quote | policy at lowest | upsc | kpsc | mpsc | neet | jee | demo batch | free counselling | free counseling | admission open | admissions open | डेमो क्लास | डेमो लेक्चर | ડેમો ક્લાસ | டெமோ வகுப்பு | డెమో క్లాస్ | ডেমো ক্লাস | ಡೆಮೊ ತರಗತಿ | ഡെമോ ക്ലാസ് | ਡੈਮੋ ਕਲਾਸ
+luxury villas | villa plots | easy instalments | easy installments | palm photo | palm reading | palmistry | future prediction | know your future | fortune teller | tarot | free site transport
+astro | love problem | solves love | old gold | we buy gold | sell gold | lose 10 kg | fat loss | herbal | no side effects | you may be owed | could be owed | owed money | free grant | lifetime free | without income proof | credit card without | bhk | plots | possession | सोना बेचें | पुराना सोना | वजन घटाएं | सोने विका | સોનું વેચો | સોનાનો ભાવ | সোনা বিক্রি | ਸੋਨਾ ਵੇਚੋ | தங்கம் வாங்க | బంగారం కొను | ಚಿನ್ನ ಖರೀದಿ
+new matches | matches for you | find your partner | find your match | meet singles | singles near you | rishte | brides and grooms | verified brides
+
+[spam.optout]
+to opt out | to unsubscribe | reply stop | sms stop | text stop | stop to | opt-out | dial to stop
+
+[scam.threat]
+will be cut | will be cut off | be cut at | get cut | will get disconnected | line will be cut | supply will stop | service will be stopped | will be deactivate | will be disconnect | bijli kat* | connection kat* | light kat* | account band ho* | sim band ho* | काटी जाएगी | कटने वाली है | कनेक्शन कट | कनेक्शन काट | बंद हो जायेगा | बंद हो रहा है | वीज कापली | कनेक्शन तोड | કનેક્શન કપાઈ | વીજળી કપાઈ | કાપી નાખ | কেটে দেওয়া হবে | সংযোগ কাটা | বন্ধ হয়ে যাবে | ਕੱਟ ਦਿੱਤੀ ਜਾਵੇਗੀ | ਕੱਟਿਆ ਜਾਵੇਗਾ | ਬੰਦ ਹੋ ਜਾਵੇਗਾ | ਬੰਦ ਹੋ ਰਿਹਾ
+will be blocked | will be block | be blocked | been blocked | is blocked | has been suspended | will be suspended | be suspended | is suspended | account suspended | suspended today | will be deactivated | be deactivated | been deactivated | be disconnected | will be disconnected | disconnected tonight | disconnected today | power will be cut | will be closed | be terminated | will be terminated | legal action | arrest | arrest warrant | arrested | police case | court case | fir | fir registered | digital arrest | cbi | money laundering | illegal parcel | drugs found | seized | last warning | final notice | final warning | last notice | avoid suspension | avoid blocking | avoid deactivation | avoid disconnection | avoid block | expire today | expired today | expires today | will expire today | has expired | on hold | is on hold | held at | will be stopped | penalty | band ho jayega | band ho jayegi | band ho jaega | block ho jayega | block ho jaega | bandh hoil | band hoil | kat jayegi | kat jayega | kaat di jayegi | ब्लॉक हो जाएगा | ब्लॉक कर दिया | बंद हो जाएगा | बंद कर दिया | बंद किया जाएगा | काट दी जाएगी | कट जाएगी | कट जाएगा | गिरफ्तार | ब्लॉक होईल | बंद होईल | बंद केले | खंडित | બ્લોક થઈ | બંધ થઈ | બ્લોક કરવામાં | કાપવામાં | முடக்கப்படும் | முடக்கப்பட | துண்டிக்கப்படும் | தடை செய்யப்படும் | பிளாக் | బ్లాక్ | నిలిపివేయ | డిస్‌కనెక్ట్ | ব্লক | বন্ধ হয়ে | বন্ধ করা | বিচ্ছিন্ন | ಬ್ಲಾಕ್ | ಸ್ಥಗಿತ | ಕಡಿತಗೊಳಿಸ | ಬಂದ್ | ബ്ലോക്ക് | റദ്ദാക്കും | വിച്ഛേദി | തടയപ്പെടും | ਬਲਾਕ | ਬੰਦ ਹੋ | ਬੰਦ ਕਰ | ਕੱਟ ਦਿੱਤ
+court warrant | court summons | court notice | warrant | summons | license suspended | licence suspended | will be frozen | be frozen | account freeze | account frozen | frozen | blacklisted | double penalty | expiring today | expiring tonight | suspicious login | unauthorised login | unauthorized login | avoid court | return to sender | will be returned | service will stop | gesperrt | suspendu | suspendida | bloqueada | bloqueado | diblokir | bloke | zablokowane
+band kar diya | block kar diya | kaat denge | bijli kat
+कोर्ट | वारंट | समन | समन्स | नहीं तो | वरना | अन्यथा | 24 घंटे | 12 घंटे | निलंबित | फ्रीज | અન્યથા | નહીંતર | કોર્ટ | વોરંટ | સસ્પેન્ડ | இல்லையெனில் | நீதிமன்ற | வாரண்ட் | இடைநிறுத்த | లేకపోతే | లేదంటే | కోర్టు | వారెంట్ | সাসপেন্ড | নইলে | নাহলে | কোর্ট | আদালত | ওয়ারেন্ট | স্থগিত | ಇಲ್ಲದಿದ್ದರೆ | ವಾರಂಟ್ | ಕೋರ್ಟ್ | ಅಮಾನತು | അല്ലെങ്കിൽ | കോടതി | വാറന്റ് | സസ്പെൻഡ് | ਨਹੀਂ ਤਾਂ | ਕੋਰਟ | ਵਾਰੰਟ | ਮੁਅੱਤਲ
+will be blocked today | will be blocked tonight | blocked today | blocked tonight | will be suspended today | will be suspended tonight | will be deactivated today | कट कर दी जाएगी | कनेक्शन काट | बिजली काट | वीज खंडित | कनेक्शन कापल | વીજળી કપા | જોડાણ કાપ | கட் செய்யப்படும் | மின்சாரம் நிறுத்த | கைது | కట్ చేయబడుతుంది | కట్ చేస్తాం | అరెస్ట్ | কেটে দেওয়া হবে | গ্রেফতার | ಕಟ್ ಮಾಡಲಾಗುತ್ತದೆ | ಕಡಿತಗೊಳಿಸಲಾಗುತ್ತದೆ | ಬಂಧನ | കട്ട് ചെയ്യും | അറസ്റ്റ് | ਕੱਟ ਦਿੱਤੀ ਜਾਵੇਗੀ | ਗ੍ਰਿਫ਼ਤਾਰ
+will disable | disable your | lose eligibility | lose access | avoid arrest | police warrant | withheld | settle privately
+retenido | retenida | expire bientôt | bloqué | bloquée | en attente | zurückgehalten | angehalten | retido
+immediate transfer | is held due | held due to | kaat diya jayega | kaat diya jaega | kaat di jaegi | kat jaegi | light kat | कट जाएगी | काट दिया जाएगा | लाइट कट | लाईट कट | वीजपुरवठा खंडित | वीज कापली | કાપી નાખ | કપાઈ જશે | લાઇટ કપા | કપાશે | மின்சாரம் துண்டிக்க | கரண்ட் கட் | విద్యుత్ నిలిపి | కరెంట్ కట్ | বিদ্যুৎ সংযোগ কাটা | লাইন কেটে | বিদ্যুৎ কেটে | ಕಡಿತಗೊಳ್ಳುತ್ತದೆ | ವಿದ್ಯುತ್ ಕಡಿತ | കറന്റ് കട്ട് | വൈദ്യുതി വിച്ഛേദ | ਬਿਜਲੀ ਕੱਟ | ਕੱਟ ਦਿੱਤਾ ਜਾਵੇਗਾ | ਕੱਟੀ ਜਾਵੇਗੀ
+card stops working | stops working tonight | power goes off | goes off at | case is filed | to avoid arrest | band ho jaayega | બંધ થઈ જશે | మూసివేయబడుతుంది | ಸ್ಥಗಿತಗೊಳ್ಳುತ್ತದೆ | ബ്ലോക്ക് ആകും
+address incomplete | incomplete address | wrong address | parcel is held | parcel is on hold | parcel on hold | package is on hold | package on hold | package is held | shipment on hold | shipment is on hold | could not be delivered due | update your address | confirm your address | paket kann nicht zugestellt | dirección incorrecta | adresse incomplète | indirizzo errato | endereço incorreto | alamat tidak lengkap | पता अधूरा | पता गलत | पत्ता अपूर्ण | સરનામું અધૂરું | ঠিকানা অসম্পূর্ণ | ਪਤਾ ਅਧੂਰਾ | முகவரி முழுமையில்லை | చిరునామా అసంపూర్ణ | ವಿಳಾಸ ಅಪೂರ್ಣ | വിലാസം അപൂർണ
+illegal use | illegal activity | misuse of your | numbers in your name | sim cards in your name
+will stop at | will stop tonight | will stop today | will stop working | stops today | is locked | been locked | will be locked | gets locked | account locked | lose your | you will lose | lose all | lose the money | restricted today | will be restricted | is restricted | been restricted | will be cancelled today | will be cancelled tonight | will be seized | goes dead | will go dead | cut your | switch off your | disconnect your | will shut | cut at | cut off at | cut off tonight | discontinued tonight | discontinued today | case against you | complaint against you | case will be filed | case in your name | will be fined | will be jailed | go to jail | band hone wal* | band ho raha hai | band ho rahi hai | band kar denge | block hone wal* | block kar denge | kaatne wal* | kapli jail | kapnar | case ho jayega | jail ho | बंद होने वाल | बंद हो जाएगी | बंद कर देंगे | बंद कर दी जाएगी | ब्लॉक होने वाल | ब्लॉक हो जाएगी | ब्लॉक कर देंगे | काट देंगे | काटने वाल | केस दर्ज | मुकदमा | जेल | बंद होणार | ब्लॉक होणार | बंद पडेल | बंद करण्यात येईल | कापणार | कापण्यात येईल | गुन्हा दाखल | अटक | બંધ થવાનું | બંધ થવાની | બંધ કરી દેવા | બ્લોક થવા | બ્લોક થઈ જશે | કાપી નાંખ | કેસ દાખલ | ધરપકડ | জেল | বন্ধ হতে চলেছে | বন্ধ হবে | বন্ধ করে দেওয়া | কেটে দেব | কাটা হবে | কাটা যাবে | মামলা | গ্রেপ্তার | ਬੰਦ ਹੋਣ ਵਾਲ | ਬੰਦ ਕਰ ਦਿੱਤ | ਬਲਾਕ ਹੋਣ | ਕੱਟ ਦੇਵਾਂਗੇ | ਕੱਟ ਦਿਆਂਗੇ | ਕੇਸ ਦਰਜ | ਜੇਲ੍ਹ | மூடப்படும் | முடங்கும் | நிறுத்தப்படும் | துண்டிப்ப | வழக்கு | మూసివేస్త | మూతపడ | ఆగిపోతుంది | నిలిచిపోతుంది | కట్ అవుతుంది | బ్లాక్ అవుతుంది | కేసు నమోదు | జైలు | అరెస్టు | ಮುಚ್ಚಲಾಗುತ್ತದೆ | ಮುಚ್ಚಲಾಗುವುದು | ನಿಲ್ಲಿಸಲಾಗುವುದು | ನಿಲ್ಲುತ್ತದೆ | ಕಟ್ ಆಗುತ್ತದೆ | ಕಟ್ ಆಗಲಿದೆ | ಪ್ರಕರಣ ದಾಖಲ | ಬಂಧಿಸ | അടച്ചുപൂട്ടും | നിർത്തലാക്കും | നിർത്തും | കട്ടാകും | മുറിക്കും | ബ്ലോക്കാകും | കേസെടുക്ക | ജയിൽ | بند ہو جائے | بند ہونے والا | بند کر دیا | بلاک ہو | کاٹ دی جائے | مقدمہ | گرفتار
+closes today | will close today | gets closed | lock ho jay* | lock ho rah* | lock hone wal* | lock hoil | light kat jay* | light band | naam par case | naam pe case | lights will go | लॉक हो | लॉक होईल | लाइट काट | लाईट काप | लाईट कापली | केस है | केस आहे | गुन्हा | गिरफ़्तार | अरेस्ट | अटक होईल | લોક થઈ | લોક થવા | કેસ છે | ગુનો | লক হয়ে | লক হবে | লাইন কাট | মামলা আছে | কেস আছে | ਲਾਕ ਹੋ | ਕੇਸ ਹੈ | ਗ੍ਰਿਫ਼ਤਾਰੀ | லாக் ஆ | பூட்டப்படும் | வழக்கு உள்ளது | கைதாவ | లాక్ అవు | లాక్ చేయ | కేసు ఉంది | ಲಾಕ್ ಆಗ | ಕೇಸ್ ಇದೆ | ലോക്ക് ആ | കേസുണ്ട് | കേസ് ഉണ്ട് | لاک ہو | کیس ہے
+
+[scam.hurry]
+immediately | urgent | urgently | tonight | today itself | turant | aaj raat | तुरंत | आज रात | तात्काळ | त्वरित | તાત્કાલિક | તરત | உடனடியாக | తక్షణమే | వెంటనే | অবিলম্বে | এখনই | ತಕ್ಷಣ | ഉടൻ | ਤੁਰੰਤ | in an hour | within an hour | within the hour | in 15 minutes | in 30 minutes | before midnight | by midnight | act now | last chance | otherwise | or else | sofort | dringend | immédiatement | urgente | segera | acil | natychmiast | haraka | warna | varna | nahi to | nahi toh | abhi ke abhi | stopped | within 24 hours | within 24 hrs | within 12 hours
+right away | at once | as soon as possible | अभी के अभी | फौरन | लगेच | लवकरात लवकर | હમણાં જ | இப்போதே | ఇప్పుడే | এক্ষুনি | ಈಗಲೇ | ഇപ്പോൾ തന്നെ | ਹੁਣੇ
+asap | right now | now itself | before 9 pm | by 9 pm | by tonight | today only | abhi | abhi turant | aaj hi | jaldi | अभी | आज ही | जल्दी | आजच | लगेचच | આજે જ | હમણાં | இன்றே | இன்று இரவு | ఈరోజే | ఈ రాత్రి | আজই | আজ রাত | ಇಂದೇ | ಇಂದು ರಾತ್ರಿ | ഇന്നുതന്നെ | ഇന്ന് രാത്രി | ਅੱਜ ਹੀ | ਅੱਜ ਰਾਤ | فوراً | آج رات
+
+[scam.secret]
+share otp | share the otp | share your otp | send otp | send the otp | send your otp | tell otp | tell me the otp | forward the otp | forward the code | forward this code | send me the code | send me the otp | send me that code | share your pin | share your password | share your cvv | enter upi pin | enter your upi pin | enter pin to receive | upi pin to receive | enter your pin | your cvv | cvv | card number and | card details | share card | atm pin | enter otp | provide otp | provide your otp | confirm your password | your password | submit your aadhaar | send aadhaar | aadhaar and pan | account details | bank details | share bank | netbanking password | net banking password | otp batao | otp bata do | otp bataye | otp bhejo | otp bhej do | otp bhejiye | otp sanga | otp pathva | ओटीपी बताएं | ओटीपी भेजें | ओटीपी साझा करें | पिन बताएं | ओटीपी सांगा | ओटीपी पाठवा | ઓટીપી આપો | ઓટીપી મોકલો | ஓடிபி அனுப்ப | ஓடிபியை பகிர | ఓటీపీ పంప | ఓటీపీ చెప్ప | ওটিপি পাঠান | ওটিপি শেয়ার করুন | ওটিপি জানান | ಒಟಿಪಿ ಕಳುಹಿಸಿ | ಒಟಿಪಿ ಹೇಳಿ | ഒടിപി അയയ്ക്കുക | ഒടിപി പറയുക | ਓਟੀਪੀ ਭੇਜੋ | ਓਟੀਪੀ ਦੱਸੋ
+reply with pin | reply with your pin | reply with otp | send your credentials | verification credentials | login credentials | send credentials | अपना पिन | तुमचा पिन | તમારો પિન | உங்கள் பின் | మీ పిన్ | আপনার পিন | ನಿಮ್ಮ ಪಿನ್ | നിങ്ങളുടെ പിൻ | ਆਪਣਾ ਪਿੰਨ | apna pin
+read us the code | read me the code | read out the code | tell us the code | tell me the code | give me the code | tell us the otp | give us the otp | read out the otp
+
+[scam.kyc]
+update kyc | kyc update | kyc expired | kyc pending | kyc has expired | kyc is pending | complete kyc | complete your kyc | kyc not updated | update your kyc | kyc verification | update pan | pan card update | update your pan | update pancard | link pan | re-kyc | kyc suspended | update aadhaar | verify your account | update your account | update details | update now | verify now | reactivate | kyc update karein | kyc karein | kyc nahi | केवाईसी | केवायसी | કેવાયસી | கேஒய்சி | கேவைசி | కేవైసీ | కెవైసి | কেওয়াইসি | ಕೆವೈಸಿ | കെവൈസി | ਕੇਵਾਈਸੀ | पैन कार्ड | पॅन कार्ड
+mettez à jour | actualice sus datos | aktualisieren sie | atualize seus dados
+
+[scam.bait]
+you have won | you've won | you won | you are selected | you have been selected | been selected | congratulations | congrats! you | lucky draw | lucky winner | lucky customer | winner | prize | lottery | kbc | claim your | claim now | claim prize | claim reward | redeem now | redeem your | reward points | points worth | points will expire | points expiring | points expire | free iphone | free gift | gift card worth | won a | won rs | income tax refund | tax refund | refund approved | refund is approved | refund of rs | refund pending | unclaimed | crore lottery | bonus credited | earn daily | earn rs | earn ₹ | daily income | per day | guaranteed returns | double your money | credited by mistake | sent by mistake | by mistake | wrongly credited | return the money | galti se | inam | inaam | jeeta hai | jeet gaye | जीत | इनाम | लॉटरी | बधाई | पुरस्कार | लकी ड्रॉ | जिंकल | बक्षीस | अभिनंदन | ઇનામ | લોટરી | જીત્યા | અભિનંદન | பரிசு | லாட்டரி | வென்றுள்ள | வாழ்த்துக்கள் | బహుమతి | లాటరీ | గెలుచు | అభినందనలు | পুরস্কার | লটারি | জিতেছেন | অভিনন্দন | ಬಹುಮಾನ | ಲಾಟರಿ | ಗೆದ್ದಿದ್ದೀರಿ | ಅಭಿನಂದನೆ | സമ്മാനം | ലോട്ടറി | അഭിനന്ദന | നേടി | ਇਨਾਮ | ਲਾਟਰੀ | ਜਿੱਤ | ਵਧਾਈ
+subsidy | cashback pending | cashback waiting | tax rebate | rebate | eligible for a refund | lucky | gift voucher waiting | scholarship approved | umeshinda | hongera | bahati nasibu | gewonnen | gewinn | vous avez gagné | has ganado | ganaste | premio | parabéns | selamat anda | hadiah | kazandınız | ödül | wygrał* | jeete hain | jeeta | paise jeete | muft inam
+सब्सिडी | रिफंड ₹ | टैक्स रिफंड | पैसे मिलेंगे | अनुदान मंजूर | સબસિડી | ટેક્સ રિફંડ | மானியம் | வரி ரீஃபண்ட் | సబ్సిడీ | పన్ను రీఫండ్ | ভর্তুকি | ট্যাক্স রিফান্ড | ಸಬ್ಸಿಡಿ | ತೆರಿಗೆ ಮರುಪಾವತಿ | സബ്സിഡി | നികുതി റീഫണ്ട് | ਸਬਸਿਡੀ | ਟੈਕਸ ਰਿਫੰਡ
+owed a refund | due a refund | due a tax refund | overpaid tax | prize money | लाखो जिंका | लाखों जीतें
+prize lene | prize jeet | lottery cleared | release your prize | claim amount | पुरस्कार रकम | बक्षीस मिळव | ઇનામની રકમ | பரிசு தொகை | பரிசைப் பெற | బహుమతి కోసం | బహుమతి మొత్తం | পুরস্কারের টাকা | ಬಹುಮಾನದ ಹಣ | സമ്മാനത്തുക | ਇਨਾਮ ਦੀ ਰਕਮ
+accept it here | accept here | claim here | claim it here | to claim it | to receive it | to receive the | collect it here | accept the money | accept the credit | to accept
+lottery lagi | lottery laga | lakh jeet | crore jeet | your number won | number has won | draw winner | लॉटरी लगी | लॉटरी लागली | लाख जीत | લોટરી લાગી | লটারি লেগেছে | ਲਾਟਰੀ ਲੱਗੀ | லாட்டரி விழுந்த | లాటరీ తగిలి | ಲಾಟರಿ ಬಂದ | ലോട്ടറി അടിച്ചു
+
+[scam.app]
+apk | .apk | anydesk | any desk | teamviewer | team viewer | quicksupport | quick support | rustdesk | airdroid | screen share | screen sharing | install the app | install app | download app | download the app from | install this app | app install | install karein | app download karein
+download karein | एप डाउनलोड | ऐप डाउनलोड | ऐप इंस्टॉल | अॅप डाउनलोड | अॅप इन्स्टॉल | डाउनलोड करें | डाउनलोड करा | इंस्टॉल करें | एनीडेस्क | ડાઉનલોડ કરો | ઇન્સ્ટોલ કરો | எனிடெஸ்க் | பதிவிறக்க | நிறுவவும் | డౌన్‌లోడ్ | ఇన్‌స్టాల్ | ডাউনলোড করুন | ইনস্টল করুন | ಡೌನ್‌ಲೋಡ್ | ಇನ್‌ಸ್ಟಾಲ್ | ഡൗൺലോഡ് | ഇൻസ്റ്റാൾ | ਡਾਊਨਲੋਡ ਕਰੋ | ਇੰਸਟਾਲ ਕਰੋ
+
+[scam.family]
+new number | lost my phone | phone broke | phone is broken | my phone fell | this is my new number | dropped my phone | hi mum | hi mom | hi dad | using a friend's phone
+temp number | temporary number | texting from | different number | using this number | broke my phone | phone in the toilet | hi mum | hey mum | hey mom | my old phone | mera phone toot | mera phone kho | naya number | ye mera naya number | मेरा नया नंबर | फोन टूट गया | माझा नवीन नंबर | hola mamá | hallo mama | neue nummer | nuevo número
+hi mumma | hello mum | hello mom | hello dad | hey dad | hi papa | hi mummy | my phone broke | broken phone | damaged my phone | lost my phone | phone got stolen | this is my temp | temp phone | replacement phone | friend's phone | neue handynummer | handy kaputt | handy ist kaputt | teléfono roto | móvil roto | nouveau numéro
+met with an accident | had an accident | is in hospital | for the operation | for surgery | accident ho gaya | hospital mein hai
+new sim | got a new number | save this number | my phone is dead | phone is dead | phone died | phone is gone | phone was stolen | phone got lost
+
+[scam.money]
+send money | transfer money | need money | send rs | need rs | transfer rs | send me rs | paise bhej | paise bhejo | paise bhej do | paisa bhejo | urgently need | pay rs | pay ₹ | processing fee | registration fee | pay a small fee | customs fee | customs duty | delivery fee | redelivery | pay fee | clear the dues | send it back | return it to | wapas bhej* | wapas kar*
+shipping charge | shipping charges | pay fine | fine of | small fee | fee of | reschedule fee | processing charge | transfer £ | transfer $ | transfer € | send £ | send $ | jetzt zahlen | payer maintenant | pague agora | pay to receive
+शुल्क दें | फीस दें | फी भरा | जुर्माना | दंड | ફી ભરો | દંડ | கட்டணம் செலுத்த | அபராத | జరిమానా | ఫీజు చెల్లించ | জরিমানা | ফি দিন | ದಂಡ | ಶುಲ್ಕ ಪಾವತಿಸಿ | പിഴ | ഫീസ് അടയ്ക്ക | ਜੁਰਮਾਨਾ | ਫੀਸ ਭਰੋ
+can you transfer | can you send | could you send | could you transfer | please transfer | please send me | transfer me | send me money | pay a bill for me | pay this bill | lend me | überweisen | hacer una transferencia | faire un virement
+inspection fee | clearance fee | release charge | release fee | handling charge | immediate transfer | transfer of your balance | transfer your balance | move your balance | move your money | safe account | secure account | reserve wallet | settle privately | pay a settlement
+pague | payez | zahlen sie | bezahlen sie
+send the money | please return it | return it | put your pin | pay rs 1,500 registration | pay the fee | at once to this number
+pay a bill | pay something for me | can you pay | could you pay | can you help me pay | can you lend | buy me a gift card | gift cards for me | send it here | on this upi | is number pe bhej | is number par bhej
+pay the tax | tax of rs | pay tax | pay a deposit | pay the deposit | pay the charge | pay the charges | send the fee | send the tax | file charge | file charges | security deposit | clearance charge | deposit rs | jama kare rs | tax bhej* | fees bhej* | charge bhej* | paise jama kar* | upi kar do | gpay kar do | gpay kare | paytm kar do | paytm kare | टैक्स भेज | टैक्स जमा | फीस भेज | फीस जमा | शुल्क भेज | शुल्क जमा | रुपये भेज | पैसे भेज | पैसे जमा कर | इस नंबर पर भेज | कर भरा | फी पाठवा | शुल्क भरा | पैसे पाठवा | या नंबरवर पाठवा | ટેક્સ મોકલ | ફી મોકલ | પૈસા મોકલ | ચાર્જ મોકલ | ચાર્જ ભરો | வரி செலுத்த | கட்டணம் அனுப்ப | பணம் அனுப்பு | பணத்தை அனுப்பு | పన్ను చెల్లించ | ఫీజు పంప | డబ్బు పంప | ఛార్జ్ చెల్లించ | ট্যাক্স পাঠান | ফি পাঠান | টাকা পাঠান | চার্জ দিন | কর দিন | ತೆರಿಗೆ ಪಾವತಿಸಿ | ಹಣ ಕಳುಹಿಸಿ | ಶುಲ್ಕ ಕಳುಹಿಸಿ | നികുതി അടയ്ക്ക | പണം അയയ്ക്കുക | ഫീസ് അയയ്ക്കുക | ਟੈਕਸ ਭੇਜੋ | ਫੀਸ ਭੇਜੋ | ਪੈਸੇ ਭੇਜੋ | ٹیکس بھیج | فیس بھیج | پیسے بھیج
+
+[scam.org]
+last month bill | previous month bill | bill not updated | bill was not updated | power office | power officer | lineman | your meter | your number | your line | your electricity | your power | your gas connection | your bank card | aapka account | aapka khata | aapka sim | aapka card | aapki bijli | bijli vibhag | bijli office | बिजली विभाग | बिजली कनेक्शन | पिछले महीने का बिल
+dear customer | dear user | dear sir | dear consumer | dear account holder | dear card holder | dear cardholder | dear sbi user | dear beneficiary | dear applicant | dear winner | valued customer | your bank | bank a/c | bank account | your account | your a/c | your debit card | your credit card | your atm card | net banking | netbanking | customer care | customer support | helpline | electricity officer | electricity department | electricity office | electricity board | electricity connection | electricity power | bijli | your sim | sim card | your parcel | your package | your upi | income tax | aadhaar | pan card | ration card | gas connection | traffic challan | e-challan | challan | court | police | officer | rbi | reserve bank | trai | customs | kbc | cyber cell | toll | fastag | ग्राहक | बैंक | बँक | खाता | खाते | बिजली | वीज | आधार | एसबीआई | सिम | ગ્રાહક | બેંક | ખાતું | વીજ | வாடிக்கையாளர் | வங்கி | கணக்கு | மின்சார | மின் இணைப்பு | కస్టమర్ | బ్యాంక్ | ఖాతా | విద్యుత్ | গ্রাহক | ব্যাংক | ব্যাঙ্ক | অ্যাকাউন্ট | বিদ্যুৎ | ಗ್ರಾಹಕ | ಬ್ಯಾಂಕ್ | ಖಾತೆ | ವಿದ್ಯುತ್ | ഉപഭോക്താ | ബാങ്ക് | അക്കൗണ്ട് | വൈദ്യുതി | ਗਾਹਕ | ਬੈਂਕ | ਖਾਤਾ | ਬਿਜਲੀ
+your vehicle | your wallet | your card | your kyc | your netflix | your pf | uan | parivahan | rto | e-chalan | echallan | india post | speed post | m-pesa | mpesa | security alert | fraud dept | fraud department | bank security | security team | ibanking | your mobile number | your number will | your connection | sim block | konto | votre compte | votre colis | su cuenta | sua conta | ihr konto | ihre sendung | rekening anda | hesabınız
+वाहन | ट्रैफिक | ट्रॅफिक | चलान | चलन | ई-चलन | ई-चालान | गाडी | पार्सल | इनकम टैक्स | आयकर | पोस्ट | વાહન | ગાડી | ટ્રાફિક | ચલણ | પાર્સલ | ઈન્કમ ટેક્સ | சலான் | வாகன | போக்குவரத்து | பார்சல் | வருமான வரி | చలాన్ | వాహన | ట్రాఫిక్ | పార్సిల్ | పార్శిల్ | ఆదాయపు పన్ను | চালান | গাড়ি | ট্রাফিক | পার্সেল | আয়কর | ಚಲನ್ | ವಾಹನ | ಟ್ರಾಫಿಕ್ | ಪಾರ್ಸೆಲ್ | ಪೊಲೀಸ್ | ಆದಾಯ ತೆರಿಗೆ | ചലാൻ | വാഹന | ട്രാഫിക് | പാഴ്സൽ | ആദായ നികുതി | ਚਲਾਨ | ਗੱਡੀ | ਟ੍ਰੈਫਿਕ | ਪਾਰਸਲ | ਇਨਕਮ ਟੈਕਸ
+hmrc | irs | dvla | evri | royal mail | usps | social security | medicare | centrelink | ato | canada revenue | nhs | कनेक्शन | వినియోగదారు | కరెంట్ | কারেন্ট | கரண்ட் | ಕರೆಂಟ್ | കറന്റ് | ਖਪਤਕਾਰ | ਕੁਨੈਕਸ਼ਨ | ગ્રાહક
+your meter | electric meter | border officer | bank audit | tax refund | police warrant
+paquete | su envío | votre carte | carte vitale | ameli | correos | dhl | ups | fedex | tu cuenta | seu pacote | sendung
+લાઇટ | વીજ બિલ | बिल अपडेट | લાઈટ | torrent power | bescom | msedcl | mseb | tneb
+from your bank | bank se bol | bank officer | bank manager bol | customs department | power department | mumbai police | cbi officer | narcotics | income tax refund
+telecom authority | dot india | telecom department
+bank card | your card services | electricity line | your power line | your power supply | your electricity supply | power supply to your | your meter reading | your light bill | your account number | numbers in your name | in your name | head office | bank head office | rbi officer | bank manager | bank staff | courier office | customs office | police station | crime branch | cyber police | tax department | tax office | your lottery | your insurance policy | your policy | your pension | your subsidy | your mobile connection | your internet connection | jio office | airtel office | light bill | aapka number | aapka connection | aapka parcel | aapka bijli | aapki light | aapka atm | aapka bank | tumcha card | tumche card | tumche khate | tumcha number | tumchi light | आपका कार्ड | आपका सिम | आपका नंबर | आपका कनेक्शन | आपका मीटर | आपका खाता | आपकी बिजली | पुलिस | क्राइम ब्रांच | कस्टम | एटीएम कार्ड | लाइट बिल | तुमचे कार्ड | तुमचं कार्ड | तुमचे सिम | तुमची वीज | तुमचे खाते | वीज वितरण | पोलीस | તમારું કાર્ડ | તમારું સિમ | તમારું ખાતું | તમારી વીજ | પોલીસ | આપનું | আপনার কার্ড | আপনার সিম | আপনার একাউন্ট | আপনার অ্যাকাউন্ট | আপনার বিদ্যুৎ | পুলিশ | ਤੁਹਾਡਾ ਕਾਰਡ | ਤੁਹਾਡਾ ਸਿਮ | ਤੁਹਾਡਾ ਖਾਤਾ | ਪੁਲਿਸ | உங்கள் கார்டு | உங்கள் சிம் | உங்கள் கணக்கு | உங்கள் மின் | போலீஸ் | காவல்துறை | మీ కార్డు | మీ కార్డ్ | మీ సిమ్ | మీ ఖాతా | మీ కరెంట్ | పోలీసు | ನಿಮ್ಮ ಕಾರ್ಡ್ | ನಿಮ್ಮ ಸಿಮ್ | ನಿಮ್ಮ ಖಾತೆ | ನಿಮ್ಮ ವಿದ್ಯುತ್ | നിങ്ങളുടെ കാർഡ് | നിങ്ങളുടെ സിം | നിങ്ങളുടെ അക്കൗണ്ട് | നിങ്ങളുടെ വൈദ്യുതി | പോലീസ് | آپ کا کارڈ | آپ کا اکاؤنٹ | بجلی | پولیس
+card department | card dept | card section | card vibhag | police thane | thane se | my card team | your water meter | water meter | aadhaar card | your papers | your documents | कार्ड विभाग | थाने | ठाण्यातून | पोलीस ठाणे | कार्ड विभागातून | आपके नाम पर | तुमच्या नावावर | કાર્ડ વિભાગ | તમારા નામે | કાર્ડ વિભાગમાં | কার্ড বিভাগ | থানা | আপনার নামে | ਕਾਰਡ ਵਿਭਾਗ | ਥਾਣੇ | ਤੁਹਾਡੇ ਨਾਂ | கார்டு பிரிவு | காவல் நிலைய | உங்கள் பெயரில் | కార్డ్ విభాగ | పోలీస్ | మీ పేరు మీద | ಕಾರ್ಡ್ ವಿಭಾಗ | ಠಾಣೆ | ನಿಮ್ಮ ಹೆಸರ | കാർഡ് വിഭാഗ | സ്റ്റേഷനിൽ നിന്ന | നിങ്ങളുടെ പേരിൽ
+
+[scam.contact]
+call now | call on | call immediately | contact officer | contact immediately | contact us on | whatsapp on | whatsapp me | whatsapp now | wa.me | t.me | join telegram | telegram | click here | click link | click the link | click on | click below | tap here | tap the link | visit link | open link | link par | is link | link pe | लिंक पर क्लिक | क्लिक करें | लिंक | कॉल करें | કૉલ કરો | લિંક | இணைப்பை | கிளிக் | அழைக்கவும் | క్లిక్ | లింక్ | కాల్ చేయండి | ক্লিক | লিঙ্ক | কল করুন | ಕ್ಲಿಕ್ | ಲಿಂಕ್ | ಕರೆ ಮಾಡಿ | ക്ലിക്ക് | ലിങ്ക് | വിളിക്കുക | ਕਲਿੱਕ | ਲਿੰਕ | ਕਾਲ ਕਰੋ
+अधिकारी से संपर्क | संपर्क करें | तुरंत कॉल | संपर्क साधा | कॉल करा | फोन करा | સંપર્ક કરો | அதிகாரியை | தொடர்பு கொள்ள | అధికారిని | సంప్రదించండి | কল করুন | যোগাযোগ করুন | ಅಧಿಕಾರಿಯನ್ನು | ಸಂಪರ್ಕಿಸಿ | ഉദ്യോഗസ്ഥ | ബന്ധപ്പെടുക | വിളിക്കൂ | ਸੰਪਰਕ ਕਰੋ | ਫੋਨ ਕਰੋ
+ring this number | call this number | ring us | dial this number | message us | respond yes | reply yes | ask for | contact kare | contact karein | संपर्क करा | संपर्क करें | सम्पर्क करें | हां लिखें | தொடர்பு கொள்க | సంప్రదించండి | ಸಂಪರ್ಕಿಸಿ | ಸಂಪರ್ಕಿಸ | ബന്ധപ്പെടുക
+અધિકારી | અધિકારીનો | અધિકારીને | કોલ કરો | ફોન કરો | अधिकारी | ಅಧಿಕಾರಿ | ಫೋನ್ ಮಾಡಿ | অফিসার | আধিকারিক | ਅਧਿਕਾਰੀ | அதிகாரி | అధికారి | par call kar* | pe call kar*
+phone the | phone us | phone this | ring the | ring me | ring back | message on this number | talk to our officer | talk to officer | speak to our | speak to the officer | phone karo | phone kare | phone karein | phone kijiye | call kare | call karein | call karo | call kijiye | sampark kar* | फोन करें | फोन कीजिए | कॉल कीजिए | इस नंबर पर | या क्रमांकावर | या नंबरवर | આ નંબર પર | எண்ணை அழை | எண்ணில் | ఈ నంబర్‌కు | ఈ నంబరుకు | కాల్ చేయ | ఫోన్ చేయ | এই নম্বরে | ফোন করুন | ಈ ಸಂಖ್ಯೆಗೆ | ಈ ನಂಬರ್‌ಗೆ | ಕರೆ ಮಾಡ | ഈ നമ്പറിൽ | ഈ നമ്പറിലേക്ക് | ਇਸ ਨੰਬਰ | اس نمبر پر | کال کریں
+
+[neg]
+do not | don't | dont | never | not | no one | nobody | won't | will not | na kare | na karein | mat | kabhi | naka | न करें | ना करें | नहीं | कभी | नका | कधीही | નહીં | ન કરો | வேண்டாம் | ஒருபோதும் | వద్దు | ఎప్పుడూ | না! | কখনও | ಬೇಡಿ | ಬೇಡ | ಎಂದಿಗೂ | അരുത് | ഒരിക്കലും | ਨਾ! | ਕਦੇ
+
+[service.gov]
+government | govt | ministry | municipal | election | voter | polling | census | vaccination drive | alert | red alert | orange alert | heavy rain | cyclone | disaster | public interest | issued by | जनहित | सरकार | शासन | मतदान | મતદાન | அரசு | ప్రభుత్వ | সরকার | ಸರ್ಕಾರ | സർക്കാർ | ਸਰਕਾਰ
+[service.school]
+school | parents | parent | students | student | class | exam | exams | result | results | homework | annual day | holiday | reopens | reopen | college | principal | teacher | admission | admissions | tuition | ward | your ward | पालक | शाळा | विद्यार्थी | स्कूल | विद्यालय | अभिभावक | શાળા | વાલી | பள்ளி | பெற்றோர் | పాఠశాల | తల్లిదండ్రు | স্কুল | অভিভাবক | ಶಾಲೆ | ಪೋಷಕ | സ്കൂൾ | രക്ഷിതാ | ਸਕੂਲ | ਮਾਪੇ
+[service.data]
+data used | % data | data quota | daily data | validity | plan | pack | talktime | balance data | data balance | high speed data | high-speed data | sim | network | port | porting | dnd | roaming | activated | deactivated | successfully updated | has been updated | complaint | ticket no | service request | sr no | registered | registration successful | logged in | new login | login from | password changed | welcome to | thank you for visiting | feedback | rate your | rate us | how was | survey | kyc is complete | kyc successful | maintenance activity | scheduled maintenance | power outage | power shutdown | outage | water supply | verified
+power supply | supply will be off | water supply will | shutdown | cheque book | check book | passbook | service request
+datenvolumen | roaming-paket | votre forfait | tu saldo | su saldo es | seu plano | il tuo piano | kuota | paketiniz | wartung | mantenimiento | manutenção | data usage | monthly data | high-speed data
+
+[chat.arrive]
+reach | reached | reaching | come | coming | be there | meet | meeting | pick up | pickup me | pick me | leave by | leaving | get here | home by | aa jao | aa jana | aana | aao | aaja | ajao | ye | yeshil | yenar | pohoch | pahunch | pohcho | pahuncho | pohach | poch | milte | milna | milo | bhet | bhetu | nikal | nikalna | nikle | पहुंच | पहुँच | आना | आ जाना | आ जाओ | आओ | मिलते | मिलो | निकल | पोहोच | ये! | भेट | निघ | પહોંચ | આવ | મળ | வா! | வாங்க | வந்து | சந்திப்போம் | சேர் | రా! | రండి | వచ్చే | కలుద్దాం | చేరు | এসো | আসো | আসবে | দেখা | পৌঁছ | ಬಾ! | ಬನ್ನಿ | ಭೇಟಿ | ತಲುಪ | വാ! | വരൂ | വരണം | കാണാം | എത്ത | ਆ! | ਆਜਾ | ਆਓ | ਮਿਲ | ਪਹੁੰਚ
+[chat.remind]
+call | call me | ring me | remind | don't forget | dont forget | submit | send | bring | pay | take | book | buy | collect | wake | start | starts | begins | join | exam | class | practice | match | party | dinner | lunch | breakfast | appointment | deadline | before | yaad | phone kar* | call kar* | bhoolna mat | याद | फोन | कॉल | लाना | लेकर | आठवण | घेऊन | યાદ | ફોન | லா | அழை | மறக்காதே | ఫోన్ | గుర్తు | ফোন | মনে | ಕರೆ | ನೆನಪು | വിളിക്ക് | ഓർമ | ਫੋਨ | ਯਾਦ
+[chat.time]
+at | by | before | around | till | until | sharp | से पहले | तक | पर्यंत | आधी
+[chat.question]
+are you | can you | could you | will you | do you | did you | have you | shall we | should we | is it | what | when | where | why | how | who | which | kya | kab | kahan | kaha | kaise | kyu | kyun | kaun | kay | kadhi | kuthe | kasa | kashi | kitna | kiti | क्या | कब | कहाँ | कहां | कैसे | क्यों | कौन | कितने | काय! | केव्हा | कधी | कुठे | कसे | कशी | किती | શું | ક્યારે | ક્યાં | કેમ | કેવી | என்ன | எப்போது | எங்கே | எப்படி | ஏன் | ఏమి | ఎప్పుడు | ఎక్కడ | ఎలా | ఎందుకు | কি! | কী! | কখন | কোথায় | কেমন | কেন | ಏನು | ಯಾವಾಗ | ಎಲ್ಲಿ | ಹೇಗೆ | ಯಾಕೆ | എന്താ | എപ്പോ | എവിടെ | എങ്ങനെ | എന്തുകൊണ്ട് | ਕੀ! | ਕਦੋਂ | ਕਿੱਥੇ | ਕਿਵੇਂ | ਕਿਉਂ
+କେବେ | କେଉଁଠି | କଣ! | কেতিয়া | ক'ত | کیا | کب | کہاں | کیسے
+
+[chat.where]
+where are you | where r u | where are u | where you at | kahan ho | kaha ho | kidhar ho | kuthe ahes | kuthe aahes | kahan pahunche | how far | how long will | कहाँ हो | कहां हो | कुठे आहेस | कुठे आहात | ક્યાં છો | ક્યાં છે | எங்கே இருக்க | எங்க இருக்க | ఎక్కడ ఉన్నా | কোথায় তুমি | কোথায় আছ | তুমি কোথায় | ಎಲ್ಲಿದ್ದೀ | ಎಲ್ಲಿ ಇದ್ದೀ | എവിടെയാ | ਕਿੱਥੇ ਹੋ | ਕਿੱਥੇ ਆ
+[chat.howareyou]
+how are you | how r u | how are u | how's it going | whats up | what's up | wassup | sup | kaise ho | kaisi ho | kasa ahes | kashi ahes | kay challay | कैसे हो | कैसी हो | कसा आहेस | कशी आहेस | કેમ છો | કેમ છે | எப்படி இருக்க | ఎలా ఉన్నా | কেমন আছ | কেমন আছেন | ಹೇಗಿದ್ದೀ | സുഖമാണോ | എങ്ങനെയുണ്ട് | ਕਿਵੇਂ ਹੋ | ਕੀ ਹਾਲ
+[chat.call]
+call me | call back | give me a call | ring me | can i call | call when | missed call | call kar | call karo | phone karo | phone kar | call kara | free to talk | फोन कर | कॉल कर | फोन करो | फोन करा | ફોન કર | கால் பண்ணு | போன் பண்ணு | ఫోన్ చెయ్యి | కాల్ చెయ్యి | ফোন করো | ফোন কর | কল করো | ಕಾಲ್ ಮಾಡು | ಫೋನ್ ಮಾಡು | വിളിക്കൂ | വിളിക്ക് | ਫੋਨ ਕਰ | ਕਾਲ ਕਰ
+[chat.thanks]
+thanks | thank you | thank u | thx | tysm | dhanyavad | dhanyawad | shukriya | abhari | धन्यवाद | शुक्रिया | आभारी | આભાર | நன்றி | ధన్యవాదాలు | ధన్యవాద | ধন্যবাদ | ಧನ್ಯವಾದ | നന്ദി | ਧੰਨਵਾਦ | ਸ਼ੁਕਰੀਆ
+[chat.wish]
+happy birthday | hbd | happy diwali | happy new year | merry christmas | happy anniversary | eid mubarak | happy holi | happy pongal | happy onam | happy navratri | happy dussehra | happy ganesh | happy raksha | janmadin mubarak | shubh | जन्मदिन | शुभकामना | शुभेच्छा | मुबारक | वाढदिवस | શુભકામના | જન્મદિવસ | பிறந்தநாள் | நல்வாழ்த்துக்கள் | పుట్టినరోజు | శుభాకాంక్షలు | শুভ জন্মদিন | শুভেচ্ছা | ಹುಟ್ಟುಹಬ್ಬ | ಶುಭಾಶಯ | പിറന്നാൾ | ആശംസകൾ | ਜਨਮਦਿਨ | ਮੁਬਾਰਕ | ਮੁਬਾਰਕਾਂ
+[chat.congrats]
+congratulations | congrats | well done | proud of you | badhai ho | mubarak ho | abhinandan | बधाई | अभिनंदन
+[chat.morning]
+good morning | gm | suprabhat | shubh prabhat | सुप्रभात | शुभ सकाळ | શુભ સવાર | காலை வணக்கம் | శుభోదయం | সুপ্রভাত | শুভ সকাল | ಶುಭೋದಯ | സുപ്രഭാതം | ਸ਼ੁਭ ਸਵੇਰ
+[chat.night]
+good night | gn | goodnight | sweet dreams | shubh ratri | शुभ रात्रि | शुभ रात्री | શુભ રાત્રી | இனிய இரவு | శుభ రాత్రి | শুভ রাত্রি | ಶುಭ ರಾತ್ರಿ | ശുഭ രാത്രി | ਸ਼ੁਭ ਰਾਤ
+[chat.greet]
+hi | hii | hiii | hello | hey | heyy | yo | namaste | namaskar | sat sri akal | vanakkam | नमस्ते | नमस्कार | નમસ્તે | વંદન | வணக்கம் | నమస్కారం | నమస్తే | নমস্কার | হ্যালো | ನಮಸ್ಕಾರ | നമസ്കാരം | ਸਤ ਸ੍ਰੀ ਅਕਾਲ | ਨਮਸਤੇ
+[chat.sorry]
+sorry | apologies | maaf | my bad | माफ | सॉरी | માફ | மன்னி | క్షమిం | দুঃখিত | সরি | ಕ್ಷಮಿಸಿ | ಸಾರಿ | ക്ഷമിക്ക | ਮਾਫ | ਮਾਫ਼
+[chat.bring]
+bring | get some | pick up some | buy some | on the way home | lete aana | le aana | lekar aana | leke aana | gheun ye | gheun yeshil | लेते आना | ले आना | लेकर आना | घेऊन ये | લેતા આવ | લઈ આવ | வாங்கிட்டு வா | வாங்கி வா | తీసుకురా | తీసుకొనిరా | নিয়ে এসো | নিয়ে আসবে | ತಗೊಂಡು ಬಾ | ತೆಗೆದುಕೊಂಡು ಬಾ | വാങ്ങി | കൊണ്ടുവരൂ | ਲੈ ਆ | ਲੈਂਦੇ ਆ
+[chat.file]
+sent you | shared the | sharing the | attached | check the | check slide | please review | can you check | have a look | take a look | please check | final deck | document | presentation | the file | the report | bhej diya | bheja hai | dekh lo | भेज दिया | देख लो | पाठवले | पाठवलं | बघ
+[chat.moneyask]
+send me money | pay me | you owe | split the | your share | my share | transfer me | gpay me | gpay kar | gpay karo | paytm kar | paise de | paise bhej | paise pathav | पैसे भेज | पैसे पाठव | પૈસા મોકલ | பணம் அனுப்பு | డబ్బులు పంపు | টাকা পাঠা | ಹಣ ಕಳುಹಿಸು | പൈസ അയ | ਪੈਸੇ ਭੇਜ
+[chat.love]
+love you | miss you | miss u | luv u | i love u | pyaar | प्यार | प्रेम | yaad aa rahi
+[chat.free]
+are you free | r u free | free today | free tomorrow | free tonight | free this | free ho | free ahes | available today | busy? | are you busy
+[chat.ok]
+ok | okay | okk | k | done | sure | great | perfect | cool | nice | theek hai | thik hai | thik ahe | achha | accha | ठीक है | ठीक आहे | हो | हाँ | हां | સારું | சரி | సరే | ঠিক আছে | ಸರಿ | ശരി | ਠੀਕ ਹੈ
+[chat.hinglish]
+hai | ho | nahi | nahin | kya | kab | kar | karo | mein | mujhe | tum | tumhe | aap | aapka | aapke | kal | aaj | raha | rahe | rahi | gaya | gaye | bhai | yaar | acha | accha | theek | thik | ke | ki | ka | se | ko | bhi | abhi | jaldi | ghar | khana | ana | aana | jana | bolo | batao | hoga | hogi | wala | bas | matlab | haan
+[chat.marathilatin]
+aahe | ahe | ahes | aahes | nahi | kay | mala | tula | tumhi | udya | yeto | yete | zala | zhala | kasa | kashi | kuthe | karu | naka | sangu | bara | chal | geli | gela | aai | baba
+[chat.first]
+i | i'm | im | i'll | ill | me | my | we | we're | we'll | us | our | you | u | your | ur | main | mai | mera | meri | hum | mujhe | tum | tu | aap | मैं | मेरा | मेरी | हम! | तुम! | तू! | आप! | मी! | माझ | आम्ही | હું! | મારું | અમે | તું! | நான்! | என் | நீ! | నేను | నా! | నువ్వు | আমি | আমার | তুমি | ನಾನು | ನನ್ನ | ನೀನು | ഞാൻ | എന്റെ | നീ! | ਮੈਂ! | ਮੇਰਾ | ਤੂੰ!
+ମୁଁ | ମୋର | মই! | মোৰ | میں | میرا | میری | ہم
+
+[ref.word]
+ref | ref no | refno | reference | reference no | conf# | conf # | conf | conf no | confirmation | confirmation no | confirmation code | booking | booking id | booking no | booking # | booking ref | booking reference | token/ref | token | token no | arn | appt id | appointment id | job | job id | request id | request | sr no | ticket no | ticket # | tkt no | id | order id | auftrag | réf | ref. | vorgangsnr | localizador | kod | referensi
+रेफ | रेफरेंस | संदर्भ | बुकिंग | बुकिंग आईडी | जॉब आईडी | टोकन | क्र! | तिकीट क्र | आईडी | રેફ | સંદર્ભ | બુકિંગ | બુકિંગ આઈડી | ટોકન | ரெஃப் | குறிப்பு | முன்பதிவு எண் | முன்பதிவு | எண்! | రెఫ్ | రిఫరెన్స్ | బుకింగ్ | బుకింగ్ ఐడి | রেফ | রেফারেন্স | বুকিং | বুকিং আইডি | ರೆಫ್ | ಉಲ್ಲೇಖ | ಬುಕಿಂಗ್ | ಬುಕಿಂಗ್ ಐಡಿ | റെഫ് | റഫറൻസ് | ബുക്കിംഗ് | ബുക്കിംഗ് ഐഡി | ਰੈਫ | ਹਵਾਲਾ | ਬੁਕਿੰਗ | ਬੁਕਿੰਗ ਆਈਡੀ
+mandate id | mandate no | umrn | umn | 予約番号 | 取引番号 | réf
+
+[seat.word]
+seat | seats | seat no | seat nos | seat number | seat(s) | berth | berths | coach | platz | place no | asiento | assento
+सीट | सीटें | सीट नं | आसन | आसन क्र | सीट क्र | સીટ | સીટો | સીટ નં | இருக்கை | இருக்கைகள் | சீட் | సీటు | సీట్లు | సీట్ | সিট | আসন | সীট | ಸೀಟು | ಸೀಟ್ | ಆಸನ | ಸೀಟುಗಳು | സീറ്റ് | സീറ്റുകൾ | ਸੀਟ | ਸੀਟਾਂ
+
+[trip.ticket]
+ticket | tickets | e-ticket | eticket | qr ticket | m-ticket | boarding pass | trip | journey | travel | fahrkarte | billet | billete | bilhete | tiket
+टिकट | तिकीट | टिकिट | यात्रा | प्रवास | ટિકિટ | મુસાફરી | டிக்கெட் | பயணச்சீட்டு | పయాణ | టికెట్ | టిక్కెట్ | টিকিট | টিকেট | ಟಿಕೆಟ್ | ടിക്കറ്റ് | ਟਿਕਟ
+
+[route.from]
+से! | ते! | पासून! | થી! | முதல்! | இலிருந்து! | లోనుండి! | నుండి! | నుంచి! | থেকে! | ಇಂದ! | ಯಿಂದ! | ರಿಂದ! | മുതൽ! | നിന്ന്! | ਤੋਂ!
+
+[secret.word]
+cvv | upi pin | atm pin | mpin | m-pin | pin | password | card number | sort code | card details | bank details | bank password | netbanking password | uan password | debit card number | credit card number | expiry date | grid number
+यूपीआई पिन | पिन | पासवर्ड | सीवीवी | कार्ड नंबर | પિન | પાસવર્ડ | સીવીવી | કાર્ડ નંબર | பின் | கடவுச்சொல் | சிவிவி | పిన్ | పాస్‌వర్డ్ | సివివి | পিন | পাসওয়ার্ড | সিভিভি | ಪಿನ್ | ಪಾಸ್‌ವರ್ಡ್ | ಸಿವಿವಿ | പിൻ | പാസ്‌വേഡ് | സിവിവി | ਪਿੰਨ | ਪਿਨ | ਪਾਸਵਰਡ | ਸੀਵੀਵੀ
+16 digit number | 16-digit number | card no | কার্ড নম্বর | ਕਾਰਡ ਨੰਬਰ | அட்டை எண் | కార్డు నంబర్ | ಕಾರ್ಡ್ ಸಂಖ್ಯೆ | കാർഡ് നമ്പർ
+
+[helpline]
+1930 | 1909 | 1915 | 14448 | 155260 | 14440 | 112 | 139 | 1800 | 1912 | 14404 | 1947 | 1961 | 1098 | 1091 | 14567 | 1077 | 1078 | 104 | 108 | 14555 | 1950 | 1064 | 1906 | 159 | 0300 | 7726
+
+[txn.later]
+will be | initiated | within | working days | business days | in 2-4 days | in 3-5 days | in 5-7 days | days mein | dino mein | ho jayega | ho jayenge | aa jayega
+जाएंगे | जाएगा | जाएगी | दिनों में | दिनों के भीतर | कार्य दिवस | होईल | होतील | दिवसांत | दिवसात | જશે | થશે | દિવસમાં | நாட்களில் | நாட்களுக்குள் | வரவு வைக்கப்படும் | రోజుల్లో | అవుతుంది | চলে যাবে | দিনের মধ্যে | দিনে | হবে | ದಿನಗಳಲ್ಲಿ | ಆಗುತ್ತದೆ | ಪ್ರಾರಂಭವಾಗಿದೆ | ദിവസത്തിനുള്ളിൽ | ദിവസങ്ങളിൽ | ആകും | ਦਿਨਾਂ ਵਿੱਚ | ਜਾਣਗੇ | ਜਾਵੇਗਾ | ਹੋਵੇਗਾ
+
+[clue.signin]
+get into your | to get into | authorises | authorizes | to continue | as payee | as a payee | add payee | to add | new payee | verify it's you | verify it is you | to verify | to prove | confirm it's you | passcode | one time password | security code | verification | ଲଗଇନ | ଯାଞ୍ଚ | প্ৰৱেশ | লগ ইন | ସତ୍ୟାପନ | لاگ ان | تصدیق
+sign into | sign in to | signing in | log into | log in to | logging in | login to | login on | pin screen | authentication | authenticate | authorise | authorize | new device | new tablet | new phone | to pair | pairing | link your device | link this device | opens your | open your account | access your account | reset token | reset code | token | first time | confirms your | confirms a | confirms the | to confirm your | to approve | portal | unlock your account | activate your account | secret number | secret code | naye device | naye phone | login ke liye | verify karne
+प्रवेश | लॉगिन | लॉग इन | साइन इन | नया डिवाइस | नए डिवाइस | नए उपकरण | नई मशीन | नए फोन | पुष्टि हेतु | पुष्टि के लिए | सत्यापन | प्रवेशा | नवीन उपकरण | नवीन डिव्हाइस | खात्री करण्यासाठी | पडताळणी | પ્રવેશ | નવા ઉપકરણ | નવા ડિવાઇસ | લોગિન | લૉગિન | ચકાસણી | નવા ફોન | நுழைய | உள்நுழை | புதிய சாதன | சரிபார்ப்பு | புதிய போன் | ప్రవేశ | కొత్త పరికర | లాగిన్ | ధృవీకరణ | ధ్రువీకరణ | కొత్త ఫోన్ | প্রবেশ | নতুন যন্ত্র | নতুন ডিভাইস | লগইন | যাচাই | নতুন ফোন | ಪ್ರವೇಶ | ಹೊಸ ಸಾಧನ | ಲಾಗಿನ್ | ಪರಿಶೀಲನೆ | ಹೊಸ ಫೋನ್ | പ്രവേശി | പുതിയ ഉപകരണ | ലോഗിൻ | സ്ഥിരീകരണ | പുതിയ ഫോൺ | ਪ੍ਰਵੇਸ਼ | ਨਵੇਂ ਯੰਤਰ | ਨਵੇਂ ਡਿਵਾਈਸ | ਲੌਗਇਨ | ਲਾਗਇਨ | ਤਸਦੀਕ | ਨਵੇਂ ਫੋਨ
+lets you add | lets you | sign you in | signs you in | gets you in | to finish | to complete your | e-sign | esign | पिन! | डालें | डालिए | दर्ज करें | टाका! | नोंदवा | નાખો | દાખલ કરો | লিখুন | ਪਾਓ! | ਭਰੋ! | உள்ளிட | నమోదు చేయ | ನಮೂದಿಸಿ | നൽകുക | ingresa | introduce | introduzca | saisissez | entrez | eingeben | inserisci | digite | masukkan | girin | wpisz
+
+[clue.secret]
+don't forward | do not forward | never ask for this | not you? | ignore if not you | କାହାକୁ | କାହାକୁ କୁହନ୍ତୁ ନାହିଁ | কাকো | কাকো নক | کسی کو نہ | کسی کو مت | nao compartilhe | não compartilhe | no compartas | ne le partagez | nicht weitergeben | jangan berikan | jangan bagikan | কাউকে বলবেন না | কাউকে দেবেন না
+keep secret | keep it secret | keep this secret | keep it private | keep private | keep it to yourself | confidential | never disclose | do not disclose | don't disclose | do not tell | don't tell | never tell | do not reveal | don't reveal | never reveal | kisi ko na | kisi ko mat | kisiko mat | kisi ko nahi | kunala sang*
+गोपनीय | गुप्त | किसी को न | किसी को मत | कोणालाही | कोणाला सांग | ગુપ્ત | ગોપનીય | ખાનગી | કોઈને ન | ரகசிய | இரகசிய | யாரிடமும் | யாருக்கும் | రహస్య | గోప్య | ఎవరికీ | ఎవరితోనూ | গোপন | কাউকে | ಗುಟ್ಟಾ | ರಹಸ್ಯ | ಗೌಪ್ಯ | ಯಾರಿಗೂ | രഹസ്യ | ആരോടും | ആർക്കും | ਗੁਪਤ | ਕਿਸੇ ਨੂੰ ਨਾ | ਕਿਸੇ ਨੂੰ ਨਹੀਂ
+never ask for it | never ask you for it | we never ask | no lo compartas | no la compartas | no comparta | no la comparta | ne partagez | ne le communiquez | teile ihn | geben sie | weiter geben | non condividere | non comunicarlo | niet delen | deel deze | jangan dibagikan | jangan sebarkan | kimseyle paylaşma | nie udostępniaj | usimpe | لا تشارك | لا تشاركه
+
+[clue.handover]
+smart locker | from the locker | from locker | courier code | show the code | give the code | tell the code | quote the code | rider ko | courier wale | delivery wale | samaan lete | saman lete | parcel lete | samaan milne | parcel milne
+सामान लेते | सामान मिलने | सामान प्राप्त करते | पार्सल लेते | पार्सल मिलने | प्रतिनिधि को | डिलीवरी वाले | कूरियर वाले | कोरियर वाले | वस्तू घेताना | सामान घेताना | पार्सल घेताना | कुरिअरवाल्या | कुरियरवाल्या | डिलिव्हरीवाल्या | વસ્તુ લેતી | સામાન લેતી | પાર્સલ લેતી | કુરિયર વાળા | કુરિયરવાળા | ડિલિવરી વાળા | ડિલિવરીવાળા | பெறும்போது | பெறும் போது | வாங்கும்போது | ஊழியரிடம் | తీసుకునేటప్పుడు | తీసుకునే సమయంలో | అందుకునేటప్పుడు | নেওয়ার সময় | পাওয়ার সময় | কর্মীকে | ডেলিভারি ম্যানকে | ಪಡೆಯುವಾಗ | ತೆಗೆದುಕೊಳ್ಳುವಾಗ | ಸಿಬ್ಬಂದಿಗೆ | കൈപ്പറ്റുമ്പോൾ | വാങ്ങുമ്പോൾ | ജീവനക്കാരനോട് | ਸਾਮਾਨ ਲੈਣ | ਪਾਰਸਲ ਲੈਣ | ਲੈਣ ਵੇਲੇ | ਮੁਲਾਜ਼ਮ ਨੂੰ | ਕੋਰੀਅਰ ਵਾਲੇ | ਡਿਲੀਵਰੀ ਵਾਲੇ
+the rider | tell the courier | to the courier | show the courier | give the courier | to the delivery boy | to the delivery man
+
+[clue.goods]
+consignment | parcel | package | shipment | courier | your order | accepted order | order accepted | replacement | your return | return pickup | pickup of | kitchen | rider | nearest hub | locker | awb | payable on receipt | pay on receipt | cash on delivery
+सामान | पार्सल | ऑर्डर | वस्तू | પાર્સલ | વસ્તુ | ઓર્ડર | சரக்கு | பார்சல் | ஆர்டர் | సరుకు | పార్సిల్ | ఆర్డర్ | জিনিস | পার্সেল | অর্ডার | ಸಾಮಾನು | ಪಾರ್ಸೆಲ್ | ಆರ್ಡರ್ | സാധനം | പാഴ്സൽ | ഓർഡർ | ਸਾਮਾਨ | ਪਾਰਸਲ | ਆਰਡਰ
+
+[clue.goodsmove]
+on the way | eta | assignment | rider assigned | moved to | rescheduled to | at nearest | reached | accepted | arrives | arriving | collect | ready | pickup | picked up | will reach | nearby | in transit | पहुंच | पोहोच | मिल जाएगा | પહોંચ | வந்து | చేరు | পৌঁছ | ತಲುಪ | എത്ത | ਪਹੁੰਚ
+
+[clue.vehicle]
+ferry | boat | cruise | coach | overnight sleeper | sleeper | sleeper bus | overnight bus | bus | train | flight | aircraft | your ride | your cab | your taxi | metro | shuttle | tram | gaadi | gadi | railgadi | tren | zug | vuelo | vol
+रेलगाड़ी | रेलगाडी | रेल! | ट्रेन | गाड़ी | रेल्वे | गाडी | बस! | उड़ान | विमान | फ्लाइट | રેલગાડી | ટ્રેન | ગાડી | બસ! | વિમાન | ફ્લાઇટ | தொடர்வண்டி | ரயில் | இரயில் | பேருந்து | விமானம் | రైలు | బస్సు | విమాన | ফ্লাইট | রেলগাড়ি | ট্রেন | বাস! | বিমান | ರೈಲು | ಬಸ್ | ವಿಮಾನ | തീവണ്ടി | ട്രെയിൻ | ബസ് | വിമാന | ਰੇਲ! | ਰੇਲਗੱਡੀ | ਟ੍ਰੇਨ | ਗੱਡੀ | ਬੱਸ | ਜਹਾਜ਼ | ਫਲਾਈਟ
+
+[clue.platform]
+platform | gate | gates | pier | jetty | dock | bay | berth | seat | terminal | boarding | board from | pickup point | downstairs | outside your gate | final chart | chart prepared | departs | departure | departing | leaves from | leaves at | chalegi | chhutegi | gleis | andén | quai
+प्लेटफार्म | प्लेटफॉर्म | फलाट | रवाना | छूटेगी | सुटेल | सुटणार | પ્લેટફોર્મ | ઉપડશે | નીકળશે | நடைமேடை | பிளாட்பார்ம் | பிளாட்ஃபார்ம் | புறப்படும் | ప్లాట్ఫారం | ప్లాట్‌ఫారం | ప్లాట్‌ఫామ్ | ప్లాట్ఫాం | బయలుదేర | প্ল্যাটফর্ম | প্ল্যাটফর্ম | ছাড়বে | ছাড়বে | ಪ್ಲಾಟ್ಫಾರ್ಮ್ | ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ | ಹೊರಡು | പ്ലാറ്റ്ഫോ | പ്ലാറ്റ്‌ഫോ | പുറപ്പെടും | ਪਲੇਟਫਾਰਮ | ਰਵਾਨਾ | ਚੱਲੇਗੀ
+
+[clue.care]
+eye exam | eye check | eye test | eye checkup | health check | dental | booster | vaccine | dose | hair spa | spa | salon | haircut | massage | facial | technician | electrician | plumber | auditorium | screening | table for | table is | your table | clinic | consultation | blood test | physio | aankh* | daant | jaanch | doctor
+नेत्र | आंख | दांत | जांच | परामर्श | डॉक्टर | डोळ्यां | दातां | तपासणी | આંખ | દાંત | તપાસ | ડૉક્ટર | கண்! | பல்! | பரிசோதனை | மருத்துவ | కంటి | కళ్ల | దంత | పంటి | వైద్య | চোখ | দাঁত | ডাক্তার | ಕಣ್ಣಿ | ದಂತ | ಹಲ್ಲಿ | ವೈದ್ಯ | കണ്ണ് | കണ്ണു | ദന്ത | പല്ല് | പരിശോധന | ਅੱਖ | ਦੰਦ | ਜਾਂਚ | ਡਾਕਟਰ
+
+[clue.publish]
+timetable | time table | time-table | schedule | published | released | announced | electoral roll | voter list | notice board | circular | restored | resumes | back online | is back | naya timetable
+कार्यक्रम जारी | समय सारणी | समय-सारणी | जारी | घोषित | वेळापत्रक | प्रसिद्ध | जाहीर | સમયપત્રક | જાહેર | அட்டவணை | வெளியீடு | வெளியிட | పట్టిక | విడుదల | ప్రకట | সূচি | প্রকাশ | ঘোষণা | ವೇಳಾಪಟ್ಟಿ | ಪ್ರಕಟ | സമയക്രമം | ടൈംടേബിൾ | പ്രസിദ്ധീകരി | ਸਮਾਂ ਸਾਰਣੀ | ਜਾਰੀ | ਐਲਾਨ
+
+[clue.tell]
+tell | send | share | reply with | give | enter | provide | bataiye | batao | bata do | bataye | bhejo | bhej do | sanga | kalva
+बताओ | बताएं | बताइए | बताइये | बता दो | बता दें | भेजो | भेजें | भेज दो | कळवा | सांगा | पाठवा | द्या | જણાવો | કહો | મોકલો | આપો | சொல்லுங்கள் | சொல்லவும் | கூறவும் | அனுப்ப | தெரிவி | చెప్పండి | తెలపండి | తెలియజేయ | పంపండి | জানান | বলুন | পাঠান | দিন! | ತಿಳಿಸಿ | ಹೇಳಿ | ಕಳುಹಿಸಿ | അറിയിക്കുക | അറിയിക്കൂ | പറയുക | പറയൂ | അയയ്ക്കുക | ਦੱਸੋ | ਭੇਜੋ | ਦਿਓ
+tell us | tell me | சொல்லுங்க
+read out | read me | read it to me | give me | send me | message me | whatsapp me | bataiyega | batana | bata dijiye | batayen | dijiye | de dijiye | bhejiye | sangha | sangna | dya | pathva | pathava | बता दीजिए | दीजिए | दीजिये | बोलिए | बोल दीजिए | भेजिए | सांगावा | सांगून | सांगता | કહી દો | જણાવશો | આપશો | சொல்லு | சொல்லுங்க | கொடுங்கள் | చెప్పు | చెప్పగలరా | ఇవ్వండి | পাঠিয়ে দিন | বলে দিন | দেবেন | ಹೇಳು | ಕೊಡಿ | ನೀಡಿ | പറഞ്ഞു തര | പറയാമോ | തരൂ | തരുക | ਦੱਸ ਦਿਓ | ਦੱਸ ਦੇ | بتائیں | بتا دیں | بھیجیں
+bheje | bhejein | bhijwa* | भेजिये | મોકલી આપો | મોકલજો | অনুগ্রহ করে পাঠান | அனுப்புங்கள் | அனுப்பவும் | చెల్లించండి | ಕಳಿಸಿ | അയക്കുക | അയയ്ക്കൂ | ਭੇਜ ਦਿਓ | ਪਾ ਦਿਓ
+
+[spam.trade]
+packers and movers | packers & movers | interior design | modular kitchen | solar panel | solar panels | solar rooftop | web design | website design | seo services | digital marketing | bulk sms | franchise | dealership | distributorship | gym membership | tour package | tour packages | holiday package | timeshare | coaching | spoken english | computer course | mba admission | mbbs admission | mbbs abroad | overseas education | study abroad | job consultancy | placement guarantee | health camp | free checkup camp | hair transplant | ayurvedic | weight gain | slimming | property for sale | flat for sale | shop for sale | farm house | farmhouse plots | rera | possession | bhk | home tuition | insurance plan | term plan | mediclaim | refinance | debt relief | debt collector* | extended warranty | auto warranty | vote for | your vote | campaign | donate | donation | crypto signals | casino bonus | escort | massage service | duplicate watches | first copy | wholesale price | factory price | loan against property | balance transfer | credit card approved | lifetime free card
+पैकर्स | इंटीरियर | कोचिंग | फ्लैट | मकान बिकाऊ | वोट दें | मतदान करें | आयुर्वेदिक | मोटापा | वजन घटा | टूर पैकेज | क्लासेस | फ्लॅट | घर विक्री | मत द्या | वजन कमी | सहल पॅकेज | ફ્લેટ | કોચિંગ | ટૂર પેકેજ | વજન ઘટાડ | மனைகள் | வீட்டு மனை | பயிற்சி மையம் | எடை குறை | சுற்றுலா பேக்கேஜ் | வாக்களி | ఫ్లాట్లు | కోచింగ్ | బరువు తగ్గ | టూర్ ప్యాకేజీ | ওজন কমান | কোচিং | ট্যুর প্যাকেজ | ভোট দিন | ಫ್ಲಾಟ್ | ಕೋಚಿಂಗ್ | ತೂಕ ಇಳಿ | ಟೂರ್ ಪ್ಯಾಕೇಜ್ | ഫ്ലാറ്റ് | കോച്ചിംഗ് | ഭാരം കുറയ്ക്ക | ടൂർ പാക്കേജ് | ਫਲੈਟ | ਕੋਚਿੰਗ | ਭਾਰ ਘਟਾ | ਟੂਰ ਪੈਕੇਜ
+
+[txn.byyou]
+आपने | तुम्ही | तुमने | તમે | আপনি | ਤੁਸੀਂ | நீங்கள் | మీరు | ನೀವು | നിങ്ങൾ! | ଆପଣ! | آپ نے | aapne | aap ne | tumhi | आपके द्वारा | तुमच्याकडून | has gastado | ha gastado | avez payé | sie haben | hai pagato | você pagou | anda membayar | ödediniz
+
+[txn.toyou]
+आपको | तुम्हाला | आपल्याला | તમને | આપને | আপনাকে | ਤੁਹਾਨੂੰ | உங்களுக்கு | మీకు | ನಿಮಗೆ | നിങ്ങൾക്ക് | ଆପଣଙ୍କୁ | آپ کو | तपाईंलाई | aapko | tumhala | aaplyala | te ha enviado | le ha enviado | vous a envoyé | hat ihnen | ti ha inviato | te enviou | kepada anda | size gönderdi
+
+[scam.notyou]
+not you | wasn't you | was not you | if this wasn't | not done by you | not done by u | if not by you | not initiated by you | not authorised by you | not authorized by you | did not do this | didn't do this | did not make this | did not place | didn't place | did not order | didn't order | did not request | not your transaction | not your payment | to cancel | to cancel this | to stop this payment | to reverse | to block | to dispute | for reversal | aapne nahi kiya | aapne nahin kiya | agar aapne nahi | nahi kiya to | cancel karne ke liye | tumhi kela nasel | आपने नहीं किया | नहीं किया तो | रद्द करने के लिए | रोकने के लिए | तुम्ही केला नसेल | केले नसल्यास | केला नसल्यास | रद्द करण्यासाठी | તમે ન કર્યું | તમે નથી કર્યું | ન કર્યું હોય | રદ કરવા | আপনি না করলে | আপনি করেননি | বাতিল করতে | ਤੁਸੀਂ ਨਹੀਂ ਕੀਤਾ | ਰੱਦ ਕਰਨ ਲਈ | நீங்கள் இல்லையெனில் | நீங்கள் செய்யவில்லை | ரத்து செய்ய | మీరు చేయకపోతే | మీరు కాకపోతే | రద్దు చేయడానికి | ನೀವು ಮಾಡದಿದ್ದರೆ | ನೀವಲ್ಲದಿದ್ದರೆ | ರದ್ದು ಮಾಡಲು | നിങ്ങളല്ലെങ്കിൽ | നിങ്ങൾ ചെയ്തതല്ലെങ്കിൽ | റദ്ദാക്കാൻ | si no fuiste tú | si no ha sido usted | nicht sie | falls nicht | si ce n'est pas vous | se non sei stato tu | se não foi você | jika bukan anda | siz değilseniz
+
+[scam.claim]
+calling from | speaking from | writing from | messaging from | this is from the | on behalf of | from the head office | from head office | from the fraud | from your bank | from the bank | i am officer | this is officer | this is inspector | inspector speaking | officer speaking | your branch manager | your relationship manager | se bol raha* | se bol rahi* | se bol rahe | se baat kar raha* | se baat kar rahi* | se phone kar raha* | se call kar raha* | madhun bolto* | madhun boltey* | kadun bolto* | bank se hu | bank se hoon | department se | से बोल रहा | से बोल रही | से बोल रहे | से बात कर रहा | से बात कर रही | से फोन कर रहा | से कॉल कर रहा | मधून बोलतो | मधून बोलते | मधून बोलत | तून बोलतो | तून बोलत | कडून बोलतो | માંથી બોલું | માંથી બોલી રહ્ય | તરફથી બોલું | માંથી વાત કરું | માંથી ફોન કર | থেকে বলছি | থেকে ফোন করছি | থেকে কথা বলছি | পৰা কৈছো | ਤੋਂ ਬੋਲ | ਤੋਂ ਗੱਲ ਕਰ | ਤੋਂ ਫੋਨ ਕਰ | ਵੱਲੋਂ ਬੋਲ | இருந்து பேசுகிறேன் | இருந்து பேசுகிறோம் | இருந்து அழைக்கிற | నుండి మాట్లాడ | నుంచి మాట్లాడ | నుండి ఫోన్ చేస్తు | నుంచి ఫోన్ చేస్తు | ಇಂದ ಮಾತನಾಡ | ದಿಂದ ಮಾತನಾಡ | ನಿಂದ ಮಾತನಾಡ | ಯಿಂದ ಮಾತನಾಡ | ಇಂದ ಕರೆ ಮಾಡ | ನಿಂದ ಕರೆ ಮಾಡ | നിന്ന് വിളിക്കുക | നിന്ന് സംസാരിക്ക | നിന്നാണ് വിളിക്ക | നിന്നും വിളിക്കുക | سے بول رہا | سے بات کر رہا
+
+[scam.codeword]
+otp | o t p | one time password | one-time password | the code | that code | 6 digit code | six digit code | 6-digit code | verification code | otp code | ओटीपी | ओ टी पी | कोड | ઓટીપી | કોડ | ஓடிபி | ஒடிபி | ஓ.டி.பி | குறியீடு | குறியீட்டை | குறியீட்டைச் | ఓటీపీ | ఓటిపి | కోడ్ | ওটিপি | কোড | ಒಟಿಪಿ | ಕೋಡ್ | ഒടിപി | കോഡ് | ਓਟੀਪੀ | ਕੋਡ | ଓଟିପି | অ'টিপি | او ٹی پی | کوڈ
+
+# The lists [code.*] find a code by its place in the sentence (OtpReader): "sign in with 771208", "Aadhaar check: 660142".
+# They speak about the number next to them only, so the judge does not use them.
+[code.before]
+pop | pop in
+feed | feed in | punch the number | show the screen
+verify | allow it with | allow with | confirm it with
+enter | type | type in | key in | punch in | punch | tap in | put in | put | input | insert | use | quote | submit | copy | paste | fill in | write | entering | typing | keying in | submitting | please use | feed in | give it | give | press | then enter | just enter | supply | provide
+ingresa | introduce | introduzca | saisissez | entrez | tapez | digite | inserisci | masukkan | wpisz | voer
+[code.it]
+that's the number | that is the number | that is what | here is the number | use this instead | yeh use kar* | ise use kar* | यह इस्तेमाल | इसका इस्तेमाल | हे वापरा | આ વાપરો | এটি ব্যবহার | ਇਹ ਵਰਤੋ | இதைப் பயன்படுத்த | దీన్ని వాడ | ಇದನ್ನು ಬಳಸ | ഇത് ഉപയോഗ
+type this | type it | enter this | enter it | key it in | key this in | punch it in | punch this in | tap it in | tap this in | put it in | put this in | copy it | paste it | use this | use it | give it only | that is your | this is your | that's your | this is what | this is the number | ise daal* | ise likh* | ise bhar* | yeh number | yeh ank | ye number | yeh sankhya | is number ko
+इसे डाल | इसे भर | इसे लिख | इसे दर्ज | यह संख्या | यह अंक | यह नंबर | ये अंक | हा अंक | हा आकडा | हा क्रमांक | हा नंबर | ही संख्या | हे टाका | हे भरा | આ આંકડો | આ નંબર | આ સંખ્યા | આ અંક | এই সংখ্যা | এই নম্বর | এটি লিখ | এটি দিন | এটা দিন | এটা লিখ | ਇਹ ਅੰਕ | ਇਹ ਨੰਬਰ | ਇਹ ਸੰਖਿਆ | ਇਸਨੂੰ ਭਰ | இந்த எண் | இந்த இலக்க | இதை உள்ளிட | இதை எழுத | ఈ సంఖ్య | ఈ నంబర్ | ఈ అంకె | దీన్ని నమోదు | దీన్ని ఎంటర్ | ಈ ಸಂಖ್ಯೆ | ಈ ಅಂಕಿ | ಈ ನಂಬರ್ | ಇದನ್ನು ನಮೂದಿಸ | ಇದನ್ನು ಹಾಕ | ഈ സംഖ്യ | ഈ നമ്പർ | ഈ അക്ക | ഇത് നൽക | ഇത് എഴുത
+[code.after]
+use kij* | use kare* | confirm kar* | confirm kij* | verify kar* | verify kij* | dabaa* | kaa istemal | fill kar* | कन्फर्म | पुष्टि कर | वेरिफाई | अंकित | कॉपी | पेस्ट | કોપી | પેસ્ટ | কপি | পেস্ট | ਕਾਪੀ | ਪੇਸਟ | காப்பி | நகலெடு | కాపీ | పేస్ట్ | ಕಾಪಿ | ಅಂಟಿಸಿ | കോപ്പി | പകർത്തി
+daal* | dalein | dalen | dale | daliye | dalna | dalo | dal kar | dal ke | dal de* | dal di* | dal do | bhare* | bhari* | bharo | bharna | bharne | bharke | bhar kar | bhar ke | bhar de* | bhar di* | bhar do | likh* | dabay* | dabai* | dabao | daba kar | daba ke | daba de* | type kar* | enter kar* | submit kar* | istemal | istamal | use kar* | punch kar* | paste kar* | copy kar* | taka | takun | taaka | liha | bhara | daba
+डाल | भरें | भरिए | भरिये | भरो | भरकर | भर कर | भर दें | भर दीजिए | भरने | भरा | भरून | भरून घ्या | लिख | दर्ज | टाइप | टाईप | एंटर | एन्टर | दबा | इस्तेमाल | उपयोग कर | प्रयोग कर | टाका | टाकून | टाकल | टाकावा | टाकाव | लिहा | लिहि | लिहू | दाबा | दाबून | नोंदव | वापर
+નાખ | ભરો | ભરી | ભરશો | ભરવા | લખ | દાખલ | ટાઇપ | ટાઈપ | એન્ટર | દબાવ | વાપર | ઉપયોગ કર
+লিখ | লেখ | বসি | বসা | টাইপ | চাপ | ব্যবহার কর | এন্টার | ঢোকা | প্রবেশ করা
+ਭਰੋ | ਭਰ ਕੇ | ਭਰ ਦਿਓ | ਭਰਨ | ਪਾਓ | ਪਾ! | ਪਾਉ | ਪਾਣ | ਲਿਖ | ਦਬਾ | ਟਾਈਪ | ਟਾਇਪ | ਦਰਜ | ਵਰਤ | ਐਂਟਰ
+உள்ளிட | உள்ளீடு | பதிவிட | பதிவு செய்ய | தட்டச்சு | டைப் | அழுத்த | எழுத | போட | நிரப்ப | இடவும் | இடுங்கள் | இட்டு | பயன்படுத்த
+నమోదు | ఎంటర్ | టైప్ | వేయ | వేసి | వేస్తే | వెయ్య | నొక్క | రాయ | రాసి | రాస్తే | వ్రాయ | నింప | వాడ | ఉపయోగించ
+ನಮೂದಿಸ | ಹಾಕ | ಟೈಪ್ | ಒತ್ತ | ಬರೆ | ತುಂಬ | ಬಳಸ | ಎಂಟರ್ | ದಾಖಲಿಸ
+നൽക | നൽകി | നല്ക | എഴുത | ടൈപ്പ് | അമർത്ത | പൂരിപ്പ | ഉപയോഗിക്ക | രേഖപ്പെടുത്ത | എന്റർ | ടൈപ്
+[code.give]
+dijiye | dein | de dijiye | दें! | दीजिए | दीजिये | द्या! | આપો | দিন! | দিয়ে দিন | দেবেন! | দিলে | ਦਿਓ | கொடு | ఇవ్వండి | ఇచ్చి | ఇస్తే | ಕೊಡ | ನೀಡಿ | കൊടുക്ക | കൊടുത്ത
+[code.does]
+into the app | into the form | into the box | into the page | into the site | into the screen | into the sign-in
+goes in | goes into | goes on | must go in | belongs in
+lets you | will let you | allows you | gets you | will get you | signs you | logs you | takes you | opens | will open | unlocks | will unlock | proves | confirms | verifies | validates | adds | approves | authorises | authorizes | activates | completes | finishes | links | pairs | resets | sets | releases | starts | will start | gives you access | works as your | se login | se log in | se khul*
+[code.aim]
+secret number | secret no | secret code | sim swap | to swap | go ahead with | to go ahead | entry number | गुप्त | ગુપ્ત | গোপন | ਗੁਪਤ | ਦਾਖਲ | ரகசிய | நுழைவு | రహస్య | ರಹಸ್ಯ | രഹസ്യ
+प्रमाणीकरण | प्रमाणिकरण | सुरक्षा जांच | सिम बदल | मंजूरी | हाँ तो | हां तो | लिंक करने | डाउनलोड | सेट करने | पाने के लिए | भेजने के लिए | निकालने के लिए | हो तर | मान्यता देण्या | सिम बदल | पाठवण्या | पाठवण्यास | लिंक करण्या | पुष्टी | सत्यापन | સિમ બદલ | પુષ્ટિ | હા તો | પ્રમાણીકરણ | મંજૂરી | મોકલવા માટે | લિંક કરવા | সিম বদল | প্রমাণীকরণ | হ্যাঁ হলে | অনুমোদন | পাঠাতে | লিঙ্ক করতে | ਸਿਮ ਬਦਲ | ਪ੍ਰਮਾਣੀਕਰਨ | ਹਾਂ ਤਾਂ | ਮਨਜ਼ੂਰੀ | ਭੇਜਣ ਲਈ | ਲਿੰਕ ਕਰਨ | சிம் மாற்ற | அங்கீகார | அங்கீகரி | அனுமதி | அனுப்ப | இணைக்க | సిమ్ మార్చ | ప్రామాణీకరణ | అనుమతి | ఆమోద | పంపడానికి | లింక్ చేయ | ಸಿಮ್ ಬದಲ | ದೃಢೀಕರ | ದೃಢಪಡಿಸ | ಅನುಮತಿ | ಅನುಮೋದ | ಕಳುಹಿಸಲು | ಲಿಂಕ್ ಮಾಡಲು | സിം മാറ്റ | പ്രാമാണീകരണ | ആധികാരിക | അനുമതി | അംഗീകരി | അയയ്ക്കാൻ | ലിങ്ക് ചെയ്യ
+security check | device check | phone check | account check | sim badal* | sim chalu | badalne ka | kholne ka | login ka | verify ka | set karna | set karne | to allow | to stop your old | authentication | setting up your account | set up your account | to activate | to register | to download | to subscribe | to unsubscribe | to cancel | to update | to delete | to recover | recover your | to restore | to transfer | to send | to receive money | to add | adding a | to accept | to reject | to submit | to block | to unblock | to connect | to print | to vote | entry | your account
+verify | verify* | verification | confirm | confirming | confirmation | confirm* | authenticat* | authoris* | authoriz* | approve | approve* | approval | validate | validat* | sign in | sign-in | signin | signing in | signs in | sign into | sign up | sign-up | signup | log in | log-in | login | logging in | log into | logs in | register | registration | password | passcode | upi pin | set its pin | set your pin | new pin | change your pin | atm pin | your pin | new phone | new device | new tablet | new computer | new watch | new number | your phone | mobile number | mobile check | number check | email check | aadhaar check | pan check | kyc check | identity | identity check | it is you | it's you | is you | was you | e-sign | esign | sign your | aadhaar | nominee | payee | a payee | beneficiary | wallet | link your | to link | linking | link a | link whatsapp | to pair | pairing | unlock | activate | activation | reset | withdraw | withdrawal | cash without | without a card | without your card | to open your | to open | opening your | to finish | finish your | finish opening | to complete | complete your | to continue | continue on | carry on | to proceed | to pay | to place | pay rs | to approve | to authorise | to start using | start using | start your | to begin | to join | join | to access | access to | get into | gets into | to see your | to view your | to change your | change your | change the | to set | to release | release it | mandate | autopay | card payment | your payment | release | internet banking | net banking | netbanking | access code | your new address | trial | if you agree | if you approve | did you ask | you asked | hand over
+login ke liye | login karne | login kijiye | verify karne | pakka karne | pakki karne | pushti | jaanch | jaanch ke liye | janch | pehchan | naya password | naye phone | naye device | naya phone | upi pin badal* | upi set | upi chalu | payment pura | payment poora | payment pakka | payment ho jay* | payee | manzoor | manjoor | haan to | haan ke liye | khata khul* | khata khol* | account chal* | account chalu | account khol* | chalu karne | kholne ke liye | khul jay* | aage badh* | report dekh* | dekhne ke liye | sim chalu | badalne ke liye | jodne ke liye | pehle yeh
+लॉगिन | लॉगइन | लॉग इन | साइन इन | साइन अप | सत्यापन | सत्यापित | पुष्टि | जांच | जाँच | पहचान | पासवर्ड | यूपीआई पिन | नया पिन | पिन बदल | पिन बनाने | भुगतान पूरा | भुगतान पक्का | भुगतान की पुष्टि | का भुगतान | पैसा चुकाने | पैसे चुकाने | खोलने | खुल जाएगा | खुलेगा | चालू कर | चलाने | जोड़ने | जुड़ेगा | मंजूर | मंज़ूर | सहमत | स्वीकार | हाँ के लिए | हां के लिए | बदलने | आगे बढ़ | पक्का कर | पक्की कर | देखने के लिए | देखनी है | देखना है | पूरा करने | पूरा करें | पंजीकरण | आधार | नए फ़ोन | नया फ़ोन | नए उपकरण | नए डिवाइस | बुक करने | निकालने | भेजने हैं | शुरू करने | आने के लिए
+पडताळणी | पडताळ | तपासणी | खात्री | ओळख | प्रवेश | नवीन पासवर्ड | पिन बदल | पैसे देणे | पैसे भरणे | पैसे देण्या | उघडण्या | उघडेल | चालू कर | जोडण्या | जोडले | मान्य अस | मान्य असेल | हो असेल | बदलण्या | पुढे जा | पक्का करा | पक्की करा | पाहण्या | पाहायच | पूर्ण कर | नोंदणी | नवीन फोन | नवीन उपकरण | काढण्याआधी | काढण्यासाठी | पाठवायचे | पटव | सुरू करण्या | येण्यासाठी
+લોગિન | લૉગિન | લોગ ઇન | સાઇન ઇન | ચકાસણી | ચકાસ | તપાસ | ખાતરી | ઓળખ | પ્રવેશ | પાસવર્ડ | પિન બદલ | ચુકવણી પૂરી | ની ચુકવણી | પૈસા આપવા | પૈસા ચૂકવવા | ખોલવા | ખુલશે | ચાલુ કરવા | જોડવા | ઉમેરાશે | ઉમેરવા | મંજૂર | હા માટે | હા હોય | બદલવા | આગળ વધ | પાકું કર | પાકી કર | જોવા માટે | જોવો છે | પૂરી કર | પૂરું કર | નોંધણી | આધાર | નવા ફોન | નવા ઉપકરણ | લેતા પહેલાં | મોકલવા છે | શરૂ કરવા | માં આવવા
+লগইন | লগ ইন | সাইন ইন | যাচাই | নিশ্চিত | পরিচয় | প্রবেশ | পাসওয়ার্ড | পিন বদল | টাকা দেওয়া | টাকা দিতে | দেওয়া শেষ | পেমেন্ট শেষ | পেমেন্ট করতে | খুলতে | খুলবে | খোলার | চালু করতে | যোগ করতে | যোগ হবে | রাজি | হ্যাঁ হলে | হ্যাঁ বললে | বদলাতে | এগিয়ে যেতে | দেখতে চান | দেখার জন্য | শেষ করতে | শেষ করুন | নিবন্ধন | আধার | নতুন ফোন | নতুন ডিভাইস | কাটার আগে | পাঠাবেন | শুরু করতে | ঢুকতে | তুলতে
+ਲੌਗਇਨ | ਲਾਗਇਨ | ਲੌਗਿਨ | ਸਾਈਨ ਇਨ | ਤਸਦੀਕ | ਜਾਂਚ | ਪੁਸ਼ਟੀ | ਪਛਾਣ | ਪ੍ਰਵੇਸ਼ | ਪਾਸਵਰਡ | ਪਿੰਨ ਬਦਲ | ਭੁਗਤਾਨ ਪੂਰਾ | ਦਾ ਭੁਗਤਾਨ | ਪੈਸੇ ਦੇਣ | ਖੋਲ੍ਹਣ | ਖੁੱਲ੍ਹ ਜਾਵੇਗਾ | ਖੁੱਲ੍ਹੇਗਾ | ਚਲਾਉਣ | ਚਾਲੂ ਕਰਨ | ਜੋੜਨ | ਜੁੜੇਗਾ | ਮਨਜ਼ੂਰ | ਮਨਜੂਰ | ਸਹਿਮਤ | ਹਾਂ ਲਈ | ਬਦਲਣ | ਅੱਗੇ ਵਧ | ਪੱਕਾ ਕਰ | ਪੱਕੀ ਕਰ | ਦੇਖਣ ਲਈ | ਦੇਖਣੀ ਹੈ | ਪੂਰਾ ਕਰ | ਰਜਿਸਟ੍ਰੇਸ਼ਨ | ਆਧਾਰ | ਨਵੇਂ ਫ਼ੋਨ | ਨਵੇਂ ਯੰਤਰ | ਲੈਣ ਤੋਂ ਪਹਿਲਾਂ | ਭੇਜਣੇ ਹਨ | ਸ਼ੁਰੂ ਕਰਨ | ਆਉਣ ਲਈ
+உள்நுழை | நுழைய | சரிபார்ப்பு | சரிபார்க்க | உறுதி | அடையாள | கடவுச்சொல் | பாஸ்வேர்ட் | பின் மாற்ற | பணம் செலுத்து | பணம் கட்ட | கட்டுவதை முடிக்க | செலுத்த | திறக்க | கணக்கைத் தொடங்க | சேர்க்க | பெயர் சேரும் | சம்மத | ஆம் என்றால் | ஆம் எனில் | மாற்ற | தொடர | முடிக்க | பார்க்க வேண்டுமா | பதிவு செய்வதற்கு | ஆதார் | புதிய போன் | புதிய சாதன | எடுக்கும் முன் | அனுப்பவா | தொடங்க
+లాగిన్ | సైన్ ఇన్ | ధృవీకరణ | ధ్రువీకరణ | ధృవీకరించ | నిర్ధారించ | నిర్ధారణ | తనిఖీ | గుర్తింపు | ప్రవేశ | పాస్‌వర్డ్ | పాస్వర్డ్ | పిన్ మార్చ | చెల్లింపు పూర్తి | డబ్బు చెల్లించ | చెల్లించడానికి | తెరవడానికి | తెరుచుకుంటుంది | జోడించ | పేరు చేరుతుంది | అంగీకరిస్తే | సరే అంటే | అవును అయితే | మార్చడానికి | మార్చుకో | ముందుకు వెళ్ల | కొనసాగ | ఖరారు | చూడాలా | చూడటానికి | పూర్తి చేయ | రిజిస్ట్రేషన్ | ఆధార్ | కొత్త ఫోన్ | కొత్త పరికర | తీసుకునే ముందు | పంపాలా | ప్రారంభించడానికి | లోకి వెళ్ల
+ಲಾಗಿನ್ | ಸೈನ್ ಇನ್ | ಪರಿಶೀಲನೆ | ಪರಿಶೀಲನಾ | ಪರಿಶೀಲಿಸ | ಖಚಿತಪಡಿಸ | ಖಚಿತ | ಗುರುತು | ಪ್ರವೇಶ | ಪಾಸ್‌ವರ್ಡ್ | ಪಾಸ್ವರ್ಡ್ | ಪಿನ್ ಬದಲ | ಪಾವತಿ ಮುಗಿಸ | ಪಾವತಿ ಪೂರ್ಣ | ಹಣ ಪಾವತಿಸಲು | ತೆರೆಯಲು | ತೆರೆಯುವ | ತೆರೆಯುತ್ತದೆ | ಸೇರಿಸಲು | ಸೇರುತ್ತದೆ | ಒಪ್ಪಿದರೆ | ಒಪ್ಪಿಗೆ | ಹೌದು ಎಂದ | ಬದಲಿಸಲು | ಬದಲಾಯಿಸಲು | ಮುಂದುವರಿ | ಮುಂದುವರೆ | ನೋಡಬೇಕೇ | ನೋಡಲು | ಪೂರ್ಣಗೊಳಿಸಲು | ನೋಂದಣಿ | ಆಧಾರ್ | ಹೊಸ ಫೋನ್ | ಹೊಸ ಸಾಧನ | ತೆಗೆದುಕೊಳ್ಳುವ ಮೊದಲು | ಕಳುಹಿಸಬೇಕೇ | ಆರಂಭಿಸಲು | ಒಳಗೆ ಬರಲು
+ലോഗിൻ | സൈൻ ഇൻ | പരിശോധന | പരിശോധനാ | സ്ഥിരീകര | ഉറപ്പാക്ക | തിരിച്ചറിയ | പ്രവേശ | പാസ്‌വേഡ് | പാസ്വേഡ് | പിൻ മാറ്റ | അടയ്ക്കുന്നത് പൂർത്തി | പണമടയ്ക്ക | പണം അടയ്ക്കാൻ | തുറക്കാൻ | തുറക്കാനുള്ള | തുറക്കും | ചേർക്കാൻ | പേര് ചേരും | സമ്മത | അതെ എങ്കിൽ | മാറ്റാൻ | തുടരാൻ | കാണണോ | കാണാൻ | പൂർത്തിയാക്കാൻ | പൂർത്തിയാക്കൂ | രജിസ്ട്രേഷൻ | ആധാർ | പുതിയ ഫോൺ | പുതിയ ഉപകരണ | എടുക്കും മുമ്പ് | അയയ്ക്കണോ | തുടങ്ങാൻ | കയറാൻ
+[code.once]
+one-time | one time | onetime | works once | works only once | single use | single-use | used once | ek baar chalne | ek baar ka | ek hi baar
+एक बार चल | एक बार का | एक बार के | एक ही बार | एकदाच चाल | एकदाच वापर | एकवेळ | एक वेळचा | એક વખતનો | એક વખત ચાલ | એક જ વાર | એક વારનો | એક જ વખત | একবার চল | একবারের | একবারই | এককালীন | ਇੱਕ ਵਾਰ | ਇਕ ਵਾਰ | ஒருமுறை | ஒரு முறை | ஒற்றைமுறை | ఒక్కసారి | ఒకసారి | ఒకే సారి | ಒಮ್ಮೆ ಮಾತ್ರ | ಒಂದು ಬಾರಿ | ಒಂದೇ ಬಾರಿ | ಒಮ್ಮೆಯ | ഒരിക്കൽ മാത്രം | ഒറ്റത്തവണ | ഒരു തവണ
+[code.secret]
+do not read this | nobody from | no one from | never tell it | never tell this | never give | not even our | ignore this if | ignore if you | we will never | kisi ko mat | kisi ko na | bank bhi maange | bank wale bhi
+किसी को न | किसी को ना | किसी को मत | बैंक भी पूछे | तो न दें | कोणाला देऊ नका | कोणाला सांगू नका | कोणालाही | विचारले तरी | કોઈને ન | બેંક પૂછે | તો પણ ન | પણ ન આપ | কাউকে | চাইলেও | ਕਿਸੇ ਨੂੰ ਨਾ | ਬੈਂਕ ਵੀ ਪੁੱਛੇ | ਤਾਂ ਨਾ ਦਿਓ | யாரிடமும் | யாருக்கும் | கேட்டாலும் | ఎవరికీ | అడిగినా | ಯಾರಿಗೂ | ಕೇಳಿದರೂ | ആരോടും | ആർക്കും | ചോദിച്ചാലും
+[code.not]
+score | credit score | limit | loan | loan of | salary | balance | amount | total | steps | marks | rank | distance | capacity | po box | road | street | lane | floor | wing | tower | area | zone | care number | स्कोर | लिमिट | सीमा | लोन | कर्ज़ | कर्ज | बैलेंस | शेष | राशि | रक्कम | मर्यादा | शिल्लक | સ્કોર | મર્યાદા | લોન | બેલેન્સ | રકમ | স্কোর | সীমা | ঋণ | ব্যালেন্স | ਸਕੋਰ | ਸੀਮਾ | ਲੋਨ | ਬੈਲੇਂਸ | ਰਕਮ | மதிப்பெண் | வரம்பு | கடன் | இருப்பு | தொகை | స్కోర్ | పరిమితి | రుణం | బ్యాలెన్స్ | మొత్తం | ಸ್ಕೋರ್ | ಮಿತಿ | ಸಾಲ | ಬ್ಯಾಲೆನ್ಸ್ | ಮೊತ್ತ | സ്കോർ | പരിധി | വായ്പ | ബാലൻസ് | തുക
+form number | form no | roll number | id card | sr no | challan | फॉर्म | फ़ॉर्म नंबर | फॉर्म क्रमांक | फॉर्म नंबर | ફોર્મ | ফর্ম | ਫਾਰਮ | படிவ | ఫారం | ಫಾರ್ಮ್ | ഫോം | रोल नंबर | वाहन | વાહન | গাড়ি | ਗੱਡੀ | வாகன | వాహన | ವಾಹನ | വാഹന | பேருந்து | బస్సు | ಬಸ್ | ബസ് | રેલ | सेवा क्रमांक
+order | order id | orders | tracking | awb | shipment | parcel | package | consignment | ref | reference | refno | utr | rrn | txn | transaction id | pnr | ticket | booking id | booking | token | coupon | voucher | promo | promo code | coupon code | pin code | pincode | zip code | postal code | postcode | branch code | ifsc | service code | error code | area code | std code | complaint | request | request no | request number | request id | sr | case | docket | grievance | incident | customer id | customer number | consumer | consumer no | consumer number | client id | user id | member id | membership | account | account number | a/c | acct | ac | card | card number | card ending | cheque | policy | policy number | folio | invoice | bill | bill no | receipt | meter | meter reading | reading | readings | application | roll no | roll number | registration number | registration no | employee id | vehicle | train | bus | flight | coach | seat | gate | platform | flat | room | block | plot | sector | desk | counter | stop | machine | locker | locker number | is number | extension | ext | helpline | toll free | dial | dialling | call | calling | sms | send sms | missed call | year | version | build | points | coins | pieces | units | model | tin | gstin | hall ticket | serial | serial number | licence | license | tank | block no | shop no | house | house no | ward | survey
+aadhaar number | pan number | shikayat | shikayat number | order number | token number | meter reading | upbhokta | grahak number | khata | khate | pincode | parcel | card | receipt number | rasid | raseed
+ऑर्डर | आर्डर | पार्सल | शिकायत | तक्रार | पिन कोड | पिनकोड | कूपन | टोकन | रसीद | पावती | ग्राहक | उपभोक्ता | खाता | खाते | खात्या | कार्ड | मीटर | रीडिंग | पीएनआर | बुकिंग | पॉलिसी | बिल! | संदर्भ | ट्रेन | गाड़ी | गाडी | कोच | डबा | सीट | आसन | आवेदन | अर्ज | शाखा कोड | वाउचर | व्हाउचर | हेल्पलाइन | चालान | कमरा | दुकान नंबर
+ઓર્ડર | પાર્સલ | ફરિયાદ | પિન કોડ | પિનકોડ | કૂપન | ટોકન | રસીદ | ગ્રાહક | ખાતા | ખાતું | કાર્ડ | મીટર | રીડિંગ | પીએનઆર | બુકિંગ | પોલિસી | પૉલિસી | બિલ | સંદર્ભ | ટ્રેન | કોચ | સીટ | અરજી | શાખા કોડ | વાઉચર | હેલ્પલાઇન
+অর্ডার | পার্সেল | অভিযোগ | পিন কোড | পিনকোড | কুপন | টোকেন | রসিদ | গ্রাহক | অ্যাকাউন্ট | কার্ড | মিটার | রিডিং | পিএনআর | বুকিং | পলিসি | বিল! | রেফারেন্স | ট্রেন | কোচ | সিট | আবেদন | শাখা কোড | ভাউচার | হেল্পলাইন
+ਆਰਡਰ | ਪਾਰਸਲ | ਸ਼ਿਕਾਇਤ | ਪਿੰਨ ਕੋਡ | ਪਿਨ ਕੋਡ | ਕੂਪਨ | ਟੋਕਨ | ਰਸੀਦ | ਖਪਤਕਾਰ | ਗਾਹਕ | ਖਾਤਾ | ਖਾਤੇ | ਕਾਰਡ | ਮੀਟਰ | ਰੀਡਿੰਗ | ਪੀਐਨਆਰ | ਬੁਕਿੰਗ | ਪਾਲਿਸੀ | ਬਿੱਲ | ਹਵਾਲਾ | ਰੇਲ | ਕੋਚ | ਸੀਟ | ਅਰਜ਼ੀ | ਵਾਊਚਰ | ਹੈਲਪਲਾਈਨ
+ஆர்டர் | பார்சல் | புகார் | பின் கோடு | பின்கோடு | அஞ்சல் குறியீடு | கூப்பன் | டோக்கன் | ரசீது | நுகர்வோர் | வாடிக்கையாளர் | கணக்கு | கார்டு | மீட்டர் | ரீடிங் | பிஎன்ஆர் | முன்பதிவு | பாலிசி | ரயில் | பெட்டி | இருக்கை | விண்ணப்ப | வவுச்சர் | உதவி எண்
+ఆర్డర్ | పార్సిల్ | ఫిర్యాదు | పిన్ కోడ్ | పిన్‌కోడ్ | కూపన్ | టోకెన్ | రసీదు | వినియోగదారు | కస్టమర్ | ఖాతా | కార్డు | కార్డ్ | మీటర్ | రీడింగ్ | పీఎన్ఆర్ | బుకింగ్ | పాలసీ | బిల్లు | రైలు | కోచ్ | సీటు | దరఖాస్తు | వోచర్ | హెల్ప్‌లైన్
+ಆರ್ಡರ್ | ಪಾರ್ಸೆಲ್ | ದೂರು | ಪಿನ್ ಕೋಡ್ | ಪಿನ್‌ಕೋಡ್ | ಕೂಪನ್ | ಟೋಕನ್ | ರಸೀದಿ | ಗ್ರಾಹಕ | ಖಾತೆ | ಕಾರ್ಡ್ | ಮೀಟರ್ | ರೀಡಿಂಗ್ | ಪಿಎನ್ಆರ್ | ಬುಕಿಂಗ್ | ಪಾಲಿಸಿ | ಬಿಲ್ | ರೈಲು | ಕೋಚ್ | ಸೀಟ್ | ಅರ್ಜಿ | ವೋಚರ್ | ಸಹಾಯವಾಣಿ
+ഓർഡർ | പാഴ്സൽ | പരാതി | പിൻ കോഡ് | പിൻകോഡ് | കൂപ്പൺ | ടോക്കൺ | രസീത് | ഉപഭോക്തൃ | ഉപഭോക്താ | അക്കൗണ്ട് | കാർഡ് | മീറ്റർ | റീഡിംഗ് | പിഎൻആർ | ബുക്കിംഗ് | പോളിസി | ബിൽ | ട്രെയിൻ | കോച്ച് | സീറ്റ് | അപേക്ഷ | വൗച്ചർ | ഹെൽപ്പ്‌ലൈൻ

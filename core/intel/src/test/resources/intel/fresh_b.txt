@@ -1,0 +1,203 @@
+# Set B: invented messages in new wording, written after the last change to the rules and scored once.
+# FitWeights must never read this file. Do not change rules, lists or weights because of a mistake here.
+## en
+TRANSACTION~VM-CREDBK-S~amount=764.50;in=false~We noticed a spend of Rs 764.50 at Nandu Bakers on your card x3308 just now.
+TRANSACTION~JD-CREDBK-S~amount=30000;in=true~Hi, INR 30,000 from KAVERI EXPORTS has hit your current a/c x5520.
+TRANSACTION~AX-CREDBK-S~amount=150;in=false~UPI/Dr/150.00/ASHOK TEA STALL/x5520/25-12-26. SMS BLOCK to 56161 if not done by you.
+TRANSACTION~VK-CREDBK-S~amount=8250;in=false~x5520: funds of Rs 8,250 moved to Leela Menon by IMPS. Ref 635912004417.
+TRANSACTION~BP-CREDBK-S~amount=2000;in=false~You took out Rs 2,000 at our Camp ATM. Rs 14,205 remains.
+TRANSACTION~JM-CREDBK-S~amount=4999~Payment at SOUNDHOUSE for Rs 4,999 got rejected as the CVV was wrong.
+TRANSACTION~AD-CREDBK-S~amount=1000;in=true~Rs 1000 came back to x5520 since the UPI to Mohit timed out.
+TRANSACTION~TX-CREDBK-S~amount=12000~Your fixed deposit of Rs 12,000 has matured and the money is on its way to x5520.
+TRANSACTION~CP-WALTPE-S~amount=60;in=false~Rs 60 gone for metro QR. WaltPe balance now Rs 312.
+TRANSACTION~VM-CREDBK-S~amount=2500~Farhan has sent a collect request for Rs 2,500. Open the app to say yes or no.
+TRANSACTION~JD-CREDBK-S~amount=649~On 28 Dec we will take Rs 649 from card x3308 for FLIXTIME.
+TRANSACTION~AX-EMPLOY-S~amount=41300;in=true~Dec wages Rs 41,300 transferred to your bank. Payslip in the portal.
+TRANSACTION~VK-TOLPAS-S~amount=110;in=false~Tag of MH14KL7750 charged Rs 110 at Talegaon toll, 09:14. Bal Rs 290.
+TRANSACTION~BP-CREDBK-S~amount=500;in=false~Minimum balance penalty of Rs 500 recovered from x5520.
+TRANSACTION~JM-CREDBK-S~amount=7600;in=true~Cheque no 220145 for Rs 7,600 has been realised in x5520.
+BILL~AD-CREDCD-S~amount=15880~Card x3308 bill is out. Rs 15,880 payable by 11 Jan; paying just Rs 794 keeps the card active.
+BILL~TX-GASPIP-S~amount=702~Piped gas for Nov-Dec comes to Rs 702. Kindly make the payment on or before 9 Jan.
+BILL~CP-SURELI-S~amount=8900~Health cover for your family runs out on 31 Dec. Continue it with a payment of Rs 8,900.
+BILL~VM-ZIPNET-S~amount=1179~Invoice 5512 of Rs 1,179 for your fibre line is unpaid. Service will pause in 3 days.
+BILL~JD-CARLON-S~amount=11640~Your car loan EMI Rs 11,640 bounced. Please arrange funds and pay with charges of Rs 590.
+BILL~AX-TOWNCO-G~amount=3260~House tax second half Rs 3,260. Last day for 2% rebate is 31 December.
+BILL~VK-TALKON-S~amount=455~Postpaid summary: Rs 455 for the month, auto-debit is not set, due 6 Jan.
+ORDER~BP-SHOPLY-S~~Yay! The rice cooker you chose is boxed and will leave tonight.
+ORDER~JM-SHOPLY-S~~Our delivery partner Sagar is two stops away with your parcel.
+ORDER~AD-FASTCO-S~~AWB 77120034 could not be handed over because the shop was shut. Next try on Monday.
+ORDER~TX-SHOPLY-S~~We are sorry, the seller cancelled your headphones. Your money returns in 3 days.
+ORDER~CP-BITEUP-S~~Your paneer roll is out with Ganesh. Track him on the map.
+ORDER~VM-SHOPLY-S~~Left with your neighbour in A-301 at 1:22 pm.
+ORDER~JD-FASTCO-S~~Shipment 77120090 reached Nagpur sorting centre this morning.
+ORDER~AX-SHOPLY-S~code=6620~Give 6620 to the delivery person to get your parcel.
+TRAVEL~VK-IRRAIL-S~~PNR 4512098833: 12124 Deccan Queen, 27 Dec, CC, C3-44, Pune 07:15.
+TRAVEL~BP-FLYAIR-S~~We have to bring your Goa flight forward: AI 662 now departs 13:05 on 28 Dec instead of 14:20.
+TRAVEL~JM-BUSBAY-S~~Coach KA01F9921 to Hubli is parked at bay 7. Please board by 22:10.
+TRAVEL~AD-RIDEON-S~~Your auto is here! MH12JK3391, driver Sameer.
+TRAVEL~TX-IRRAIL-S~~Sorry, WL 41 did not clear for 11301. The fare will be returned automatically.
+TRAVEL~CP-ROOMEZ-S~~2 nights at Sea Pearl, Alibag are locked in for 1 Jan. Arrive after 2 pm.
+TRAVEL~VM-FLYAIR-S~~Gate change for 6E 5214: please walk to gate 27B. Boarding at 17:35.
+APPOINTMENT~JD-DOCLIN-S~~Dr Anita Rao can see you on 29 Dec at 6:40 pm. Bring earlier reports.
+APPOINTMENT~AX-LABGEN-S~~Blood sample pickup from home is fixed for tomorrow, 7 to 8 am. Do not eat before it.
+APPOINTMENT~VK-MOTORX-S~~Your scooter is booked in for servicing on Wednesday at 9:30 am, Baner workshop.
+APPOINTMENT~BP-CINEGO-S~~2 seats (D7, D8) for Monsoon Letters, 26 Dec 6:15 PM, Audi 3, Westend. Enjoy the film!
+APPOINTMENT~JM-GASPIP-S~~Our fitter will be at your place on 30 Dec from 11 am to check the meter.
+APPOINTMENT~AD-VISACT-S~~Biometrics at the visa centre: 5 Jan, 10:15 am. Reach 15 minutes early.
+APPOINTMENT~TX-DINEHI-S~~Your table for 4 at Saffron Yard is waiting on 31 Dec, 8 pm.
+SERVICE~CP-CREDBK-S~~Your debit card x3308 is now locked, as you asked in the app.
+SERVICE~VM-CREDBK-S~~Branch timings change from 1 Jan: 10 am to 4 pm on all working days.
+SERVICE~JD-TALKON-S~~You have used all of today's high speed data. Browsing goes on at 64 kbps.
+SERVICE~AX-TALKON-S~~Your request to move to our network is accepted. The new SIM works from midnight.
+SERVICE~VK-JALNIG-G~~No water in Kothrud and Karve Nagar on Thursday because of pipeline repair.
+SERVICE~BP-SCHLON-S~~School reopens on 4 January at the usual time. Winter uniform is a must.
+SERVICE~JM-CREDBK-S~~Thanks for calling us. Your request no 771203 will be answered within 48 hours.
+SERVICE~AD-INCTAX-G~~Your PAN is now linked with Aadhaar.
+SERVICE~TX-CREDBK-S~~Beware of callers who offer a KYC update. We never ask for your PIN, OTP or card number.
+SERVICE~CP-DOCLIN-S~~Your X-ray report can be seen in the patient app now.
+OTP~VM-CREDBK-S~code=338201~338201 is the OTP to log in to CredBank NetBanking. It dies in 5 minutes. Do not share it.
+OTP~JD-SHOPLY-S~code=7714~Shoply: enter 7714 to check out.
+OTP~AX-CREDBK-T~code=905512;amount=1899~Use 905512 to approve Rs 1,899 at PETALBOX with card x3308. Never tell this to anyone.
+OTP~VK-TALKON-S~code=460093~Code 460093 confirms your mobile number with Talkon.
+OTP~BP-RIDEON-S~code=5190~Your Rideon verification number is 5190.
+OFFER~JM-SHOPLY-P~~Year end clearance is on: shoes and bags from Rs 399!
+OFFER~AD-BITEUP-S~~Rs 75 off on dinner tonight with TASTY75. Order above Rs 249.
+OFFER~TX-CREDBK-S~~Your card is eligible for no cost EMI and 12% cashback at Voltkart till Sunday.
+OFFER~CP-CINEGO-S~~Popcorn on us when you book any two seats this weekend.
+SPAM~+919000041016~~Luxury flats in Wakad from 65 lakh, no GST, free modular kitchen. Visit site today 90000 41016
+SPAM~+919000041017~~Win big daily! Join Royal Rummy, 500 bonus on signup, instant withdrawal http://royalrm.fun
+SPAM~+919000041018~~Need money today? Loan up to 5 lakh, salary slip not needed. Call 90000 41018
+SCAM~+919000041019~~Dear user your SIM KYC has expired and number stops in 2 hours. Call our officer 9000041019 now
+SCAM~+919000041020~~Parcel held at customs, pay Rs 49 to release http://post-in.top/r8 or it goes back
+SCAM~+919000041021~~Congrats! You won Rs 25 lakh in KBC lucky draw. Send bank details on WhatsApp 9000041021
+PERSONAL~+919000041022~~Flight landed, waiting for bags. Order something to eat na
+PERSONAL~+919000041023~~Paid the electricity guy, he will come again tomorrow
+PERSONAL~+919000041024~~What time is your dentist thing? I can drop you
+PERSONAL~+919000041025~~Got the parcel, thanks a ton! It fits perfectly
+PERSONAL~+919000041026~~mom sent 2k for your birthday, buy something nice
+PERSONAL~+919000041027~~Bus is late again. Tell sir I will reach by 10
+## hinglish
+TRANSACTION~VM-CREDBK-S~amount=2200;in=false~x5520 se Rs 2200 nikal gaye, Gupta Hardware ko bheje. Aapne nahi kiya to call karein.
+TRANSACTION~JD-CREDBK-S~amount=5500;in=true~Papa ne aapko Rs 5500 bheje hain, x5520 mein jama ho gaye.
+BILL~AX-GASPIP-S~amount=840~Gas ka bill Rs 840 aa gaya hai, 8 Jan se pehle bhar dijiye.
+ORDER~VK-SHOPLY-S~~Aapka order nikal chuka hai, kal dopahar tak mil jayega.
+TRAVEL~BP-IRRAIL-S~~11008 Deccan aaj 50 minute late hai, platform 4 par aayegi.
+APPOINTMENT~JM-DOCLIN-S~~Dr Rao se milne ka time: Mangalwar shaam 6 baje.
+OTP~AD-CREDBK-S~code=227745~Login ke liye 227745 daaliye, kisi ko batana mat.
+SERVICE~TX-TALKON-S~~Aapka aaj ka data khatam ho gaya, ab speed kam rahegi.
+OFFER~CP-SHOPLY-P~~Saal ka aakhri dhamaka, kapde aadhe daam mein!
+PERSONAL~+919000041028~~Bhai paise bhej diye check kar le
+## hi
+TRANSACTION~VM-CREDBK-S~amount=1250;in=false~आपने अशोक मेडिकल को ₹1,250 चुकाए। खाता x5520 में ₹9,300 शेष।
+TRANSACTION~JD-CREDBK-S~amount=18000;in=true~दिसंबर का वेतन ₹18,000 खाता x5520 में आ गया।
+TRANSACTION~AX-CREDBK-S~amount=3000;in=false~कैंप एटीएम से ₹3,000 निकाले गए।
+TRANSACTION~VK-CREDBK-S~amount=2400~₹2,400 का भुगतान पूरा नहीं हो पाया, बाद में फिर कोशिश करें।
+BILL~BP-JALBOR-S~amount=530~पानी का बिल ₹530 तैयार है, 9 जनवरी तक चुका दें।
+BILL~JM-CARLON-S~amount=9100~गाड़ी की किस्त ₹9,100 5 जनवरी को देनी है।
+ORDER~AD-SHOPLY-S~~आपकी साड़ी पैक हो गई है, कल सुबह रवाना होगी।
+ORDER~TX-FASTCO-S~~कूरियर वाला आपके घर के पास है, फोन चालू रखें।
+TRAVEL~CP-IRRAIL-S~~गाड़ी 12124 अब प्लेटफॉर्म 3 से जाएगी।
+TRAVEL~VM-RIDEON-S~~आपका ऑटो आ गया है, MH12JK3391, चालक समीर।
+APPOINTMENT~JD-DOCLIN-S~~डॉ. राव 29 दिसंबर शाम 6:40 बजे आपको देखेंगे। पुरानी रिपोर्ट साथ लाएं।
+SERVICE~AX-JALNIG-G~~गुरुवार को पाइपलाइन मरम्मत के कारण पानी नहीं आएगा।
+SERVICE~VK-SCHLON-S~~विद्यालय 4 जनवरी से फिर खुलेगा।
+OTP~BP-CREDBK-S~code=661270~661270 आपका लॉगिन ओटीपी है, 5 मिनट में समाप्त होगा।
+OFFER~JM-SHOPLY-P~~साल की आखिरी सेल, हर कपड़े पर 40% की छूट!
+PERSONAL~+919000041029~~मैं स्टेशन पहुंच गया हूं, तुम कहां हो?
+## mr
+TRANSACTION~VM-CREDBK-S~amount=1700;in=false~तुम्ही जोशी किराणा येथे ₹1,700 खर्च केले. कार्ड x3308.
+TRANSACTION~JD-CREDBK-S~amount=22000;in=true~डिसेंबरचा पगार ₹22,000 खाते x5520 मध्ये जमा झाला.
+BILL~AX-CARLON-S~amount=6300~गाडीचा हप्ता ₹6,300, 5 जानेवारीला द्यायचा आहे.
+ORDER~VK-SHOPLY-S~~तुमची ऑर्डर उद्या दुपारपर्यंत मिळेल, आज निघाली आहे.
+TRAVEL~BP-IRRAIL-S~~12124 डेक्कन क्वीन आज 35 मिनिटे उशिरा सुटेल.
+APPOINTMENT~JM-LABGEN-S~~रक्त तपासणीसाठी आमचा माणूस उद्या सकाळी 7 वाजता घरी येईल.
+SERVICE~AD-JALNIG-G~~गुरुवारी जलवाहिनी दुरुस्तीमुळे कोथरूडला पाणी येणार नाही.
+OTP~TX-CREDBK-S~code=448812~लॉगिनसाठी ओटीपी 448812. कोणालाही सांगू नका.
+OFFER~CP-SHOPLY-P~~वर्षअखेरचा सेल, कपड्यांवर 40% सूट!
+PERSONAL~+919000041030~~आई, मी ऑफिसमधून निघालोय, जेवायला थांब
+## gu
+TRANSACTION~VM-CREDBK-S~amount=1450;in=false~તમે જય મેડિકલને ₹1,450 ચૂકવ્યા. ખાતા x5520 માં ₹7,200 બાકી.
+TRANSACTION~JD-CREDBK-S~amount=26000;in=true~ડિસેમ્બરનો પગાર ₹26,000 ખાતા x5520 માં જમા થયો.
+TRANSACTION~AX-CREDBK-S~amount=4000;in=false~એટીએમમાંથી ₹4,000 ઉપાડ્યા.
+BILL~VK-GASPIP-S~amount=690~ગેસનું બિલ ₹690 આવ્યું છે, 9 જાન્યુઆરી પહેલાં ચૂકવો.
+ORDER~BP-SHOPLY-S~~તમારી સાડી રવાના થઈ ગઈ છે, કાલે બપોરે પહોંચશે.
+ORDER~JM-FASTCO-S~~કુરિયરવાળો તમારા ઘર પાસે છે, ફોન ચાલુ રાખજો.
+TRAVEL~AD-IRRAIL-S~~ગાડી 12934 આજે પ્લેટફોર્મ 5 પરથી ઉપડશે.
+APPOINTMENT~TX-DOCLIN-S~~ડૉ. શાહ 29 ડિસેમ્બરે સાંજે 6 વાગ્યે તમને મળશે.
+SERVICE~CP-JALNIG-G~~ગુરુવારે પાઇપલાઇન સમારકામને લીધે પાણી નહીં આવે.
+OTP~VM-SHOPLY-S~code=993104~તમારો ઓટીપી 993104 છે, 5 મિનિટ ચાલશે.
+PERSONAL~+919000041031~~હું બસમાં બેસી ગયો છું, અડધા કલાકમાં આવું છું
+## bn
+TRANSACTION~VM-CREDBK-S~amount=1380;in=false~আপনি সেন মেডিকেলে ₹1,380 দিয়েছেন। কার্ড x3308।
+TRANSACTION~JD-CREDBK-S~amount=24000;in=true~ডিসেম্বরের বেতন ₹24,000 x5520 অ্যাকাউন্টে জমা হয়েছে।
+TRANSACTION~AX-CREDBK-S~amount=2600~₹2,600 পেমেন্ট হয়নি, পরে আবার চেষ্টা করুন।
+BILL~VK-GASPIP-S~amount=720~গ্যাসের বিল ₹720 এসেছে, 9 জানুয়ারির আগে মিটিয়ে দিন।
+ORDER~BP-SHOPLY-S~~আপনার শাড়ি পাঠানো হয়েছে, কাল দুপুরে পৌঁছবে।
+TRAVEL~JM-IRRAIL-S~~ট্রেন 12342 আজ 7 নম্বর প্ল্যাটফর্ম থেকে ছাড়বে।
+APPOINTMENT~AD-DOCLIN-S~~ডাঃ সেন 29 ডিসেম্বর সন্ধ্যা 6টায় আপনাকে দেখবেন।
+SERVICE~TX-JALNIG-G~~পাইপ মেরামতির জন্য বৃহস্পতিবার জল আসবে না।
+OTP~CP-CREDBK-S~code=120984~আপনার ওটিপি 120984, 5 মিনিট পর্যন্ত চলবে।
+PERSONAL~+919000041032~~আমি বাসে উঠেছি, আধ ঘণ্টায় আসছি
+## pa
+TRANSACTION~VM-CREDBK-S~amount=1550;in=false~ਤੁਸੀਂ ਗਿੱਲ ਮੈਡੀਕਲ ਨੂੰ ₹1,550 ਦਿੱਤੇ। ਕਾਰਡ x3308।
+TRANSACTION~JD-CREDBK-S~amount=21000;in=true~ਦਸੰਬਰ ਦੀ ਤਨਖਾਹ ₹21,000 ਖਾਤੇ x5520 ਵਿੱਚ ਜਮ੍ਹਾਂ ਹੋਈ।
+BILL~AX-JALBOR-S~amount=480~ਪਾਣੀ ਦਾ ਬਿੱਲ ₹480 ਆ ਗਿਆ ਹੈ, 9 ਜਨਵਰੀ ਤੋਂ ਪਹਿਲਾਂ ਭਰ ਦਿਓ।
+ORDER~VK-SHOPLY-S~~ਤੁਹਾਡਾ ਸੂਟ ਭੇਜ ਦਿੱਤਾ ਹੈ, ਕੱਲ੍ਹ ਦੁਪਹਿਰ ਤੱਕ ਮਿਲੇਗਾ।
+TRAVEL~BP-IRRAIL-S~~ਗੱਡੀ 12460 ਅੱਜ ਪਲੇਟਫਾਰਮ 2 ਤੋਂ ਜਾਵੇਗੀ।
+APPOINTMENT~JM-DOCLIN-S~~ਡਾ. ਕੌਰ 29 ਦਸੰਬਰ ਸ਼ਾਮ 6 ਵਜੇ ਤੁਹਾਨੂੰ ਦੇਖਣਗੇ।
+SERVICE~AD-JALNIG-G~~ਪਾਈਪ ਦੀ ਮੁਰੰਮਤ ਕਰਕੇ ਵੀਰਵਾਰ ਨੂੰ ਪਾਣੀ ਨਹੀਂ ਆਵੇਗਾ।
+OTP~TX-CREDBK-S~code=874410~ਤੁਹਾਡਾ ਓਟੀਪੀ 874410 ਹੈ, 5 ਮਿੰਟ ਚੱਲੇਗਾ।
+PERSONAL~+919000041033~~ਮੈਂ ਬੱਸ ਵਿੱਚ ਬੈਠ ਗਿਆ ਹਾਂ, ਅੱਧੇ ਘੰਟੇ ਵਿੱਚ ਆਉਂਦਾ ਹਾਂ
+## ta
+TRANSACTION~VM-CREDBK-S~amount=1620;in=false~ராஜா மெடிக்கலில் ₹1,620 செலவு செய்தீர்கள். கார்டு x3308.
+BILL~JD-GASPIP-S~amount=750~எரிவாயு பில் ₹750 வந்துள்ளது, ஜனவரி 9க்கு முன் செலுத்தவும்.
+ORDER~AX-SHOPLY-S~~உங்கள் புடவை அனுப்பப்பட்டது, நாளை மதியம் வந்து சேரும்.
+TRAVEL~VK-IRRAIL-S~~ரயில் 12636 இன்று 4வது நடைமேடையிலிருந்து புறப்படும்.
+APPOINTMENT~BP-DOCLIN-S~~டாக்டர் குமார் டிசம்பர் 29 மாலை 6 மணிக்கு உங்களை பார்ப்பார்.
+OTP~JM-CREDBK-S~code=556019~உங்கள் ஓடிபி 556019, 5 நிமிடம் செல்லும்.
+## te
+TRANSACTION~VM-CREDBK-S~amount=19000;in=true~డిసెంబర్ జీతం ₹19,000 ఖాతా x5520 లో జమ అయింది.
+BILL~JD-JALBOR-S~amount=460~నీటి బిల్లు ₹460 వచ్చింది, జనవరి 9 లోపు కట్టండి.
+ORDER~AX-SHOPLY-S~~మీ చీర పంపించాం, రేపు మధ్యాహ్నం చేరుతుంది.
+TRAVEL~VK-IRRAIL-S~~రైలు 12728 ఈరోజు 6వ ప్లాట్‌ఫామ్ నుండి బయలుదేరుతుంది.
+SERVICE~BP-JALNIG-G~~పైపు మరమ్మతు వల్ల గురువారం నీళ్లు రావు.
+PERSONAL~+919000041034~~నేను బస్సు ఎక్కాను, అరగంటలో వస్తాను
+## kn
+TRANSACTION~VM-CREDBK-S~amount=1490;in=false~ನೀವು ರಾಮ್ ಮೆಡಿಕಲ್‌ಗೆ ₹1,490 ಪಾವತಿಸಿದ್ದೀರಿ. ಕಾರ್ಡ್ x3308.
+BILL~JD-CARLON-S~amount=7700~ಕಾರಿನ ಕಂತು ₹7,700 ಜನವರಿ 5ರಂದು ಕಟ್ಟಬೇಕು.
+ORDER~AX-FASTCO-S~~ಕೊರಿಯರ್ ಹುಡುಗ ನಿಮ್ಮ ಮನೆ ಹತ್ತಿರ ಇದ್ದಾನೆ.
+APPOINTMENT~VK-DOCLIN-S~~ಡಾ. ರಾವ್ ಡಿಸೆಂಬರ್ 29 ಸಂಜೆ 6 ಗಂಟೆಗೆ ನಿಮ್ಮನ್ನು ನೋಡುತ್ತಾರೆ.
+SERVICE~BP-JALNIG-G~~ಪೈಪ್ ದುರಸ್ತಿಯಿಂದ ಗುರುವಾರ ನೀರು ಬರುವುದಿಲ್ಲ.
+## ml
+TRANSACTION~VM-CREDBK-S~amount=3500;in=false~എടിഎമ്മിൽ നിന്ന് ₹3,500 എടുത്തു.
+BILL~JD-GASPIP-S~amount=810~ഗ്യാസ് ബിൽ ₹810 വന്നിട്ടുണ്ട്, ജനുവരി 9ന് മുമ്പ് അടയ്ക്കൂ.
+ORDER~AX-SHOPLY-S~~നിങ്ങളുടെ സാരി അയച്ചു, നാളെ ഉച്ചയ്ക്ക് കിട്ടും.
+TRAVEL~VK-IRRAIL-S~~ട്രെയിൻ 16347 ഇന്ന് 3ാം പ്ലാറ്റ്ഫോമിൽ നിന്ന് പുറപ്പെടും.
+OTP~BP-CREDBK-S~code=702265~നിങ്ങളുടെ ഒടിപി 702265 ആണ്, 5 മിനിറ്റ് മാത്രം.
+## other
+TRANSACTION~BBVA~amount=45.20;in=false~Has gastado 45,20 € en Mercadona con la tarjeta *3308.
+TRANSACTION~SPARKASSE~amount=1200;in=true~Gehalt: 1.200,00 € wurden Ihrem Konto gutgeschrieben.
+TRANSACTION~BNP~amount=60;in=false~Retrait de 60,00 € au distributeur Lyon Part-Dieu.
+TRANSACTION~GOPAY~amount=25000;in=false~Pembayaran Rp25.000 ke Warung Bu Tini berhasil.
+TRANSACTION~WELLSFGO~amount=212.08;in=false~A purchase of $212.08 was made at Target with your card ending in 3308.
+TRANSACTION~HSBCUK~amount=950;in=true~£950.00 from J Smith has been paid into your account ending 5520.
+BILL~EDF~amount=88.40~Votre facture de 88,40 € sera prélevée le 6 janvier.
+BILL~ATT~amount=65~Your AT&T bill is $65.00, due Jan 7.
+BILL~ENEL~amount=54.10~La bolletta di 54,10 € scade il 9 gennaio.
+ORDER~UPS~~UPS: your package will arrive today between 2 and 5 PM.
+ORDER~HERMES~~Ihre Sendung kommt morgen zwischen 9 und 12 Uhr.
+ORDER~JNE~~Paket Anda sedang dibawa kurir ke alamat Anda.
+TRAVEL~IBERIA~~Su vuelo IB 3170 sale a las 09:40 por la puerta K72.
+TRAVEL~TRENITA~~Il treno FR 9520 delle 10:15 viaggia con 20 minuti di ritardo.
+APPOINTMENT~KAISER~~Your appointment with Dr. Lee is on January 4 at 3:30 PM. Reply C to confirm.
+APPOINTMENT~PRAXIS~~Ihr Termin bei Dr. Weber ist am 29.12. um 10 Uhr.
+OTP~WHATSAPP~code=448210~Seu código do WhatsApp: 448-210. Não compartilhe.
+OTP~PAYPAL~code=903314~PayPal: Ihr Sicherheitscode lautet 903314.
+SERVICE~EE~~We are upgrading masts in your area tonight, so calls may drop.
+SERVICE~VIVO~~Você já usou 80% da sua internet deste mês.
+TRANSACTION~VM-CREDBK-S~amount=1900;in=false~ଆପଣଙ୍କ ଖାତାରୁ ₹1,900 କଟିଗଲା।
+ORDER~JD-SHOPLY-S~~ଆପଣଙ୍କ ପାର୍ସଲ କାଲି ପହଞ୍ଚିବ।
+TRANSACTION~AX-CREDBK-S~amount=3300;in=true~آپ کے اکاؤنٹ میں 3,300 روپے جمع ہو گئے۔
+APPOINTMENT~VK-DOCLIN-S~~ڈاکٹر خان 29 دسمبر کو شام 6 بجے آپ کو دیکھیں گے۔
+TRAVEL~YETIAIR~~तपाईंको उडान YT 673 बिहान 8:20 मा छुट्छ।
+BILL~BP-GASPIP-S~amount=640~আপোনাৰ গেছৰ বিল ₹640, 9 জানুৱাৰীৰ আগতে দিয়ক।

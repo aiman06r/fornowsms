@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="backup_channel">బ్యాకప్</string>
+    <string name="backup_saving">మెసేజ్‌లు బ్యాకప్ అవుతున్నాయి</string>
+    <string name="backup_restoring">మెసేజ్‌లు రీస్టోర్ అవుతున్నాయి</string>
+    <string name="backup_stop">ఆపండి</string>
+</resources>

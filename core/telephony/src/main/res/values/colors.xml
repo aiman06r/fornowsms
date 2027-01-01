@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Notifications are drawn by Android, outside the app's theme. Only the warning needs its own colour. -->
+<resources>
+    <color name="tel_warning">#C4212F</color>
+    <color name="tel_accent">#5B4BDB</color>
+</resources>

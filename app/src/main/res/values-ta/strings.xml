@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="settings_not_stored">ஃபோனில் இடமில்லை. உங்கள் மாற்றங்கள் நிலைக்க, இடத்தைக் காலியாக்கவும்.</string>
+    <string name="update_there">புதிய அப்டேட் உள்ளது</string>
+    <string name="update_now">அப்டேட் செய்</string>
+    <string name="update_later">பிறகு</string>
+    <string name="update_ready">அப்டேட் டவுன்லோட் ஆனது</string>
+    <string name="update_restart">ஆப்பை ரீஸ்டார்ட் செய்</string>
+    <plurals name="undo_done">
+        <item quantity="one">முடிந்தது</item>
+        <item quantity="other">முடிந்தது</item>
+    </plurals>
+    <plurals name="undo_archive">
+        <item quantity="one">ஆர்கைவ் ஆனது</item>
+        <item quantity="other">%1$d ஆர்கைவ் ஆயின</item>
+    </plurals>
+    <plurals name="undo_delete">
+        <item quantity="one">நீக்கப்பட்டது</item>
+        <item quantity="other">%1$d நீக்கப்பட்டன</item>
+    </plurals>
+    <plurals name="undo_spam">
+        <item quantity="one">ஸ்பேமுக்கு நகர்ந்தது</item>
+        <item quantity="other">%1$d ஸ்பேமுக்கு நகர்ந்தன</item>
+    </plurals>
+    <plurals name="undo_block">
+        <item quantity="one">பிளாக் ஆனது</item>
+        <item quantity="other">%1$d பிளாக் ஆயின</item>
+    </plurals>
+    <plurals name="undo_move">
+        <item quantity="one">நகர்ந்தது</item>
+        <item quantity="other">%1$d நகர்ந்தன</item>
+    </plurals>
+    <plurals name="undo_read">
+        <item quantity="one">படித்ததாகக் குறிக்கப்பட்டது</item>
+        <item quantity="other">%1$d படித்ததாகக் குறிக்கப்பட்டன</item>
+    </plurals>
+    <plurals name="undo_ignored">
+        <item quantity="one">புறக்கணிக்கப்பட்டது</item>
+        <item quantity="other">%1$d புறக்கணிக்கப்பட்டன</item>
+    </plurals>
+    <plurals name="undo_pin">
+        <item quantity="one">பின் மாற்றப்பட்டது</item>
+        <item quantity="other">%1$d பின்கள் மாற்றப்பட்டன</item>
+    </plurals>
+    <plurals name="undo_mute">
+        <item quantity="one">மியூட் மாற்றப்பட்டது</item>
+        <item quantity="other">%1$d மியூட்கள் மாற்றப்பட்டன</item>
+    </plurals>
+    <plurals name="undo_reminder_done">
+        <item quantity="one">நினைவூட்டல் முடிந்தது</item>
+        <item quantity="other">%1$d நினைவூட்டல்கள் முடிந்தன</item>
+    </plurals>
+    <plurals name="undo_send">
+        <item quantity="one">அனுப்புகிறது…</item>
+        <item quantity="other">%1$d அனுப்புகிறது…</item>
+    </plurals>
+</resources>

@@ -1,0 +1,126 @@
+# Awkward codes, and numbers that only look like codes. Written while the reader was built.
+## en
+OTP~AX-MEDIFY-S~code=482190~Hello! 482190. That's the number our app is waiting for.
+OTP~JD-STRMLY-S~code=736015~Please feed 736015 into the sign-in form.
+OTP~BP-ZIPRID-S~code=910284~You are one step away from your Fitpod plan. 910284 goes in the last box.
+OTP~VK-PORTLX-S~code=6482~Tell the kiosk 6482 and it prints your boarding slip. Works once.
+OTP~CP-PAYLOX-S~code=257739~Pairing number: 257739. Match it on your new watch.
+OTP~TX-KARTIO-S~code=604118~Before we move Rs 9,000 to Neel Shah, we need your nod: enter 604118.
+OTP~JM-JOBNST-S~code=385127~Secret number for this payment: 385127
+OTP~VM-ORCHBK-S~code=71946~Two-step sign in: 71946
+OTP~AX-MEDIFY-S~code=830574~Orchid Bank here. 830574 authorises Rs 1,150 at Mealzo, card 4410.
+OTP~JD-STRMLY-S~code=492036~If you want to go ahead with the SIM swap, your number is 492036.
+OTP~BP-ZIPRID-S~code=561803~Did not get the email? Use this instead: 561803
+OTP~VK-PORTLX-S~code=118942~Let us check it is really you. Enter 118 942 now.
+OTP~CP-PAYLOX-S~code=902716~902716 (valid 10 min) for login to Portlx.
+OTP~TX-KARTIO-S~code=347850~Kindly input 347850 for completing your e-KYC.
+OTP~JM-JOBNST-S~code=660931~OTP: 660931. For: Rs 799 at Streamly. Card: xx4410.
+OTP~VM-ORCHBK-S~code=283014~Enter code: 283014. Never share.
+OTP~AX-MEDIFY-S~code=7059~Join the family plan with invite PIN 7059.
+OTP~JD-STRMLY-S~code=519273~Click the link or enter 519273 to confirm your email: https://jobnest.in/v/a8x
+OTP~BP-ZIPRID-S~code=448160~Rs 25,000.00 to be debited from A/c XX7061. 448160 will approve it. Not you? Call 18002094400.
+SERVICE~VK-ZIPSHP-S~code=-~Reply 4417 to pick the morning slot for your meter check.
+SERVICE~CP-MEALZO-S~code=-~Our new care number is 14448. The old one stops on 1 Jan.
+SERVICE~TX-PAYLOX-S~code=-~Dial *4417# to see your data balance.
+OFFER~JM-CLINIQ-P~code=-~Approved: a loan of 250000 is waiting for you. Apply today.
+SERVICE~VM-ORCHBK-S~code=-~Your approved limit: 75000 from 1 January.
+SERVICE~AX-JALNGR-S~code=-~Aadhaar ending 4410 is now linked to your account.
+SERVICE~JD-GOVLNK-S~code=-~Password changed for user 90412287 at 6:10 pm.
+SERVICE~BP-KARTIO-S~code=-~Registration 771203 is complete. Exam on 12 Jan.
+SERVICE~VK-ZIPSHP-S~code=-~Your credit score is 7812. Check what changed in the app.
+SERVICE~CP-MEALZO-S~code=-~You walked 10432 steps today. Keep going!
+TRANSACTION~TX-PAYLOX-S~code=-~Login to see details: 5000 credited to a/c 4410.
+ORDER~JM-CLINIQ-S~code=-~Use the lift to reach flat 1204. Rider is waiting with order 55120.
+SERVICE~VM-ORCHBK-S~code=-~Verify the address: 4417 Lake Road. Tell us if it is wrong.
+TRAVEL~AX-JALNGR-S~code=-~Check in opens for flight AI 2041. Sign in to choose your seat.
+TRAVEL~JD-GOVLNK-S~code=-~Confirm your ride: cab 4417 comes at 6:15 am.
+SERVICE~BP-KARTIO-S~code=-~Confirm before 1800 hrs or the slot goes to someone else.
+OFFER~VK-ZIPSHP-S~code=-~Enter the draw before 2027 begins and win a phone!
+SERVICE~CP-MEALZO-S~code=-~Power will be off in sector 4402 to verify the new line.
+SERVICE~TX-PAYLOX-S~code=-~Your statement password is your date of birth in DDMMYYYY form, for example 01011990.
+SERVICE~JM-CLINIQ-S~code=-~Sign in to view bill 20931177.
+SERVICE~VM-ORCHBK-S~code=-~Meter 209311: reading 4417 noted on 24 Dec.
+ORDER~AX-JALNGR-S~code=-~Verify your order: 88120345, 2 shirts, Rs 1,240 on delivery.
+OFFER~JD-GOVLNK-S~code=-~Password to savings: shop for 1999 and get 500 back.
+SERVICE~BP-KARTIO-S~code=-~Your KYC is verified. Ref 551203.
+SERVICE~VK-ZIPSHP-S~code=-~Login from a new place: pincode 411038. Was it you?
+## hinglish
+OTP~CP-PAYLOX-S~code=903142~Bas 903142 daal do, kaam ho gaya.
+OTP~TX-KARTIO-S~code=286451~Nahi mila email? Yeh use karo: 286451
+OTP~JM-JOBNST-S~code=7530~Tablet jodne ke liye 7530 likh dijiye.
+OTP~VM-ORCHBK-S~code=614827~614827 hi aapka login number hai, 5 min ke andar daalein.
+OTP~AX-MEDIFY-S~code=370912~Neel Shah ko Rs 9,000 bhejne se pehle 370912 se haan bolein.
+SERVICE~JD-GOVLNK-S~code=-~Aapka naya care number 14448 hai.
+OFFER~BP-KARTIO-P~code=-~250000 ka loan manzoor! Aaj hi apply karein.
+SERVICE~VK-ZIPSHP-S~code=-~Aadhaar 4410 ab aapke khate se jud gaya hai.
+SERVICE~CP-MEALZO-S~code=-~Aaj aap 10432 kadam chale.
+BILL~TX-PAYLOX-S~code=-~Meter 209311 ka reading 4417, bill Rs 640, 8 Jan tak bharein.
+TRAVEL~JM-CLINIQ-S~code=-~Cab 4417 subah 6:15 par aayegi, tayyar rahein.
+## hi
+OTP~VM-ORCHBK-S~code=528064~बस 528064 डाल दें, काम हो गया।
+OTP~AX-MEDIFY-S~code=913750~ईमेल नहीं मिला? यह इस्तेमाल करें: 913750
+OTP~JD-STRMLY-S~code=6205~टैबलेट जोड़ने के लिए 6205 लिख दीजिए।
+OTP~BP-ZIPRID-S~code=740391~740391 ही आपका लॉगिन नंबर है।
+SERVICE~VK-ZIPSHP-S~code=-~हमारा नया सहायता नंबर 14448 है।
+OFFER~CP-MEALZO-P~code=-~250000 का लोन मंज़ूर! आज ही आवेदन करें।
+SERVICE~TX-PAYLOX-S~code=-~आधार 4410 अब आपके खाते से जुड़ गया है।
+SERVICE~JM-CLINIQ-S~code=-~आज आप 10432 कदम चले।
+TRAVEL~VM-ORCHBK-S~code=-~कैब 4417 सुबह 6:15 बजे आएगी, तैयार रहें।
+BILL~AX-JALNGR-S~code=-~मीटर 209311 की रीडिंग 4417, बिल ₹640, 8 जनवरी तक भरें।
+## mr
+OTP~JD-STRMLY-S~code=835216~फक्त 835216 टाका, काम झाले.
+OTP~BP-ZIPRID-S~code=7461~टॅबलेट जोडण्यासाठी 7461 लिहा.
+OTP~VK-PORTLX-S~code=290573~290573 हाच तुमचा लॉगिन क्रमांक आहे.
+SERVICE~CP-MEALZO-S~code=-~आमचा नवा मदत क्रमांक 14448 आहे.
+OFFER~TX-PAYLOX-S~code=-~250000 चे कर्ज मंजूर! आजच अर्ज करा.
+SERVICE~JM-CLINIQ-S~code=-~आज तुम्ही 10432 पावले चाललात.
+TRAVEL~VM-ORCHBK-S~code=-~कॅब 4417 सकाळी 6:15 ला येईल, तयार राहा.
+## gu
+OTP~AX-MEDIFY-S~code=671829~બસ 671829 નાખો, કામ થઈ ગયું.
+OTP~JD-STRMLY-S~code=5038~ટેબ્લેટ જોડવા માટે 5038 લખો.
+OTP~BP-ZIPRID-S~code=146902~146902 એ જ તમારો લોગિન નંબર છે.
+SERVICE~VK-ZIPSHP-S~code=-~અમારો નવો સહાય નંબર 14448 છે.
+OFFER~CP-MEALZO-P~code=-~250000 ની લોન મંજૂર! આજે જ અરજી કરો.
+TRAVEL~TX-PAYLOX-S~code=-~કેબ 4417 સવારે 6:15 વાગ્યે આવશે, તૈયાર રહો.
+## bn
+OTP~JM-JOBNST-S~code=958371~শুধু 958371 দিন, কাজ শেষ।
+OTP~VM-ORCHBK-S~code=2640~ট্যাবলেট যোগ করতে 2640 লিখুন।
+OTP~AX-MEDIFY-S~code=417096~417096-ই আপনার লগইন নম্বর।
+SERVICE~JD-GOVLNK-S~code=-~আমাদের নতুন সহায়তা নম্বর 14448।
+OFFER~BP-KARTIO-P~code=-~250000 টাকার ঋণ মঞ্জুর! আজই আবেদন করুন।
+TRAVEL~VK-ZIPSHP-S~code=-~ক্যাব 4417 সকাল 6:15-এ আসবে, তৈরি থাকুন।
+## pa
+OTP~CP-PAYLOX-S~code=382965~ਬੱਸ 382965 ਪਾ ਦਿਓ, ਕੰਮ ਹੋ ਗਿਆ।
+OTP~TX-KARTIO-S~code=8174~ਟੈਬਲੇਟ ਜੋੜਨ ਲਈ 8174 ਲਿਖੋ।
+OTP~JM-JOBNST-S~code=705138~705138 ਹੀ ਤੁਹਾਡਾ ਲੌਗਇਨ ਨੰਬਰ ਹੈ।
+SERVICE~VM-ORCHBK-S~code=-~ਸਾਡਾ ਨਵਾਂ ਮਦਦ ਨੰਬਰ 14448 ਹੈ।
+OFFER~AX-JALNGR-P~code=-~250000 ਦਾ ਲੋਨ ਮਨਜ਼ੂਰ! ਅੱਜ ਹੀ ਅਰਜ਼ੀ ਦਿਓ।
+TRAVEL~JD-GOVLNK-S~code=-~ਕੈਬ 4417 ਸਵੇਰੇ 6:15 ਵਜੇ ਆਵੇਗੀ, ਤਿਆਰ ਰਹੋ।
+## ta
+OTP~BP-ZIPRID-S~code=163748~163748 ஐ மட்டும் போடுங்கள், வேலை முடிந்தது.
+OTP~VK-PORTLX-S~code=9320~டேப்லெட்டை இணைக்க 9320 எழுதுங்கள்.
+OTP~CP-PAYLOX-S~code=570416~570416 தான் உங்கள் உள்நுழைவு எண்.
+SERVICE~TX-PAYLOX-S~code=-~எங்கள் புதிய உதவி எண் 14448.
+OFFER~JM-CLINIQ-P~code=-~250000 கடன் அனுமதி! இன்றே விண்ணப்பியுங்கள்.
+TRAVEL~VM-ORCHBK-S~code=-~கேப் 4417 காலை 6:15 க்கு வரும், தயாராக இருங்கள்.
+## te
+OTP~AX-MEDIFY-S~code=749205~749205 వేయండి చాలు, పని అయిపోయింది.
+OTP~JD-STRMLY-S~code=3581~టాబ్లెట్ జోడించడానికి 3581 రాయండి.
+OTP~BP-ZIPRID-S~code=826039~826039 మీ లాగిన్ నంబర్.
+SERVICE~VK-ZIPSHP-S~code=-~మా కొత్త సహాయ నంబర్ 14448.
+OFFER~CP-MEALZO-P~code=-~250000 రుణం మంజూరు! ఈరోజే దరఖాస్తు చేయండి.
+TRAVEL~TX-PAYLOX-S~code=-~క్యాబ్ 4417 ఉదయం 6:15 కు వస్తుంది, సిద్ధంగా ఉండండి.
+## kn
+OTP~JM-JOBNST-S~code=294617~294617 ಹಾಕಿದರೆ ಸಾಕು, ಕೆಲಸ ಮುಗಿಯಿತು.
+OTP~VM-ORCHBK-S~code=6053~ಟ್ಯಾಬ್ಲೆಟ್ ಸೇರಿಸಲು 6053 ಬರೆಯಿರಿ.
+OTP~AX-MEDIFY-S~code=518740~518740 ನಿಮ್ಮ ಲಾಗಿನ್ ಸಂಖ್ಯೆ.
+SERVICE~JD-GOVLNK-S~code=-~ನಮ್ಮ ಹೊಸ ಸಹಾಯ ಸಂಖ್ಯೆ 14448.
+OFFER~BP-KARTIO-P~code=-~250000 ಸಾಲ ಮಂಜೂರು! ಇಂದೇ ಅರ್ಜಿ ಹಾಕಿ.
+TRAVEL~VK-ZIPSHP-S~code=-~ಕ್ಯಾಬ್ 4417 ಬೆಳಿಗ್ಗೆ 6:15 ಕ್ಕೆ ಬರುತ್ತದೆ, ಸಿದ್ಧರಾಗಿರಿ.
+## ml
+OTP~CP-PAYLOX-S~code=835902~835902 നൽകിയാൽ മതി, കാര്യം കഴിഞ്ഞു.
+OTP~TX-KARTIO-S~code=4716~ടാബ്‌ലെറ്റ് ചേർക്കാൻ 4716 എഴുതുക.
+OTP~JM-JOBNST-S~code=609283~609283 ആണ് നിങ്ങളുടെ ലോഗിൻ നമ്പർ.
+SERVICE~VM-ORCHBK-S~code=-~ഞങ്ങളുടെ പുതിയ സഹായ നമ്പർ 14448 ആണ്.
+OFFER~AX-JALNGR-P~code=-~250000 വായ്പ അനുവദിച്ചു! ഇന്നുതന്നെ അപേക്ഷിക്കൂ.
+TRAVEL~JD-GOVLNK-S~code=-~കാബ് 4417 രാവിലെ 6:15 ന് വരും, തയ്യാറായിരിക്കൂ.

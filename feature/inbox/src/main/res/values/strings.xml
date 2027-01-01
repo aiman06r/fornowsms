@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home -->
+    <string name="inbox_nothing_scheduled">Nothing scheduled</string>
+    <!-- The switch between both SIMs and one of them. Keep it very short. -->
+    <string name="inbox_all_sims">All</string>
+    <string name="inbox_all_tabs">All tabs</string>
+    <string name="inbox_edit_tabs">Edit tabs</string>
+    <string name="inbox_loading">Loading messages</string>
+    <string name="inbox_load_failed">Messages could not be loaded</string>
+    <string name="inbox_show_all">Show all messages</string>
+    <string name="inbox_nothing_here">No messages here</string>
+    <!-- %1$s is the name of a SIM. -->
+    <string name="inbox_nothing_here_on">No messages here on %1$s</string>
+    <string name="inbox_allow_messages">Allow SMS access</string>
+    <string name="inbox_reading">Sorting your messages</string>
+    <!-- After the card above: the work is done. -->
+    <string name="inbox_sorted">Messages sorted</string>
+    <!-- "Sorting 41,200 of 1,00,000 messages" -->
+    <plurals name="inbox_reading_count">
+        <item quantity="one">Sorting %1$s of %2$s message</item>
+        <item quantity="other">Sorting %1$s of %2$s messages</item>
+    </plurals>
+
+    <!-- One card on Home after a week without a backup. -->
+    <string name="inbox_no_backup">No backup yet</string>
+    <string name="inbox_back_up">Back up</string>
+
+    <!-- Days and times -->
+    <string name="inbox_this_week">This week</string>
+    <string name="inbox_this_month">Earlier this month</string>
+    <plurals name="inbox_in_days">
+        <item quantity="one">in %1$d day</item>
+        <item quantity="other">in %1$d days</item>
+    </plurals>
+    <!-- Two ends of a range, such as "₹100 to ₹500". -->
+    <string name="inbox_range">%1$s to %2$s</string>
+    <!-- When a parcel comes: "Tomorrow by 7 PM", "28 Dec by 7 PM". -->
+    <string name="inbox_tomorrow_by">Tomorrow by %1$s</string>
+
+    <!-- The second line of a row. The end is cut when it is long, so the day and the time stand first and the name last. -->
+    <!-- %1$s is a parcel, a train or an event: "Today, Desk lamp". -->
+    <string name="inbox_today_what">Today, %1$s</string>
+    <string name="inbox_tomorrow_what">Tomorrow, %1$s</string>
+    <!-- A parcel that comes today: "By 7 PM, Desk lamp". -->
+    <string name="inbox_today_by_what">By %1$s, %2$s</string>
+    <!-- "Tomorrow by 7 PM, Desk lamp" -->
+    <string name="inbox_tomorrow_by_what">Tomorrow by %1$s, %2$s</string>
+    <!-- "28 Dec by 7 PM, Desk lamp" -->
+    <string name="inbox_day_by_what">%1$s by %2$s, %3$s</string>
+    <!-- An event with its time: "Today at 6:30 PM, The Last Monsoon". -->
+    <string name="inbox_today_at_what">Today at %1$s, %2$s</string>
+    <string name="inbox_tomorrow_at_what">Tomorrow at %1$s, %2$s</string>
+    <!-- "28 Dec at 11 AM, Dr Mehta" -->
+    <string name="inbox_day_at_what">%1$s at %2$s, %3$s</string>
+    <!-- A journey between two places: "Tomorrow, Pune to Mumbai". -->
+    <string name="inbox_today_trip">Today, %1$s to %2$s</string>
+    <string name="inbox_tomorrow_trip">Tomorrow, %1$s to %2$s</string>
+    <!-- A train that is known only by its number: "Train 67324". -->
+    <string name="inbox_train_number">Train %1$s</string>
+    <!-- "28 Dec, Pune to Mumbai" -->
+    <string name="inbox_day_trip">%1$s, %2$s to %3$s</string>
+    <!-- A parcel whose name is not known. The time in the next lines is "7 PM", the day is "28 Dec". -->
+    <string name="inbox_arrives_today">Arrives today</string>
+    <string name="inbox_arrives_tomorrow">Arrives tomorrow</string>
+    <string name="inbox_arrives_day">Arrives %1$s</string>
+    <string name="inbox_arrives_today_by">Arrives by %1$s</string>
+    <string name="inbox_arrives_tomorrow_by">Arrives tomorrow by %1$s</string>
+    <string name="inbox_arrives_day_by">Arrives %1$s by %2$s</string>
+    <!-- The age of a message in a narrow column. Keep them very short. -->
+    <string name="inbox_just_now">Now</string>
+    <plurals name="inbox_minutes_ago">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="inbox_hours_ago">
+        <item quantity="one">%1$d h</item>
+        <item quantity="other">%1$d h</item>
+    </plurals>
+
+    <!-- What a row says -->
+    <string name="inbox_muted">Muted</string>
+    <string name="inbox_draft">Draft:</string>
+    <string name="inbox_not_sent">Not sent:</string>
+    <string name="inbox_not_sure_action">Choose where this belongs</string>
+    <string name="inbox_change_category">Change category</string>
+    <string name="inbox_possible_scam">Possible scam</string>
+    <string name="inbox_you">You</string>
+    <!-- "Priya: On my way" -->
+    <string name="inbox_who_says">%1$s: %2$s</string>
+    <!-- Read aloud, digit by digit: "Code 4 8 2 9". -->
+    <string name="inbox_code_spoken">Code %1$s</string>
+    <!-- The same for a code that no longer works. -->
+    <string name="inbox_old_code_spoken">Old code %1$s</string>
+    <string name="inbox_codes">Codes</string>
+    <!-- What a one-time code is for, a shop or an amount: "Code for Amazon", "Code for ₹2,499". -->
+    <string name="inbox_code_for">Code for %1$s</string>
+    <string name="inbox_one_time_code">One-time code</string>
+    <string name="inbox_code_hidden">Code hidden</string>
+    <string name="inbox_coupon">Coupon</string>
+    <!-- Read aloud: "Coupon SAVE20". -->
+    <string name="inbox_coupon_spoken">Coupon %1$s</string>
+    <string name="inbox_payment_failed">Payment failed</string>
+    <!-- %1$s is a person or company in the next lines: "Payment to Airtel failed". -->
+    <string name="inbox_payment_to_failed">Payment to %1$s failed</string>
+    <string name="inbox_payment_pending">Payment pending</string>
+    <string name="inbox_payment_to_pending">Payment to %1$s pending</string>
+    <string name="inbox_payment_upcoming">Upcoming payment</string>
+    <string name="inbox_payment_to_upcoming">Upcoming payment to %1$s</string>
+    <string name="inbox_salary_received">Salary received</string>
+    <!-- "Received from Rohan". -->
+    <string name="inbox_received_from">Received from %1$s</string>
+    <!-- "Paid to Airtel". -->
+    <string name="inbox_paid_to">Paid to %1$s</string>
+    <string name="inbox_paid">Paid</string>
+    <!-- A day: "Paid, was due 28 Dec". -->
+    <string name="inbox_paid_on">Paid, was due %1$s</string>
+    <!-- "Due 28 Dec, in 3 days" -->
+    <string name="inbox_due">Due %1$s, %2$s</string>
+    <!-- The smallest amount to pay: "Minimum ₹1,200". -->
+    <string name="inbox_minimum">Minimum %1$s</string>
+    <!-- The state of a parcel first, then its name: "Delivered, Desk lamp". -->
+    <string name="inbox_ordered_what">Ordered, %1$s</string>
+    <string name="inbox_shipped_what">Shipped, %1$s</string>
+    <string name="inbox_out_for_delivery_what">Out for delivery, %1$s</string>
+    <string name="inbox_delivered_what">Delivered, %1$s</string>
+    <string name="inbox_delayed_what">Delayed, %1$s</string>
+    <string name="inbox_returned_what">Returned, %1$s</string>
+    <!-- The same for a parcel whose name is not known. -->
+    <string name="inbox_parcel_ordered">Parcel ordered</string>
+    <string name="inbox_parcel_shipped">Parcel shipped</string>
+    <string name="inbox_parcel_out_for_delivery">Parcel out for delivery</string>
+    <string name="inbox_parcel_delivered">Parcel delivered</string>
+    <string name="inbox_parcel_delayed">Parcel delayed</string>
+    <string name="inbox_parcel_returned">Parcel returned</string>
+    <!-- The state of a journey. -->
+    <string name="inbox_trip_delayed">Delayed</string>
+
+    <!-- Cards on Home -->
+    <string name="inbox_card_options">Card options</string>
+    <string name="inbox_edit_home">Edit Home</string>
+    <string name="inbox_hide">Hide</string>
+    <!-- After a card of Home is hidden: "Bills hidden". -->
+    <string name="inbox_hidden">%1$s hidden</string>
+    <string name="inbox_paid_ask">Paid?</string>
+    <!-- The name of a bill: "Is Airtel paid?" -->
+    <string name="inbox_is_it_paid">Is %1$s paid?</string>
+    <string name="inbox_yes_paid">Yes, paid</string>
+    <string name="inbox_stamp_done">Done</string>
+    <string name="inbox_due_now">Due now</string>
+    <string name="inbox_as_of_yesterday">As of yesterday</string>
+    <string name="inbox_pnr_copied">PNR copied</string>
+    <string name="inbox_open">Open</string>
+    <!-- "HDFC Bank · 4:32 left" -->
+    <string name="inbox_ticket_left">%1$s · %2$d:%3$s left</string>
+    <!-- "HDFC Bank · 2 h 10 min left" -->
+    <string name="inbox_ticket_long">%1$s · %2$d h %3$d min left</string>
+    <string name="inbox_deletes_hour">Deletes in 1 hour</string>
+    <string name="inbox_deletes_day">Deletes in 24 hours</string>
+    <string name="inbox_deletes_days">Deletes in 3 days</string>
+    <string name="inbox_one_line_list">One-line list</string>
+
+    <!-- Swipes and actions -->
+    <string name="inbox_do_read">Read</string>
+    <string name="inbox_do_unread">Unread</string>
+    <string name="inbox_do_remind">Remind</string>
+    <string name="inbox_do_unarchive">Unarchive</string>
+
+    <!-- Select many -->
+    <string name="inbox_stop_selecting">Stop selecting</string>
+    <plurals name="inbox_selected">
+        <item quantity="one">%1$d selected</item>
+        <item quantity="other">%1$d selected</item>
+    </plurals>
+    <!-- A choice and how many chats it picks: "All 24". -->
+    <string name="inbox_all_results">All results</string>
+    <string name="inbox_all_count">All %1$d</string>
+    <!-- Takes the marks off all selected chats. Deletes nothing. -->
+    <string name="inbox_clear">Clear</string>
+    <!-- Forgets the recent searches. Deletes no message. -->
+    <string name="inbox_clear_searches">Clear</string>
+    <string name="inbox_read">Read</string>
+    <string name="inbox_older">Older than 30 days</string>
+    <!-- A choice and how many chats it picks: "Unread 11". -->
+    <string name="inbox_pick_chip">%1$s  %2$d</string>
+    <!-- A day or a group: "Select all, Today". -->
+    <string name="inbox_pick_group">Select all, %1$s</string>
+
+    <!-- Move, remind -->
+    <!-- The name of a chat: "Move Airtel". -->
+    <string name="inbox_move_one">Move %1$s</string>
+    <plurals name="inbox_move_many">
+        <item quantity="one">Move %1$d chat</item>
+        <item quantity="other">Move %1$d chats</item>
+    </plurals>
+    <string name="inbox_spam_keeps">In Spam, codes and payments stay visible</string>
+    <!-- The name of a chat: "Remind me about Airtel". -->
+    <string name="inbox_remind_about">Remind me about %1$s</string>
+    <string name="inbox_in_an_hour">In an hour</string>
+    <string name="inbox_this_evening">This evening</string>
+    <string name="inbox_tomorrow_morning">Tomorrow morning</string>
+    <string name="inbox_other_time">Another time</string>
+    <!-- "Reminder: Tomorrow, 9:00 AM" -->
+    <string name="inbox_reminder_set">Reminder: %1$s, %2$s</string>
+
+    <!-- Search -->
+    <string name="inbox_search_messages">Search messages</string>
+    <string name="inbox_search_chat">Search this chat</string>
+    <string name="inbox_filter_person">Person</string>
+    <string name="inbox_filter_links">Links</string>
+    <string name="inbox_clear_filters">Remove filters</string>
+    <!-- An amount in the next two lines: "Under ₹500", "Over ₹500". -->
+    <string name="inbox_under">Up to %1$s</string>
+    <string name="inbox_over">At least %1$s</string>
+    <string name="inbox_from">From</string>
+    <string name="inbox_to">To</string>
+    <string name="inbox_show_messages">Show messages</string>
+    <string name="inbox_last_7">Last 7 days</string>
+    <string name="inbox_last_30">Last 30 days</string>
+    <string name="inbox_months">Month</string>
+    <string name="inbox_unknown_sim">Unknown SIM</string>
+    <string name="inbox_try">Suggestions</string>
+    <string name="inbox_recent">Recent</string>
+    <plurals name="inbox_messages">
+        <item quantity="one">%1$d message</item>
+        <item quantity="other">%1$d messages</item>
+    </plurals>
+
+    <!-- Archive, starred, bin -->
+    <string name="inbox_archive_empty">Nothing archived</string>
+    <string name="inbox_starred_empty">Nothing starred</string>
+    <string name="inbox_bin_empty">The bin is empty</string>
+    <string name="inbox_empty_bin">Empty the bin</string>
+    <string name="inbox_empty_bin_ask">Empty the bin?</string>
+    <string name="inbox_delete_forever">Delete forever</string>
+    <string name="inbox_delete_forever_ask">Delete forever?</string>
+    <string name="inbox_no_undo">This cannot be undone.</string>
+</resources>

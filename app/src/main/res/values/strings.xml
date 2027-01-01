@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A changed setting works now but could not be stored, because the phone has no space left. -->
+    <string name="settings_not_stored">The phone is full. Free up space to keep your changes.</string>
+
+    <!-- A sheet when Google Play has a newer version of the app: its title, its button and "not now". -->
+    <string name="update_there">Update available</string>
+    <string name="update_now">Update</string>
+    <string name="update_later">Later</string>
+    <!-- The same sheet after the download. The app starts again by itself. -->
+    <string name="update_ready">The update is downloaded</string>
+    <string name="update_restart">Restart to update</string>
+
+    <plurals name="undo_done">
+        <item quantity="one">Done</item>
+        <item quantity="other">Done</item>
+    </plurals>
+    <plurals name="undo_archive">
+        <item quantity="one">Archived</item>
+        <item quantity="other">%1$d archived</item>
+    </plurals>
+    <plurals name="undo_delete">
+        <item quantity="one">Deleted</item>
+        <item quantity="other">%1$d deleted</item>
+    </plurals>
+    <plurals name="undo_spam">
+        <item quantity="one">Moved to Spam</item>
+        <item quantity="other">%1$d moved to Spam</item>
+    </plurals>
+    <plurals name="undo_block">
+        <item quantity="one">Blocked</item>
+        <item quantity="other">%1$d blocked</item>
+    </plurals>
+    <plurals name="undo_move">
+        <item quantity="one">Moved</item>
+        <item quantity="other">%1$d moved</item>
+    </plurals>
+    <plurals name="undo_read">
+        <item quantity="one">Marked as read</item>
+        <item quantity="other">%1$d marked as read</item>
+    </plurals>
+    <plurals name="undo_ignored">
+        <item quantity="one">Ignored</item>
+        <item quantity="other">%1$d ignored</item>
+    </plurals>
+    <plurals name="undo_pin">
+        <item quantity="one">Pin changed</item>
+        <item quantity="other">%1$d pins changed</item>
+    </plurals>
+    <plurals name="undo_mute">
+        <item quantity="one">Mute changed</item>
+        <item quantity="other">%1$d mutes changed</item>
+    </plurals>
+    <plurals name="undo_reminder_done">
+        <item quantity="one">Reminder done</item>
+        <item quantity="other">%1$d reminders done</item>
+    </plurals>
+    <plurals name="undo_send">
+        <item quantity="one">Sending…</item>
+        <item quantity="other">Sending %1$d…</item>
+    </plurals>
+</resources>

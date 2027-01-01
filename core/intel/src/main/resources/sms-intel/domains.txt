@@ -1,0 +1,7 @@
+# Web address lists.
+[trusted-suffix]
+bank.in | fin.in | gov.in | nic.in | gov | gov.uk | mil.in | ac.in | edu.in | res.in
+[shortener]
+bit.ly | tinyurl.com | t.ly | is.gd | cutt.ly | rb.gy | goo.gl | ow.ly | shorturl.at | rebrand.ly | bl.ink | tiny.cc | s.id | v.gd | buff.ly | adf.ly | urlz.fr | shorte.st | qr.ae | t2m.io | clck.ru | tny.im | soo.gd | u.to | 1url.com | gg.gg | short.gy | wa.link | linktr.ee | bitly.ws | n9.cl | dub.sh
+[risky-ending]
+xyz | top | icu | club | online | site | click | live | buzz | shop | loan | work | info | tk | ml | ga | cf | gq | vip | win | cc | rest | cam | monster | quest | cyou | sbs | bond | lol | fun | space | website | store | ru | cn | example

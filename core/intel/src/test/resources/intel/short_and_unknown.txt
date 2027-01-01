@@ -1,0 +1,67 @@
+# Short messages from senders that no list knows. Same form as the other tables: KIND~sender~checks~body. Codes and names are invented.
+## en
+OTP~QX-ZOLVAR-S~code=558201~Enter 558201 on the sign-in page. Keep it confidential
+OTP~QX-ZOLVAR-S~code=4471~4471 approves the payment on your card. Do not tell anyone
+ORDER~QX-ZOLVAR-S~code=3390~Tell the rider 3390 when you get the packet. Parcel from Vexo
+ORDER~QX-ZOLVAR-S~~Your replacement has reached the nearest hub
+TRAVEL~QX-ZOLVAR-S~~The night bus now leaves from bay 12
+TRAVEL~QX-ZOLVAR-S~~Boat to Mandwa is cancelled today. Refund at the jetty counter
+APPOINTMENT~QX-ZOLVAR-S~~Dental cleaning on Thursday at 11 am, please come 10 minutes early
+APPOINTMENT~QX-ZOLVAR-S~~Our electrician will come tomorrow between 2 and 4 pm
+BILL~QX-ZOLVAR-S~amount=1450~Hostel fee 1450 is unpaid. Settle by Friday
+BILL~QX-ZOLVAR-S~~Water tax of Rs 640 is due by 20 March
+TRANSACTION~QX-ZOLVAR-S~in=true;amount=5200~Pension INR 5,200 credited in account XX90. Closing 11,020
+TRANSACTION~QX-ZOLVAR-S~in=false;amount=75~Tap and pay Rs 75 at Zuvi Metro on card XX11
+SERVICE~QX-ZOLVAR-S~~The annual exam schedule is published on the notice board
+SERVICE~QX-ZOLVAR-S~~Water supply is back to normal in your ward
+SERVICE~QX-ZOLVAR-S~~We never ask for your PIN. Report such calls to us
+OFFER~QX-ZOLVAR-P~~Get a complimentary drink with every meal this week
+SPAM~+919000004001~~Easy typing work from your home, message us for details
+SPAM~+919000004002~~Know your future from your palm photo. WhatsApp 9000004002
+SCAM~+919000004003~~Your prize is ready. Share your PIN now to release the money
+PERSONAL~+919000004004~~That prize message is fake, do not open it
+PERSONAL~+919000004005~~Reaching in an hour, stuck near the bank. Please wait
+PERSONAL~+919000004006~~Urgent! Bring the keys, I am standing outside
+## hi
+OTP~QX-ZOLVAR-S~code=663012~नए फोन पर साइन इन के लिए 663012 डालें, किसी को न बताएं
+ORDER~QX-ZOLVAR-S~code=2281~पार्सल लेते समय डिलीवरी वाले को 2281 बताएं
+TRAVEL~QX-ZOLVAR-S~~आपकी बस अब प्लेटफॉर्म तीन से रवाना होगी
+APPOINTMENT~QX-ZOLVAR-S~~दांतों की जांच बुधवार शाम पांच बजे
+BILL~QX-ZOLVAR-S~amount=450~पानी का बिल ₹450 बकाया है, 15 मार्च तक भरें
+SCAM~+919000004011~~इनाम की रकम लेने के लिए अपना पिन भेजो
+PERSONAL~+919000004012~~तुरंत घर आओ, चाबी अंदर रह गई
+## mr
+OTP~QX-ZOLVAR-S~code=663012~नवीन फोनवर लॉगिनसाठी 663012 वापरा, कोणालाही सांगू नका
+ORDER~QX-ZOLVAR-S~code=2281~पार्सल घेताना डिलिव्हरीवाल्याला 2281 सांगा
+APPOINTMENT~QX-ZOLVAR-S~~दातांची तपासणी बुधवारी सायंकाळी पाच वाजता
+BILL~QX-ZOLVAR-S~amount=450~पाणीपट्टी ₹450 थकबाकी, 15 मार्चपर्यंत भरा
+## gu
+ORDER~QX-ZOLVAR-S~code=2281~પાર્સલ લેતી વખતે ડિલિવરી વાળાને 2281 કહો
+BILL~QX-ZOLVAR-S~amount=450~પાણી વેરો ₹450 બાકી છે, 15 માર્ચ સુધીમાં ભરો
+APPOINTMENT~QX-ZOLVAR-S~~દાંતની તપાસ બુધવારે સાંજે પાંચ વાગ્યે
+## ta
+OTP~QX-ZOLVAR-S~code=663012~புதிய போனில் உள்நுழைய 663012, யாரிடமும் பகிர வேண்டாம்
+TRAVEL~QX-ZOLVAR-S~~உங்கள் பேருந்து மூன்றாம் நடைமேடையில் இருந்து புறப்படும்
+BILL~QX-ZOLVAR-S~amount=450~தண்ணீர் கட்டணம் ₹450 நிலுவை, மார்ச் 15க்குள் செலுத்தவும்
+## te
+OTP~QX-ZOLVAR-S~code=663012~కొత్త ఫోన్‌లో లాగిన్ కోసం 663012, ఎవరికీ చెప్పవద్దు
+TRAVEL~QX-ZOLVAR-S~~మీ బస్సు ఇప్పుడు మూడో ప్లాట్‌ఫారం నుండి బయలుదేరుతుంది
+BILL~QX-ZOLVAR-S~amount=450~నీటి బిల్లు ₹450 బకాయి, మార్చి 15 లోగా చెల్లించండి
+## bn
+ORDER~QX-ZOLVAR-S~code=2281~পার্সেল নেওয়ার সময় ডেলিভারি ম্যানকে 2281 বলুন
+TRAVEL~QX-ZOLVAR-S~~আপনার ট্রেন এখন তিন নম্বর প্ল্যাটফর্ম থেকে ছাড়বে
+APPOINTMENT~QX-ZOLVAR-S~~দাঁত পরীক্ষা বুধবার বিকেল পাঁচটায়
+## kn
+OTP~QX-ZOLVAR-S~code=663012~ಹೊಸ ಫೋನ್‌ನಲ್ಲಿ ಲಾಗಿನ್ ಮಾಡಲು 663012, ಯಾರಿಗೂ ಹೇಳಬೇಡಿ
+BILL~QX-ZOLVAR-S~amount=450~ನೀರಿನ ಬಿಲ್ ₹450 ಬಾಕಿ, ಮಾರ್ಚ್ 15 ರೊಳಗೆ ಪಾವತಿಸಿ
+## ml
+TRAVEL~QX-ZOLVAR-S~~നിങ്ങളുടെ ബസ് മൂന്നാം പ്ലാറ്റ്ഫോമിൽ നിന്ന് പുറപ്പെടും
+BILL~QX-ZOLVAR-S~amount=450~വെള്ളക്കരം ₹450 കുടിശ്ശിക, മാർച്ച് 15നകം അടയ്ക്കുക
+## pa
+ORDER~QX-ZOLVAR-S~code=2281~ਪਾਰਸਲ ਲੈਣ ਵੇਲੇ ਡਿਲੀਵਰੀ ਵਾਲੇ ਨੂੰ 2281 ਦੱਸੋ
+BILL~QX-ZOLVAR-S~amount=450~ਪਾਣੀ ਦਾ ਬਿੱਲ ₹450 ਬਕਾਇਆ ਹੈ, 15 ਮਾਰਚ ਤੱਕ ਭਰੋ
+## hinglish
+OTP~QX-ZOLVAR-S~code=663012~naye phone par login ke liye 663012 daalein, kisi ko na batayein
+ORDER~QX-ZOLVAR-S~code=2281~parcel lete waqt delivery wale ko 2281 batao
+SCAM~+919000004021~~inaam ki rakam lene ke liye apna pin bhejo
+PERSONAL~+919000004022~~turant ghar aao, chabi andar reh gayi

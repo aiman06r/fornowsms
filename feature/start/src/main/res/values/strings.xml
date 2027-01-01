@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The dots at the top, read aloud. Example: "Step 2 of 3". -->
+    <string name="start_step">Step %1$d of %2$d</string>
+    <string name="start_continue">Continue</string>
+    <string name="start_skip">Skip</string>
+    <string name="start_ok">OK</string>
+
+    <!-- Language -->
+    <string name="start_language_phone">Phone language</string>
+    <string name="start_lang_en" translatable="false">English</string>
+    <string name="start_lang_hi" translatable="false">हिन्दी</string>
+    <string name="start_lang_mr" translatable="false">मराठी</string>
+    <string name="start_lang_gu" translatable="false">ગુજરાતી</string>
+    <string name="start_lang_ta" translatable="false">தமிழ்</string>
+    <string name="start_lang_te" translatable="false">తెలుగు</string>
+    <string name="start_lang_bn" translatable="false">বাংলা</string>
+    <string name="start_lang_kn" translatable="false">ಕನ್ನಡ</string>
+    <string name="start_lang_ml" translatable="false">മലയാളം</string>
+    <string name="start_lang_pa" translatable="false">ਪੰਜਾਬੀ</string>
+
+    <!-- Page 1: six pockets -->
+    <string name="start_title_pockets">Every SMS in its place</string>
+    <string name="start_private">Your SMS are sorted on this phone</string>
+    <string name="start_begin">Start</string>
+    <string name="start_tab_school">School</string>
+    <string name="start_fact_paid">−₹1,856</string>
+    <string name="start_fact_due">28 Dec</string>
+    <string name="start_fact_train">7:15 AM</string>
+    <string name="start_fact_order">By 7 PM</string>
+    <string name="start_fact_offer">60% off</string>
+    <string name="start_fact_school">4 Jan</string>
+
+    <!-- Invented raw messages. They stay in English, like the SMS themselves. -->
+    <string name="start_raw_bank_sender" translatable="false">VM-HDFCBK-T</string>
+    <string name="start_raw_bank" translatable="false">Rs 1,856.00 debited from A/c XX4821 to DMART on 25-12-26</string>
+    <string name="start_raw_power_sender" translatable="false">AD-TATAPW-S</string>
+    <string name="start_raw_power" translatable="false">Your electricity bill of Rs 2,084 for Dec is due on 28-12-2026</string>
+    <string name="start_raw_train_sender" translatable="false">AX-IRCTCi-S</string>
+    <string name="start_raw_train" translatable="false">PNR 0000000123, Train 12124, 26-12-26, PUNE to CSMT</string>
+    <string name="start_raw_food_sender" translatable="false">VK-SWIGGY-P</string>
+    <string name="start_raw_food" translatable="false">Festive treat! 60% OFF up to Rs 120 with code FEAST60</string>
+    <string name="start_raw_order_sender" translatable="false">JD-AMAZON-S</string>
+    <string name="start_raw_order" translatable="false">Out for delivery: your order with Desk lamp arrives today</string>
+    <string name="start_raw_salary_sender" translatable="false">JM-ICICIB-T</string>
+    <string name="start_raw_salary" translatable="false">Rs 92,500.00 credited to A/c XX0093. Info: SALARY DEC</string>
+    <string name="start_raw_school_sender" translatable="false">CP-GVSCHL-S</string>
+    <string name="start_raw_school" translatable="false">Annual day photos are ready. School reopens on 4 January</string>
+    <string name="start_raw_card_sender" translatable="false">BZ-SBICRD-S</string>
+    <string name="start_raw_card" translatable="false">Statement for card ending 7702: total due Rs 14,320.00</string>
+
+    <!-- Page 2: the old list becomes the sorted list -->
+    <string name="start_title_compare">Your old SMS come along</string>
+    <string name="start_from_organizer" translatable="false">SMS Organizer</string>
+    <string name="start_from_google" translatable="false">Google Messages</string>
+    <!-- On the line between the old list and the sorted list, when the old SMS app is not known. -->
+    <string name="start_from_other">Before</string>
+    <string name="start_from_organizer_ask">Coming from SMS Organizer?</string>
+    <string name="start_compare">Compare before and after</string>
+    <!-- Read aloud while the line between the two lists moves. Example: "4 of 6 sorted". -->
+    <string name="start_compare_state">%1$d of %2$d sorted</string>
+    <string name="start_sorted_shop" translatable="false">DMart</string>
+    <string name="start_sorted_power" translatable="false">Tata Power</string>
+    <string name="start_sorted_train">Deccan Queen</string>
+    <string name="start_sorted_order" translatable="false">Amazon</string>
+    <string name="start_sorted_food">Swiggy</string>
+    <string name="start_sorted_power_fact">Due 28 Dec</string>
+    <string name="start_sorted_food_fact" translatable="false">FEAST60</string>
+    <string name="start_sorted_salary_fact">+₹92,500</string>
+    <string name="start_not_moved">Stars, folders, reminders</string>
+    <string name="start_not_moved_value">Do not move</string>
+    <string name="start_drive_only">Old SMS only in Google Drive?</string>
+    <string name="start_drive_by">Restore by 17 Jan</string>
+    <string name="start_rcs_row">RCS chats</string>
+    <string name="start_rcs_row_value">Turn off first</string>
+
+    <!-- From SMS Organizer -->
+    <string name="start_organizer_title">From SMS Organizer</string>
+    <string name="start_drive_text">Only SMS Organizer can open that backup. Restore it there first, before it closes on 17 January 2027. The messages then show here.</string>
+
+    <!-- RCS -->
+    <string name="start_rcs_title">Turn off RCS first</string>
+    <!-- Names of pages and switches: as Google Messages writes them in the language. -->
+    <string-array name="start_rcs_steps">
+        <item>In Google Messages, tap your picture at the top right</item>
+        <item>Open Messages settings, then RCS chats</item>
+        <item>Turn off RCS chats</item>
+    </string-array>
+    <string name="start_rcs_text">If not, some replies may not reach this app.</string>
+    <string name="start_rcs_open">Open Google Messages</string>
+
+    <!-- Page 3: make it yours -->
+    <string name="start_title_look">Make it yours</string>
+    <string name="start_colour_amber">Amber</string>
+    <string name="start_colour_rose">Rose</string>
+    <string name="start_colour_graphite">Graphite</string>
+    <!-- %1$d is the number of the SIM slot, 1 or 2. Examples: "SIM 1", "Name of SIM 2", "Change the colour of SIM 2". -->
+    <string name="start_sim_name">Name of SIM %1$d</string>
+    <string name="start_sim_colour">Change the colour of SIM %1$d</string>
+    <string name="start_text_mark" translatable="false">Aa</string>
+
+    <!-- The small phone -->
+    <string name="start_preview">Preview of your inbox</string>
+    <string name="start_mini_person">Aai</string>
+    <string name="start_mini_number" translatable="false">+91 98•••</string>
+    <string name="start_mini_person_text">Reach by 1, everyone is coming</string>
+    <string name="start_mini_person_time">9:32 AM</string>
+    <string name="start_mini_bank" translatable="false">HDFC Bank</string>
+    <string name="start_mini_bank_text">Paid to DMart</string>
+    <string name="start_mini_bank_time">9:18 AM</string>
+    <string name="start_mini_power_text">Due 28 Dec, in 3 days</string>
+    <string name="start_mini_power_time">8:55 AM</string>
+    <string name="start_mini_power_amount">₹2,084</string>
+    <string name="start_mini_ask">Bring a cake?</string>
+    <string name="start_mini_order_code" translatable="false">6071</string>
+    <string name="start_mini_order_time">8:40 AM</string>
+    <string name="start_mini_train" translatable="false">IRCTC</string>
+    <string name="start_mini_train_text">Deccan Queen, tomorrow</string>
+    <!-- Coach and seat of a train ticket. -->
+    <string name="start_mini_train_seat" translatable="false">C2 41</string>
+    <string name="start_mini_train_time">8:12 AM</string>
+    <string name="start_banner_notify">New SMS from Aai</string>
+    <string name="start_banner_battery">Arrived while the phone slept</string>
+
+    <!-- The real steps -->
+    <string name="start_contacts_title">Show names from your contacts</string>
+    <string name="start_contacts_allow">Allow contacts</string>
+    <string name="start_notify_title">Know when an SMS arrives</string>
+    <string name="start_battery_title">Get SMS while the phone sleeps</string>
+    <string name="start_restricted_title">Allow restricted settings</string>
+    <string-array name="start_restricted_steps">
+        <item>Open App info</item>
+        <item>Tap ⋮ at the top right</item>
+        <item>Tap Allow restricted settings</item>
+    </string-array>
+    <string name="start_restricted_open">Open App info</string>
+    <!-- One line of a numbered list. %1$d is the number, %2$s the line. Example: "2. Tap ⋮ at the top right". -->
+    <string name="start_numbered">%1$d. %2$s</string>
+
+    <!-- Old messages are read -->
+    <string name="start_import_done">All sorted</string>
+    <!-- %1$s is the number of SMS sorted so far and is drawn large, %2$s is the number of all SMS. Example: "1,240 of 3,600". Put the two numbers in the order of your language. -->
+    <string name="start_import_count">%1$s of %2$s</string>
+    <!-- The same, read aloud. Example: "1,240 of 3,600 SMS sorted". -->
+    <string name="start_import_spoken">%1$s of %2$s SMS sorted</string>
+    <string name="start_open_inbox">Open inbox</string>
+
+    <string name="start_restore_where">Your backups are in Documents &gt; Messages. Choose the newest file.</string>
+    <!-- What a backup file holds. %1$s is the number of SMS, %2$s the phone that made it, %3$s the day. Example: "3,120 SMS from Pixel 9, 24 Dec". -->
+    <string name="start_restore_found">%1$s SMS from %2$s, %3$s</string>
+    <!-- %1$s is a number. Example: "12 are not on this phone yet". -->
+    <string name="start_restore_new">%1$s are not on this phone yet</string>
+    <string name="start_restore_none_new">All of them are on this phone already</string>
+    <string name="start_restore_incomplete">Some pictures could not be read</string>
+    <string name="start_restore_other">Choose another file</string>
+    <string name="start_restore_wrong">That did not open the backup</string>
+    <string name="start_restore_bad">This file is not a backup of this app</string>
+    <string name="start_restore_newer">A newer version of the app made this backup. Update the app first.</string>
+    <string name="start_restore_failed">The backup could not be restored</string>
+    <string name="start_restoring_title">Restoring your SMS</string>
+</resources>

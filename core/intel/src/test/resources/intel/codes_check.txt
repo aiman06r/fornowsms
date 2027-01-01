@@ -1,0 +1,97 @@
+# The same kinds of sentence in other words. Written together with codes_dev.txt, scored only when the reader was finished.
+## en
+OTP~AX-MEDIFY-S~code=571926~Pop 571926 into the app to carry on with your booking.
+OTP~JD-STRMLY-S~code=8415~You can now join Fitpod: just enter the four digits 8415.
+OTP~BP-ZIPRID-S~code=306842~Bank site waiting? Give it 306842. Good till 7:15 pm.
+OTP~VK-PORTLX-S~code=749103~Device registration - 749103
+OTP~CP-PAYLOX-S~code=215680~215680 proves this phone is yours. Zipride
+OTP~TX-KARTIO-S~code=663907~Rs 12,400 to Asha Rao is on hold. Release it with 663907.
+OTP~JM-JOBNST-S~code=098471~Start your Portlx trial by typing 098471.
+OTP~VM-ORCHBK-S~code=5270~5270 = your Mealzo sign in.
+OTP~AX-MEDIFY-S~code=432956~<#> Use 432956 for Paylox. aB3dE5gH7jK
+OTP~JD-STRMLY-S~code=827164~Statement password request: 827164. Not you? Call 1800 209 4400.
+OTP~BP-ZIPRID-S~code=940385~For ticket BK771203, verify your phone with 940385.
+OTP~VK-PORTLX-S~code=H4M7Q2~H4M7Q2 is what you type to pair your watch.
+OTP~CP-PAYLOX-S~code=118530~Orchid Bank: 118 530 confirms your new device.
+SERVICE~TX-PAYLOX-S~code=-~Your request SR 771203 needs a photo. Use our app to send it.
+ORDER~JM-CLINIQ-S~code=-~Collect parcel 660918 from the Kothrud store with your ID.
+OFFER~VM-ORCHBK-S~code=-~Paste FRESH50 before you pay. Saves Rs 50 till Friday.
+SERVICE~AX-JALNGR-S~code=-~To stop these messages, send STOP to 56070.
+TRANSACTION~JD-GOVLNK-S~code=-~ATM cash Rs 3000 taken on 24-12 at machine 440213.
+TRAVEL~BP-KARTIO-S~code=-~Bus 4417 is at stop 12. Driver will wait 5 minutes.
+SERVICE~VK-ZIPSHP-S~code=-~Wi-Fi in block C is off today. Log a complaint at desk 1204.
+BILL~CP-MEALZO-S~code=-~Enter account 55120934 on Billkart to clear Rs 610 due 9 Jan.
+## hinglish
+OTP~TX-KARTIO-S~code=385219~Aage badhne ke liye 385219 daal dijiye.
+OTP~JM-JOBNST-S~code=7063~7063 likhne par aapka khata khul jayega.
+OTP~VM-ORCHBK-S~code=924758~Naye device ki pushti 924758 se karein.
+OTP~AX-MEDIFY-S~code=610374~Bank ki site par yeh ank bharein - 610374
+OTP~JD-STRMLY-S~code=158093~Rs 6,000 Asha ko bhejne hain? Haan ke liye 158093 dabayein.
+SERVICE~BP-KARTIO-S~code=-~Naya rate janne ke liye 55333 par sms karein.
+ORDER~VK-ZIPSHP-S~code=-~Aapka parcel 660918 store se le jaiye.
+OFFER~CP-MEALZO-P~code=-~BACHAT15 likhiye aur Rs 150 bachaiye.
+TRANSACTION~TX-PAYLOX-S~code=-~Khate 4410 mein Rs 5200 aa gaye.
+## hi
+OTP~JM-JOBNST-S~code=472609~आगे बढ़ने के लिए 472609 डाल दीजिए।
+OTP~VM-ORCHBK-S~code=6183~6183 लिखते ही आपका खाता खुल जाएगा।
+OTP~AX-MEDIFY-S~code=750942~नए उपकरण की पुष्टि 750942 से करें।
+OTP~JD-STRMLY-S~code=329571~आशा को ₹6,000 भेजने हैं? हाँ के लिए 329571 दबाइए।
+ORDER~BP-KARTIO-S~code=-~पार्सल 660918 दुकान से ले जाइए।
+SERVICE~VK-ZIPSHP-S~code=-~नई दर जानने के लिए 55333 पर संदेश भेजें।
+TRANSACTION~CP-MEALZO-S~code=-~खाते 4410 में ₹5200 आ गए।
+## mr
+OTP~TX-KARTIO-S~code=861430~पुढे जाण्यासाठी 861430 भरून घ्या.
+OTP~JM-JOBNST-S~code=2957~2957 लिहिल्यावर तुमचे खाते उघडेल.
+OTP~VM-ORCHBK-S~code=604718~नवीन उपकरणाची खात्री 604718 ने करा.
+OTP~AX-MEDIFY-S~code=193586~आशाला ₹6,000 पाठवायचे आहेत? हो असेल तर 193586 दाबा.
+ORDER~JD-GOVLNK-S~code=-~पार्सल 660918 दुकानातून घेऊन जा.
+SERVICE~BP-KARTIO-S~code=-~नवा दर जाणण्यासाठी 55333 वर संदेश पाठवा.
+## gu
+OTP~VK-PORTLX-S~code=537204~આગળ વધવા 537204 નાખી દો.
+OTP~CP-PAYLOX-S~code=8619~8619 લખશો એટલે તમારું ખાતું ખુલશે.
+OTP~TX-KARTIO-S~code=420975~નવા ઉપકરણની ખાતરી 420975 થી કરો.
+OTP~JM-JOBNST-S~code=765138~આશાને ₹6,000 મોકલવા છે? હા માટે 765138 દબાવો.
+ORDER~VM-ORCHBK-S~code=-~પાર્સલ 660918 દુકાનેથી લઈ જાઓ.
+SERVICE~AX-JALNGR-S~code=-~નવો દર જાણવા 55333 પર સંદેશ મોકલો.
+## bn
+OTP~JD-STRMLY-S~code=284617~এগিয়ে যেতে 284617 দিয়ে দিন।
+OTP~BP-ZIPRID-S~code=9350~9350 লিখলেই আপনার অ্যাকাউন্ট খুলবে।
+OTP~VK-PORTLX-S~code=671849~নতুন ডিভাইস নিশ্চিত করুন 671849 দিয়ে।
+OTP~CP-PAYLOX-S~code=503792~আশাকে ₹6,000 পাঠাবেন? হ্যাঁ হলে 503792 চাপুন।
+ORDER~TX-PAYLOX-S~code=-~পার্সেল 660918 দোকান থেকে নিয়ে যান।
+SERVICE~JM-CLINIQ-S~code=-~নতুন দর জানতে 55333 নম্বরে মেসেজ করুন।
+## pa
+OTP~VM-ORCHBK-S~code=918463~ਅੱਗੇ ਵਧਣ ਲਈ 918463 ਪਾ ਦਿਓ।
+OTP~AX-MEDIFY-S~code=3706~3706 ਲਿਖਣ 'ਤੇ ਤੁਹਾਡਾ ਖਾਤਾ ਖੁੱਲ੍ਹ ਜਾਵੇਗਾ।
+OTP~JD-STRMLY-S~code=245908~ਨਵੇਂ ਯੰਤਰ ਦੀ ਪੁਸ਼ਟੀ 245908 ਨਾਲ ਕਰੋ।
+OTP~BP-ZIPRID-S~code=680157~ਆਸ਼ਾ ਨੂੰ ₹6,000 ਭੇਜਣੇ ਹਨ? ਹਾਂ ਲਈ 680157 ਦਬਾਓ।
+ORDER~VK-ZIPSHP-S~code=-~ਪਾਰਸਲ 660918 ਦੁਕਾਨ ਤੋਂ ਲੈ ਜਾਓ।
+SERVICE~CP-MEALZO-S~code=-~ਨਵਾਂ ਰੇਟ ਜਾਣਨ ਲਈ 55333 'ਤੇ ਸੁਨੇਹਾ ਭੇਜੋ।
+## ta
+OTP~TX-KARTIO-S~code=736058~தொடர 736058 ஐ இடவும்.
+OTP~JM-JOBNST-S~code=4291~4291 எழுதினால் உங்கள் கணக்கு திறக்கும்.
+OTP~VM-ORCHBK-S~code=857316~புதிய சாதனத்தை 857316 மூலம் உறுதிசெய்யவும்.
+OTP~AX-MEDIFY-S~code=910472~ஆஷாவுக்கு ₹6,000 அனுப்பவா? ஆம் என்றால் 910472 அழுத்துங்கள்.
+ORDER~JD-GOVLNK-S~code=-~பார்சல் 660918 ஐ கடையில் பெற்றுக்கொள்ளுங்கள்.
+SERVICE~BP-KARTIO-S~code=-~புதிய விலை அறிய 55333 க்கு செய்தி அனுப்புங்கள்.
+## te
+OTP~VK-PORTLX-S~code=329684~ముందుకు వెళ్లడానికి 329684 ఇవ్వండి.
+OTP~CP-PAYLOX-S~code=1857~1857 రాస్తే మీ ఖాతా తెరుచుకుంటుంది.
+OTP~TX-KARTIO-S~code=574031~కొత్త పరికరాన్ని 574031 తో నిర్ధారించండి.
+OTP~JM-JOBNST-S~code=806925~ఆశాకు ₹6,000 పంపాలా? అవును అయితే 806925 నొక్కండి.
+ORDER~VM-ORCHBK-S~code=-~పార్సిల్ 660918 దుకాణం నుంచి తీసుకోండి.
+SERVICE~AX-JALNGR-S~code=-~కొత్త ధర తెలుసుకోవడానికి 55333 కు మెసేజ్ పంపండి.
+## kn
+OTP~JD-STRMLY-S~code=692547~ಮುಂದುವರಿಯಲು 692547 ಕೊಡಿ.
+OTP~BP-ZIPRID-S~code=5163~5163 ಬರೆದರೆ ನಿಮ್ಮ ಖಾತೆ ತೆರೆಯುತ್ತದೆ.
+OTP~VK-PORTLX-S~code=438290~ಹೊಸ ಸಾಧನವನ್ನು 438290 ಮೂಲಕ ಖಚಿತಪಡಿಸಿ.
+OTP~CP-PAYLOX-S~code=271806~ಆಶಾಗೆ ₹6,000 ಕಳುಹಿಸಬೇಕೇ? ಹೌದು ಎಂದರೆ 271806 ಒತ್ತಿ.
+ORDER~TX-PAYLOX-S~code=-~ಪಾರ್ಸೆಲ್ 660918 ಅನ್ನು ಅಂಗಡಿಯಿಂದ ತೆಗೆದುಕೊಳ್ಳಿ.
+SERVICE~JM-CLINIQ-S~code=-~ಹೊಸ ದರ ತಿಳಿಯಲು 55333 ಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ.
+## ml
+OTP~VM-ORCHBK-S~code=580419~തുടരാൻ 580419 കൊടുക്കുക.
+OTP~AX-MEDIFY-S~code=6728~6728 എഴുതിയാൽ നിങ്ങളുടെ അക്കൗണ്ട് തുറക്കും.
+OTP~JD-STRMLY-S~code=913507~പുതിയ ഉപകരണം 913507 ഉപയോഗിച്ച് സ്ഥിരീകരിക്കുക.
+OTP~BP-ZIPRID-S~code=364982~ആശയ്ക്ക് ₹6,000 അയയ്ക്കണോ? അതെ എങ്കിൽ 364982 അമർത്തുക.
+ORDER~VK-ZIPSHP-S~code=-~പാഴ്സൽ 660918 കടയിൽ നിന്ന് എടുക്കുക.
+SERVICE~CP-MEALZO-S~code=-~പുതിയ നിരക്ക് അറിയാൻ 55333 ലേക്ക് സന്ദേശം അയയ്ക്കുക.

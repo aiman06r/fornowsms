@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only for the moment before the first frame. The same values as the default look in :core:design (AppColors.kt). -->
+    <color name="window_background">#F8F4EE</color>
+    <color name="splash_bubble">#6C5CE7</color>
+    <color name="shortcut_background">#EDEAFB</color>
+    <color name="shortcut_ink">#4A36D6</color>
+    <bool name="light_bars">true</bool>
+</resources>

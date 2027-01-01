@@ -1,0 +1,224 @@
+# A second development set for round 3, scored once before the rules saw it. The first score is in docs/build/INTEL.md.
+# Same form as the other tables: KIND~sender~checks~body. Names, numbers and codes are invented.
+## en
+TRANSACTION~VM-HDFCBK-S~in=true;amount=899~Merchant refund of INR 899.00 posted to Credit Card xx7001 on 24-DEC-26. It will adjust against your outstanding.
+TRANSACTION~AD-SBIUPI-S~~UPI txn of Rs.260 to TANVI STORES is under process. If debited, amount will be auto-reversed by 28Dec.
+TRANSACTION~VK-KOTAKB-S~~We could not honour the auto-debit of Rs 1,299 for STREAMLY on 25 Dec as the balance was short.
+TRANSACTION~JM-AXISBK-S~in=false~GBP 18.00 approved on Axis Bank Card no. XX6120 at BRITLIB. Markup fee may apply.
+TRANSACTION~BP-SAMPBK-S~~E-mandate registered: up to Rs 700/month to FITCLUB from a/c *5521, starting 5 Jan.
+TRANSACTION~VM-PNBSMS-S~in=true;amount=6200~Your cheque 221987 has been cleared and Rs 6,200 is available in A/c X3341.
+TRANSACTION~JD-IDFCFB-S~~Pre-authorisation of Rs 2,000 at a fuel pump on card 4410 has been released.
+TRANSACTION~AX-TLGATE-S~in=false;amount=140~NETC: 140 debited at KINI TOLL, MH09XX1200, 24/12 21:14. Avl Bal 60. Recharge soon.
+TRANSACTION~VM-ACMEHR-S~~Salary for Dec-26 has been processed and will reflect in your bank account by 31 Dec.
+TRANSACTION~QP-SAMPBK-T~in=true~Sir, GST refund Rs 14,310 against ARN 27XX11 has come to your current account 0098.
+TRANSACTION~JX-MTFUND-S~in=false;amount=2500~Purchase of units for Rs 2,500 in Bluechip Growth Fund is done at NAV 81.22. Folio 9911XX.
+TRANSACTION~VM-SAMPBK-S~in=false~ATM WDL Rs 3000 frm A/c X5521 on 25/12/26 at Camp Rd. Not u? Call 1800000000
+TRANSACTION~AD-PEYZAP-S~~Aditi Rao is requesting ₹1,450 for "Goa hotel". Pay or ignore in the app.
+TRANSACTION~VK-SAMPBK-S~~Dispute 881220 closed in your favour. The temporary credit of Rs 2,340 is now permanent.
+TRANSACTION~TM-SAMPBK-S~in=false~Annual charge of Rs 590 incl GST recovered from a/c ..5521 towards locker.
+TRANSACTION~BX-SAMPBK-S~~Transfer of Rs 25,000 to Imran Shaikh is scheduled for 1 Jan at 9 am.
+ORDER~JD-FLPKRT-S~~Shipped: Milton bottle + 1 more item. Expected by Mon, Dec 28. Track in app.
+ORDER~VM-AMAZON-S~~Running late: your package will now come on Tuesday. Sorry for the wait.
+ORDER~AX-ECOMEX-S~~Out today: AWB 9000041035, COD Rs 450. Please keep change with you.
+ORDER~VK-DTDCIN-S~~Consignment P55120098 could not be handed over as premises were shut. Reattempt on 26/12.
+ORDER~JD-MYNTRA-S~~Pickup done. Your refund for the kurta starts after a quality check.
+ORDER~AD-IPOSTX-G~~Article EM120099871IN booked at Shivajinagar HO on 24/12, now received at Nagpur NSH.
+ORDER~BP-MEDPLZ-S~~Rx order #4471 is ready. Collect it from our Baner store before 9 pm.
+ORDER~VM-GROFAS-S~~2 items in your basket are out of stock and were removed. The rest will arrive in 12 min.
+ORDER~TX-BLUDRT-S~code=5518~Kindly quote 5518 to the courier person on receiving waybill 60091177231.
+ORDER~JM-SWIGGY-S~~Your biryani is on the bike! Rakesh is 5 min away.
+ORDER~VM-HOMFUR-S~~The sofa will be delivered and fitted on Sunday between 11 and 2. Someone should be at home.
+ORDER~AX-HOPSHP-S~~We cancelled order OD88120 because the seller had no stock. Nothing was charged.
+TRAVEL~VM-IRCTCI-S~~PNR 9000041036, 12780 GOA EXP, 27-12-26, 3A, PUNE-MAO, CNF B2 14,15 Dep 04:25
+TRAVEL~JD-INDIGO-S~~Schedule change: 6E 6114 Pune-Delhi on 28 Dec will depart at 07:50 in place of 06:35.
+TRAVEL~AD-REDBUS-S~~Boarding in 1 hr! Paulo Travels, Wakad bridge 21:40. Seat L4. Driver 9000002222
+TRAVEL~BP-OLACAB-S~~Your driver has arrived. White WagonR 7714. OTP 9031
+TRAVEL~VK-AIRIND-S~~Baggage from AI 852 is on belt 4. Thank you for flying with us.
+TRAVEL~JM-MSRTCB-S~~Shivneri Dadar-Pune 18:30: bus will leave from Bay 7 today.
+TRAVEL~TX-RAILGO-S~~Coach position for 11301 at your station: S5 is 9th from engine.
+TRAVEL~VM-AIRBLU-S~~Web check-in is open for your trip to Kochi (Z8 210). Get your boarding pass now.
+TRAVEL~AX-RAILGO-S~~Your waitlisted ticket 2210098871 did not get a berth. It is cancelled and the fare will be refunded.
+TRAVEL~BP-NIGHTN-S~~See you soon at Lakeview Resort, Lonavala. Your room is ready from 2 PM on 31 Dec. Ref LV5521.
+TRAVEL~VM-MUMETR-S~~Services on Line 1 are running 15 minutes behind because of a signal fault.
+APPOINTMENT~VM-APOLLO-S~~Hello Neha, your consult with Dr Anil Rane (ENT) is at 6:40 pm today. Reach 15 min early.
+APPOINTMENT~JD-PRACTO-S~~Reminder: teeth cleaning at SmileCare, FC Road, tomorrow 12 noon. Reply C to cancel.
+APPOINTMENT~AD-THYROC-S~~Sample collection for Lipid Profile booked. Slot: 27 Dec 6:30-7:30 AM. 12 hr fasting needed.
+APPOINTMENT~VK-URBNCL-S~~Kavya will arrive at 4 PM for your haircut and facial. Please keep a chair and a plug point free.
+APPOINTMENT~JM-VFSGLB-S~~Biometric enrolment for your Schengen visa: 5 Jan, 11:20, VFS Pune. Print this message.
+APPOINTMENT~BX-HYUNDA-S~~We missed you at the workshop yesterday. Shall we rebook your free service for Saturday 10 AM?
+APPOINTMENT~TX-ASKLAB-S~~The home visit planned for 26 Dec stands cancelled due to staff shortage. New slot: 27 Dec 8 AM.
+APPOINTMENT~VM-RTOMAH-G~~LL test slot: 02/01/2027 11:30, RTO Pune MH12. Application 2211XX.
+APPOINTMENT~AD-PVRCIN-S~~Enjoy the show! DUSK LINE, Audi 3, Row H 8-9, 25 Dec 7:15 PM.
+APPOINTMENT~JD-DINEOT-S~~Table for 4 held at Spice Terrace, 8:30 pm on 31 Dec. We keep it for 15 minutes.
+APPOINTMENT~VM-AQUAGR-S~~Service engineer Mahesh will come for RO filter change on 28 Dec before noon.
+BILL~VM-MSEDCL-S~amount=2310~Consumer 1700XX: Dec energy bill of Rs 2,310 generated. Prompt payment date 02-01-27, due 08-01-27.
+BILL~JD-AIRTEL-S~amount=706.82~Postpaid invoice 706.82 for 98XXXX1200 is ready. Pay before 3 Jan to keep services on.
+BILL~AX-SBICRD-S~amount=18450~SBI Card 4402 stmt: Total 18,450.00, Min 922.00, payable by 11/01.
+BILL~VK-BAJFIN-S~amount=3266~EMI 4 of 12 is Rs 3,266. It falls due on 2 Jan for loan 88XX10.
+BILL~BP-LICIND-S~amount=9875~Policy 77XX21: premium Rs 9,875 fell due on 20 Dec. Grace period ends 19 Jan.
+BILL~JM-SOCITY-S~amount=4500~Flat B-704: Q4 maintenance 4,500/- still pending. Interest applies after 31 Dec.
+SERVICE~VM-HDFCBK-S~~Your request to raise UPI limit to Rs 1,00,000 is accepted. It works after 24 hours.
+SERVICE~JD-JIOCRE-S~~Your plan of Rs 299 expires on 28 Dec. Data left: 1.2 GB.
+SERVICE~AD-SAMPBK-S~~From 1 Jan, minimum balance for savings accounts will be Rs 5,000 in metro branches.
+SERVICE~VK-SAMPBK-S~~Card XX1190 has been switched off for online use as per your request.
+SERVICE~JM-UIDAIG-G~~Your Aadhaar was used for authentication at BANK OF NORVA on 25/12 at 10:41.
+SERVICE~BP-EPFOHO-G~~Your passbook balance as on 30/11 is Rs 2,18,400. Contribution for Nov: Rs 3,600.
+SERVICE~VM-STXAVR-S~~Std 5 parents: fancy dress on 5 Jan. Send the costume on the previous day.
+SERVICE~JX-SAMPBK-S~~We noticed a login to NetBanking from a new device in Surat at 22:10.
+SERVICE~AX-PMCCOR-G~~Garbage vehicle will not come to Lane 4 on 26 Dec.
+OFFER~JD-DOMINO-S~~Hungry? Flat 40% off on 2 pizzas, use CHEESY40 till Sunday.
+OFFER~AD-NYKAAA-P~~Pink sale is live. Lipsticks from 199, extra 10% on prepaid.
+OTP~VM-SAMPBK-T~code=440912;amount=3100~440912 authorises Rs 3,100 at KIRTI ELECTRONICS on card 1190. Lapses in 3 min.
+OTP~JD-DIGLKR-G~code=118206~DigiLocker: enter 118206 to continue. Not you? Ignore.
+OTP~+447700900111~code=73310~73310 is what you need to get into your Quill account
+PERSONAL~+919000006001~~Bus missed. Taking the 7.40 one, don't cook for me
+PERSONAL~+919000006002~~Electrician is coming at 5, can you be home?
+PERSONAL~+919000006003~~Paid the rent and light bill, you owe me 6200
+SPAM~+919000006004~~Need money today? Loan up to 5 lakh without CIBIL. Call 9000006004
+SCAM~+919000006005~~Electricity will be cut at 9.30 tonight as last month bill not updated. Call officer 9000006005 now
+## hinglish
+TRANSACTION~VM-SAMPBK-S~in=true;amount=15000~Rs 15000 aapke a/c XX5521 mein NEFT se aaye hain, bhejne wale: Kiran Traders.
+TRANSACTION~JD-PEYZAP-S~~Aapka 340 rupaye ka UPI payment fail ho gaya. Dobara try karein.
+TRANSACTION~AX-SAMPBK-S~~28 Dec ko LIC ke liye Rs 2,100 khate se katenge. Balance rakhein.
+TRANSACTION~AD-PEYZAP-S~~Vikas aapse 500 rupaye maang raha hai. Dena ho to app kholein.
+ORDER~JD-HOPSHP-S~~Aapka order nikal chuka hai, parso tak pahunch jayega. Track karte rahein.
+ORDER~VM-DLVRYS-S~~Address samajh nahi aaya, parcel ruka hua hai. Landmark bhejiye.
+ORDER~AX-TIFNCO-S~~Khana ban raha hai, 25 minute mein aapke darwaze par.
+TRAVEL~VM-RAILGO-S~~PNR 2210098871 confirm ho gaya: S4 berth 32. Gaadi 6:10 pe chhutegi.
+TRAVEL~JD-GOBUSS-S~~Bus aadhe ghante late hai. Naya time 10:15 raat, wahi stop.
+APPOINTMENT~VM-CAREPL-S~~Aaj 5 baje wali doctor ki appointment cancel ho gayi, kal 5 baje aaiye.
+APPOINTMENT~JD-ACSERV-S~~AC theek karne wala technician kal 11 se 1 ke beech aayega.
+BILL~VM-GASGRD-S~amount=615~Gas bill 615 rupaye. Last date 6 Jan hai, uske baad late fee lagegi.
+SERVICE~AD-TELEON-S~~Aapka aaj ka data khatam ho gaya. Raat 12 baje phir se milega.
+PERSONAL~+919000006006~~bhai kal ka plan pakka na? ticket maine book kar di
+## hi
+TRANSACTION~VM-SAMPBK-S~in=false;amount=1500~आपके एटीएम कार्ड से 25/12 को ₹1,500 की निकासी हुई। उपलब्ध शेष ₹9,204।
+TRANSACTION~JD-SAMPBK-S~~₹2,150 का रिफंड आपके कार्ड XX1190 में भेजा जा चुका है, 2 दिन में दिखेगा।
+TRANSACTION~AX-SAMPBK-S~~एसआईपी की किस्त ₹1,000 आपके खाते से 5 जनवरी को ली जाएगी।
+TRANSACTION~VK-PEYZAP-S~in=true;amount=250~वॉलेट में ₹250 जोड़े गए। कुल बैलेंस ₹380।
+TRANSACTION~AD-SAMPBK-S~in=true~आपके बचत खाते में ₹96 ब्याज के जमा हुए।
+TRANSACTION~BP-SAMPBK-S~~भुगतान रुका हुआ है: ₹700, अमित को। बैंक से पुष्टि का इंतजार है।
+ORDER~JD-HOPSHP-S~~आपका ऑर्डर आज शाम तक पहुंचाया जाएगा। कृपया फोन चालू रखें।
+ORDER~VM-DLVRYS-S~~पता अधूरा होने से पार्सल अटका है। कृपया मकान नंबर बताएं।
+ORDER~AX-HOPSHP-S~~आपने जो जूते लौटाए थे, वे हमें मिल गए हैं।
+ORDER~BP-MEDPLZ-S~~दवाइयां दुकान पर तैयार हैं, रात 9 बजे से पहले ले जाएं।
+TRAVEL~VM-RAILGO-S~~12951 मुंबई राजधानी 2 घंटे लेट है, संभावित आगमन 10:35।
+TRAVEL~JD-SKYBLU-S~~दिल्ली की आपकी उड़ान रद्द हो गई है। दूसरी उड़ान चुनें या पैसे वापस लें।
+TRAVEL~AD-CABBEE-S~~आपकी कैब बाहर खड़ी है। सफेद ऑल्टो, नंबर 4321।
+TRAVEL~VK-RAILGO-S~~चार्ट बन गया है: कोच बी2, सीट 41।
+APPOINTMENT~VM-CAREPL-S~~कल सुबह 11 बजे डॉ. शर्मा के पास आपका नंबर 7 है।
+APPOINTMENT~JD-SEVAKN-G~~आधार अपडेट के लिए 29 दिसंबर को 12:30 बजे केंद्र पर आएं।
+APPOINTMENT~AX-AUTOKR-S~~आपकी बाइक की सर्विस शनिवार को है। सुबह 10 बजे तक छोड़ दें।
+BILL~JD-SAMPCC-S~amount=8740~क्रेडिट कार्ड XX1190 का कुल बकाया ₹8,740, न्यूनतम ₹437, नियत तिथि 9 जनवरी।
+BILL~VM-SCHOOL-S~amount=3200~जनवरी की फीस ₹3,200 है, 10 तारीख से पहले जमा कर दें।
+SERVICE~JD-RASHAN-G~~इस महीने का राशन 27 तारीख से मिलेगा। दुकान सुबह 9 से 5 खुली है।
+SERVICE~AX-SAMPBK-S~~आपका नया पता हमारे रिकॉर्ड में दर्ज कर लिया गया है।
+OTP~VM-SAMPBK-T~code=667120~667120 से लॉगिन करें। यह 5 मिनट तक चलेगा, किसी को न दें।
+PERSONAL~+919000006007~~पापा, दवाई ले ली? डॉक्टर ने शाम को बुलाया है
+## mr
+TRANSACTION~VM-SAMPBK-S~in=true;amount=12400~डिसेंबरचा पगार ₹12,400 तुमच्या खात्यात आला आहे.
+TRANSACTION~JD-SAMPBK-S~~₹830 परत करण्यात आले आहेत. कार्ड XX1190 वर दोन दिवसांत दिसतील.
+TRANSACTION~AX-SAMPBK-S~~खात्यात पुरेसे पैसे नसल्याने ₹1,250 चा हप्ता कापता आला नाही.
+ORDER~VM-HOPSHP-S~~तुमची ऑर्डर वाटेत आहे, संध्याकाळपर्यंत मिळेल.
+ORDER~JD-DLVRYS-S~~पत्ता सापडला नाही म्हणून पार्सल परत पाठवत आहोत.
+TRAVEL~VM-RAILGO-S~~डेक्कन क्वीन आज 25 मिनिटे उशिराने धावत आहे.
+TRAVEL~AD-MSRTCB-S~~तुमचे तिकीट निश्चित झाले: पुणे ते सोलापूर, 27 डिसेंबर, सकाळी 7, आसन 14.
+APPOINTMENT~VM-CAREPL-S~~दातांच्या डॉक्टरांची भेट उद्या दुपारी 4 वाजता आहे.
+APPOINTMENT~JD-GASGRD-S~~गॅस शेगडी तपासायला कर्मचारी 28 डिसेंबरला सकाळी येईल.
+BILL~VM-PMCWTR-S~amount=1870~मालमत्ता कर ₹1,870 थकीत आहे. 31 डिसेंबरपूर्वी भरा.
+SERVICE~JD-SAMPBK-S~~तुमचे नवीन चेकबुक पोस्टाने पाठवले आहे.
+PERSONAL~+919000006008~~उद्या लवकर ये, आईला दवाखान्यात न्यायचं आहे
+## gu
+TRANSACTION~VM-SAMPBK-S~in=false;amount=640~કાર્ડ XX1190 થી શિવ મેડિકલમાં ₹640 ની ખરીદી થઈ.
+TRANSACTION~JD-SAMPBK-S~in=true~₹1,180 નું રિફંડ તમારા ખાતામાં આવી ગયું છે.
+TRANSACTION~AX-SAMPBK-S~~5 જાન્યુઆરીએ ₹2,000 નો હપ્તો ખાતામાંથી કપાશે, બેલેન્સ રાખજો.
+TRANSACTION~AD-SAMPBK-S~in=true;amount=21000~તમારો પગાર ₹21,000 જમા થઈ ગયો.
+TRANSACTION~VK-PEYZAP-S~~₹150 મોકલી શકાયા નહીં. થોડી વાર પછી પ્રયત્ન કરો.
+ORDER~VM-HOPSHP-S~~તમારું પાર્સલ આજે 6 વાગ્યા સુધીમાં આવી જશે.
+ORDER~JD-DLVRYS-S~~સરનામું અધૂરું છે, એટલે ડિલિવરી અટકી છે.
+ORDER~AX-HOPSHP-S~~ઓર્ડર રદ થયો છે, કારણ કે માલ સ્ટોકમાં નથી.
+TRAVEL~VM-RAILGO-S~~તમારી ટ્રેન 1 કલાક મોડી છે. નવો સમય 9:40.
+TRAVEL~JD-GOBUSS-S~~ટિકિટ કન્ફર્મ: અમદાવાદથી રાજકોટ, 28 ડિસેમ્બર, સીટ 6.
+APPOINTMENT~VM-CAREPL-S~~આવતીકાલે સવારે 10 વાગ્યે આંખના ડોક્ટરને બતાવવાનું છે.
+APPOINTMENT~JD-ACSERV-S~~એસી રિપેર કરવા માણસ કાલે 3 વાગ્યે આવશે.
+APPOINTMENT~AX-CAREPL-S~~ડૉ. શાહ આજે નહીં મળે. નવી તારીખ 29 ડિસેમ્બર, 11 વાગ્યે.
+BILL~VM-GASGRD-S~amount=540~ગેસનું બિલ ₹540, છેલ્લી તારીખ 4 જાન્યુઆરી.
+BILL~JD-SCHOOL-S~amount=2800~શાળાની ફી ₹2,800 બાકી છે. 5 જાન્યુઆરી પહેલાં ભરી દેજો.
+SERVICE~JD-SAMPBK-S~~તમારું નવું ડેબિટ કાર્ડ ચાલુ થઈ ગયું છે.
+PERSONAL~+919000006009~~મમ્મી, હું ટ્રેનમાં બેસી ગયો. સાંજે વાત કરીએ
+## bn
+TRANSACTION~VM-SAMPBK-S~in=false;amount=2000~এটিএম থেকে ₹2,000 তোলা হয়েছে। অ্যাকাউন্ট XX5521, ব্যালেন্স ₹3,140।
+TRANSACTION~JD-SAMPBK-S~in=true~আপনার বেতন ₹19,500 অ্যাকাউন্টে ঢুকেছে।
+TRANSACTION~AX-SAMPBK-S~~₹1,340 ফেরত দেওয়া হয়েছে, কার্ডে দেখা যাবে 2 দিনে।
+TRANSACTION~VK-PEYZAP-S~~আপনার পেমেন্ট ₹90 আটকে গেছে। একটু পরে আবার দেখুন।
+ORDER~VM-HOPSHP-S~~আপনার অর্ডার আজ বিকেলের মধ্যে পৌঁছে যাবে।
+ORDER~JD-DLVRYS-S~~ঠিকানা খুঁজে না পাওয়ায় পার্সেল ফেরত যাচ্ছে।
+ORDER~AX-HOPSHP-S~~অর্ডার বাতিল হয়েছে, দোকানে মাল নেই।
+TRAVEL~VM-RAILGO-S~~আপনার ট্রেন 45 মিনিট দেরিতে চলছে।
+TRAVEL~JD-GOBUSS-S~~টিকিট পাকা: কলকাতা থেকে শিলিগুড়ি, 27 ডিসেম্বর রাত 8টা, সিট 22।
+APPOINTMENT~VM-CAREPL-S~~আগামীকাল বিকেল 5টায় দাঁতের ডাক্তারের কাছে আপনার নাম লেখা আছে।
+APPOINTMENT~JD-ACSERV-S~~এসি সারাতে মিস্ত্রি শনিবার সকাল 11টায় যাবেন।
+BILL~VM-GASGRD-S~amount=480~গ্যাসের বিল ₹480, শেষ তারিখ 5 জানুয়ারি।
+BILL~JD-SAMPCC-S~amount=6200~ক্রেডিট কার্ডের মোট বকেয়া ₹6,200, ন্যূনতম ₹310, 9 জানুয়ারির মধ্যে দিন।
+SERVICE~JD-SAMPBK-S~~আপনার মোবাইল নম্বর ব্যাঙ্কের খাতায় বদলানো হয়েছে।
+PERSONAL~+919000006010~~বাসে উঠেছি মা, চিন্তা কোরো না
+## pa
+TRANSACTION~VM-SAMPBK-S~in=false;amount=900~ਤੁਹਾਡੇ ਕਾਰਡ XX1190 ਤੋਂ ₹900 ਦੀ ਖਰੀਦਦਾਰੀ ਹੋਈ।
+TRANSACTION~JD-SAMPBK-S~in=true~₹760 ਦਾ ਰਿਫੰਡ ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ ਆ ਗਿਆ ਹੈ।
+TRANSACTION~AX-SAMPBK-S~~5 ਜਨਵਰੀ ਨੂੰ ₹1,500 ਦੀ ਕਿਸ਼ਤ ਖਾਤੇ ਵਿੱਚੋਂ ਕੱਟੀ ਜਾਵੇਗੀ।
+TRANSACTION~VK-PEYZAP-S~~₹220 ਦਾ ਭੁਗਤਾਨ ਅਸਫਲ ਰਿਹਾ।
+ORDER~VM-HOPSHP-S~~ਤੁਹਾਡਾ ਆਰਡਰ ਅੱਜ ਸ਼ਾਮ ਤੱਕ ਪਹੁੰਚ ਜਾਵੇਗਾ।
+ORDER~JD-DLVRYS-S~~ਪਤਾ ਨਾ ਮਿਲਣ ਕਰਕੇ ਪਾਰਸਲ ਵਾਪਸ ਜਾ ਰਿਹਾ ਹੈ।
+TRAVEL~VM-RAILGO-S~~ਤੁਹਾਡੀ ਰੇਲ ਗੱਡੀ 50 ਮਿੰਟ ਲੇਟ ਹੈ।
+TRAVEL~JD-GOBUSS-S~~ਟਿਕਟ ਪੱਕੀ: ਚੰਡੀਗੜ੍ਹ ਤੋਂ ਦਿੱਲੀ, 27 ਦਸੰਬਰ, ਸੀਟ 5.
+APPOINTMENT~VM-CAREPL-S~~ਕੱਲ੍ਹ ਸਵੇਰੇ 10 ਵਜੇ ਅੱਖਾਂ ਦੇ ਡਾਕਟਰ ਕੋਲ ਆਉਣਾ ਹੈ।
+APPOINTMENT~JD-ACSERV-S~~ਏਸੀ ਠੀਕ ਕਰਨ ਵਾਲਾ ਮਕੈਨਿਕ ਕੱਲ੍ਹ 2 ਵਜੇ ਆਵੇਗਾ।
+BILL~VM-GASGRD-S~amount=510~ਗੈਸ ਦਾ ਬਿੱਲ ₹510, ਆਖਰੀ ਤਾਰੀਖ 4 ਜਨਵਰੀ।
+SERVICE~JD-SAMPBK-S~~ਤੁਹਾਡਾ ਨਵਾਂ ਏਟੀਐਮ ਕਾਰਡ ਡਾਕ ਰਾਹੀਂ ਭੇਜ ਦਿੱਤਾ ਹੈ।
+PERSONAL~+919000006011~~ਵੀਰੇ, ਬੱਸ ਅੱਡੇ ਤੇ ਖੜ੍ਹਾ ਹਾਂ, ਲੈਣ ਆ ਜਾ
+## ta
+TRANSACTION~VM-SAMPBK-S~in=false;amount=1200~உங்கள் கார்டு XX1190 மூலம் ₹1,200 வாங்கப்பட்டது.
+TRANSACTION~JD-SAMPBK-S~in=true~சம்பளம் ₹22,000 உங்கள் கணக்கில் வந்துள்ளது.
+TRANSACTION~AX-SAMPBK-S~~₹560 திருப்பி அளிக்கப்பட்டது. 2 நாளில் கணக்கில் தெரியும்.
+ORDER~JD-DLVRYS-S~~முகவரி சரியாக இல்லாததால் பார்சல் நிறுத்தப்பட்டுள்ளது.
+TRAVEL~VM-RAILGO-S~~உங்கள் ரயில் 40 நிமிடம் தாமதமாக இயங்குகிறது.
+APPOINTMENT~JD-ACSERV-S~~ஏசி பழுது பார்க்க ஊழியர் நாளை காலை 11 மணிக்கு வருவார்.
+BILL~VM-GASGRD-S~amount=460~எரிவாயு பில் ₹460, கடைசி தேதி 4 ஜனவரி.
+## te
+TRANSACTION~VM-SAMPBK-S~in=false;amount=750~మీ కార్డు XX1190 తో ₹750 కొనుగోలు జరిగింది.
+TRANSACTION~JD-SAMPBK-S~in=true~మీ జీతం ₹24,000 ఖాతాలో పడింది.
+ORDER~JD-DLVRYS-S~~చిరునామా దొరకనందున పార్సిల్ వెనక్కి వెళ్తోంది.
+TRAVEL~VM-RAILGO-S~~మీ రైలు 35 నిమిషాలు ఆలస్యంగా నడుస్తోంది.
+APPOINTMENT~VM-CAREPL-S~~రేపు ఉదయం 10 గంటలకు కంటి డాక్టర్ దగ్గరకు రావాలి.
+BILL~VM-GASGRD-S~amount=495~గ్యాస్ బిల్లు ₹495, చివరి తేదీ 5 జనవరి.
+## kn
+TRANSACTION~VM-SAMPBK-S~in=false;amount=850~ನಿಮ್ಮ ಕಾರ್ಡ್ XX1190 ನಿಂದ ₹850 ಖರೀದಿ ಆಗಿದೆ.
+TRANSACTION~JD-SAMPBK-S~in=true~ನಿಮ್ಮ ಸಂಬಳ ₹23,000 ಖಾತೆಗೆ ಬಂದಿದೆ.
+ORDER~JD-DLVRYS-S~~ವಿಳಾಸ ಸಿಗದ ಕಾರಣ ಪಾರ್ಸೆಲ್ ವಾಪಸ್ ಹೋಗುತ್ತಿದೆ.
+TRAVEL~VM-RAILGO-S~~ನಿಮ್ಮ ರೈಲು 30 ನಿಮಿಷ ತಡವಾಗಿ ಓಡುತ್ತಿದೆ.
+APPOINTMENT~JD-ACSERV-S~~ಎಸಿ ರಿಪೇರಿ ಮಾಡಲು ಸಿಬ್ಬಂದಿ ನಾಳೆ 11 ಗಂಟೆಗೆ ಬರುತ್ತಾರೆ.
+BILL~VM-GASGRD-S~amount=475~ಗ್ಯಾಸ್ ಬಿಲ್ ₹475, ಕೊನೆಯ ದಿನಾಂಕ ಜನವರಿ 5.
+## ml
+TRANSACTION~VM-SAMPBK-S~in=false;amount=950~നിങ്ങളുടെ കാർഡ് XX1190 ഉപയോഗിച്ച് ₹950 ചെലവഴിച്ചു.
+TRANSACTION~JD-SAMPBK-S~in=true~ശമ്പളം ₹25,000 അക്കൗണ്ടിൽ എത്തി.
+ORDER~JD-DLVRYS-S~~വിലാസം കണ്ടെത്താനാകാത്തതിനാൽ പാഴ്സൽ തിരിച്ചയക്കുന്നു.
+TRAVEL~VM-RAILGO-S~~നിങ്ങളുടെ ട്രെയിൻ 30 മിനിറ്റ് വൈകി ഓടുന്നു.
+APPOINTMENT~JD-ACSERV-S~~എസി നന്നാക്കാൻ ആൾ നാളെ 11 മണിക്ക് വരും.
+BILL~VM-GASGRD-S~amount=505~ഗ്യാസ് ബിൽ ₹505, അവസാന തീയതി ജനുവരി 5.
+## other
+TRANSACTION~VM-SAMPBK-S~in=false;amount=500~ଆପଣଙ୍କ ଏଟିଏମ କାର୍ଡରୁ ₹500 ଉଠାଯାଇଛି।
+TRANSACTION~JD-SAMPBK-S~~₹300 ଫେରସ୍ତ ହୋଇଛି, ଖାତାରେ ଦେଖନ୍ତୁ।
+TRANSACTION~AX-SAMPBK-S~in=true~আপোনাৰ দৰমহা ₹18,000 একাউণ্টত সোমাইছে।
+TRANSACTION~VK-SAMPBK-S~~آپ کی 450 روپے کی ادائیگی ناکام ہو گئی۔
+TRANSACTION~+971500000001~in=false;amount=75~AED 75.00 spent on your card ending 3301 at CARREFOUR. Available limit AED 4,120
+ORDER~VM-HOPSHP-S~~ଘରେ କେହି ନଥିଲେ, କାଲି ପୁଣି ଆସିବୁ।
+ORDER~DHL~~Ihr Paket kommt heute zwischen 14 und 16 Uhr.
+ORDER~CORREOS~~Su paquete no pudo entregarse. Lo intentaremos de nuevo mañana.
+TRAVEL~JD-GOBUSS-S~~আপোনাৰ বাছ ৰাতি 9 বজাত এৰিব, আসন 4।
+TRAVEL~DB-INFO~~ICE 598 heute 20 Minuten später, Gleis 7 statt 5.
+APPOINTMENT~VM-CAREPL-S~~ଡାକ୍ତର ଦାସ କାଲି ସକାଳ 10ଟାରେ ଦେଖିବେ।
+APPOINTMENT~DENTPLUS~~Rappel : rendez-vous chez le dentiste le 29/12 à 14h30.
+BILL~JD-GASGRD-S~amount=520~گیس کا بل 520 روپے، آخری تاریخ 5 جنوری۔
+BILL~ENELSERV~amount=64.20~La sua bolletta di 64,20 EUR scade il 05/01.
+SERVICE~JD-SAMPBK-S~~आपको नयाँ कार्ड बैंकमा तयार छ, लिन आउनुहोस्।
+OTP~WHATSAPP~code=482115~Seu codigo e 482-115. Nao compartilhe.

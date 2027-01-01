@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A dialog that its caller removes at once still fades: the phone plays this on the window. -->
+    <style name="DesignWindow">
+        <item name="android:windowExitAnimation">@anim/design_window_out</item>
+    </style>
+</resources>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="settings_not_stored">ഫോൺ നിറഞ്ഞു. മാറ്റങ്ങൾ സേവ് ചെയ്യാൻ കുറച്ച് സ്ഥലം ഉണ്ടാക്കുക.</string>
+    <string name="update_there">പുതിയ അപ്ഡേറ്റ് ലഭ്യമാണ്</string>
+    <string name="update_now">അപ്ഡേറ്റ് ചെയ്യുക</string>
+    <string name="update_later">പിന്നീട്</string>
+    <string name="update_ready">അപ്ഡേറ്റ് ഡൗൺലോഡ് ചെയ്തു</string>
+    <string name="update_restart">ആപ്പ് റീസ്റ്റാർട്ട് ചെയ്യുക</string>
+    <plurals name="undo_done">
+        <item quantity="one">പൂർത്തിയായി</item>
+        <item quantity="other">പൂർത്തിയായി</item>
+    </plurals>
+    <plurals name="undo_archive">
+        <item quantity="one">ആർക്കൈവ് ചെയ്തു</item>
+        <item quantity="other">%1$d എണ്ണം ആർക്കൈവ് ചെയ്തു</item>
+    </plurals>
+    <plurals name="undo_delete">
+        <item quantity="one">ഇല്ലാതാക്കി</item>
+        <item quantity="other">%1$d എണ്ണം ഇല്ലാതാക്കി</item>
+    </plurals>
+    <plurals name="undo_spam">
+        <item quantity="one">സ്‌പാമിലേക്ക് മാറ്റി</item>
+        <item quantity="other">%1$d എണ്ണം സ്‌പാമിലേക്ക് മാറ്റി</item>
+    </plurals>
+    <plurals name="undo_block">
+        <item quantity="one">ബ്ലോക്ക് ചെയ്തു</item>
+        <item quantity="other">%1$d എണ്ണം ബ്ലോക്ക് ചെയ്തു</item>
+    </plurals>
+    <plurals name="undo_move">
+        <item quantity="one">മാറ്റി</item>
+        <item quantity="other">%1$d എണ്ണം മാറ്റി</item>
+    </plurals>
+    <plurals name="undo_read">
+        <item quantity="one">വായിച്ചതായി അടയാളപ്പെടുത്തി</item>
+        <item quantity="other">%1$d എണ്ണം വായിച്ചതായി അടയാളപ്പെടുത്തി</item>
+    </plurals>
+    <plurals name="undo_ignored">
+        <item quantity="one">അവഗണിച്ചു</item>
+        <item quantity="other">%1$d അവഗണിച്ചു</item>
+    </plurals>
+    <plurals name="undo_pin">
+        <item quantity="one">പിൻ മാറ്റി</item>
+        <item quantity="other">%1$d പിന്നുകൾ മാറ്റി</item>
+    </plurals>
+    <plurals name="undo_mute">
+        <item quantity="one">മ്യൂട്ട് മാറ്റി</item>
+        <item quantity="other">%1$d ചാറ്റുകളുടെ മ്യൂട്ട് മാറ്റി</item>
+    </plurals>
+    <plurals name="undo_reminder_done">
+        <item quantity="one">റിമൈൻഡർ പൂർത്തിയായി</item>
+        <item quantity="other">%1$d റിമൈൻഡറുകൾ പൂർത്തിയായി</item>
+    </plurals>
+    <plurals name="undo_send">
+        <item quantity="one">അയയ്ക്കുന്നു…</item>
+        <item quantity="other">%1$d എണ്ണം അയയ്ക്കുന്നു…</item>
+    </plurals>
+</resources>

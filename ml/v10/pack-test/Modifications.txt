@@ -1,0 +1,1 @@
+pieces.tsv and merges.tsv are a cut of the tokenizer of Gemma 3 270M (Google). model.tflite of this test pack holds random numbers and no Gemma weights. Modified on 26 December 2026.

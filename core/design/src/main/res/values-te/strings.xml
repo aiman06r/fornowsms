@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="common_account">ఖాతా</string>
+    <string name="common_account_credit_card">క్రెడిట్ కార్డ్</string>
+    <string name="common_account_current">కరెంట్ ఖాతా</string>
+    <string name="common_account_debit_card">డెబిట్ కార్డ్</string>
+    <string name="common_account_loan">లోన్</string>
+    <string name="common_account_savings">సేవింగ్స్ ఖాతా</string>
+    <string name="common_account_wallet">వాలెట్</string>
+    <string name="common_all">అన్నీ</string>
+    <string name="common_allow">అనుమతించండి</string>
+    <string name="common_allow_notifications">నోటిఫికేషన్‌లను అనుమతించండి</string>
+    <string name="common_already_here">ఇప్పటికే ఉన్నవి</string>
+    <string name="common_also_restore_my_look_and_settings">నా లుక్, సెట్టింగ్‌లు కూడా రీస్టోర్ చేయండి</string>
+    <string name="common_locks_need_screen_lock">ఈ ఫోన్‌కు స్క్రీన్ లాక్ లేదు, కాబట్టి మీరు లాక్ చేసినవాటిని ఎవరైనా తెరవవచ్చు</string>
+    <string name="common_always_for">%1$s కోసం ఎప్పుడూ ఇలాగే</string>
+    <string name="common_amount">మొత్తం</string>
+    <string name="common_amount_at">%2$s వద్ద %1$s</string>
+    <string name="common_amount_hidden">మొత్తం దాచి ఉంది</string>
+    <string name="common_appointment">అపాయింట్‌మెంట్</string>
+    <string name="common_archive">ఆర్కైవ్ చేయండి</string>
+    <string name="common_archive_place">ఆర్కైవ్</string>
+    <string name="common_as_of">అప్‌డేట్: %1$s</string>
+    <string name="common_audio">ఆడియో</string>
+    <string name="common_auto">ఆటోమేటిక్</string>
+    <string name="common_available">అందుబాటులో ఉంది</string>
+    <string name="common_back">వెనుకకు</string>
+    <string name="common_backup_has_password">ఈ బ్యాకప్‌కు పాస్‌వర్డ్ ఉంది</string>
+    <string name="common_balance">బ్యాలెన్స్</string>
+    <string name="common_balances">బ్యాలెన్స్‌లు</string>
+    <string name="common_bill">బిల్లు</string>
+    <string name="common_bin">ట్రాష్</string>
+    <string name="common_block">బ్లాక్ చేయండి</string>
+    <string name="common_bus">బస్</string>
+    <string name="common_by_time">%1$s లోపు</string>
+    <string name="common_call">కాల్ చేయండి</string>
+    <string name="common_cancel">రద్దు చేయండి</string>
+    <string name="common_category">కేటగిరీ</string>
+    <string name="common_category_bills">బిల్లులు</string>
+    <string name="common_category_insurance">బీమా</string>
+    <string name="common_category_offers">ఆఫర్‌లు</string>
+    <string name="common_category_orders">ఆర్డర్‌లు</string>
+    <string name="common_category_other">ఇతరం</string>
+    <string name="common_category_otp">OTP</string>
+    <string name="common_category_personal">వ్యక్తిగతం</string>
+    <string name="common_category_salary">జీతం</string>
+    <string name="common_category_services">సర్వీస్‌లు</string>
+    <string name="common_category_spam">స్పామ్</string>
+    <string name="common_category_transactions">లావాదేవీలు</string>
+    <string name="common_category_travel">ప్రయాణం</string>
+    <string name="common_chat_look">చాట్ లుక్</string>
+    <string name="common_choose">ఎంచుకోండి</string>
+    <string name="common_choose_a_file">ఫైల్ ఎంచుకోండి</string>
+    <string name="common_close">మూసివేయండి</string>
+    <string name="common_code">కోడ్</string>
+    <string name="common_code_ticket">కోడ్ కార్డ్</string>
+    <string name="common_colour_blue">నీలం</string>
+    <string name="common_colour_green">ఆకుపచ్చ</string>
+    <string name="common_colour_teal">నీలి ఆకుపచ్చ</string>
+    <string name="common_colour_violet">ఊదా</string>
+    <string name="common_confirm_it_is_you">ఇది మీరేనని నిర్ధారించండి</string>
+    <string name="common_contact_card">కాంటాక్ట్ కార్డ్</string>
+    <string name="common_copied">కాపీ అయింది</string>
+    <string name="common_copy">కాపీ చేయండి</string>
+    <string name="common_copy_code">కోడ్ కాపీ</string>
+    <string name="common_copy_pnr">PNR కాపీ చేయండి</string>
+    <string name="common_correct_the_details">వివరాలను సరిచేయండి</string>
+    <string name="common_daily">ప్రతి రోజు</string>
+    <string name="common_date">తేదీ</string>
+    <string name="common_day_by_time">%1$s, %2$s లోపు</string>
+    <plurals name="common_days_late">
+        <item quantity="one">%1$d రోజు ఆలస్యం</item>
+        <item quantity="other">%1$d రోజులు ఆలస్యం</item>
+    </plurals>
+    <plurals name="common_days_left">
+        <item quantity="one">ఇంకా %1$d రోజు ఉంది</item>
+        <item quantity="other">ఇంకా %1$d రోజులు ఉన్నాయి</item>
+    </plurals>
+    <string name="common_delete">తొలగించండి</string>
+    <string name="common_delivery_code">డెలివరీ కోడ్</string>
+    <string name="common_delivery_code_number">డెలివరీ కోడ్ %1$s</string>
+    <string name="common_developer_options">డెవలపర్ ఆప్షన్‌లు</string>
+    <string name="common_done">పూర్తయింది</string>
+    <string name="common_dual_sim">డ్యూయల్ SIM</string>
+    <string name="common_due">చివరి తేదీ</string>
+    <string name="common_due_on">గడువు %1$s</string>
+    <string name="common_enter_key_sends">ఎంటర్ కీ నొక్కితే మెసేజ్ వెళ్తుంది</string>
+    <string name="common_event">ఈవెంట్</string>
+    <string name="common_file">ఫైల్</string>
+    <string name="common_film">సినిమా</string>
+    <string name="common_fix">సరిచేయండి</string>
+    <string name="common_flight">విమానం</string>
+    <string name="common_google_drive">Google Drive</string>
+    <string name="common_hide_codes_in_list">లిస్ట్‌లో కోడ్‌లు దాచండి</string>
+    <string name="common_home_layout">హోమ్ లేఅవుట్</string>
+    <plurals name="common_hours">
+        <item quantity="one">%1$d గం</item>
+        <item quantity="other">%1$d గం</item>
+    </plurals>
+    <string name="common_hours_minutes">%1$d గం %2$d నిమి</string>
+    <string name="common_language">భాష</string>
+    <string name="common_last_day">చివరి రోజు</string>
+    <string name="common_locked">లాక్‌లో ఉంది</string>
+    <string name="common_look">లుక్</string>
+    <string name="common_looking_on_drive">Google Driveలో వెతుకుతోంది</string>
+    <string name="common_mark_all_read">అన్నీ చదివాను</string>
+    <string name="common_mark_done">పూర్తయింది</string>
+    <string name="common_ignore">విస్మరించండి</string>
+    <string name="common_ignored">విస్మరించినవి</string>
+    <string name="common_mark_paid">చెల్లించాను</string>
+    <string name="common_mark_delivered">డెలివరీ అయినట్లు గుర్తు పెట్టండి</string>
+    <string name="common_message">మెసేజ్</string>
+    <string name="common_messages">మెసేజ్‌లు</string>
+    <plurals name="common_minutes">
+        <item quantity="one">%1$d నిమి</item>
+        <item quantity="other">%1$d నిమి</item>
+    </plurals>
+    <string name="common_mode_black">నలుపు</string>
+    <string name="common_mode_dark">డార్క్</string>
+    <string name="common_mode_light">లైట్</string>
+    <string name="common_money">డబ్బు</string>
+    <string name="common_money_is_locked">డబ్బు పేజీ లాక్‌లో ఉంది</string>
+    <string name="common_monthly">ప్రతి నెల</string>
+    <string name="common_more">మరిన్ని</string>
+    <string name="common_move">తరలించండి</string>
+    <string name="common_move_down">కిందికి జరపండి</string>
+    <string name="common_move_up">పైకి జరపండి</string>
+    <string name="common_moves_categories">కేటగిరీలు, మళ్లీ సర్దినవి</string>
+    <string name="common_moves_drive_question">మెసేజ్‌లు దాని Google Drive బ్యాకప్‌లో మాత్రమే ఉన్నాయా?</string>
+    <string name="common_moves_facts">బిల్లులు, ప్రయాణాలు, బ్యాలెన్స్‌లు, మళ్లీ చదివినవి</string>
+    <string name="common_moves_not">ఇవి రావు</string>
+    <string name="common_moves_not_own">స్టార్‌లు, మీ ఫోల్డర్‌లు, మీ రిమైండర్‌లు</string>
+    <string name="common_moves_sms">ఈ ఫోన్‌లోని అన్ని SMSలు</string>
+    <string name="common_mute">మ్యూట్ చేయండి</string>
+    <string name="common_name">పేరు</string>
+    <string name="common_name_or_number">పేరు లేదా నంబర్</string>
+    <string name="common_never">ఎప్పటికీ వద్దు</string>
+    <string name="common_new_message">కొత్త మెసేజ్</string>
+    <string name="common_new_reminder">కొత్త రిమైండర్</string>
+    <string name="common_no">లేదు</string>
+    <string name="common_no_backup_on_drive">Google Driveలో బ్యాకప్ ఏదీ దొరకలేదు</string>
+    <string name="common_no_balance_yet">బ్యాలెన్స్ ఇంకా లేదు</string>
+    <string name="common_no_date">తేదీ లేదు</string>
+    <string name="common_no_internet_connection">ఇంటర్నెట్ కనెక్షన్ లేదు</string>
+    <string name="common_no_messages_yet">ఇంకా మెసేజ్‌లు లేవు</string>
+    <string name="common_no_wifi_connection">Wi-Fi కనెక్షన్ లేదు</string>
+    <string name="common_not_default_app">ఇది మీ డిఫాల్ట్ SMS యాప్ కాదు</string>
+    <string name="common_not_now">ఇప్పుడు వద్దు</string>
+    <string name="common_not_spam">స్పామ్ కాదు</string>
+    <string name="common_not_sure">సందేహం ఉంది</string>
+    <string name="common_nothing_found">ఏమీ దొరకలేదు</string>
+    <string name="common_off">ఆఫ్</string>
+    <string name="common_on_my_way">దారిలో ఉన్నాను</string>
+    <string name="common_on_the_day">అదే రోజు</string>
+    <string name="common_open_settings">సెట్టింగ్‌లు తెరవండి</string>
+    <string name="common_paid">చెల్లించారు</string>
+    <string name="common_pair">%1$s, %2$s</string>
+    <string name="common_parcel_delayed">ఆలస్యం</string>
+    <string name="common_parcel_delivered">డెలివరీ అయింది</string>
+    <string name="common_parcel_on_the_way">దారిలో ఉంది</string>
+    <string name="common_parcel_ordered">ఆర్డర్ అయింది</string>
+    <string name="common_parcel_out">డెలివరీకి బయలుదేరింది</string>
+    <string name="common_parcel_packed">ప్యాక్ అయింది</string>
+    <string name="common_parcel_returned">రిటర్న్ అయింది</string>
+    <string name="common_parcel_shipped">షిప్ అయింది</string>
+    <string name="common_parcels">పార్సిళ్లు</string>
+    <string name="common_password_or_recovery_key">పాస్‌వర్డ్ లేదా రికవరీ కీ</string>
+    <string name="common_payment">పేమెంట్</string>
+    <string name="common_payment_failed">విఫలమైంది</string>
+    <string name="common_payment_pending">పెండింగ్</string>
+    <string name="common_payment_upcoming">త్వరలో</string>
+    <string name="common_percent">%1$d%%</string>
+    <string name="common_photo">ఫోటో</string>
+    <string name="common_pin">పిన్ చేయండి</string>
+    <string name="common_pinned">పిన్ చేసినవి</string>
+    <string name="common_pnr_number">PNR %1$s</string>
+    <string name="common_preset_aurora">అరోరా</string>
+    <string name="common_preset_classic">క్లాసిక్</string>
+    <string name="common_preset_compact">కాంపాక్ట్</string>
+    <string name="common_preset_material">Material You</string>
+    <string name="common_preset_own">మీ సొంతం</string>
+    <string name="common_put_in_spam">స్పామ్</string>
+    <string name="common_reading_the_file">ఫైల్‌ను చదువుతోంది</string>
+    <string name="common_received">వచ్చింది</string>
+    <string name="common_recycle_bin">ట్రాష్</string>
+    <string name="common_remind_at">గుర్తు చేయండి: %1$s</string>
+    <string name="common_remind_me">గుర్తు చేయండి</string>
+    <string name="common_reminders">రిమైండర్</string>
+    <string name="common_remove_named">%1$s: తీసివేయండి</string>
+    <string name="common_remove_star">స్టార్ తీసేయండి</string>
+    <string name="common_reset">రీసెట్ చేయండి</string>
+    <string name="common_restore">రీస్టోర్ చేయండి</string>
+    <string name="common_restore_a_backup">బ్యాకప్ రీస్టోర్ చేయండి</string>
+    <string name="common_route">%1$s నుండి %2$s</string>
+    <string name="common_same_as_app">యాప్ లాగానే</string>
+    <string name="common_same_sim">అదే SIM</string>
+    <string name="common_save">సేవ్ చేయండి</string>
+    <string name="common_scheduled_list">షెడ్యూల్ చేసినవి</string>
+    <string name="common_search">వెతకండి</string>
+    <string name="common_seat">సీట్</string>
+    <string name="common_seats">సీట్లు</string>
+    <string name="common_select">ఎంచుకోండి</string>
+    <string name="common_sender">పంపినవారు</string>
+    <string name="common_set_default_app">SMS యాప్‌గా పెట్టండి</string>
+    <string name="common_set_default_short">సెట్ చేయండి</string>
+    <string name="common_settings">సెట్టింగ్‌లు</string>
+    <string name="common_settings_imported">సెట్టింగ్‌లు ఇంపోర్ట్ అయ్యాయి</string>
+    <string name="common_shortcuts">షార్ట్‌కట్‌లు</string>
+    <string name="common_show">చూపించండి</string>
+    <string name="common_sign_in_to_drive_again">Google Driveలో మళ్లీ సైన్ ఇన్ చేయండి</string>
+    <string name="common_sim">SIM</string>
+    <string name="common_sim_slot">SIM %1$d</string>
+    <string name="common_sms_access_is_off">SMS యాక్సెస్ ఆఫ్‌లో ఉంది</string>
+    <string name="common_sorting_your_sms">మీ SMSలను సర్దుతోంది</string>
+    <string name="common_star">స్టార్ ఇవ్వండి</string>
+    <string name="common_starred_list">స్టార్ చేసినవి</string>
+    <string name="common_tabs_and_categories">ట్యాబ్‌లు, కేటగిరీలు</string>
+    <string name="common_text_size">అక్షరాల సైజు</string>
+    <string name="common_time">సమయం</string>
+    <string name="common_time_left">ఇంకా %1$s ఉంది</string>
+    <string name="common_to_pay">చెల్లించాలి</string>
+    <string name="common_today">ఈ రోజు</string>
+    <string name="common_today_inside">ఈ రోజు</string>
+    <string name="common_tomorrow">రేపు</string>
+    <string name="common_tomorrow_inside">రేపు</string>
+    <string name="common_train">రైలు</string>
+    <string name="common_trip_arriving">చేరుకుంటోంది</string>
+    <string name="common_trip_cancelled">రద్దు</string>
+    <string name="common_trip_confirmed">కన్ఫర్మ్</string>
+    <string name="common_trip_new_time">కొత్త సమయం</string>
+    <string name="common_trip_waiting_list">వెయిటింగ్</string>
+    <string name="common_trips">ప్రయాణాలు</string>
+    <string name="common_try_again">మళ్లీ చేయండి</string>
+    <string name="common_try_our_expense_tracker">మా ఖర్చుల ట్రాకర్‌ను వాడి చూడండి</string>
+    <string name="common_undo">చర్య రద్దు</string>
+    <string name="common_unlock">అన్‌లాక్</string>
+    <string name="common_unlock_file">తెరవండి</string>
+    <string name="common_unlock_money">డబ్బు పేజీని అన్‌లాక్ చేయండి</string>
+    <string name="common_unmute">అన్‌మ్యూట్ చేయండి</string>
+    <string name="common_unpin">అన్‌పిన్</string>
+    <plurals name="common_unread_count">
+        <item quantity="one">చదవనిది %1$d</item>
+        <item quantity="other">చదవనివి %1$d</item>
+    </plurals>
+    <string name="common_unread_messages">చదవనివి</string>
+    <string name="common_video">వీడియో</string>
+    <string name="common_waiting_list_number">వెయిటింగ్ %1$s</string>
+    <string name="common_warn_before_links">లింక్‌లు తెరిచే ముందు హెచ్చరించండి</string>
+    <string name="common_weekly">ప్రతి వారం</string>
+    <string name="common_yesterday">నిన్న</string>
+    <string-array name="common_steps_xiaomi">
+        <item>%1$s యాప్‌కు ఆటోస్టార్ట్ ఆన్ చేయండి</item>
+        <item>యాప్ సమాచారం, బ్యాటరీ సేవర్ తెరిచి, “పరిమితులు లేవు” ఎంచుకోండి</item>
+        <item>ఇటీవలి యాప్‌లు తెరిచి, %1$s యాప్‌ను నొక్కి పట్టి లాక్ చేయండి</item>
+    </string-array>
+    <string-array name="common_steps_samsung">
+        <item>యాప్ సమాచారం, బ్యాటరీ తెరిచి, “అపరిమితం” ఎంచుకోండి</item>
+        <item>బ్యాటరీ, బ్యాక్‌గ్రౌండ్ వినియోగ పరిమితులు తెరిచి, “ఎప్పుడూ నిద్రించని యాప్‌లు” లిస్ట్‌లో %1$s యాప్‌ను జోడించండి</item>
+    </string-array>
+    <string-array name="common_steps_vivo">
+        <item>%1$s యాప్‌కు ఆటోస్టార్ట్ ఆన్ చేయండి</item>
+        <item>బ్యాటరీ, బ్యాక్‌గ్రౌండ్ పవర్ వినియోగం తెరిచి, %1$s యాప్‌ను అనుమతించండి</item>
+        <item>ఇటీవలి యాప్‌లు తెరిచి, %1$s యాప్‌ను లాక్ చేయండి</item>
+    </string-array>
+    <string-array name="common_steps_oppo">
+        <item>%1$s యాప్‌కు ఆటో లాంచ్ ఆన్ చేయండి</item>
+        <item>యాప్ సమాచారం, బ్యాటరీ వినియోగం తెరిచి, బ్యాక్‌గ్రౌండ్ యాక్టివిటీని అనుమతించండి</item>
+        <item>ఇటీవలి యాప్‌లు తెరిచి, %1$s యాప్‌ను లాక్ చేయండి</item>
+    </string-array>
+    <string-array name="common_steps_huawei">
+        <item>యాప్ లాంచ్ తెరిచి, %1$s యాప్‌కు ఆటోమేటిక్ కంట్రోల్ ఆఫ్ చేయండి</item>
+        <item>ఆటో-లాంచ్, సెకండరీ లాంచ్, బ్యాక్‌గ్రౌండ్‌లో రన్ అవ్వడాన్ని అనుమతించండి</item>
+    </string-array>
+    <string-array name="common_steps_transsion">
+        <item>ఫోన్ మాస్టర్ తెరిచి, %1$s యాప్‌కు ఆటోస్టార్ట్ ఆన్ చేయండి</item>
+        <item>యాప్ సమాచారం, బ్యాటరీ తెరిచి, “అపరిమితం” ఎంచుకోండి</item>
+    </string-array>
+    <string-array name="common_steps_other">
+        <item>యాప్ సమాచారం, బ్యాటరీ తెరిచి, “అపరిమితం” ఎంచుకోండి</item>
+        <item>ఉపయోగించకపోతే యాప్ యాక్టివిటీని పాజ్ చేసే ఆప్షన్‌ను ఆఫ్ చేయండి</item>
+    </string-array>
+    <string name="design_copy_code">%1$s కాపీ చేయండి</string>
+    <string name="design_copied_code">%1$s కాపీ అయింది</string>
+    <string name="design_open_message">మెసేజ్‌ను తెరవండి</string>
+    <string name="design_clear">ఖాళీ చేయండి</string>
+    <string name="design_clear_name">%1$s: తీసివేయండి</string>
+    <string name="design_reorder">క్రమం మార్చండి</string>
+    <string name="design_yesterday_inside">నిన్న</string>
+    <string name="design_phone_full">ఫోన్ నిండిపోయింది, కాబట్టి ఏదీ మారలేదు</string>
+    <string name="design_later_time">ఇంకా తర్వాతి సమయం ఎంచుకోండి</string>
+    <string name="design_previous_month">మునుపటి నెల</string>
+    <string name="design_next_month">తర్వాతి నెల</string>
+    <string name="design_hour">గంట</string>
+    <string name="design_minute">నిమిషం</string>
+    <string name="design_step_up">%1$s పెంచండి</string>
+    <string name="design_step_down">%1$s తగ్గించండి</string>
+    <string name="design_cat_food">ఆహారం</string>
+    <string name="design_cat_education">చదువు</string>
+    <string name="design_cat_health">ఆరోగ్యం</string>
+    <string name="design_cat_entertainment">వినోదం</string>
+    <string name="design_cat_shopping">షాపింగ్</string>
+    <string name="design_cat_groceries">కిరాణా</string>
+    <string name="design_cat_fuel">ఇంధనం</string>
+    <string name="design_cat_recharge">రీఛార్జ్</string>
+    <string name="design_cat_upi">UPI</string>
+    <string name="design_cat_transfer">ట్రాన్స్‌ఫర్</string>
+    <string name="design_cat_emi_loan">EMI/లోన్</string>
+    <string name="design_cat_rent">అద్దె</string>
+    <string name="design_cat_cash">నగదు</string>
+    <string name="design_cat_gifts_rewards">గిఫ్ట్‌లు, రివార్డ్‌లు</string>
+    <string name="design_cat_refund">రీఫండ్</string>
+    <string name="design_cat_cashback">క్యాష్‌బ్యాక్</string>
+    <string name="design_cat_part_time_work">పార్ట్-టైమ్ పని</string>
+    <string name="design_cat_commission">కమీషన్</string>
+    <string name="design_cat_interest">వడ్డీ</string>
+    <string name="design_cat_sip_investment">SIP/పెట్టుబడి</string>
+    <string name="design_cat_business">వ్యాపారం</string>
+    <string name="design_cat_pets">పెంపుడు జంతువులు</string>
+    <string name="design_cat_gas">గ్యాస్</string>
+    <string name="design_cat_electricity">కరెంట్</string>
+    <string name="design_cat_internet">ఇంటర్నెట్</string>
+    <string name="design_cat_subscriptions">సబ్‌స్క్రిప్షన్‌లు</string>
+    <string name="design_cat_fitness">ఫిట్‌నెస్</string>
+    <string name="design_cat_personal_care">పర్సనల్ కేర్</string>
+    <string name="design_cat_kids">పిల్లలు</string>
+    <string name="design_cat_household">ఇంటి ఖర్చు</string>
+    <string name="design_cat_repairs">రిపేర్</string>
+    <string name="design_cat_clothing">బట్టలు</string>
+    <string name="design_cat_electronics">ఎలక్ట్రానిక్స్</string>
+    <string name="design_cat_taxi">టాక్సీ</string>
+    <string name="design_cat_medical">వైద్యం</string>
+    <string name="design_cat_donations">విరాళం</string>
+    <string name="design_cat_taxes">పన్ను</string>
+    <string name="design_cat_coffee">కాఫీ</string>
+    <string name="design_cat_sports">ఆటలు</string>
+    <string name="design_cat_gold">బంగారం</string>
+    <string name="design_language">te</string>
+</resources>

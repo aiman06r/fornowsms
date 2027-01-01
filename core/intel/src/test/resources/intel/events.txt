@@ -1,0 +1,22 @@
+# What a booking is: type~sender~text. All invented.
+FILM~VM-NVCINE-S~Booking confirmed! Movie: Monsoon Road, 28 Dec, 7:15 PM, Screen 3, seats H7, H8. Booking ID NV88213.
+FILM~VM-NVTIKT-S~आपकी फिल्म के टिकट बुक हो गए हैं: 28 दिसंबर, शाम 7:15 बजे, सीट F4, F5.
+SHOW~VM-NVTIKT-S~Your concert tickets are confirmed. Asha Rao Live, 28 Dec, 8 PM, seats B12, B13. Booking ID AR44120.
+SHOW~VM-NVTIKT-S~Booking confirmed: comedy show at Rang Hall on 30 Dec, 6 PM. 2 tickets. Booking ID CS1182.
+TABLE~VM-LOTUSK-S~Your table for 4 at Lotus Kitchen is booked for 27 Dec, 8:30 PM. See you there!
+TABLE~VM-LOTUSK-S~लोटस किचन में 4 लोगों का टेबल बुक है, 27 दिसंबर रात 8:30 बजे।
+DOCTOR~VM-LOTUSC-S~Your appointment with Dr Mehta is confirmed on 28 Dec at 5:30 PM, Lotus Clinic.
+DOCTOR~VM-LOTUSL-S~Your blood sample collection is booked for 28 Dec, 7:00 AM. A technician will visit you. Please stay fasting.
+DOCTOR~VM-LOTUSC-S~डॉक्टर शर्मा के साथ आपकी अपॉइंटमेंट 28 दिसंबर को शाम 5:30 बजे पक्की है।
+DOCTOR~VM-LOTUSC-S~டாக்டர் குமார் உடன் உங்கள் சந்திப்பு 28 டிசம்பர் மாலை 5:30 மணிக்கு உறுதி செய்யப்பட்டது.
+DOCTOR~VM-LOTUSC-S~ডাক্তার সেনের সঙ্গে আপনার অ্যাপয়েন্টমেন্ট 28 ডিসেম্বর বিকেল 5:30 টায় নিশ্চিত।
+SERVICE~VM-NVCOOL-S~Your AC service is booked for 28 Dec, 11:00 AM. Technician Ravi will visit. Request no SR88120.
+SERVICE~VM-NVAUTO-S~Your car service booking is confirmed for 28 Dec at 9:30 AM. Booking ID CA7712.
+SERVICE~VM-NVSALN-S~Your appointment at Nova Salon for a haircut is confirmed on 28 Dec, 4:00 PM.
+SERVICE~VM-NVCOOL-S~तुमची एसी सर्व्हिस 28 डिसेंबर सकाळी 11 वाजता बुक झाली आहे. तंत्रज्ञ रवी येतील.
+SERVICE~VM-NVCARE-S~Your car service is booked for 28 Dec, 10:00 AM at our Lake Road workshop. Booking ID CA9921.
+MEETING~VM-NVCLAY-S~Your seat in the pottery workshop is booked for 28 Dec, 4:00 PM. Booking ID PW2210.
+MEETING~VM-NVHIRE-S~Your interview with Nova Tech is scheduled on 28 Dec at 11:00 AM. Venue: Tower B. Ref no NT4471.
+MEETING~VM-NVEDUC-S~Reminder: your webinar is booked for 28 Dec, 6:00 PM. Booking ID WB1204.
+OTHER~VM-NVGOVT-S~Your appointment is confirmed for 28 Dec at 10:15 AM. Token no A1182.
+OTHER~VM-NVPASS-S~Passport appointment confirmed on 28 Dec, 10:15 AM. Bring the original papers. Ref no PS77120.

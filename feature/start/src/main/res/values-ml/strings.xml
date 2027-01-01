@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="start_step">ഘട്ടം %1$d / %2$d</string>
+    <string name="start_continue">തുടരുക</string>
+    <string name="start_skip">സ്കിപ്പ് ചെയ്യുക</string>
+    <string name="start_ok">ശരി</string>
+    <string name="start_language_phone">ഫോണിന്റെ ഭാഷ</string>
+    <string name="start_title_pockets">ഓരോ SMS-ഉം അതിന്റെ സ്ഥാനത്ത്</string>
+    <string name="start_private">നിങ്ങളുടെ SMS ഈ ഫോണിൽത്തന്നെ തരംതിരിക്കുന്നു</string>
+    <string name="start_begin">തുടങ്ങുക</string>
+    <string name="start_tab_school">സ്കൂൾ</string>
+    <string name="start_fact_paid">−₹1,856</string>
+    <string name="start_fact_due">28 ഡിസം</string>
+    <string name="start_fact_train">7:15 AM</string>
+    <string name="start_fact_order">7 PM ആകുമ്പോഴേക്ക്</string>
+    <string name="start_fact_offer">60% കിഴിവ്</string>
+    <string name="start_fact_school">4 ജനു</string>
+    <string name="start_title_compare">നിങ്ങളുടെ പഴയ SMS-ഉം കൂടെ വരും</string>
+    <string name="start_from_other">മുമ്പ്</string>
+    <string name="start_from_organizer_ask">SMS Organizer-ൽ നിന്നാണോ വരുന്നത്?</string>
+    <string name="start_compare">മുമ്പും ശേഷവും താരതമ്യം ചെയ്യുക</string>
+    <string name="start_compare_state">%2$d എണ്ണത്തിൽ %1$d തരംതിരിച്ചു</string>
+    <string name="start_sorted_train">ഡെക്കാൻ ക്വീൻ</string>
+    <string name="start_sorted_food">Swiggy</string>
+    <string name="start_sorted_power_fact">അവസാന തീയതി: 28 ഡിസം</string>
+    <string name="start_sorted_salary_fact">+₹92,500</string>
+    <string name="start_not_moved">സ്റ്റാറുകൾ, ഫോൾഡറുകൾ, റിമൈൻഡറുകൾ</string>
+    <string name="start_not_moved_value">മാറ്റാൻ കഴിയില്ല</string>
+    <string name="start_drive_only">പഴയ SMS Google Drive-ൽ മാത്രമാണോ?</string>
+    <string name="start_drive_by">ജനുവരി 17-നകം വീണ്ടെടുക്കുക</string>
+    <string name="start_rcs_row">RCS ചാറ്റുകൾ</string>
+    <string name="start_rcs_row_value">ആദ്യം ഓഫാക്കുക</string>
+    <string name="start_organizer_title">SMS Organizer-ൽ നിന്ന്</string>
+    <string name="start_drive_text">ആ ബാക്കപ്പ് SMS Organizer-ന് മാത്രമേ തുറക്കാനാകൂ. 2027 ജനുവരി 17-ന് അത് നിർത്തും, അതിനു മുമ്പ് ബാക്കപ്പ് ആദ്യം അവിടെ വീണ്ടെടുക്കുക. പിന്നെ മെസേജുകൾ ഇവിടെ കാണാം.</string>
+    <string name="start_rcs_title">ആദ്യം RCS ഓഫാക്കുക</string>
+    <string-array name="start_rcs_steps">
+        <item>Google Messages-ൽ, മുകളിൽ വലതുവശത്തുള്ള നിങ്ങളുടെ ചിത്രത്തിൽ ടാപ്പ് ചെയ്യുക</item>
+        <item>മെസേജ് ക്രമീകരണം തുറക്കുക, തുടർന്ന് RCS ചാറ്റുകൾ</item>
+        <item>RCS ചാറ്റുകൾ ഓഫാക്കുക</item>
+    </string-array>
+    <string name="start_rcs_text">ഇല്ലെങ്കിൽ, ചില മറുപടികൾ ഈ ആപ്പിൽ എത്തിയേക്കില്ല.</string>
+    <string name="start_rcs_open">Google Messages തുറക്കുക</string>
+    <string name="start_title_look">നിങ്ങളുടെ ഇഷ്ടംപോലെ മാറ്റുക</string>
+    <string name="start_colour_amber">ആംബർ</string>
+    <string name="start_colour_rose">റോസ്</string>
+    <string name="start_colour_graphite">ഗ്രാഫൈറ്റ്</string>
+    <string name="start_sim_name">SIM %1$d പേര്</string>
+    <string name="start_sim_colour">SIM %1$d നിറം മാറ്റുക</string>
+    <string name="start_preview">നിങ്ങളുടെ ഇൻബോക്സിന്റെ പ്രിവ്യൂ</string>
+    <string name="start_mini_person">അമ്മ</string>
+    <string name="start_mini_person_text">1 മണിക്കകം എത്തണേ, എല്ലാവരും വരുന്നുണ്ട്</string>
+    <string name="start_mini_person_time">9:32 AM</string>
+    <string name="start_mini_bank_text">DMart: പണം നൽകി</string>
+    <string name="start_mini_bank_time">9:18 AM</string>
+    <string name="start_mini_power_text">അവസാന തീയതി: 28 ഡിസം, ഇനി 3 ദിവസം</string>
+    <string name="start_mini_power_time">8:55 AM</string>
+    <string name="start_mini_power_amount">₹2,084</string>
+    <string name="start_mini_ask">ഒരു കേക്ക് കൊണ്ടുവരുമോ?</string>
+    <string name="start_mini_order_time">8:40 AM</string>
+    <string name="start_mini_train_text">ഡെക്കാൻ ക്വീൻ, നാളെ</string>
+    <string name="start_mini_train_time">8:12 AM</string>
+    <string name="start_banner_notify">അമ്മയുടെ പുതിയ SMS</string>
+    <string name="start_banner_battery">ഫോൺ സ്ലീപ്പിലായിരുന്നപ്പോൾ വന്നത്</string>
+    <string name="start_contacts_title">കോണ്ടാക്റ്റുകളിലെ പേരുകൾ കാണിക്കാൻ</string>
+    <string name="start_contacts_allow">കോണ്ടാക്റ്റുകൾ അനുവദിക്കുക</string>
+    <string name="start_notify_title">SMS വരുമ്പോൾ അറിയാൻ</string>
+    <string name="start_battery_title">ഫോൺ സ്ലീപ്പിലായാലും SMS കിട്ടാൻ</string>
+    <string name="start_restricted_title">നിയന്ത്രിത ക്രമീകരണങ്ങൾ അനുവദിക്കുക</string>
+    <string-array name="start_restricted_steps">
+        <item>ആപ്പ് വിവരം തുറക്കുക</item>
+        <item>മുകളിൽ വലതുവശത്തുള്ള ⋮ ടാപ്പ് ചെയ്യുക</item>
+        <item>“നിയന്ത്രിത ക്രമീകരണങ്ങൾ അനുവദിക്കുക” ടാപ്പ് ചെയ്യുക</item>
+    </string-array>
+    <string name="start_restricted_open">ആപ്പ് വിവരം തുറക്കുക</string>
+    <string name="start_numbered">%1$d. %2$s</string>
+    <string name="start_import_done">എല്ലാം തരംതിരിച്ചു</string>
+    <string name="start_import_count">%1$s / %2$s</string>
+    <string name="start_import_spoken">%2$s SMS-ൽ %1$s തരംതിരിച്ചു</string>
+    <string name="start_open_inbox">ഇൻബോക്സ് തുറക്കുക</string>
+    <string name="start_restore_where">നിങ്ങളുടെ ബാക്കപ്പുകൾ Documents &gt; Messages എന്ന ഫോൾഡറിലുണ്ട്. ഏറ്റവും പുതിയ ഫയൽ തിരഞ്ഞെടുക്കുക.</string>
+    <string name="start_restore_found">%2$s ഫോണിൽ നിന്ന് %1$s SMS, %3$s</string>
+    <string name="start_restore_new">%1$s എണ്ണം ഇതുവരെ ഈ ഫോണിലില്ല</string>
+    <string name="start_restore_none_new">എല്ലാം നേരത്തേതന്നെ ഈ ഫോണിലുണ്ട്</string>
+    <string name="start_restore_incomplete">ചില ഫോട്ടോകൾ വായിക്കാനായില്ല</string>
+    <string name="start_restore_other">മറ്റൊരു ഫയൽ തിരഞ്ഞെടുക്കുക</string>
+    <string name="start_restore_wrong">ബാക്കപ്പ് തുറക്കാനായില്ല</string>
+    <string name="start_restore_bad">ഈ ഫയൽ ഈ ആപ്പിന്റെ ബാക്കപ്പല്ല</string>
+    <string name="start_restore_newer">ആപ്പിന്റെ പുതിയ പതിപ്പിലാണ് ഈ ബാക്കപ്പ് എടുത്തത്. ആദ്യം ആപ്പ് അപ്ഡേറ്റ് ചെയ്യുക.</string>
+    <string name="start_restore_failed">ബാക്കപ്പ് വീണ്ടെടുക്കാനായില്ല</string>
+    <string name="start_restoring_title">നിങ്ങളുടെ SMS വീണ്ടെടുക്കുന്നു</string>
+</resources>

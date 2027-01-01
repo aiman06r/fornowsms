@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="backup_channel">பேக்கப்</string>
+    <string name="backup_saving">மெசேஜ்களை பேக்கப் எடுக்கிறது</string>
+    <string name="backup_restoring">மெசேஜ்களை மீட்டெடுக்கிறது</string>
+    <string name="backup_stop">நிறுத்து</string>
+</resources>

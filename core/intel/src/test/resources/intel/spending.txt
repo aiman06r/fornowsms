@@ -1,0 +1,159 @@
+# Invented messages. KIND~SENDER~what the message is about~message. "-" = nothing. For a payment it is the spending category.
+## health
+TRANSACTION~VM-HDFCBK-T~Health~Rs.850.00 debited from A/c XX4821 to SUNRISE HOSPITAL on 12-12-26. UPI Ref 512345678901. Not you? Call 18002586161
+TRANSACTION~AX-ICICIT-S~Health~INR 1,240 spent on ICICI Bank Card XX9004 at GREEN CROSS MEDICAL STORE on 14-Dec-26. Avl Lmt INR 88,760
+TRANSACTION~VM-SBIUPI-S~Health~Dear UPI user A/C X4821 debited by 300.0 on date 18Dec26 trf to SAIHOSPITALPUNE Refno 512345678902. If not u? call 1800111109
+TRANSACTION~VM-HDFCBK-T~Health~Sent Rs.450.00 From HDFC Bank A/C *4821 To SHREE PHARMA On 11/12/26 Ref 512345678903 Not You? Call 18002586161
+TRANSACTION~AD-AXISBK-S~Health~INR 2300.00 debited A/c no. XX4821 12-12-26 UPI/P2M/512345678904/LOTUS DENTAL CLINIC. Not you? SMS BLOCKUPI to 919000000002
+TRANSACTION~VM-HDFCBK-T~Health~Rs 640 debited from A/c XX4821 to VPA apollopharmacy@example on 12-12-26 (UPI Ref No 512345678905)
+TRANSACTION~VM-HDFCBK-T~Health~Rs.18,400 debited from A/c XX4821 towards STAR HEALTH INSURANCE on 12-12-26. Ref 512345678906
+TRANSACTION~VM-KOTAKB-S~Health~Sent Rs.500.00 from Kotak Bank AC X4821 to dr.mehta@example on 12-12-26.UPI Ref 512345678907. Not you, https://kotak.com/KBANKT/Fraud
+TRANSACTION~VM-HDFCBK-T~Health~Rs.900 spent on HDFC Bank Card x9004 at CULT FIT on 12-12-26. Avl bal 40,000
+TRANSACTION~VM-HDFCBK-T~Health~Rs.1100 spent on HDFC Bank Card x9004 at IRONHOUSE GYM on 12-12-26. Avl bal 40,000
+APPOINTMENT~VM-APOHOS-S~Health~Your appointment with Dr. Kulkarni is confirmed for 28 Dec 2026 at 10:30 AM at Apollo Hospitals.
+APPOINTMENT~VM-SNRHSP-S~Health~Dear patient, your appointment with Dr. Rane is confirmed for 28 Dec 2026 at 5:15 PM at Sunrise Clinic.
+ORDER~VM-PHRMSY-S~Health~Your PharmEasy order #PE4471 has been shipped and will be delivered by 27 Dec.
+APPOINTMENT~VM-LALPTH-S~Health~Your lab report for visit 88123 is ready. Download it from the website.
+APPOINTMENT~VM-CTYLAB-S~Health~Dear patient, your blood test report is ready. Please collect it from the centre.
+BILL~VM-STARHL-S~Health~Your Star Health policy no. 778812 premium of Rs 12,400 is due on 05-01-2027. Please renew in time.
+## food
+TRANSACTION~VM-HDFCBK-T~Food~Rs.356.00 debited from A/c XX4821 to VPA swiggyupi@example on 12-12-26 (UPI Ref No 512345678911)
+TRANSACTION~AX-ICICIT-S~Food~INR 780 spent on ICICI Bank Card XX9004 at PAPILLON RESTAURANT on 14-Dec-26. Avl Lmt INR 88,760
+TRANSACTION~VM-HDFCBK-T~Food~Sent Rs.120.00 From HDFC Bank A/C *4821 To HOTEL OM SAI On 11/12/26 Ref 512345678912 Not You? Call 18002586161
+TRANSACTION~VM-HDFCBK-T~Food~Sent Rs.60.00 From HDFC Bank A/C *4821 To CITY SCHOOL CANTEEN On 11/12/26 Ref 512345678913 Not You? Call 18002586161
+TRANSACTION~VM-SBIUPI-S~Food~Dear UPI user A/C X4821 debited by 90.0 on date 18Dec26 trf to Amruttulya Chai Refno 512345678914. If not u? call 1800111109
+TRANSACTION~VM-HDFCBK-T~Food~Rs.410 spent on HDFC Bank Card x9004 at LA PINOZ PIZZA on 12-12-26. Avl bal 40,000
+TRANSACTION~VM-HDFCBK-T~Food~Rs.410 spent on your Amazon Pay ICICI Bank Card x9004 at SWIGGY on 12-12-26. Avl bal 40,000
+ORDER~VM-ZOMATO-S~Food~Your Zomato order from Punjabi Rasoi is on the way and will arrive in 20 minutes.
+APPOINTMENT~VM-EZYDNR-S~Food~Your table for 4 at Spice Garden is booked for 28 Dec 2026 at 8:00 PM. Booking ID 77812.
+TRANSACTION~VM-ICICIB-S~Food~ICICI Bank Acct XX821 debited for Rs 240.00 on 05-Dec-26; ANNAPURNA MESS credited. UPI:612345678902. Call 18002662 for dispute.
+## groceries, shopping, fuel
+TRANSACTION~VM-HDFCBK-T~Groceries~Rs.940.00 debited from A/c XX4821 to VPA blinkit.rzp@example on 12-12-26 (UPI Ref No 512345678921)
+TRANSACTION~VM-HDFCBK-T~Groceries~Rs.2,310 spent on Swiggy HDFC Bank Credit Card x9004 at DMART on 12-12-26. Avl bal 40,000
+TRANSACTION~AD-AXISBK-S~Groceries~Spent INR 512 Axis Bank Card no. XX9004 12-12-26 ZEPTO MARKETPLACE Avl Limit: INR 44,000
+TRANSACTION~VM-HDFCBK-T~Groceries~Sent Rs.220.00 From HDFC Bank A/C *4821 To LAXMI KIRANA HOSPITAL ROAD On 11/12/26 Ref 512345678922 Not You? Call 18002586161
+TRANSACTION~VM-HDFCBK-T~Shopping~Rs.1,999 spent on HDFC Bank Card x9004 at MYNTRA DESIGNS on 12-12-26. Avl bal 40,000
+TRANSACTION~VM-HDFCBK-T~Shopping~Rs.4,250 spent on HDFC Bank Card x9004 at FLIPKART INTERNET on 12-12-26. Avl bal 40,000
+TRANSACTION~VM-HDFCBK-T~Fuel~Rs.2,000 spent on HDFC Bank Card x9004 at HOTEL HIGHWAY PETROL PUMP on 12-12-26. Avl bal 40,000
+TRANSACTION~VM-SBIUPI-S~Fuel~Dear UPI user A/C X4821 debited by 500.0 on date 18Dec26 trf to CITYPETROLPUMP Refno 512345678923. If not u? call 1800111109
+ORDER~VM-MYNTRA-S~Shopping~Your Myntra order 7781 has been shipped and will reach you by 29 Dec.
+## travel
+TRANSACTION~VM-HDFCBK-T~Travel~Rs.60.00 debited from A/c XX4821 to DELHI METRO on 12-12-26. UPI Ref 512345678931
+TRANSACTION~VM-HDFCBK-T~Travel~Rs.5,400 spent on HDFC Bank Card x9004 at TAJ HOTEL RESIDENCY on 12-12-26. Avl bal 40,000
+TRANSACTION~VM-HDFCBK-T~Travel~Rs.320 spent on HDFC Bank Card x9004 at UBER INDIA on 12-12-26. Avl bal 40,000
+TRANSACTION~VM-HDFCBK-T~Travel~Sent Rs.40.00 From HDFC Bank A/C *4821 To STATION PARKING On 11/12/26 Ref 512345678932 Not You? Call 18002586161
+TRANSACTION~VM-HDFCBK-T~Travel~Rs.75.00 debited from A/c XX4821 to CITY BUS SERVICE on 12-12-26. UPI Ref 512345678933
+## bills, education, entertainment, rent, loans, investment
+TRANSACTION~VM-HDFCBK-T~Bills~Rs.430.00 debited from A/c XX4821 to METRO WATER BOARD on 12-12-26. UPI Ref 512345678941
+TRANSACTION~VM-HDFCBK-T~Bills~Rs.1,430.00 debited from A/c XX4821 to TORRENT POWER on 12-12-26. UPI Ref 512345678942
+TRANSACTION~VM-HDFCBK-T~Bills~Rs.999 debited from A/c XX4821 to ACT FIBERNET on 12-12-26. UPI Ref 512345678943
+TRANSACTION~VM-HDFCBK-T~Education~Rs.24,000 debited from A/c XX4821 to MODERN PUBLIC SCHOOL on 12-12-26. UPI Ref 512345678944
+TRANSACTION~VM-HDFCBK-T~Education~Rs.52,000 debited from A/c XX4821 to SAHYADRI MEDICAL COLLEGE on 12-12-26. UPI Ref 512345678945
+TRANSACTION~VM-HDFCBK-T~Education~Rs.900 debited from A/c XX4821 to CHEMISTRY COACHING CENTRE on 12-12-26. UPI Ref 512345678946
+TRANSACTION~VM-HDFCBK-T~Entertainment~Rs.199 spent on HDFC Bank Card x9004 at NETFLIX COM on 12-12-26. Avl bal 40,000
+TRANSACTION~VM-HDFCBK-T~Entertainment~Rs.119 debited from A/c XX4821 to JIOSAAVN on 12-12-26. UPI Ref 512345678947
+TRANSACTION~VM-HDFCBK-T~SIP/Investment~Rs.5,000 debited from A/c XX4821 to PARAG PARIKH MUTUAL FUND on 12-12-26. Ref 512345678948
+TRANSACTION~VM-HDFCBK-T~SIP/Investment~Rs.500 debited from A/c XX4821 to SMALLCASE on 12-12-26. Ref 512345678949
+TRANSACTION~VM-HDFCBK-T~EMI/Loan~Rs.6,200 debited from A/c XX4821 towards KREDITBEE on 12-12-26. Ref 512345678950
+TRANSACTION~VM-HDFCBK-T~Rent~Rs.18,000 debited from A/c XX4821 to NOBROKER on 12-12-26. Ref 512345678951
+APPOINTMENT~VM-BMSHOW-S~Entertainment~Your booking for the movie Sagar on 28 Dec 2026 at 7:00 PM is confirmed. Seats F7, F8. Booking ID WX8812.
+SERVICE~VM-MDNSCH-S~Education~Dear parent, the school exam results of class 8 are out. Please meet the class teacher.
+## traps
+TRANSACTION~VM-HDFCBK-T~UPI~Rs.700.00 debited from A/c XX4821 to VPA example1@airtel on 12-12-26 (UPI Ref No 512345678961)
+TRANSACTION~VM-HDFCBK-T~UPI~Rs.700.00 debited from A/c XX4821 to VPA rohan@example on 12-12-26 (UPI Ref No 512345678962). For help visit the medical store of your choice or call 18002586161
+TRANSACTION~VM-HDFCBK-T~Other~Sent Rs.300.00 From HDFC Bank A/C *4821 To PRISTINE HOSPITALITY On 11/12/26 Ref 512345678963 Not You? Call 18002586161
+TRANSACTION~VM-HDFCBK-T~Other~Sent Rs.300.00 From HDFC Bank A/C *4821 To METROPOLITAN TRADING On 11/12/26 Ref 512345678964 Not You? Call 18002586161
+TRANSACTION~VM-HDFCBK-T~Other~Sent Rs.300.00 From HDFC Bank A/C *4821 To ACCREDITED PARTNERS On 11/12/26 Ref 512345678965 Not You? Call 18002586161
+TRANSACTION~VM-HDFCBK-T~Transfer~Rs.9,000.00 debited from A/c XX4821 via NEFT through Internet Banking to ROHAN PATIL on 12-12-26. Ref 512345678966
+OFFER~VM-ZOMATO-P~-~Hungry? Flat 50% off on your next food order. Use code YUMMY50. Order now! T&C apply.
+OFFER~VM-APOPHR-P~-~Flat 20% off on all medicines at Apollo Pharmacy. Use code HEALTH20. T&C apply.
+OTP~VM-ZOMATO-S~-~482913 is your OTP to log in to Zomato. Do not share it with anyone.
+PERSONAL~+919000012345~-~Reached the hospital, doctor will see us at 5
+PERSONAL~+919000012346~-~Shall we order food from the restaurant tonight?
+## orders, bills and reports that are no payment
+ORDER~VM-DLHVRY-S~Health~Your order from Netmeds is out for delivery today. Track: https://dlv.example/x1
+ORDER~VM-DLHVRY-S~-~Your parcel from Rohan Patil is out for delivery today. AWB 7700000456
+ORDER~VM-AMAZON-S~Health~Your Amazon Pharmacy order has been shipped and will be delivered by 27 Dec.
+ORDER~VM-AMAZON-S~Shopping~Your Amazon order of a steel bottle has been shipped and will be delivered by 27 Dec.
+ORDER~VM-ZEPTOO-S~Groceries~Your Zepto order is packed and will arrive in 9 minutes.
+ORDER~VM-SWIGGY-S~Groceries~Your Swiggy Instamart order is on the way and will arrive in 12 minutes.
+ORDER~VM-SPCGDN-S~Food~Your food order 221 from Spice Garden Restaurant is out for delivery.
+BILL~VM-ICICIL-S~Health~Your health insurance policy no. 4471882 premium of Rs 14,200 is due on 05-01-2027. Renew now to stay covered.
+BILL~VM-ICICIL-S~-~Your car insurance policy no. 4471883 premium of Rs 9,200 is due on 05-01-2027. Renew now to stay covered.
+BILL~VM-MDNSCH-S~Education~Dear parent, the school fee of Rs 12,000 for class 5 is due on 05-01-2027.
+BILL~VM-MSEDCL-S~-~Your electricity bill of Rs 1,240 for consumer no. 170012345678 is due on 05-01-2027.
+BILL~VM-CTYHSP-S~Health~Dear patient, your City Hospital bill of Rs 3,400 is due on 05-01-2027.
+APPOINTMENT~VM-CULTFT-S~Health~Your membership is active till 31 March 2027. See you at the centre.
+SERVICE~VM-HDFCBK-S~-~Your new cheque book will reach your branch near City Hospital, Pune.
+SERVICE~VM-NWSAPP-S~-~The road to the hospital is closed for repairs till Sunday.
+SERVICE~VM-AIRTEL-S~-~Your Airtel Wi-Fi visit is complete. Thank you.
+TRANSACTION~VM-HDFCBK-T~Health~Rs.850.00 debited from A/c XX4821 to सूर्या अस्पताल on 12-12-26. UPI Ref 512345678971
+TRANSACTION~VM-HDFCBK-T~Refund~Rs.356.00 credited to A/c XX4821 on 12-12-26 towards refund from SWIGGY. Ref 512345678972
+TRANSACTION~VM-HDFCBK-T~Travel~Rs.1,240 spent on HDFC Bank Card x9004 at IRCTC on 12-12-26. Avl bal 40,000
+TRANSACTION~VM-HDFCBK-T~Food~Rs.240 spent on HDFC Bank Card x9004 at IRCTC ECATERING on 12-12-26. Avl bal 40,000
+TRANSACTION~VM-HDFCBK-T~Cash~Rs.4,000 withdrawn from HDFC Bank ATM at HOSPITAL ROAD on 12-12-26 from A/c XX4821. Avl bal 40,000
+TRANSACTION~VM-PAYTMB-S~Food~Paid Rs.240 to Haldiram from Paytm Wallet on 12-12-26. Order ID 88123
+ORDER~VM-ZOMATO-S~Food~Payment of Rs 420 for your order was successful. Txn ID 77123
+## shapes seen often
+TRANSACTION~JMIDFCFBS~Bills~Thank you for payment of INR 4,000 towards your FIRST Credit Card XX1234 on 03-04-26.
+TRANSACTION~AX-AXISBK-S~Bills~Payment of INR 4,000 has been received towards your Axis Bank Credit Card XX1234 on 03-12-26 - Axis Bank
+TRANSACTION~VM-HDFCBK-S~Bills~DEAR HDFCBANK CARDMEMBER, PAYMENT OF Rs. 4000 RECEIVED TOWARDS YOUR CREDIT CARD ENDING WITH 1234 ON 03-12-2026
+TRANSACTION~VM-ICICIT-S~SIP/Investment~Dear Customer, payment of INR 2,000 towards Example MF is scheduled on 29-Dec-26. Please maintain balance in your ICICI Bank Account XX123.
+BILL~VM-AXISBK-S~SIP/Investment~Dear Customer, your Example MF bill of INR 2,000 is due on 29-12-26 and will be paid by Auto-pay on the due date.
+TRANSACTION~JM-IDFCFB-S~Subscriptions~INR 199 for Google Play will be debited from IDFC FIRST Bank Credit Card XX1234 on 29/12/26 through AutoPay.
+TRANSACTION~JM-IDFCFB-S~Entertainment~Transaction Successful! INR 199 spent on your IDFC FIRST Bank Credit Card ending XX1234 at GOOGLE PLAY on 05-DEC-26.
+BILL~VM-ADANIE-S~-~Dear Customer, online payment of Rs 900 for a/c no. 123456 received on 05/12 - Adani Electricity
+BILL~VM-AIRTEL-S~-~Hi, a payment of Rs 700 is updated against your Airtel Broadband. Thank you.
+BILL~VMWELFORS~Health~Thank you for shopping. View e-bill of Rs 350 - https://wf.example/b1
+BILL~VM-WELFOR-S~Health~Thank you for shopping. View e-bill of Rs 350 - https://wf.example/b1
+TRANSACTION~VM-SBIUPI-S~UPI~Dear SBI UPI User, your A/c X1234-credited by Rs.90 on 05Dec26 transfer from A S EXAMPLE FOOD Ref No 123456789012
+TRANSACTION~VM-SBIUPI-S~Travel~A/c X1234 debited by Rs. 90 on 05/12/26; Example Travel credited. UPI Ref 123456789013
+TRANSACTION~VM-SBIINB-S~Other~Your A/C XX123 is debited by INR 50 on 05/12/26. Avl Bal INR 900.
+TRANSACTION~VM-SWIGGY-S~Food~Your payment for Swiggy order #123 was not successful, any amount debited will be refunded in 5 days.
+ORDER~VM-MYNTRA-S~Shopping~Your return request for the order #123 is accepted. The pickup is planned for 28 Dec.
+SERVICE~VM-STARHL-S~Health~Your claim no. 7781 for the hospital stay is received. We will update you soon.
+APPOINTMENT~VM-TATAMG-S~Health~Thank you for choosing Tata 1mg for your lab test order. Our agent will call you.
+TRANSACTION~VM-ZERODH-S~SIP/Investment~Your Fund bal Rs.500 & Securities bal 0 as on 05-12-26.
+## cases of the review of 27 December
+APPOINTMENT~VM-EYECTR-S~Health~Your eye consultation is confirmed for 8 Jan at 4:30 PM. Ref EY204.
+APPOINTMENT~VM-VACCIN-S~Health~Vaccination appointment booked for 14 Jan, 11 AM. Ref VC815.
+APPOINTMENT~VM-CTYDGN-S~Health~Your diagnostic lab appointment is confirmed for 9 Jan at 8 AM.
+APPOINTMENT~VM-SPCCRT-S~Food~Table for four confirmed at Spice Courtyard on 12 Jan at 8 PM.
+APPOINTMENT~VM-DINOUT-S~Food~Your dinner reservation for two is confirmed for 7:30 PM tomorrow.
+APPOINTMENT~VM-CARSRV-S~-~Your vehicle service appointment is confirmed for Monday at 10 AM.
+APPOINTMENT~VM-DNTCLN-S~Health~Your dental appointment is confirmed for 12 Jan at 5 PM.
+APPOINTMENT~VM-CTYLAB-S~Health~Blood sample collection booked for 7 AM tomorrow.
+BILL~VM-TIFFIN-S~Food~January tiffin subscription Rs 2,400 due on 5 Jan.
+BILL~VM-TUTION-S~Education~Tuition fee Rs 3,500 due by 10 January.
+ORDER~VM-MEDORD-S~Health~Your prescription medicines order MD104 has been dispatched.
+ORDER~VM-LNCHBX-S~Food~Your lunch order FD281 is being prepared. Delivery in 25 minutes.
+ORDER~VM-GROCRY-S~Groceries~Your grocery order GR544 is out for delivery.
+ORDER~VM-BOOKSH-S~Education~Your school textbook order ED617 has shipped.
+ORDER~VM-OPTICL-S~Health~Your spectacles order OP731 will be delivered tomorrow.
+ORDER~VM-LENSKT-S~Health~Your Lenskart order 4400812 has been shipped and will arrive by 30 Dec.
+APPOINTMENT~VM-LENSKT-S~Health~Your eye test at Lenskart, FC Road is booked for 27 Dec at 4 PM. Show this message at the store.
+TRANSACTION~VM-ZENBNK-S~Health~Txn of INR 2,200 authorised at Mehta Opticals. Card 7712. Avl limit INR 61,400.
+TRANSACTION~VM-ZENBNK-S~Health~Rs 4,599 spent on your card ending 7712 at TITAN EYE on 25 Dec.
+TRANSACTION~VM-ZENBNK-S~Shopping~Rs 6,500 spent on your card ending 7712 at TITAN on 25 Dec.
+TRANSACTION~VM-ZENBNK-S~Shopping~Rs 640 spent on your card ending 7712 at Lotus Book Store on 25 Dec.
+BILL~VM-JIOFBR-S~-~Your optical fibre broadband bill of Rs 943 is due on 5 Jan.
+BILL~VM-INSURE-S~Health~Health insurance renewal premium Rs 8,400 due by 28 Jan.
+BILL~VM-CTYHSP-S~Health~Hospital invoice H814 for Rs 1,850 is due on 14 Jan.
+BILL~VM-MDNSCH-S~Education~School term fees Rs 18,500 payable before 20 Jan.
+BILL~VM-MEALBX-S~Food~Monthly meal subscription invoice Rs 2,800 due on 3 Jan.
+OTP~VM-SHOPPY-S~-~Your login OTP is 825104. Valid for 5 minutes.
+TRANSACTION~VM-SHOPPY-S~Other~A/c XX4812 debited by INR 650.00 on 12 Jan.
+TRANSACTION~VM-SHOPPY-S~Refund~Refund of Rs 349 credited to your account ending 4812.
+BILL~VM-SHOPPY-S~-~Credit card statement generated. Total due Rs 4,280 by 22 Jan.
+TRANSACTION~VM-SHOPPY-S~-~Available balance in account XX4812 is Rs 12,480.
+APPOINTMENT~VM-SHOPPY-S~-~Your washing machine repair is scheduled tomorrow.
+TRANSACTION~VM-HDFCBK-S~-~Your available balance is Rs 4,780.
+BILL~VM-CABLTV-S~-~Your cable television renewal is due on 8 Jan.
+TRAVEL~VM-RAILTK-S~-~Your railway ticket is confirmed for 14 Jan.
+TRANSACTION~JM-IDFCFB-S~Subscriptions~Rs.130 debited from A/c XX4821 to GOOGLE PLAY for your monthly subscription on 12-12-26. UPI Ref 512345678947
+BILL~VM-HDFCBK-S~Subscriptions~Your Google Play subscription of Rs 130 will renew on 05-01-2027 by AutoPay from HDFC Bank Card x9004.
+TRANSACTION~VM-HDFCBK-S~Groceries~Rs 499 debited from A/c XX4821 via UPI to FLIPKARTMINUTES.
+TRANSACTION~VM-HDFCBK-S~Groceries~Rs 499 debited from A/c XX4821 via UPI to FLIPKARTGROCERY.
+TRANSACTION~VM-HDFCBK-S~Groceries~Rs 499 debited from A/c XX4821 via UPI to AMAZONNOW.
+TRANSACTION~VM-HDFCBK-S~Health~Rs 499 debited from A/c XX4821 via UPI to AMAZONPHARMACY.
+TRANSACTION~VM-HDFCBK-S~Shopping~Rs 499 debited from A/c XX4821 via UPI to FLIPKART.

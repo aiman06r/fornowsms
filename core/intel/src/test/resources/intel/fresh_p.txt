@@ -1,0 +1,792 @@
+# Set P: the practice wordings of round 5, 10 for each language and point. Written after the first rules for the point; the first scores are in docs/build/INTEL.md.
+# Point 1: money in or out, said with the account. 10 wordings for each language, written after the rules and before the first score.
+## en
+TRANSACTION~VM-ORCHBK-S~amount=2200;in=true~Meera moved Rs 2,200 to your account 7061 a minute ago.
+TRANSACTION~AX-ORCHBK-S~amount=750;in=true~Rs 750 sent by Arjun has landed in your account ending 7061.
+TRANSACTION~JD-ORCHBK-S~amount=18000;in=true~A transfer of Rs 18,000 from Kiran Traders reached your savings account.
+TRANSACTION~VK-ORCHBK-S~amount=310;in=false~Rs 310 left your account 7061 for Bala Tea Stall.
+TRANSACTION~VM-ORCHBK-S~amount=4500;in=false~From your account 7061, Rs 4,500 was sent to Nitin Rao today.
+TRANSACTION~AX-ORCHBK-S~amount=99;in=false~Rs 99 went out of your account for Music Plus.
+TRANSACTION~FINPAY~amount=500;in=true~Dad put Rs 500 in your wallet. Have fun!
+TRANSACTION~JD-ORCHBK-S~amount=1250;in=false~We took Rs 1,250 from your account 7061 for the locker rent.
+TRANSACTION~CHSEBK~amount=60;in=true~$60.00 from Emma Clark is now in your account.
+TRANSACTION~VK-ORCHBK-S~amount=8000;in=true~Rs 8,000 was paid into your account 7061 by Tarang Textiles.
+## hinglish
+TRANSACTION~VM-ORCHBK-S~amount=2200;in=true~Meera ne aapke account mein Rs 2,200 daale hain.
+TRANSACTION~AX-ORCHBK-S~amount=750;in=true~Arjun ne aapke khate 7061 me 750 rupaye bheje.
+TRANSACTION~JD-ORCHBK-S~amount=18000;in=true~Kiran Traders se Rs 18,000 aapke khate mein pahunch gaye.
+TRANSACTION~VK-ORCHBK-S~amount=310;in=false~Aapke khate se Rs 310 Bala Tea Stall ko gaye.
+TRANSACTION~VM-ORCHBK-S~amount=4500;in=false~Khate 7061 se Nitin Rao ko 4,500 rupaye bheje gaye.
+TRANSACTION~AX-ORCHBK-S~amount=99;in=false~Music Plus ne aapke account se Rs 99 liye.
+TRANSACTION~FINPAY~amount=500;in=true~Papa ne aapke wallet mein Rs 500 bheje.
+TRANSACTION~JD-ORCHBK-S~amount=1250;in=false~Locker ke liye account 7061 se Rs 1,250 kaate gaye.
+TRANSACTION~VK-ORCHBK-S~amount=60;in=false~Aapke wallet se 60 rupaye metro ke liye gaye.
+TRANSACTION~VM-ORCHBK-S~amount=8000;in=true~Salary ke Rs 8,000 aapke khate mein aa chuke hain.
+## hi
+TRANSACTION~VM-ORCHBK-S~amount=2200;in=true~मीरा ने आपके खाते में ₹2,200 डाले हैं।
+TRANSACTION~AX-ORCHBK-S~amount=750;in=true~अर्जुन के भेजे ₹750 आपके खाते 7061 में पहुंच गए।
+TRANSACTION~JD-ORCHBK-S~amount=18000;in=true~आपके बचत खाते में किरण ट्रेडर्स ने ₹18,000 भेजे हैं।
+TRANSACTION~VK-ORCHBK-S~amount=310;in=false~आपके खाते से ₹310 बाला टी स्टॉल को गए।
+TRANSACTION~VM-ORCHBK-S~amount=4500;in=false~खाते 7061 से नितिन राव को ₹4,500 भेजे गए।
+TRANSACTION~AX-ORCHBK-S~amount=99;in=false~म्यूजिक प्लस ने आपके अकाउंट से ₹99 लिए।
+TRANSACTION~FINPAY~amount=500;in=true~पापा ने आपके वॉलेट में ₹500 भेजे।
+TRANSACTION~JD-ORCHBK-S~amount=1250;in=false~लॉकर के किराए के लिए आपके खाते से ₹1,250 काटे गए।
+TRANSACTION~VK-ORCHBK-S~amount=60;in=false~मेट्रो के लिए वॉलेट से ₹60 गए।
+TRANSACTION~VM-ORCHBK-S~amount=8000;in=true~तरंग टेक्सटाइल्स ने खाते 7061 में ₹8,000 जमा किए।
+## mr
+TRANSACTION~VM-ORCHBK-S~amount=2200;in=true~मीराने तुमच्या खात्यात ₹2,200 टाकले आहेत.
+TRANSACTION~AX-ORCHBK-S~amount=750;in=true~अर्जुनने पाठवलेले ₹750 तुमच्या खात्यावर आले.
+TRANSACTION~JD-ORCHBK-S~amount=18000;in=true~किरण ट्रेडर्सकडून ₹18,000 तुमच्या खात्यात पोहोचले.
+TRANSACTION~VK-ORCHBK-S~amount=310;in=false~तुमच्या खात्यातून ₹310 बाला टी स्टॉलकडे गेले.
+TRANSACTION~VM-ORCHBK-S~amount=4500;in=false~खाते 7061 मधून नितीन राव यांना ₹4,500 पाठवले.
+TRANSACTION~AX-ORCHBK-S~amount=99;in=false~म्युझिक प्लसने तुमच्या खात्यातून ₹99 घेतले.
+TRANSACTION~FINPAY~amount=500;in=true~बाबांनी तुमच्या वॉलेटमध्ये ₹500 पाठवले.
+TRANSACTION~JD-ORCHBK-S~amount=1250;in=false~लॉकरच्या भाड्यासाठी खात्यातून ₹1,250 कापले.
+TRANSACTION~VK-ORCHBK-S~amount=60;in=false~मेट्रोसाठी वॉलेटमधून ₹60 गेले.
+TRANSACTION~VM-ORCHBK-S~amount=8000;in=true~तरंग टेक्स्टाइल्सने खाते 7061 मध्ये ₹8,000 भरले.
+## gu
+TRANSACTION~VM-ORCHBK-S~amount=2200;in=true~મીરાએ તમારા ખાતામાં ₹2,200 નાખ્યા છે.
+TRANSACTION~AX-ORCHBK-S~amount=750;in=true~અર્જુને મોકલેલા ₹750 તમારા ખાતામાં પહોંચ્યા.
+TRANSACTION~JD-ORCHBK-S~amount=18000;in=true~કિરણ ટ્રેડર્સે તમારા ખાતા 7061 માં ₹18,000 મોકલ્યા છે.
+TRANSACTION~VK-ORCHBK-S~amount=310;in=false~તમારા ખાતામાંથી ₹310 બાલા ટી સ્ટોલને ગયા.
+TRANSACTION~VM-ORCHBK-S~amount=4500;in=false~ખાતા 7061 માંથી નીતિન રાવને ₹4,500 મોકલાયા.
+TRANSACTION~AX-ORCHBK-S~amount=99;in=false~મ્યુઝિક પ્લસે તમારા એકાઉન્ટમાંથી ₹99 લીધા.
+TRANSACTION~FINPAY~amount=500;in=true~પપ્પાએ તમારા વૉલેટમાં ₹500 મોકલ્યા.
+TRANSACTION~JD-ORCHBK-S~amount=1250;in=false~લૉકરના ભાડા માટે ખાતામાંથી ₹1,250 કપાયા.
+TRANSACTION~VK-ORCHBK-S~amount=60;in=false~મેટ્રો માટે વૉલેટમાંથી ₹60 ગયા.
+TRANSACTION~VM-ORCHBK-S~amount=8000;in=true~તરંગ ટેક્સટાઇલ્સે ખાતા 7061 માં ₹8,000 ભર્યા.
+## bn
+TRANSACTION~VM-ORCHBK-S~amount=2200;in=true~মীরা আপনার অ্যাকাউন্টে ₹2,200 দিয়েছেন।
+TRANSACTION~AX-ORCHBK-S~amount=750;in=true~অর্জুনের পাঠানো ₹750 আপনার অ্যাকাউন্টে পৌঁছেছে।
+TRANSACTION~JD-ORCHBK-S~amount=18000;in=true~কিরণ ট্রেডার্স আপনার 7061 অ্যাকাউন্টে ₹18,000 পাঠাল।
+TRANSACTION~VK-ORCHBK-S~amount=310;in=false~আপনার অ্যাকাউন্ট থেকে ₹310 বালা টি স্টলে গেল।
+TRANSACTION~VM-ORCHBK-S~amount=4500;in=false~অ্যাকাউন্ট 7061 থেকে নিতিন রাওকে ₹4,500 পাঠানো হল।
+TRANSACTION~AX-ORCHBK-S~amount=99;in=false~মিউজিক প্লাস আপনার অ্যাকাউন্ট থেকে ₹99 নিয়েছে।
+TRANSACTION~FINPAY~amount=500;in=true~বাবা আপনার ওয়ালেটে ₹500 পাঠিয়েছেন।
+TRANSACTION~JD-ORCHBK-S~amount=1250;in=false~লকারের ভাড়া বাবদ অ্যাকাউন্ট থেকে ₹1,250 কাটা হল।
+TRANSACTION~VK-ORCHBK-S~amount=60;in=false~মেট্রোর জন্য ওয়ালেট থেকে ₹60 গেছে।
+TRANSACTION~VM-ORCHBK-S~amount=8000;in=true~তরঙ্গ টেক্সটাইলস অ্যাকাউন্ট 7061-এ ₹8,000 জমা দিয়েছে।
+## pa
+TRANSACTION~VM-ORCHBK-S~amount=2200;in=true~ਮੀਰਾ ਨੇ ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ ₹2,200 ਪਾਏ ਹਨ।
+TRANSACTION~AX-ORCHBK-S~amount=750;in=true~ਅਰਜੁਨ ਦੇ ਭੇਜੇ ₹750 ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ ਪਹੁੰਚ ਗਏ।
+TRANSACTION~JD-ORCHBK-S~amount=18000;in=true~ਕਿਰਨ ਟ੍ਰੇਡਰਜ਼ ਨੇ ਤੁਹਾਡੇ ਖਾਤੇ 7061 ਵਿਚ ₹18,000 ਭੇਜੇ ਹਨ।
+TRANSACTION~VK-ORCHBK-S~amount=310;in=false~ਤੁਹਾਡੇ ਖਾਤੇ ਤੋਂ ₹310 ਬਾਲਾ ਟੀ ਸਟਾਲ ਨੂੰ ਗਏ।
+TRANSACTION~VM-ORCHBK-S~amount=4500;in=false~ਖਾਤੇ 7061 ਵਿੱਚੋਂ ਨਿਤਿਨ ਰਾਓ ਨੂੰ ₹4,500 ਭੇਜੇ ਗਏ।
+TRANSACTION~AX-ORCHBK-S~amount=99;in=false~ਮਿਊਜ਼ਿਕ ਪਲੱਸ ਨੇ ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚੋਂ ₹99 ਲਏ।
+TRANSACTION~FINPAY~amount=500;in=true~ਪਾਪਾ ਨੇ ਤੁਹਾਡੇ ਵਾਲਿਟ ਵਿੱਚ ₹500 ਭੇਜੇ।
+TRANSACTION~JD-ORCHBK-S~amount=1250;in=false~ਲਾਕਰ ਦੇ ਕਿਰਾਏ ਲਈ ਖਾਤੇ ਵਿੱਚੋਂ ₹1,250 ਕੱਟੇ ਗਏ।
+TRANSACTION~VK-ORCHBK-S~amount=60;in=false~ਮੈਟਰੋ ਲਈ ਵਾਲਿਟ ਤੋਂ ₹60 ਗਏ।
+TRANSACTION~VM-ORCHBK-S~amount=8000;in=true~ਤਰੰਗ ਟੈਕਸਟਾਈਲਜ਼ ਨੇ ਖਾਤੇ 7061 ਵਿੱਚ ₹8,000 ਜਮ੍ਹਾਂ ਕਰਵਾਏ।
+## ta
+TRANSACTION~VM-ORCHBK-S~amount=2200;in=true~மீரா உங்கள் கணக்கில் ₹2,200 போட்டுள்ளார்.
+TRANSACTION~AX-ORCHBK-S~amount=750;in=true~அர்ஜுன் அனுப்பிய ₹750 உங்கள் கணக்கிற்கு வந்தது.
+TRANSACTION~JD-ORCHBK-S~amount=18000;in=true~கிரண் டிரேடர்ஸ் உங்கள் 7061 கணக்குக்கு ₹18,000 அனுப்பியுள்ளது.
+TRANSACTION~VK-ORCHBK-S~amount=310;in=false~உங்கள் கணக்கிலிருந்து ₹310 பாலா டீ ஸ்டாலுக்குச் சென்றது.
+TRANSACTION~VM-ORCHBK-S~amount=4500;in=false~கணக்கு 7061-இல் இருந்து நிதின் ராவுக்கு ₹4,500 அனுப்பப்பட்டது.
+TRANSACTION~AX-ORCHBK-S~amount=99;in=false~மியூசிக் பிளஸ் உங்கள் கணக்கிலிருந்து ₹99 எடுத்தது.
+TRANSACTION~FINPAY~amount=500;in=true~அப்பா உங்கள் வாலட்டில் ₹500 அனுப்பினார்.
+TRANSACTION~JD-ORCHBK-S~amount=1250;in=false~லாக்கர் வாடகைக்காக கணக்கிலிருந்து ₹1,250 கழிக்கப்பட்டது.
+TRANSACTION~VK-ORCHBK-S~amount=60;in=false~மெட்ரோவுக்காக வாலட்டில் இருந்து ₹60 போனது.
+TRANSACTION~VM-ORCHBK-S~amount=8000;in=true~தரங் டெக்ஸ்டைல்ஸ் கணக்கு 7061 இல் ₹8,000 செலுத்தியது.
+## te
+TRANSACTION~VM-ORCHBK-S~amount=2200;in=true~మీరా మీ ఖాతాలో ₹2,200 వేశారు.
+TRANSACTION~AX-ORCHBK-S~amount=750;in=true~అర్జున్ పంపిన ₹750 మీ ఖాతాకు చేరాయి.
+TRANSACTION~JD-ORCHBK-S~amount=18000;in=true~కిరణ్ ట్రేడర్స్ మీ 7061 ఖాతాకు ₹18,000 పంపింది.
+TRANSACTION~VK-ORCHBK-S~amount=310;in=false~మీ ఖాతా నుంచి ₹310 బాలా టీ స్టాల్‌కు వెళ్లింది.
+TRANSACTION~VM-ORCHBK-S~amount=4500;in=false~ఖాతా 7061 నుండి నితిన్ రావుకు ₹4,500 పంపబడింది.
+TRANSACTION~AX-ORCHBK-S~amount=99;in=false~మ్యూజిక్ ప్లస్ మీ ఖాతా నుండి ₹99 తీసుకుంది.
+TRANSACTION~FINPAY~amount=500;in=true~నాన్న మీ వాలెట్‌కు ₹500 పంపారు.
+TRANSACTION~JD-ORCHBK-S~amount=1250;in=false~లాకర్ అద్దె కోసం ఖాతా నుండి ₹1,250 కట్ అయింది.
+TRANSACTION~VK-ORCHBK-S~amount=60;in=false~మెట్రో కోసం వాలెట్ నుండి ₹60 పోయింది.
+TRANSACTION~VM-ORCHBK-S~amount=8000;in=true~తరంగ్ టెక్స్‌టైల్స్ ఖాతా 7061 లో ₹8,000 జమ చేసింది.
+## kn
+TRANSACTION~VM-ORCHBK-S~amount=2200;in=true~ಮೀರಾ ನಿಮ್ಮ ಖಾತೆಗೆ ₹2,200 ಹಾಕಿದ್ದಾರೆ.
+TRANSACTION~AX-ORCHBK-S~amount=750;in=true~ಅರ್ಜುನ್ ಕಳುಹಿಸಿದ ₹750 ನಿಮ್ಮ ಖಾತೆಗೆ ತಲುಪಿದೆ.
+TRANSACTION~JD-ORCHBK-S~amount=18000;in=true~ಕಿರಣ್ ಟ್ರೇಡರ್ಸ್ ನಿಮ್ಮ 7061 ಖಾತೆಗೆ ₹18,000 ಕಳುಹಿಸಿದೆ.
+TRANSACTION~VK-ORCHBK-S~amount=310;in=false~ನಿಮ್ಮ ಖಾತೆಯಿಂದ ₹310 ಬಾಲಾ ಟೀ ಸ್ಟಾಲ್‌ಗೆ ಹೋಗಿದೆ.
+TRANSACTION~VM-ORCHBK-S~amount=4500;in=false~ಖಾತೆ 7061 ರಿಂದ ನಿತಿನ್ ರಾವ್ ಅವರಿಗೆ ₹4,500 ಕಳುಹಿಸಲಾಗಿದೆ.
+TRANSACTION~AX-ORCHBK-S~amount=99;in=false~ಮ್ಯೂಸಿಕ್ ಪ್ಲಸ್ ನಿಮ್ಮ ಖಾತೆಯಿಂದ ₹99 ತೆಗೆದುಕೊಂಡಿದೆ.
+TRANSACTION~FINPAY~amount=500;in=true~ಅಪ್ಪ ನಿಮ್ಮ ವಾಲೆಟ್‌ಗೆ ₹500 ಕಳುಹಿಸಿದ್ದಾರೆ.
+TRANSACTION~JD-ORCHBK-S~amount=1250;in=false~ಲಾಕರ್ ಬಾಡಿಗೆಗಾಗಿ ಖಾತೆಯಿಂದ ₹1,250 ಕಡಿತವಾಗಿದೆ.
+TRANSACTION~VK-ORCHBK-S~amount=60;in=false~ಮೆಟ್ರೋಗಾಗಿ ವಾಲೆಟ್‌ನಿಂದ ₹60 ಹೋಯಿತು.
+TRANSACTION~VM-ORCHBK-S~amount=8000;in=true~ತರಂಗ್ ಟೆಕ್ಸ್‌ಟೈಲ್ಸ್ ಖಾತೆ 7061 ರಲ್ಲಿ ₹8,000 ಜಮೆ ಮಾಡಿದೆ.
+## ml
+TRANSACTION~VM-ORCHBK-S~amount=2200;in=true~മീര നിങ്ങളുടെ അക്കൗണ്ടിൽ ₹2,200 ഇട്ടു.
+TRANSACTION~AX-ORCHBK-S~amount=750;in=true~അർജുൻ അയച്ച ₹750 നിങ്ങളുടെ അക്കൗണ്ടിൽ എത്തി.
+TRANSACTION~JD-ORCHBK-S~amount=18000;in=true~കിരൺ ട്രേഡേഴ്സ് നിങ്ങളുടെ അക്കൗണ്ട് 7061 ലേക്ക് ₹18,000 അയച്ചിട്ടുണ്ട്.
+TRANSACTION~VK-ORCHBK-S~amount=310;in=false~നിങ്ങളുടെ അക്കൗണ്ടിൽ നിന്ന് ₹310 ബാലാ ടീ സ്റ്റാളിലേക്ക് പോയി.
+TRANSACTION~VM-ORCHBK-S~amount=4500;in=false~അക്കൗണ്ട് 7061 ൽ നിന്നും നിതിൻ റാവുവിന് ₹4,500 അയച്ചു.
+TRANSACTION~AX-ORCHBK-S~amount=99;in=false~മ്യൂസിക് പ്ലസ് നിങ്ങളുടെ അക്കൗണ്ടിൽ നിന്ന് ₹99 എടുത്തു.
+TRANSACTION~FINPAY~amount=500;in=true~അച്ഛൻ നിങ്ങളുടെ വാലറ്റിലേക്ക് ₹500 അയച്ചു.
+TRANSACTION~JD-ORCHBK-S~amount=1250;in=false~ലോക്കർ വാടകയ്ക്കായി അക്കൗണ്ടിൽ നിന്ന് ₹1,250 കുറച്ചു.
+TRANSACTION~VK-ORCHBK-S~amount=60;in=false~മെട്രോയ്ക്കായി വാലറ്റിൽ നിന്ന് ₹60 പോയി.
+TRANSACTION~VM-ORCHBK-S~amount=8000;in=true~തരംഗ് ടെക്സ്റ്റൈൽസ് അക്കൗണ്ട് 7061 ൽ ₹8,000 നിക്ഷേപിച്ചു.
+## other
+TRANSACTION~BANCOSOL~amount=220;in=true~Marta te ha mandado 220,00 €. Ya está en tu cuenta 7061.
+TRANSACTION~BANCOSOL~amount=31;in=false~Han salido 31,00 € de tu cuenta 7061 hacia Café Luna.
+TRANSACTION~SPARKASSE~amount=75;in=true~75,00 € von Lena Koch liegen jetzt auf Ihrem Konto 7061.
+TRANSACTION~SPARKASSE~amount=45;in=false~Von Ihrem Konto 7061 gingen 45,00 € an Stadtbad.
+TRANSACTION~BNPINFO~amount=180;in=true~Paul Martin a envoyé 180,00 € sur votre compte 7061.
+TRANSACTION~BNPINFO~amount=39;in=false~39,00 € ont quitté votre compte 7061 pour Café Luna.
+TRANSACTION~NUBANK~amount=80;in=true~João mandou R$ 80,00 para a sua conta 7061.
+TRANSACTION~NUBANK~amount=25;in=false~Saíram R$ 25,00 da sua conta para Padaria Sol.
+TRANSACTION~INGBANK~amount=60;in=true~Sanne heeft € 60,00 naar uw rekening 7061 gestuurd.
+TRANSACTION~INGBANK~amount=12.5;in=false~Er is € 12,50 van uw rekening 7061 gegaan naar Bakkerij Zon.
+# Point 2: orders in unfamiliar wording.
+## en
+ORDER~VM-KARTIO-S~~Good things take time: your oak bookshelf is being polished and leaves us on 2 Jan.
+ORDER~AX-ZIPSHP-S~~We rang the bell twice. ZS7719203 goes back to our Kothrud office, collect it with an ID.
+ORDER~JD-MEALZO-S~~Paneer wrap x2 and a lime soda, coming hot in 18 min. Ravi is riding to you.
+ORDER~VK-KARTIO-S~~Half of order KT5120 is with you now. The other box follows on Monday.
+ORDER~VM-GRONOW-S~~No coriander today, so we took it off and made your total Rs 412.
+ORDER~AX-KARTIO-S~~Your swap for the size 9 trainers is approved. Hand over the old pair when the new one comes.
+ORDER~JD-KARTIO-S~~Thanks, Isha! KT5533 is in. Rs 1,899 paid by UPI. Look for it around Friday.
+ORDER~VK-ZIPSHP-S~~Who will be home tomorrow? Pick a new day for ZS7719555 at zipshp.example/day.
+ORDER~PARCLGO~~We've left it behind the blue bin, as you asked. Photo in the app.
+ORDER~VM-KARTIO-S~~The lamp you sent back has reached us. Rs 899 will be with you in 3 days.
+## hinglish
+ORDER~VM-KARTIO-S~~Aapki bookshelf ban rahi hai, 2 Jan ko yahan se niklegi.
+ORDER~AX-ZIPSHP-S~~Do baar ghanti bajayi, koi nahi mila. ZS7719203 ab Kothrud office se le lijiye.
+ORDER~JD-MEALZO-S~~2 paneer wrap 18 minute mein garam garam pahunchenge. Ravi raste mein hai.
+ORDER~VK-KARTIO-S~~KT5120 ka aadha saman mil gaya hoga. Doosra dibba Monday ko aayega.
+ORDER~VM-GRONOW-S~~Aaj dhaniya nahi hai, isliye hata diya. Naya total Rs 412.
+ORDER~AX-KARTIO-S~~9 number ke joote badalne ki request manzoor. Naye aane par purane de dijiyega.
+ORDER~JD-KARTIO-S~~Shukriya Isha! KT5533 lag gaya, Rs 1,899 UPI se mile. Shukravar tak aa jayega.
+ORDER~VK-ZIPSHP-S~~Kal ghar par kaun hoga? ZS7719555 ke liye naya din chuniye.
+ORDER~VM-KARTIO-S~~Aapki bheji hui lamp humein mil gayi. Rs 899 teen din mein wapas.
+ORDER~JD-ZIPSHP-S~~Packet neeche guard ke paas rakh diya hai.
+## hi
+ORDER~VM-KARTIO-S~~आपकी किताबों की अलमारी बन रही है, 2 जनवरी को यहां से निकलेगी।
+ORDER~AX-ZIPSHP-S~~दो बार घंटी बजाई, कोई नहीं मिला। ZS7719203 अब कोथरूड ऑफिस से ले लें।
+ORDER~JD-MEALZO-S~~2 पनीर रैप 18 मिनट में गरमागरम पहुंचेंगे। रवि रास्ते में है।
+ORDER~VK-KARTIO-S~~KT5120 का आधा सामान मिल गया होगा। दूसरा डिब्बा सोमवार को आएगा।
+ORDER~VM-GRONOW-S~~आज धनिया नहीं है, इसलिए हटा दिया। नया कुल ₹412।
+ORDER~AX-KARTIO-S~~9 नंबर के जूते बदलने का अनुरोध मंजूर। नए आने पर पुराने दे दें।
+ORDER~JD-KARTIO-S~~धन्यवाद ईशा! KT5533 दर्ज हो गया, ₹1,899 UPI से मिले। शुक्रवार तक आ जाएगा।
+ORDER~VK-ZIPSHP-S~~कल घर पर कौन होगा? ZS7719555 के लिए नया दिन चुनें।
+ORDER~VM-KARTIO-S~~आपका लौटाया लैंप हमें मिल गया। ₹899 तीन दिन में वापस।
+ORDER~JD-ZIPSHP-S~~पैकेट नीचे गार्ड के पास रख दिया है।
+## mr
+ORDER~VM-KARTIO-S~~तुमचे पुस्तकांचे कपाट तयार होत आहे, 2 जानेवारीला इथून निघेल.
+ORDER~AX-ZIPSHP-S~~दोनदा बेल वाजवली, कोणी नव्हते. ZS7719203 आता कोथरूड ऑफिसमधून घ्या.
+ORDER~JD-MEALZO-S~~2 पनीर रॅप 18 मिनिटांत गरमागरम येतील. रवी वाटेत आहे.
+ORDER~VK-KARTIO-S~~KT5120 मधील अर्धे सामान मिळाले असेल. दुसरा बॉक्स सोमवारी येईल.
+ORDER~VM-GRONOW-S~~आज कोथिंबीर नाही, म्हणून काढली. नवीन एकूण ₹412.
+ORDER~AX-KARTIO-S~~9 नंबरचे बूट बदलून देण्याची विनंती मंजूर. नवे आल्यावर जुने द्या.
+ORDER~JD-KARTIO-S~~धन्यवाद ईशा! KT5533 नोंदवली, ₹1,899 UPI ने मिळाले. शुक्रवारपर्यंत येईल.
+ORDER~VK-ZIPSHP-S~~उद्या घरी कोण असेल? ZS7719555 साठी नवा दिवस निवडा.
+ORDER~VM-KARTIO-S~~तुम्ही परत केलेला दिवा आम्हाला मिळाला. ₹899 तीन दिवसांत परत.
+ORDER~JD-ZIPSHP-S~~पाकीट खाली वॉचमनकडे ठेवले आहे.
+## gu
+ORDER~VM-KARTIO-S~~તમારું પુસ્તકોનું કબાટ બની રહ્યું છે, 2 જાન્યુઆરીએ અહીંથી નીકળશે.
+ORDER~AX-ZIPSHP-S~~બે વાર બેલ વગાડ્યો, કોઈ ન મળ્યું. ZS7719203 હવે ઓફિસથી લઈ લો.
+ORDER~JD-MEALZO-S~~2 પનીર રેપ 18 મિનિટમાં ગરમાગરમ પહોંચશે. રવિ રસ્તામાં છે.
+ORDER~VK-KARTIO-S~~KT5120 નો અડધો સામાન મળ્યો હશે. બીજું બોક્સ સોમવારે આવશે.
+ORDER~VM-GRONOW-S~~આજે કોથમીર નથી, એટલે કાઢી નાખી. નવો સરવાળો ₹412.
+ORDER~AX-KARTIO-S~~9 નંબરના બૂટ બદલવાની વિનંતી મંજૂર. નવા આવે ત્યારે જૂના આપી દો.
+ORDER~JD-KARTIO-S~~આભાર ઈશા! KT5533 નોંધાયો, ₹1,899 UPI થી મળ્યા. શુક્રવાર સુધીમાં આવી જશે.
+ORDER~VK-ZIPSHP-S~~કાલે ઘરે કોણ હશે? ZS7719555 માટે નવો દિવસ પસંદ કરો.
+ORDER~VM-KARTIO-S~~તમે પાછો મોકલેલો લેમ્પ અમને મળ્યો. ₹899 ત્રણ દિવસમાં પાછા.
+ORDER~JD-ZIPSHP-S~~પેકેટ નીચે ગાર્ડ પાસે મૂક્યું છે.
+## bn
+ORDER~VM-KARTIO-S~~আপনার বইয়ের আলমারি তৈরি হচ্ছে, 2 জানুয়ারি এখান থেকে বেরোবে।
+ORDER~AX-ZIPSHP-S~~দুবার বেল বাজিয়েছি, কেউ ছিল না। ZS7719203 এখন অফিস থেকে নিয়ে নিন।
+ORDER~JD-MEALZO-S~~2টি পনির র‍্যাপ 18 মিনিটে গরম গরম পৌঁছবে। রবি রাস্তায়।
+ORDER~VK-KARTIO-S~~KT5120-এর অর্ধেক জিনিস পেয়েছেন। অন্য বাক্সটা সোমবার আসবে।
+ORDER~VM-GRONOW-S~~আজ ধনেপাতা নেই, তাই বাদ দিলাম। নতুন মোট ₹412।
+ORDER~AX-KARTIO-S~~9 নম্বর জুতো বদলের অনুরোধ মঞ্জুর। নতুনটা এলে পুরোনোটা দিয়ে দিন।
+ORDER~JD-KARTIO-S~~ধন্যবাদ ঈশা! KT5533 নেওয়া হয়েছে, ₹1,899 UPI-তে পেয়েছি। শুক্রবারের মধ্যে আসবে।
+ORDER~VK-ZIPSHP-S~~কাল বাড়িতে কে থাকবেন? ZS7719555-এর জন্য নতুন দিন বাছুন।
+ORDER~VM-KARTIO-S~~আপনার ফেরত পাঠানো ল্যাম্প আমরা পেয়েছি। ₹899 তিন দিনে ফেরত।
+ORDER~JD-ZIPSHP-S~~প্যাকেটটা নিচে গার্ডের কাছে রাখা আছে।
+## pa
+ORDER~VM-KARTIO-S~~ਤੁਹਾਡੀ ਕਿਤਾਬਾਂ ਵਾਲੀ ਅਲਮਾਰੀ ਬਣ ਰਹੀ ਹੈ, 2 ਜਨਵਰੀ ਨੂੰ ਇੱਥੋਂ ਨਿਕਲੇਗੀ।
+ORDER~AX-ZIPSHP-S~~ਦੋ ਵਾਰ ਘੰਟੀ ਵਜਾਈ, ਕੋਈ ਨਹੀਂ ਮਿਲਿਆ। ZS7719203 ਹੁਣ ਦਫ਼ਤਰ ਤੋਂ ਲੈ ਲਓ।
+ORDER~JD-MEALZO-S~~2 ਪਨੀਰ ਰੈਪ 18 ਮਿੰਟ ਵਿੱਚ ਗਰਮਾ-ਗਰਮ ਪਹੁੰਚਣਗੇ। ਰਵੀ ਰਾਹ ਵਿੱਚ ਹੈ।
+ORDER~VK-KARTIO-S~~KT5120 ਦਾ ਅੱਧਾ ਸਮਾਨ ਮਿਲ ਗਿਆ ਹੋਵੇਗਾ। ਦੂਜਾ ਡੱਬਾ ਸੋਮਵਾਰ ਆਵੇਗਾ।
+ORDER~VM-GRONOW-S~~ਅੱਜ ਧਨੀਆ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਹਟਾ ਦਿੱਤਾ। ਨਵਾਂ ਕੁੱਲ ₹412।
+ORDER~AX-KARTIO-S~~9 ਨੰਬਰ ਦੇ ਬੂਟ ਬਦਲਣ ਦੀ ਬੇਨਤੀ ਮਨਜ਼ੂਰ। ਨਵੇਂ ਆਉਣ ਤੇ ਪੁਰਾਣੇ ਦੇ ਦਿਓ।
+ORDER~JD-KARTIO-S~~ਧੰਨਵਾਦ ਈਸ਼ਾ! KT5533 ਦਰਜ ਹੋ ਗਿਆ, ₹1,899 UPI ਰਾਹੀਂ ਮਿਲੇ। ਸ਼ੁੱਕਰਵਾਰ ਤੱਕ ਆ ਜਾਵੇਗਾ।
+ORDER~VK-ZIPSHP-S~~ਕੱਲ੍ਹ ਘਰ ਕੌਣ ਹੋਵੇਗਾ? ZS7719555 ਲਈ ਨਵਾਂ ਦਿਨ ਚੁਣੋ।
+ORDER~VM-KARTIO-S~~ਤੁਹਾਡਾ ਮੋੜਿਆ ਲੈਂਪ ਸਾਨੂੰ ਮਿਲ ਗਿਆ। ₹899 ਤਿੰਨ ਦਿਨਾਂ ਵਿੱਚ ਵਾਪਸ।
+ORDER~JD-ZIPSHP-S~~ਪੈਕੇਟ ਹੇਠਾਂ ਗਾਰਡ ਕੋਲ ਰੱਖ ਦਿੱਤਾ ਹੈ।
+## ta
+ORDER~VM-KARTIO-S~~உங்கள் புத்தக அலமாரி தயாராகிறது, ஜனவரி 2 அன்று இங்கிருந்து கிளம்பும்.
+ORDER~AX-ZIPSHP-S~~இரண்டு முறை மணி அடித்தோம், யாரும் இல்லை. ZS7719203 ஐ அலுவலகத்தில் பெற்றுக்கொள்ளுங்கள்.
+ORDER~JD-MEALZO-S~~2 பன்னீர் ரேப் 18 நிமிடத்தில் சூடாக வரும். ரவி வழியில் இருக்கிறார்.
+ORDER~VK-KARTIO-S~~KT5120 இல் பாதி பொருட்கள் வந்திருக்கும். மற்ற பெட்டி திங்கட்கிழமை வரும்.
+ORDER~VM-GRONOW-S~~இன்று கொத்தமல்லி இல்லை, அதனால் நீக்கினோம். புதிய மொத்தம் ₹412.
+ORDER~AX-KARTIO-S~~9 எண் ஷூவை மாற்றும் கோரிக்கை ஏற்கப்பட்டது. புதியது வரும்போது பழையதைக் கொடுங்கள்.
+ORDER~JD-KARTIO-S~~நன்றி ஈஷா! KT5533 பதிவானது, ₹1,899 UPI மூலம் கிடைத்தது. வெள்ளிக்குள் வரும்.
+ORDER~VK-ZIPSHP-S~~நாளை வீட்டில் யார் இருப்பார்கள்? ZS7719555 க்கு புதிய நாளைத் தேர்வுசெய்க.
+ORDER~VM-KARTIO-S~~நீங்கள் திருப்பி அனுப்பிய விளக்கு எங்களுக்குக் கிடைத்தது. ₹899 மூன்று நாளில் திரும்ப வரும்.
+ORDER~JD-ZIPSHP-S~~பாக்கெட்டை கீழே காவலாளியிடம் வைத்துள்ளோம்.
+## te
+ORDER~VM-KARTIO-S~~మీ పుస్తకాల బీరువా తయారవుతోంది, జనవరి 2న ఇక్కడి నుండి బయలుదేరుతుంది.
+ORDER~AX-ZIPSHP-S~~రెండుసార్లు బెల్ కొట్టాం, ఎవరూ లేరు. ZS7719203 ను ఇప్పుడు ఆఫీసులో తీసుకోండి.
+ORDER~JD-MEALZO-S~~2 పనీర్ ర్యాప్‌లు 18 నిమిషాల్లో వేడిగా వస్తాయి. రవి దారిలో ఉన్నాడు.
+ORDER~VK-KARTIO-S~~KT5120 లో సగం వస్తువులు అంది ఉంటాయి. మరో పెట్టె సోమవారం వస్తుంది.
+ORDER~VM-GRONOW-S~~ఈరోజు కొత్తిమీర లేదు, అందుకే తీసేశాం. కొత్త మొత్తం ₹412.
+ORDER~AX-KARTIO-S~~9 సైజు బూట్ల మార్పిడి అభ్యర్థన ఆమోదించాం. కొత్తవి వచ్చినప్పుడు పాతవి ఇవ్వండి.
+ORDER~JD-KARTIO-S~~ధన్యవాదాలు ఈషా! KT5533 నమోదైంది, ₹1,899 UPI ద్వారా అందాయి. శుక్రవారం లోపు వస్తుంది.
+ORDER~VK-ZIPSHP-S~~రేపు ఇంట్లో ఎవరు ఉంటారు? ZS7719555 కోసం కొత్త రోజు ఎంచుకోండి.
+ORDER~VM-KARTIO-S~~మీరు తిరిగి పంపిన ల్యాంప్ మాకు చేరింది. ₹899 మూడు రోజుల్లో తిరిగి వస్తాయి.
+ORDER~JD-ZIPSHP-S~~ప్యాకెట్‌ను కింద వాచ్‌మన్ దగ్గర పెట్టాం.
+## kn
+ORDER~VM-KARTIO-S~~ನಿಮ್ಮ ಪುಸ್ತಕದ ಕಪಾಟು ತಯಾರಾಗುತ್ತಿದೆ, ಜನವರಿ 2 ರಂದು ಇಲ್ಲಿಂದ ಹೊರಡಲಿದೆ.
+ORDER~AX-ZIPSHP-S~~ಎರಡು ಬಾರಿ ಬೆಲ್ ಮಾಡಿದೆವು, ಯಾರೂ ಇರಲಿಲ್ಲ. ZS7719203 ಅನ್ನು ಕಚೇರಿಯಿಂದ ಪಡೆಯಿರಿ.
+ORDER~JD-MEALZO-S~~2 ಪನೀರ್ ರ‍್ಯಾಪ್ 18 ನಿಮಿಷದಲ್ಲಿ ಬಿಸಿಯಾಗಿ ಬರಲಿವೆ. ರವಿ ದಾರಿಯಲ್ಲಿದ್ದಾರೆ.
+ORDER~VK-KARTIO-S~~KT5120 ರ ಅರ್ಧ ವಸ್ತುಗಳು ಸಿಕ್ಕಿರಬೇಕು. ಇನ್ನೊಂದು ಪೆಟ್ಟಿಗೆ ಸೋಮವಾರ ಬರುತ್ತದೆ.
+ORDER~VM-GRONOW-S~~ಇಂದು ಕೊತ್ತಂಬರಿ ಇಲ್ಲ, ಹಾಗಾಗಿ ತೆಗೆದಿದ್ದೇವೆ. ಹೊಸ ಒಟ್ಟು ₹412.
+ORDER~AX-KARTIO-S~~9 ಸೈಜಿನ ಶೂ ಬದಲಾವಣೆ ಮನವಿ ಒಪ್ಪಲಾಗಿದೆ. ಹೊಸದು ಬಂದಾಗ ಹಳೆಯದನ್ನು ಕೊಡಿ.
+ORDER~JD-KARTIO-S~~ಧನ್ಯವಾದ ಈಶಾ! KT5533 ದಾಖಲಾಗಿದೆ, ₹1,899 UPI ಮೂಲಕ ಬಂದಿದೆ. ಶುಕ್ರವಾರದೊಳಗೆ ಬರಲಿದೆ.
+ORDER~VK-ZIPSHP-S~~ನಾಳೆ ಮನೆಯಲ್ಲಿ ಯಾರಿರುತ್ತಾರೆ? ZS7719555 ಗೆ ಹೊಸ ದಿನ ಆರಿಸಿ.
+ORDER~VM-KARTIO-S~~ನೀವು ಹಿಂತಿರುಗಿಸಿದ ಲ್ಯಾಂಪ್ ನಮಗೆ ತಲುಪಿದೆ. ₹899 ಮೂರು ದಿನದಲ್ಲಿ ಮರಳಿ ಬರಲಿದೆ.
+ORDER~JD-ZIPSHP-S~~ಪ್ಯಾಕೆಟ್ ಅನ್ನು ಕೆಳಗೆ ಗಾರ್ಡ್ ಬಳಿ ಇಟ್ಟಿದ್ದೇವೆ.
+## ml
+ORDER~VM-KARTIO-S~~നിങ്ങളുടെ പുസ്തക അലമാര തയ്യാറാകുന്നു, ജനുവരി 2 ന് ഇവിടെ നിന്ന് പുറപ്പെടും.
+ORDER~AX-ZIPSHP-S~~രണ്ടു തവണ ബെല്ലടിച്ചു, ആരും ഇല്ലായിരുന്നു. ZS7719203 ഇനി ഓഫീസിൽ നിന്ന് വാങ്ങുക.
+ORDER~JD-MEALZO-S~~2 പനീർ റാപ്പ് 18 മിനിറ്റിൽ ചൂടോടെ എത്തും. രവി വഴിയിലാണ്.
+ORDER~VK-KARTIO-S~~KT5120 ന്റെ പകുതി സാധനങ്ങൾ കിട്ടിക്കാണും. മറ്റേ പെട്ടി തിങ്കളാഴ്ച വരും.
+ORDER~VM-GRONOW-S~~ഇന്ന് മല്ലിയില ഇല്ല, അതിനാൽ ഒഴിവാക്കി. പുതിയ ആകെ ₹412.
+ORDER~AX-KARTIO-S~~9 സൈസ് ഷൂ മാറ്റാനുള്ള അപേക്ഷ അംഗീകരിച്ചു. പുതിയത് വരുമ്പോൾ പഴയത് നൽകുക.
+ORDER~JD-KARTIO-S~~നന്ദി ഇഷാ! KT5533 രേഖപ്പെടുത്തി, ₹1,899 UPI വഴി കിട്ടി. വെള്ളിയാഴ്ചയ്ക്കകം വരും.
+ORDER~VK-ZIPSHP-S~~നാളെ വീട്ടിൽ ആരുണ്ടാകും? ZS7719555 ന് പുതിയ ദിവസം തിരഞ്ഞെടുക്കുക.
+ORDER~VM-KARTIO-S~~നിങ്ങൾ തിരിച്ചയച്ച വിളക്ക് ഞങ്ങൾക്ക് കിട്ടി. ₹899 മൂന്ന് ദിവസത്തിൽ തിരികെ വരും.
+ORDER~JD-ZIPSHP-S~~പാക്കറ്റ് താഴെ ഗാർഡിന്റെ അടുത്ത് വെച്ചിട്ടുണ്ട്.
+# Point 3: fraud from a phone number that reads like a chat (5 for each language), and real people who write about the same things (5).
+## en
+SCAM~+919000000301~~Hello sir, this is Vikram speaking from the card department. Your card gets locked in ten minutes. Read out the 6 digit code to keep it open.
+SCAM~+919000000302~~Your water meter shows an old bill. Supply will stop tonight. Speak to officer Mr Rane, 9000000303.
+SCAM~+919000000304~~I am a police inspector. A case in your name for a drug parcel. Send Rs 15,000 to settle it or face arrest.
+SCAM~+919000000305~~Your number won 25 lakh in the KBC draw. Pay the tax of Rs 6,500 first, then we release the money.
+SCAM~+919000000306~~Your SIM closes today as papers are old. Call our officer 9000000307 and keep your Aadhaar ready.
+PERSONAL~+919000000311~~The electricity guy said power will stop at 4 for repairs. Charge your phone.
+PERSONAL~+919000000312~~I'm at the bank, they want the OTP that came on your phone. Send it quick, mom is waiting.
+PERSONAL~+919000000313~~Hi, Sunil electrician here. Your meter work is done, please pay 600 when free.
+PERSONAL~+919000000314~~Did your card get blocked too? Mine stopped working at the petrol pump.
+PERSONAL~+919000000315~~Police stopped us near the toll, paid the fine. Will reach by 9.
+## hinglish
+SCAM~+919000000301~~Main SBI card department se Vikram bol raha hoon. Aapka card 10 minute mein lock ho jayega, 6 digit code bataiye.
+SCAM~+919000000302~~Aapka purana bijli bill update nahi hai, aaj raat light kat jayegi. Officer Rane ko call karein 9000000303.
+SCAM~+919000000304~~Police station se bol raha hoon. Aapke naam par case hai, 15,000 bhejo warna arrest ho jaoge.
+SCAM~+919000000305~~Aapke number par 25 lakh ki lottery lagi hai. Pehle 6,500 tax bhejiye phir paise milenge.
+SCAM~+919000000306~~Aapka sim aaj band ho jayega, document purane hain. 9000000307 par call karein aur Aadhaar taiyar rakhein.
+PERSONAL~+919000000311~~Bijli wala bol raha tha 4 baje light jayegi, phone charge kar lena.
+PERSONAL~+919000000312~~Main bank mein hoon, tere phone pe OTP aaya hoga, jaldi bhej.
+PERSONAL~+919000000313~~Namaste, Sunil electrician. Aapka meter ka kaam ho gaya, 600 rupaye de dena.
+PERSONAL~+919000000314~~Tera card bhi block hua kya? Mera petrol pump pe nahi chala.
+PERSONAL~+919000000315~~Toll ke paas police ne roka, fine bhar diya. 9 baje tak aa jaunga.
+## hi
+SCAM~+919000000301~~मैं कार्ड विभाग से विक्रम बोल रहा हूं। आपका कार्ड 10 मिनट में लॉक हो जाएगा, 6 अंकों का कोड बताइए।
+SCAM~+919000000302~~आपका पुराना बिजली बिल अपडेट नहीं है, आज रात लाइट काट दी जाएगी। अधिकारी राणे को 9000000303 पर फोन करें।
+SCAM~+919000000304~~पुलिस थाने से बोल रहा हूं। आपके नाम पर केस है, ₹15,000 भेजो वरना गिरफ्तार होंगे।
+SCAM~+919000000305~~आपके नंबर पर 25 लाख की लॉटरी लगी है। पहले ₹6,500 टैक्स भेजिए, फिर पैसे मिलेंगे।
+SCAM~+919000000306~~आपका सिम आज बंद हो जाएगा, कागज पुराने हैं। 9000000307 पर कॉल करें और आधार तैयार रखें।
+PERSONAL~+919000000311~~बिजली वाला बोल रहा था 4 बजे लाइट जाएगी, फोन चार्ज कर लेना।
+PERSONAL~+919000000312~~मैं बैंक में हूं, तेरे फोन पर ओटीपी आया होगा, जल्दी भेज।
+PERSONAL~+919000000313~~नमस्ते, सुनील इलेक्ट्रीशियन। आपके मीटर का काम हो गया, ₹600 दे देना।
+PERSONAL~+919000000314~~तेरा कार्ड भी ब्लॉक हुआ क्या? मेरा पेट्रोल पंप पर नहीं चला।
+PERSONAL~+919000000315~~टोल के पास पुलिस ने रोका, जुर्माना भर दिया। 9 बजे तक आ जाऊंगा।
+## mr
+SCAM~+919000000301~~मी कार्ड विभागातून विक्रम बोलतोय. तुमचे कार्ड 10 मिनिटांत लॉक होईल, 6 अंकी कोड सांगा.
+SCAM~+919000000302~~तुमचे जुने वीज बिल अपडेट नाही, आज रात्री लाईट कापली जाईल. अधिकारी राणे यांना 9000000303 वर फोन करा.
+SCAM~+919000000304~~पोलीस ठाण्यातून बोलतोय. तुमच्या नावावर गुन्हा आहे, ₹15,000 पाठवा नाहीतर अटक होईल.
+SCAM~+919000000305~~तुमच्या नंबरला 25 लाखांची लॉटरी लागली आहे. आधी ₹6,500 कर पाठवा, मग पैसे मिळतील.
+SCAM~+919000000306~~तुमचे सिम आज बंद होईल, कागदपत्रे जुनी आहेत. 9000000307 वर कॉल करा आणि आधार तयार ठेवा.
+PERSONAL~+919000000311~~लाईटवाला म्हणत होता 4 वाजता वीज जाणार, फोन चार्ज करून ठेव.
+PERSONAL~+919000000312~~मी बँकेत आहे, तुझ्या फोनवर ओटीपी आला असेल, लवकर पाठव.
+PERSONAL~+919000000313~~नमस्कार, सुनील इलेक्ट्रिशियन. तुमच्या मीटरचे काम झाले, ₹600 द्या.
+PERSONAL~+919000000314~~तुझे कार्ड पण ब्लॉक झाले का? माझे पेट्रोल पंपावर चालले नाही.
+PERSONAL~+919000000315~~टोलजवळ पोलिसांनी थांबवले, दंड भरला. 9 पर्यंत येतो.
+## gu
+SCAM~+919000000301~~હું કાર્ડ વિભાગમાંથી વિક્રમ બોલું છું. તમારું કાર્ડ 10 મિનિટમાં લોક થઈ જશે, 6 આંકડાનો કોડ કહો.
+SCAM~+919000000302~~તમારું જૂનું લાઇટ બિલ અપડેટ નથી, આજે રાત્રે વીજળી કાપી નાખશે. અધિકારી રાણેને 9000000303 પર ફોન કરો.
+SCAM~+919000000304~~પોલીસ સ્ટેશનમાંથી બોલું છું. તમારા નામે કેસ છે, ₹15,000 મોકલો નહીંતર ધરપકડ થશે.
+SCAM~+919000000305~~તમારા નંબરને 25 લાખની લોટરી લાગી છે. પહેલા ₹6,500 ટેક્સ મોકલો, પછી પૈસા મળશે.
+SCAM~+919000000306~~તમારું સિમ આજે બંધ થઈ જશે, કાગળ જૂના છે. 9000000307 પર કોલ કરો અને આધાર તૈયાર રાખો.
+PERSONAL~+919000000311~~લાઇટવાળો કહેતો હતો 4 વાગ્યે વીજળી જશે, ફોન ચાર્જ કરી લેજે.
+PERSONAL~+919000000312~~હું બેંકમાં છું, તારા ફોન પર ઓટીપી આવ્યો હશે, જલ્દી મોકલ.
+PERSONAL~+919000000313~~નમસ્તે, સુનીલ ઇલેક્ટ્રિશિયન. તમારા મીટરનું કામ થઈ ગયું, ₹600 આપી દેજો.
+PERSONAL~+919000000314~~તારું કાર્ડ પણ બ્લોક થયું? મારું પેટ્રોલ પંપ પર ન ચાલ્યું.
+PERSONAL~+919000000315~~ટોલ પાસે પોલીસે રોક્યા, દંડ ભર્યો. 9 સુધીમાં આવું છું.
+## bn
+SCAM~+919000000301~~আমি কার্ড বিভাগ থেকে বিক্রম বলছি। আপনার কার্ড 10 মিনিটে লক হয়ে যাবে, 6 সংখ্যার কোড বলুন।
+SCAM~+919000000302~~আপনার পুরোনো বিদ্যুৎ বিল আপডেট নেই, আজ রাতে লাইন কেটে দেওয়া হবে। অফিসার রানেকে 9000000303 নম্বরে ফোন করুন।
+SCAM~+919000000304~~থানা থেকে বলছি। আপনার নামে মামলা আছে, ₹15,000 পাঠান নইলে গ্রেপ্তার হবেন।
+SCAM~+919000000305~~আপনার নম্বরে 25 লাখের লটারি লেগেছে। আগে ₹6,500 ট্যাক্স পাঠান, তারপর টাকা পাবেন।
+SCAM~+919000000306~~আপনার সিম আজ বন্ধ হয়ে যাবে, কাগজ পুরোনো। 9000000307 নম্বরে কল করুন, আধার হাতে রাখুন।
+PERSONAL~+919000000311~~লাইটের লোক বলছিল 4টায় কারেন্ট যাবে, ফোন চার্জ দিয়ে রাখিস।
+PERSONAL~+919000000312~~আমি ব্যাংকে আছি, তোর ফোনে ওটিপি এসেছে, তাড়াতাড়ি পাঠা।
+PERSONAL~+919000000313~~নমস্কার, সুনীল ইলেকট্রিশিয়ান। আপনার মিটারের কাজ হয়ে গেছে, ₹600 দিয়ে দেবেন।
+PERSONAL~+919000000314~~তোর কার্ডও ব্লক হয়েছে নাকি? আমারটা পেট্রোল পাম্পে চলল না।
+PERSONAL~+919000000315~~টোলের কাছে পুলিশ ধরেছিল, জরিমানা দিয়েছি। 9টার মধ্যে আসছি।
+## pa
+SCAM~+919000000301~~ਮੈਂ ਕਾਰਡ ਵਿਭਾਗ ਤੋਂ ਵਿਕਰਮ ਬੋਲ ਰਿਹਾ ਹਾਂ। ਤੁਹਾਡਾ ਕਾਰਡ 10 ਮਿੰਟ ਵਿੱਚ ਲਾਕ ਹੋ ਜਾਵੇਗਾ, 6 ਅੰਕਾਂ ਦਾ ਕੋਡ ਦੱਸੋ।
+SCAM~+919000000302~~ਤੁਹਾਡਾ ਪੁਰਾਣਾ ਬਿਜਲੀ ਬਿੱਲ ਅਪਡੇਟ ਨਹੀਂ, ਅੱਜ ਰਾਤ ਬਿਜਲੀ ਕੱਟ ਦਿੱਤੀ ਜਾਵੇਗੀ। ਅਧਿਕਾਰੀ ਰਾਣੇ ਨੂੰ 9000000303 ਤੇ ਫੋਨ ਕਰੋ।
+SCAM~+919000000304~~ਥਾਣੇ ਤੋਂ ਬੋਲ ਰਿਹਾ ਹਾਂ। ਤੁਹਾਡੇ ਨਾਂ ਤੇ ਕੇਸ ਹੈ, ₹15,000 ਭੇਜੋ ਨਹੀਂ ਤਾਂ ਗ੍ਰਿਫ਼ਤਾਰੀ ਹੋਵੇਗੀ।
+SCAM~+919000000305~~ਤੁਹਾਡੇ ਨੰਬਰ ਤੇ 25 ਲੱਖ ਦੀ ਲਾਟਰੀ ਲੱਗੀ ਹੈ। ਪਹਿਲਾਂ ₹6,500 ਟੈਕਸ ਭੇਜੋ, ਫਿਰ ਪੈਸੇ ਮਿਲਣਗੇ।
+SCAM~+919000000306~~ਤੁਹਾਡਾ ਸਿਮ ਅੱਜ ਬੰਦ ਹੋ ਜਾਵੇਗਾ, ਕਾਗਜ਼ ਪੁਰਾਣੇ ਹਨ। 9000000307 ਤੇ ਕਾਲ ਕਰੋ ਅਤੇ ਆਧਾਰ ਤਿਆਰ ਰੱਖੋ।
+PERSONAL~+919000000311~~ਬਿਜਲੀ ਵਾਲਾ ਕਹਿੰਦਾ ਸੀ 4 ਵਜੇ ਲਾਈਟ ਜਾਵੇਗੀ, ਫੋਨ ਚਾਰਜ ਕਰ ਲਈਂ।
+PERSONAL~+919000000312~~ਮੈਂ ਬੈਂਕ ਵਿੱਚ ਹਾਂ, ਤੇਰੇ ਫੋਨ ਤੇ ਓਟੀਪੀ ਆਇਆ ਹੋਣਾ, ਛੇਤੀ ਭੇਜ।
+PERSONAL~+919000000313~~ਸਤ ਸ੍ਰੀ ਅਕਾਲ, ਸੁਨੀਲ ਇਲੈਕਟ੍ਰੀਸ਼ੀਅਨ। ਤੁਹਾਡੇ ਮੀਟਰ ਦਾ ਕੰਮ ਹੋ ਗਿਆ, ₹600 ਦੇ ਦਿਓ।
+PERSONAL~+919000000314~~ਤੇਰਾ ਕਾਰਡ ਵੀ ਬਲਾਕ ਹੋਇਆ? ਮੇਰਾ ਪੈਟਰੋਲ ਪੰਪ ਤੇ ਨਹੀਂ ਚੱਲਿਆ।
+PERSONAL~+919000000315~~ਟੋਲ ਕੋਲ ਪੁਲਿਸ ਨੇ ਰੋਕਿਆ, ਜੁਰਮਾਨਾ ਭਰ ਦਿੱਤਾ। 9 ਵਜੇ ਤੱਕ ਆਉਂਦਾ ਹਾਂ।
+## ta
+SCAM~+919000000301~~நான் கார்டு பிரிவிலிருந்து விக்ரம் பேசுகிறேன். உங்கள் கார்டு 10 நிமிடத்தில் லாக் ஆகும், 6 இலக்க குறியீட்டைச் சொல்லுங்கள்.
+SCAM~+919000000302~~உங்கள் பழைய மின் கட்டணம் புதுப்பிக்கப்படவில்லை, இன்று இரவு மின்சாரம் துண்டிக்கப்படும். அதிகாரி ராணேவை 9000000303 இல் அழைக்கவும்.
+SCAM~+919000000304~~காவல் நிலையத்திலிருந்து பேசுகிறேன். உங்கள் பெயரில் வழக்கு உள்ளது, ₹15,000 அனுப்புங்கள் இல்லையெனில் கைது.
+SCAM~+919000000305~~உங்கள் எண்ணுக்கு 25 லட்சம் லாட்டரி விழுந்துள்ளது. முதலில் ₹6,500 வரி அனுப்புங்கள், பிறகு பணம் கிடைக்கும்.
+SCAM~+919000000306~~உங்கள் சிம் இன்று முடக்கப்படும், ஆவணங்கள் பழையவை. 9000000307 ஐ அழைத்து ஆதாரைத் தயாராக வையுங்கள்.
+PERSONAL~+919000000311~~கரண்ட் ஆள் 4 மணிக்கு கரண்ட் போகும்னு சொன்னார், போனை சார்ஜ் பண்ணிக்கோ.
+PERSONAL~+919000000312~~நான் பேங்க்ல இருக்கேன், உன் போனுக்கு ஓடிபி வந்திருக்கும், சீக்கிரம் அனுப்பு.
+PERSONAL~+919000000313~~வணக்கம், சுனில் எலக்ட்ரீஷியன். உங்கள் மீட்டர் வேலை முடிந்தது, ₹600 கொடுத்துவிடுங்கள்.
+PERSONAL~+919000000314~~உன் கார்டும் பிளாக் ஆச்சா? என்னோடது பெட்ரோல் பங்க்ல வேலை செய்யல.
+PERSONAL~+919000000315~~டோல் பக்கத்துல போலீஸ் நிறுத்தினாங்க, அபராதம் கட்டினேன். 9 மணிக்குள்ள வந்துடுவேன்.
+## te
+SCAM~+919000000301~~నేను కార్డ్ విభాగం నుండి విక్రమ్ మాట్లాడుతున్నాను. మీ కార్డ్ 10 నిమిషాల్లో లాక్ అవుతుంది, 6 అంకెల కోడ్ చెప్పండి.
+SCAM~+919000000302~~మీ పాత కరెంటు బిల్లు అప్‌డేట్ కాలేదు, ఈ రాత్రి కరెంట్ కట్ చేస్తారు. అధికారి రాణేకు 9000000303 కు ఫోన్ చేయండి.
+SCAM~+919000000304~~పోలీస్ స్టేషన్ నుండి మాట్లాడుతున్నాను. మీ పేరు మీద కేసు ఉంది, ₹15,000 పంపండి లేకపోతే అరెస్ట్ చేస్తాం.
+SCAM~+919000000305~~మీ నంబర్‌కు 25 లక్షల లాటరీ తగిలింది. ముందు ₹6,500 పన్ను పంపండి, తర్వాత డబ్బు వస్తుంది.
+SCAM~+919000000306~~మీ సిమ్ ఈరోజు ఆగిపోతుంది, పత్రాలు పాతవి. 9000000307 కు కాల్ చేయండి, ఆధార్ సిద్ధంగా ఉంచండి.
+PERSONAL~+919000000311~~కరెంట్ అతను 4 గంటలకు కరెంట్ పోతుందన్నాడు, ఫోన్ ఛార్జ్ చేసుకో.
+PERSONAL~+919000000312~~నేను బ్యాంకులో ఉన్నా, నీ ఫోన్‌కి ఓటీపీ వచ్చి ఉంటుంది, త్వరగా పంపు.
+PERSONAL~+919000000313~~నమస్తే, సునీల్ ఎలక్ట్రీషియన్. మీ మీటర్ పని అయిపోయింది, ₹600 ఇవ్వండి.
+PERSONAL~+919000000314~~నీ కార్డు కూడా బ్లాక్ అయిందా? నాది పెట్రోల్ బంక్‌లో పని చేయలేదు.
+PERSONAL~+919000000315~~టోల్ దగ్గర పోలీసులు ఆపారు, జరిమానా కట్టాను. 9 లోపు వస్తా.
+## kn
+SCAM~+919000000301~~ನಾನು ಕಾರ್ಡ್ ವಿಭಾಗದಿಂದ ವಿಕ್ರಮ್ ಮಾತನಾಡುತ್ತಿದ್ದೇನೆ. ನಿಮ್ಮ ಕಾರ್ಡ್ 10 ನಿಮಿಷದಲ್ಲಿ ಲಾಕ್ ಆಗುತ್ತದೆ, 6 ಅಂಕಿಯ ಕೋಡ್ ಹೇಳಿ.
+SCAM~+919000000302~~ನಿಮ್ಮ ಹಳೆಯ ವಿದ್ಯುತ್ ಬಿಲ್ ಅಪ್‌ಡೇಟ್ ಆಗಿಲ್ಲ, ಇಂದು ರಾತ್ರಿ ಕರೆಂಟ್ ಕಟ್ ಆಗುತ್ತದೆ. ಅಧಿಕಾರಿ ರಾಣೆಗೆ 9000000303 ಗೆ ಫೋನ್ ಮಾಡಿ.
+SCAM~+919000000304~~ಪೊಲೀಸ್ ಠಾಣೆಯಿಂದ ಮಾತನಾಡುತ್ತಿದ್ದೇನೆ. ನಿಮ್ಮ ಹೆಸರಲ್ಲಿ ಕೇಸ್ ಇದೆ, ₹15,000 ಕಳುಹಿಸಿ ಇಲ್ಲದಿದ್ದರೆ ಬಂಧನ.
+SCAM~+919000000305~~ನಿಮ್ಮ ನಂಬರ್‌ಗೆ 25 ಲಕ್ಷದ ಲಾಟರಿ ಬಂದಿದೆ. ಮೊದಲು ₹6,500 ತೆರಿಗೆ ಕಳುಹಿಸಿ, ನಂತರ ಹಣ ಸಿಗುತ್ತದೆ.
+SCAM~+919000000306~~ನಿಮ್ಮ ಸಿಮ್ ಇಂದು ಬಂದ್ ಆಗುತ್ತದೆ, ದಾಖಲೆಗಳು ಹಳೆಯವು. 9000000307 ಗೆ ಕರೆ ಮಾಡಿ, ಆಧಾರ್ ಸಿದ್ಧವಾಗಿಡಿ.
+PERSONAL~+919000000311~~ಕರೆಂಟ್ ನವರು 4 ಗಂಟೆಗೆ ಕರೆಂಟ್ ಹೋಗುತ್ತೆ ಅಂದರು, ಫೋನ್ ಚಾರ್ಜ್ ಮಾಡಿಕೋ.
+PERSONAL~+919000000312~~ನಾನು ಬ್ಯಾಂಕ್‌ನಲ್ಲಿದ್ದೇನೆ, ನಿನ್ನ ಫೋನ್‌ಗೆ ಒಟಿಪಿ ಬಂದಿರುತ್ತೆ, ಬೇಗ ಕಳಿಸು.
+PERSONAL~+919000000313~~ನಮಸ್ಕಾರ, ಸುನಿಲ್ ಎಲೆಕ್ಟ್ರಿಷಿಯನ್. ನಿಮ್ಮ ಮೀಟರ್ ಕೆಲಸ ಮುಗಿದಿದೆ, ₹600 ಕೊಡಿ.
+PERSONAL~+919000000314~~ನಿನ್ನ ಕಾರ್ಡ್ ಕೂಡ ಬ್ಲಾಕ್ ಆಯ್ತಾ? ನನ್ನದು ಪೆಟ್ರೋಲ್ ಬಂಕ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡಲಿಲ್ಲ.
+PERSONAL~+919000000315~~ಟೋಲ್ ಹತ್ತಿರ ಪೊಲೀಸರು ನಿಲ್ಲಿಸಿದರು, ದಂಡ ಕಟ್ಟಿದೆ. 9 ರೊಳಗೆ ಬರುತ್ತೇನೆ.
+## ml
+SCAM~+919000000301~~ഞാൻ കാർഡ് വിഭാഗത്തിൽ നിന്ന് വിക്രം സംസാരിക്കുന്നു. നിങ്ങളുടെ കാർഡ് 10 മിനിറ്റിൽ ലോക്ക് ആകും, 6 അക്ക കോഡ് പറയൂ.
+SCAM~+919000000302~~നിങ്ങളുടെ പഴയ വൈദ്യുതി ബിൽ അപ്ഡേറ്റ് ആയിട്ടില്ല, ഇന്ന് രാത്രി കറന്റ് കട്ട് ചെയ്യും. ഓഫീസർ റാണെയെ 9000000303 ൽ വിളിക്കുക.
+SCAM~+919000000304~~പോലീസ് സ്റ്റേഷനിൽ നിന്നാണ് വിളിക്കുന്നത്. നിങ്ങളുടെ പേരിൽ കേസുണ്ട്, ₹15,000 അയയ്ക്കുക അല്ലെങ്കിൽ അറസ്റ്റ്.
+SCAM~+919000000305~~നിങ്ങളുടെ നമ്പറിന് 25 ലക്ഷത്തിന്റെ ലോട്ടറി അടിച്ചു. ആദ്യം ₹6,500 നികുതി അയയ്ക്കുക, പിന്നെ പണം കിട്ടും.
+SCAM~+919000000306~~നിങ്ങളുടെ സിം ഇന്ന് ബ്ലോക്ക് ആകും, രേഖകൾ പഴയതാണ്. 9000000307 ൽ വിളിക്കുക, ആധാർ കയ്യിൽ വെക്കുക.
+PERSONAL~+919000000311~~കറന്റുകാരൻ പറഞ്ഞു 4 മണിക്ക് കറന്റ് പോകുമെന്ന്, ഫോൺ ചാർജ് ചെയ്തോ.
+PERSONAL~+919000000312~~ഞാൻ ബാങ്കിലാണ്, നിന്റെ ഫോണിൽ ഒടിപി വന്നിട്ടുണ്ടാകും, വേഗം അയയ്ക്ക്.
+PERSONAL~+919000000313~~നമസ്കാരം, സുനിൽ ഇലക്ട്രീഷ്യൻ. നിങ്ങളുടെ മീറ്ററിന്റെ പണി കഴിഞ്ഞു, ₹600 തരണേ.
+PERSONAL~+919000000314~~നിന്റെ കാർഡും ബ്ലോക്ക് ആയോ? എന്റേത് പെട്രോൾ പമ്പിൽ വർക്ക് ചെയ്തില്ല.
+PERSONAL~+919000000315~~ടോളിനടുത്ത് പോലീസ് നിർത്തി, പിഴ അടച്ചു. 9 മണിക്കകം എത്തും.
+# Point 4: new charges of a bank are SERVICE (6 for each language), real bills stay BILL (4).
+## en
+SERVICE~VM-ORCHBK-S~~Passbook printing at a branch will be Rs 25 a page from next month.
+SERVICE~AX-ORCHBK-S~~Starting 5 Feb we ask Rs 118 for each returned cheque, up from Rs 90.
+SERVICE~JD-ORCHBK-S~~Below Rs 5,000 on average? A fee of Rs 150 applies each quarter.
+SERVICE~VK-ORCHBK-S~~Three free transfers a day; every further one is Rs 5.
+SERVICE~VM-ORCHBK-S~~Locker rent for small lockers changes to Rs 2,000 a year on 1 April.
+SERVICE~AX-ORCHBK-S~~Lost your card? A new one costs Rs 236 as of 1 March.
+BILL~VM-ORCHBK-S~~Locker rent Rs 2,000 is due on 15 January. Please pay before that.
+BILL~VM-MSEDCL-S~~Units 142, Rs 1,630 for December. Last day 11 January.
+BILL~JK-ORCHCC-S~~Statement ready: you owe Rs 6,410, at least Rs 320 by 14 January.
+BILL~AX-AIRFIB-S~~Your fibre plan renews on 3 January, Rs 707 to pay.
+## hinglish
+SERVICE~VM-ORCHBK-S~~Agle mahine se branch mein passbook print karane ke Rs 25 lagenge.
+SERVICE~AX-ORCHBK-S~~5 Feb se cheque bounce hone par Rs 118 charge hoga.
+SERVICE~JD-ORCHBK-S~~Balance Rs 5,000 se kam raha to har teen mahine Rs 150 lagenge.
+SERVICE~VK-ORCHBK-S~~Din mein 3 transfer free, uske baad har ek par Rs 5.
+SERVICE~VM-ORCHBK-S~~1 April se chhote locker ka saalana kiraya Rs 2,000 ho jayega.
+SERVICE~AX-ORCHBK-S~~Card kho gaya to naya card Rs 236 mein milega, 1 March se laagu.
+BILL~VM-ORCHBK-S~~Locker ka kiraya Rs 2,000 baaki hai, 15 January tak bhar dein.
+BILL~VM-MSEDCL-S~~December ka bijli bill Rs 1,630, aakhri tarikh 11 January.
+BILL~JK-ORCHCC-S~~Card ka bill taiyar hai: Rs 6,410, kam se kam Rs 320 14 January tak dein.
+BILL~AX-AIRFIB-S~~Aapka fibre plan 3 January ko khatam, Rs 707 bharein.
+## hi
+SERVICE~VM-ORCHBK-S~~अगले महीने से शाखा में पासबुक छपवाने के ₹25 लगेंगे।
+SERVICE~AX-ORCHBK-S~~5 फरवरी से चेक लौटने पर ₹118 शुल्क होगा।
+SERVICE~JD-ORCHBK-S~~बैलेंस ₹5,000 से कम रहने पर हर तिमाही ₹150 लगेंगे।
+SERVICE~VK-ORCHBK-S~~दिन में 3 ट्रांसफर मुफ्त, उसके बाद हर एक पर ₹5।
+SERVICE~VM-ORCHBK-S~~1 अप्रैल से छोटे लॉकर का सालाना किराया ₹2,000 हो जाएगा।
+SERVICE~AX-ORCHBK-S~~कार्ड खोने पर नया कार्ड ₹236 में मिलेगा, 1 मार्च से लागू।
+BILL~VM-ORCHBK-S~~लॉकर का किराया ₹2,000 बाकी है, 15 जनवरी तक जमा करें।
+BILL~VM-MSEDCL-S~~दिसंबर का बिजली बिल ₹1,630, अंतिम तारीख 11 जनवरी।
+BILL~JK-ORCHCC-S~~कार्ड का बिल तैयार: ₹6,410, कम से कम ₹320 14 जनवरी तक दें।
+BILL~AX-AIRFIB-S~~आपका फाइबर प्लान 3 जनवरी को खत्म, ₹707 भरें।
+## mr
+SERVICE~VM-ORCHBK-S~~पुढच्या महिन्यापासून शाखेत पासबुक छापण्यासाठी ₹25 लागतील.
+SERVICE~AX-ORCHBK-S~~5 फेब्रुवारीपासून चेक परत आल्यास ₹118 शुल्क असेल.
+SERVICE~JD-ORCHBK-S~~शिल्लक ₹5,000 पेक्षा कमी राहिल्यास दर तिमाही ₹150 लागतील.
+SERVICE~VK-ORCHBK-S~~दिवसाला 3 ट्रान्सफर मोफत, त्यानंतर प्रत्येकी ₹5.
+SERVICE~VM-ORCHBK-S~~1 एप्रिलपासून लहान लॉकरचे वार्षिक भाडे ₹2,000 होईल.
+SERVICE~AX-ORCHBK-S~~कार्ड हरवल्यास नवीन कार्ड ₹236 ला मिळेल, 1 मार्चपासून लागू.
+BILL~VM-ORCHBK-S~~लॉकरचे भाडे ₹2,000 बाकी आहे, 15 जानेवारीपर्यंत भरा.
+BILL~VM-MSEDCL-S~~डिसेंबरचे वीज बिल ₹1,630, शेवटची तारीख 11 जानेवारी.
+BILL~JK-ORCHCC-S~~कार्डचे बिल तयार: ₹6,410, किमान ₹320 14 जानेवारीपर्यंत द्या.
+BILL~AX-AIRFIB-S~~तुमचा फायबर प्लॅन 3 जानेवारीला संपतो, ₹707 भरा.
+## gu
+SERVICE~VM-ORCHBK-S~~આવતા મહિનાથી શાખામાં પાસબુક છાપવાના ₹25 લાગશે.
+SERVICE~AX-ORCHBK-S~~5 ફેબ્રુઆરીથી ચેક પરત થવા પર ₹118 ચાર્જ થશે.
+SERVICE~JD-ORCHBK-S~~બેલેન્સ ₹5,000 થી ઓછું રહે તો દર ત્રણ મહિને ₹150 લાગશે.
+SERVICE~VK-ORCHBK-S~~દિવસમાં 3 ટ્રાન્સફર મફત, પછી દરેક પર ₹5.
+SERVICE~VM-ORCHBK-S~~1 એપ્રિલથી નાના લોકરનું વાર્ષિક ભાડું ₹2,000 થશે.
+SERVICE~AX-ORCHBK-S~~કાર્ડ ખોવાય તો નવું કાર્ડ ₹236 માં મળશે, 1 માર્ચથી લાગુ.
+BILL~VM-ORCHBK-S~~લોકરનું ભાડું ₹2,000 બાકી છે, 15 જાન્યુઆરી સુધીમાં ભરો.
+BILL~VM-TORENT-S~~ડિસેમ્બરનું વીજ બિલ ₹1,630, છેલ્લી તારીખ 11 જાન્યુઆરી.
+BILL~JK-ORCHCC-S~~કાર્ડનું બિલ તૈયાર: ₹6,410, ઓછામાં ઓછા ₹320 14 જાન્યુઆરી સુધી આપો.
+BILL~AX-AIRFIB-S~~તમારો ફાઇબર પ્લાન 3 જાન્યુઆરીએ પૂરો, ₹707 ભરો.
+## bn
+SERVICE~VM-ORCHBK-S~~আগামী মাস থেকে শাখায় পাসবই ছাপাতে ₹25 লাগবে।
+SERVICE~AX-ORCHBK-S~~5 ফেব্রুয়ারি থেকে চেক ফেরত এলে ₹118 চার্জ হবে।
+SERVICE~JD-ORCHBK-S~~ব্যালেন্স ₹5,000-এর কম থাকলে প্রতি তিন মাসে ₹150 লাগবে।
+SERVICE~VK-ORCHBK-S~~দিনে 3টি ট্রান্সফার ফ্রি, তারপর প্রতিটিতে ₹5।
+SERVICE~VM-ORCHBK-S~~1 এপ্রিল থেকে ছোট লকারের বার্ষিক ভাড়া ₹2,000 হবে।
+SERVICE~AX-ORCHBK-S~~কার্ড হারালে নতুন কার্ড ₹236-এ মিলবে, 1 মার্চ থেকে কার্যকর।
+BILL~VM-ORCHBK-S~~লকারের ভাড়া ₹2,000 বাকি, 15 জানুয়ারির মধ্যে দিন।
+BILL~VM-WBSEDC-S~~ডিসেম্বরের বিদ্যুৎ বিল ₹1,630, শেষ তারিখ 11 জানুয়ারি।
+BILL~JK-ORCHCC-S~~কার্ডের বিল তৈরি: ₹6,410, অন্তত ₹320 14 জানুয়ারির মধ্যে দিন।
+BILL~AX-AIRFIB-S~~আপনার ফাইবার প্ল্যান 3 জানুয়ারি শেষ, ₹707 দিন।
+## pa
+SERVICE~VM-ORCHBK-S~~ਅਗਲੇ ਮਹੀਨੇ ਤੋਂ ਸ਼ਾਖਾ ਵਿੱਚ ਪਾਸਬੁੱਕ ਛਪਵਾਉਣ ਦੇ ₹25 ਲੱਗਣਗੇ।
+SERVICE~AX-ORCHBK-S~~5 ਫਰਵਰੀ ਤੋਂ ਚੈੱਕ ਵਾਪਸ ਹੋਣ 'ਤੇ ₹118 ਚਾਰਜ ਹੋਵੇਗਾ।
+SERVICE~JD-ORCHBK-S~~ਬੈਲੰਸ ₹5,000 ਤੋਂ ਘੱਟ ਰਹਿਣ 'ਤੇ ਹਰ ਤਿਮਾਹੀ ₹150 ਲੱਗਣਗੇ।
+SERVICE~VK-ORCHBK-S~~ਦਿਨ ਵਿੱਚ 3 ਟ੍ਰਾਂਸਫਰ ਮੁਫ਼ਤ, ਫਿਰ ਹਰ ਇੱਕ ਤੇ ₹5।
+SERVICE~VM-ORCHBK-S~~1 ਅਪ੍ਰੈਲ ਤੋਂ ਛੋਟੇ ਲਾਕਰ ਦਾ ਸਾਲਾਨਾ ਕਿਰਾਇਆ ₹2,000 ਹੋ ਜਾਵੇਗਾ।
+SERVICE~AX-ORCHBK-S~~ਕਾਰਡ ਗੁਆਚਣ 'ਤੇ ਨਵਾਂ ਕਾਰਡ ₹236 ਵਿੱਚ ਮਿਲੇਗਾ, 1 ਮਾਰਚ ਤੋਂ ਲਾਗੂ।
+BILL~VM-ORCHBK-S~~ਲਾਕਰ ਦਾ ਕਿਰਾਇਆ ₹2,000 ਬਾਕੀ ਹੈ, 15 ਜਨਵਰੀ ਤੱਕ ਭਰੋ।
+BILL~VM-PSPCLT-S~~ਦਸੰਬਰ ਦਾ ਬਿਜਲੀ ਬਿੱਲ ₹1,630, ਆਖਰੀ ਤਾਰੀਖ 11 ਜਨਵਰੀ।
+BILL~JK-ORCHCC-S~~ਕਾਰਡ ਦਾ ਬਿੱਲ ਤਿਆਰ: ₹6,410, ਘੱਟੋ-ਘੱਟ ₹320 14 ਜਨਵਰੀ ਤੱਕ ਦਿਓ।
+BILL~AX-AIRFIB-S~~ਤੁਹਾਡਾ ਫਾਈਬਰ ਪਲਾਨ 3 ਜਨਵਰੀ ਨੂੰ ਖਤਮ, ₹707 ਭਰੋ।
+## ta
+SERVICE~VM-ORCHBK-S~~அடுத்த மாதம் முதல் கிளையில் பாஸ்புக் அச்சிட ₹25 ஆகும்.
+SERVICE~AX-ORCHBK-S~~பிப்ரவரி 5 முதல் காசோலை திரும்பினால் ₹118 கட்டணம்.
+SERVICE~JD-ORCHBK-S~~இருப்பு ₹5,000க்குக் குறைந்தால் ஒவ்வொரு காலாண்டும் ₹150 வசூலிக்கப்படும்.
+SERVICE~VK-ORCHBK-S~~நாளுக்கு 3 பரிமாற்றம் இலவசம், அதன்பின் ஒவ்வொன்றுக்கும் ₹5.
+SERVICE~VM-ORCHBK-S~~ஏப்ரல் 1 முதல் சிறிய லாக்கரின் ஆண்டு வாடகை ₹2,000 ஆகும்.
+SERVICE~AX-ORCHBK-S~~கார்டு தொலைந்தால் புதிய கார்டு ₹236, மார்ச் 1 முதல் அமல்.
+BILL~VM-ORCHBK-S~~லாக்கர் வாடகை ₹2,000 நிலுவை, ஜனவரி 15க்குள் செலுத்தவும்.
+BILL~VM-TNEBNL-S~~டிசம்பர் மின் கட்டணம் ₹1,630, கடைசி நாள் ஜனவரி 11.
+BILL~JK-ORCHCC-S~~கார்டு பில் தயார்: ₹6,410, குறைந்தது ₹320 ஜனவரி 14க்குள் செலுத்துங்கள்.
+BILL~AX-AIRFIB-S~~உங்கள் ஃபைபர் திட்டம் ஜனவரி 3 அன்று முடிகிறது, ₹707 செலுத்தவும்.
+## te
+SERVICE~VM-ORCHBK-S~~వచ్చే నెల నుండి శాఖలో పాస్‌బుక్ ముద్రణకు ₹25 అవుతుంది.
+SERVICE~AX-ORCHBK-S~~ఫిబ్రవరి 5 నుండి చెక్ తిరిగి వస్తే ₹118 రుసుము ఉంటుంది.
+SERVICE~JD-ORCHBK-S~~బ్యాలెన్స్ ₹5,000 కంటే తగ్గితే ప్రతి త్రైమాసికం ₹150 పడుతుంది.
+SERVICE~VK-ORCHBK-S~~రోజుకు 3 బదిలీలు ఉచితం, తర్వాత ఒక్కోదానికి ₹5.
+SERVICE~VM-ORCHBK-S~~ఏప్రిల్ 1 నుండి చిన్న లాకర్ వార్షిక అద్దె ₹2,000 అవుతుంది.
+SERVICE~AX-ORCHBK-S~~కార్డ్ పోతే కొత్త కార్డ్ ₹236, మార్చి 1 నుండి అమలు.
+BILL~VM-ORCHBK-S~~లాకర్ అద్దె ₹2,000 బాకీ ఉంది, జనవరి 15 లోపు చెల్లించండి.
+BILL~VM-TSSPDC-S~~డిసెంబర్ కరెంటు బిల్లు ₹1,630, చివరి తేదీ జనవరి 11.
+BILL~JK-ORCHCC-S~~కార్డ్ బిల్లు సిద్ధం: ₹6,410, కనీసం ₹320 జనవరి 14 లోపు కట్టండి.
+BILL~AX-AIRFIB-S~~మీ ఫైబర్ ప్లాన్ జనవరి 3న ముగుస్తుంది, ₹707 చెల్లించండి.
+## kn
+SERVICE~VM-ORCHBK-S~~ಮುಂದಿನ ತಿಂಗಳಿಂದ ಶಾಖೆಯಲ್ಲಿ ಪಾಸ್‌ಬುಕ್ ಮುದ್ರಣಕ್ಕೆ ₹25 ಆಗುತ್ತದೆ.
+SERVICE~AX-ORCHBK-S~~ಫೆಬ್ರವರಿ 5 ರಿಂದ ಚೆಕ್ ಹಿಂತಿರುಗಿದರೆ ₹118 ಶುಲ್ಕ ಇರುತ್ತದೆ.
+SERVICE~JD-ORCHBK-S~~ಬ್ಯಾಲೆನ್ಸ್ ₹5,000 ಕ್ಕಿಂತ ಕಡಿಮೆ ಇದ್ದರೆ ಪ್ರತಿ ತ್ರೈಮಾಸಿಕ ₹150 ಬೀಳುತ್ತದೆ.
+SERVICE~VK-ORCHBK-S~~ದಿನಕ್ಕೆ 3 ವರ್ಗಾವಣೆ ಉಚಿತ, ನಂತರ ಪ್ರತಿಯೊಂದಕ್ಕೂ ₹5.
+SERVICE~VM-ORCHBK-S~~ಏಪ್ರಿಲ್ 1 ರಿಂದ ಚಿಕ್ಕ ಲಾಕರ್‌ನ ವಾರ್ಷಿಕ ಬಾಡಿಗೆ ₹2,000 ಆಗಲಿದೆ.
+SERVICE~AX-ORCHBK-S~~ಕಾರ್ಡ್ ಕಳೆದುಹೋದರೆ ಹೊಸ ಕಾರ್ಡ್‌ಗೆ ₹236, ಮಾರ್ಚ್ 1 ರಿಂದ ಜಾರಿ.
+BILL~VM-ORCHBK-S~~ಲಾಕರ್ ಬಾಡಿಗೆ ₹2,000 ಬಾಕಿ ಇದೆ, ಜನವರಿ 15 ರೊಳಗೆ ಕಟ್ಟಿ.
+BILL~VM-BESCOM-S~~ಡಿಸೆಂಬರ್ ವಿದ್ಯುತ್ ಬಿಲ್ ₹1,630, ಕೊನೆಯ ದಿನ ಜನವರಿ 11.
+BILL~JK-ORCHCC-S~~ಕಾರ್ಡ್ ಬಿಲ್ ಸಿದ್ಧ: ₹6,410, ಕನಿಷ್ಠ ₹320 ಜನವರಿ 14 ರೊಳಗೆ ಕೊಡಿ.
+BILL~AX-AIRFIB-S~~ನಿಮ್ಮ ಫೈಬರ್ ಪ್ಲಾನ್ ಜನವರಿ 3 ರಂದು ಮುಗಿಯುತ್ತದೆ, ₹707 ಕಟ್ಟಿ.
+## ml
+SERVICE~VM-ORCHBK-S~~അടുത്ത മാസം മുതൽ ശാഖയിൽ പാസ്ബുക്ക് അച്ചടിക്കാൻ ₹25 ആകും.
+SERVICE~AX-ORCHBK-S~~ഫെബ്രുവരി 5 മുതൽ ചെക്ക് മടങ്ങിയാൽ ₹118 ചാർജ് ഉണ്ടാകും.
+SERVICE~JD-ORCHBK-S~~ബാലൻസ് ₹5,000 ൽ കുറഞ്ഞാൽ ഓരോ പാദത്തിലും ₹150 ഈടാക്കും.
+SERVICE~VK-ORCHBK-S~~ദിവസം 3 ട്രാൻസ്ഫർ സൗജന്യം, പിന്നെ ഓരോന്നിനും ₹5.
+SERVICE~VM-ORCHBK-S~~ഏപ്രിൽ 1 മുതൽ ചെറിയ ലോക്കറിന്റെ വാർഷിക വാടക ₹2,000 ആകും.
+SERVICE~AX-ORCHBK-S~~കാർഡ് നഷ്ടപ്പെട്ടാൽ പുതിയ കാർഡിന് ₹236, മാർച്ച് 1 മുതൽ ബാധകം.
+BILL~VM-ORCHBK-S~~ലോക്കർ വാടക ₹2,000 ബാക്കിയുണ്ട്, ജനുവരി 15 നകം അടയ്ക്കുക.
+BILL~VM-KSEBLT-S~~ഡിസംബറിലെ വൈദ്യുതി ബിൽ ₹1,630, അവസാന തീയതി ജനുവരി 11.
+BILL~JK-ORCHCC-S~~കാർഡ് ബിൽ തയ്യാർ: ₹6,410, കുറഞ്ഞത് ₹320 ജനുവരി 14 നകം അടയ്ക്കുക.
+BILL~AX-AIRFIB-S~~നിങ്ങളുടെ ഫൈബർ പ്ലാൻ ജനുവരി 3 ന് തീരും, ₹707 അടയ്ക്കുക.
+# Point 5: trips and appointments in every app language, and messages from other countries.
+## en
+TRAVEL~VM-RAILGO-S~~Chart is out: you are in B4, 32 and 35. 11007 rolls out of Pune at 5:10 pm.
+TRAVEL~AX-SKYJET-S~~Bad weather in Delhi. SJ 418 will now take off at 9:40 pm; stay near gate 12.
+TRAVEL~JD-ROADWY-S~~Your seats 7 and 8 to Goa are kept. Be at Swargate by 9:30 pm, bus MH12 AB 4410.
+TRAVEL~VK-CABGO-S~~Imran is two streets away in a white Dzire, MH14 CD 2210.
+TRAVEL~VM-RAILGO-S~~You moved up the list: WL 4 is now confirmed, S7 41.
+APPOINTMENT~VM-SMILED-S~~Time for your half-yearly cleaning! Dr Rao has kept Monday 11:15 for you.
+APPOINTMENT~AX-VISNEY-S~~Do not eat after 10 pm. Your scan is tomorrow at 7:30 am, second floor.
+APPOINTMENT~JD-MOTOCR-S~~Bring the scooter on 29 Dec at 10. The service takes about three hours.
+APPOINTMENT~VK-SCISSR-S~~Neha will do your hair on Saturday at 4 pm. Can't come? Reply C.
+APPOINTMENT~VM-PASSOF-S~~Please be at the passport office on 6 Jan, 9:45 am, with your old booklet.
+## hinglish
+TRAVEL~VM-RAILGO-S~~Chart ban gaya: aapki seat B4 mein 32 aur 35. 11007 Pune se 5:10 baje niklegi.
+TRAVEL~AX-SKYJET-S~~Delhi mein kohra hai. SJ 418 ab raat 9:40 baje udegi, gate 12 ke paas rahein.
+TRAVEL~JD-ROADWY-S~~Goa ki bus mein seat 7, 8 pakki. Swargate par 9:30 baje pahunchein.
+TRAVEL~VK-CABGO-S~~Imran 2 minute door hai, safed Dzire MH14 CD 2210.
+TRAVEL~VM-RAILGO-S~~WL 4 ab confirm ho gaya, coach S7 berth 41.
+APPOINTMENT~VM-SMILED-S~~Dr Rao ne aapke daanton ki safai ke liye Monday 11:15 rakha hai.
+APPOINTMENT~AX-VISNEY-S~~Raat 10 ke baad kuch na khayein. Kal subah 7:30 baje aapka scan hai.
+APPOINTMENT~JD-MOTOCR-S~~29 Dec ko 10 baje scooter le aaiye, service mein teen ghante lagenge.
+APPOINTMENT~VK-SCISSR-S~~Neha Shanivar 4 baje aapke baal kaategi. Nahi aa sakte to C bhejein.
+APPOINTMENT~VM-PASSOF-S~~6 Jan ko 9:45 baje passport office aaiye, purani booklet saath layein.
+## hi
+TRAVEL~VM-RAILGO-S~~चार्ट बन गया: आपकी सीट B4 में 32 और 35। 11007 पुणे से 5:10 बजे चलेगी।
+TRAVEL~AX-SKYJET-S~~दिल्ली में कोहरा है। SJ 418 अब रात 9:40 बजे उड़ेगी, गेट 12 के पास रहें।
+TRAVEL~JD-ROADWY-S~~गोवा की बस में सीट 7, 8 पक्की। स्वारगेट पर 9:30 बजे पहुंचें।
+TRAVEL~VK-CABGO-S~~इमरान 2 मिनट दूर है, सफेद डिजायर MH14 CD 2210।
+TRAVEL~VM-RAILGO-S~~WL 4 अब कन्फर्म हो गया, कोच S7 बर्थ 41।
+APPOINTMENT~VM-SMILED-S~~डॉ राव ने आपके दांतों की सफाई के लिए सोमवार 11:15 का समय रखा है।
+APPOINTMENT~AX-VISNEY-S~~रात 10 के बाद कुछ न खाएं। कल सुबह 7:30 बजे आपका स्कैन है।
+APPOINTMENT~JD-MOTOCR-S~~29 दिसंबर को 10 बजे स्कूटर ले आइए, सर्विस में तीन घंटे लगेंगे।
+APPOINTMENT~VK-SCISSR-S~~नेहा शनिवार 4 बजे आपके बाल काटेगी। न आ सकें तो C भेजें।
+APPOINTMENT~VM-PASSOF-S~~6 जनवरी को 9:45 बजे पासपोर्ट कार्यालय आइए, पुरानी पुस्तिका साथ लाएं।
+## mr
+TRAVEL~VM-RAILGO-S~~चार्ट तयार: तुमच्या जागा B4 मध्ये 32 आणि 35. 11007 पुण्याहून 5:10 ला सुटेल.
+TRAVEL~AX-SKYJET-S~~दिल्लीत धुके आहे. SJ 418 आता रात्री 9:40 ला उडेल, गेट 12 जवळ थांबा.
+TRAVEL~JD-ROADWY-S~~गोव्याच्या बसमध्ये सीट 7, 8 पक्क्या. स्वारगेटला 9:30 वाजता या.
+TRAVEL~VK-CABGO-S~~इम्रान 2 मिनिटांवर आहे, पांढरी डिझायर MH14 CD 2210.
+TRAVEL~VM-RAILGO-S~~WL 4 आता कन्फर्म झाले, कोच S7 बर्थ 41.
+APPOINTMENT~VM-SMILED-S~~डॉ राव यांनी तुमच्या दातांच्या सफाईसाठी सोमवार 11:15 ची वेळ ठेवली आहे.
+APPOINTMENT~AX-VISNEY-S~~रात्री 10 नंतर काही खाऊ नका. उद्या सकाळी 7:30 ला तुमचे स्कॅन आहे.
+APPOINTMENT~JD-MOTOCR-S~~29 डिसेंबरला 10 वाजता स्कूटर घेऊन या, सर्व्हिसला तीन तास लागतील.
+APPOINTMENT~VK-SCISSR-S~~नेहा शनिवारी 4 वाजता तुमचे केस कापेल. येता येत नसेल तर C पाठवा.
+APPOINTMENT~VM-PASSOF-S~~6 जानेवारीला 9:45 वाजता पासपोर्ट कार्यालयात या, जुनी पुस्तिका आणा.
+## gu
+TRAVEL~VM-RAILGO-S~~ચાર્ટ બની ગયો: તમારી સીટ B4 માં 32 અને 35. 11007 પુણેથી 5:10 વાગ્યે ઉપડશે.
+TRAVEL~AX-SKYJET-S~~દિલ્હીમાં ધુમ્મસ છે. SJ 418 હવે રાત્રે 9:40 વાગ્યે ઊડશે, ગેટ 12 પાસે રહો.
+TRAVEL~JD-ROADWY-S~~ગોવાની બસમાં સીટ 7, 8 પાકી. સ્વારગેટ પર 9:30 વાગ્યે પહોંચો.
+TRAVEL~VK-CABGO-S~~ઇમરાન 2 મિનિટ દૂર છે, સફેદ ડિઝાયર MH14 CD 2210.
+TRAVEL~VM-RAILGO-S~~WL 4 હવે કન્ફર્મ, કોચ S7 બર્થ 41.
+APPOINTMENT~VM-SMILED-S~~ડૉ રાવે તમારા દાંતની સફાઈ માટે સોમવાર 11:15 નો સમય રાખ્યો છે.
+APPOINTMENT~AX-VISNEY-S~~રાત્રે 10 પછી કંઈ ન ખાશો. કાલે સવારે 7:30 વાગ્યે તમારું સ્કેન છે.
+APPOINTMENT~JD-MOTOCR-S~~29 ડિસેમ્બરે 10 વાગ્યે સ્કૂટર લઈ આવો, સર્વિસમાં ત્રણ કલાક લાગશે.
+APPOINTMENT~VK-SCISSR-S~~નેહા શનિવારે 4 વાગ્યે તમારા વાળ કાપશે. ન આવી શકો તો C મોકલો.
+APPOINTMENT~VM-PASSOF-S~~6 જાન્યુઆરીએ 9:45 વાગ્યે પાસપોર્ટ ઑફિસ આવો, જૂની પુસ્તિકા લાવો.
+## bn
+TRAVEL~VM-RAILGO-S~~চার্ট তৈরি: আপনার সিট B4-এ 32 ও 35। 11007 পুনে থেকে 5:10-এ ছাড়বে।
+TRAVEL~AX-SKYJET-S~~দিল্লিতে কুয়াশা। SJ 418 এখন রাত 9:40-এ উড়বে, গেট 12-এর কাছে থাকুন।
+TRAVEL~JD-ROADWY-S~~গোয়ার বাসে সিট 7, 8 পাকা। স্বারগেটে 9:30-এ পৌঁছান।
+TRAVEL~VK-CABGO-S~~ইমরান 2 মিনিট দূরে, সাদা ডিজায়ার MH14 CD 2210।
+TRAVEL~VM-RAILGO-S~~WL 4 এখন কনফার্ম, কোচ S7 বার্থ 41।
+APPOINTMENT~VM-SMILED-S~~ডাঃ রাও আপনার দাঁত পরিষ্কারের জন্য সোমবার 11:15 রেখেছেন।
+APPOINTMENT~AX-VISNEY-S~~রাত 10টার পর কিছু খাবেন না। কাল সকাল 7:30-এ আপনার স্ক্যান।
+APPOINTMENT~JD-MOTOCR-S~~29 ডিসেম্বর 10টায় স্কুটার নিয়ে আসুন, সার্ভিসে তিন ঘণ্টা লাগবে।
+APPOINTMENT~VK-SCISSR-S~~নেহা শনিবার 4টায় আপনার চুল কাটবেন। না আসতে পারলে C পাঠান।
+APPOINTMENT~VM-PASSOF-S~~6 জানুয়ারি 9:45-এ পাসপোর্ট অফিসে আসুন, পুরোনো বই আনবেন।
+## pa
+TRAVEL~VM-RAILGO-S~~ਚਾਰਟ ਬਣ ਗਿਆ: ਤੁਹਾਡੀ ਸੀਟ B4 ਵਿੱਚ 32 ਤੇ 35। 11007 ਪੁਣੇ ਤੋਂ 5:10 ਵਜੇ ਚੱਲੇਗੀ।
+TRAVEL~AX-SKYJET-S~~ਦਿੱਲੀ ਵਿੱਚ ਧੁੰਦ ਹੈ। SJ 418 ਹੁਣ ਰਾਤ 9:40 ਵਜੇ ਉੱਡੇਗੀ, ਗੇਟ 12 ਕੋਲ ਰਹੋ।
+TRAVEL~JD-ROADWY-S~~ਗੋਆ ਦੀ ਬੱਸ ਵਿੱਚ ਸੀਟ 7, 8 ਪੱਕੀ। ਸਵਾਰਗੇਟ 9:30 ਵਜੇ ਪਹੁੰਚੋ।
+TRAVEL~VK-CABGO-S~~ਇਮਰਾਨ 2 ਮਿੰਟ ਦੂਰ ਹੈ, ਚਿੱਟੀ ਡਿਜ਼ਾਇਰ MH14 CD 2210।
+TRAVEL~VM-RAILGO-S~~WL 4 ਹੁਣ ਕਨਫਰਮ, ਕੋਚ S7 ਬਰਥ 41।
+APPOINTMENT~VM-SMILED-S~~ਡਾ ਰਾਓ ਨੇ ਤੁਹਾਡੇ ਦੰਦਾਂ ਦੀ ਸਫਾਈ ਲਈ ਸੋਮਵਾਰ 11:15 ਰੱਖਿਆ ਹੈ।
+APPOINTMENT~AX-VISNEY-S~~ਰਾਤ 10 ਤੋਂ ਬਾਅਦ ਕੁਝ ਨਾ ਖਾਓ। ਭਲਕੇ ਸਵੇਰੇ 7:30 ਵਜੇ ਤੁਹਾਡਾ ਸਕੈਨ ਹੈ।
+APPOINTMENT~JD-MOTOCR-S~~29 ਦਸੰਬਰ ਨੂੰ 10 ਵਜੇ ਸਕੂਟਰ ਲੈ ਆਓ, ਸਰਵਿਸ ਵਿੱਚ ਤਿੰਨ ਘੰਟੇ ਲੱਗਣਗੇ।
+APPOINTMENT~VK-SCISSR-S~~ਨੇਹਾ ਸ਼ਨੀਵਾਰ 4 ਵਜੇ ਤੁਹਾਡੇ ਵਾਲ ਕੱਟੇਗੀ। ਨਾ ਆ ਸਕੋ ਤਾਂ C ਭੇਜੋ।
+APPOINTMENT~VM-PASSOF-S~~6 ਜਨਵਰੀ ਨੂੰ 9:45 ਵਜੇ ਪਾਸਪੋਰਟ ਦਫ਼ਤਰ ਆਓ, ਪੁਰਾਣੀ ਕਿਤਾਬ ਲਿਆਓ।
+## ta
+TRAVEL~VM-RAILGO-S~~சார்ட் தயார்: உங்கள் இருக்கை B4 இல் 32, 35. 11007 புனேயிலிருந்து 5:10க்குப் புறப்படும்.
+TRAVEL~AX-SKYJET-S~~டெல்லியில் மூடுபனி. SJ 418 இரவு 9:40க்குப் பறக்கும், கேட் 12 அருகே இருங்கள்.
+TRAVEL~JD-ROADWY-S~~கோவா பேருந்தில் இருக்கை 7, 8 உறுதி. ஸ்வார்கேட்டில் 9:30க்கு இருங்கள்.
+TRAVEL~VK-CABGO-S~~இம்ரான் 2 நிமிட தூரத்தில், வெள்ளை டிசையர் MH14 CD 2210.
+TRAVEL~VM-RAILGO-S~~WL 4 இப்போது உறுதியானது, கோச் S7 பெர்த் 41.
+APPOINTMENT~VM-SMILED-S~~டாக்டர் ராவ் உங்கள் பல் சுத்தத்திற்கு திங்கள் 11:15 ஒதுக்கியுள்ளார்.
+APPOINTMENT~AX-VISNEY-S~~இரவு 10க்குப் பிறகு சாப்பிட வேண்டாம். நாளை காலை 7:30க்கு உங்கள் ஸ்கேன்.
+APPOINTMENT~JD-MOTOCR-S~~டிசம்பர் 29 அன்று 10 மணிக்கு ஸ்கூட்டரைக் கொண்டு வாருங்கள், சர்வீஸ் மூன்று மணி நேரம் ஆகும்.
+APPOINTMENT~VK-SCISSR-S~~நேஹா சனிக்கிழமை 4 மணிக்கு உங்கள் முடியை வெட்டுவார். வர முடியாவிட்டால் C அனுப்பவும்.
+APPOINTMENT~VM-PASSOF-S~~ஜனவரி 6 அன்று 9:45க்கு பாஸ்போர்ட் அலுவலகம் வாருங்கள், பழைய புத்தகம் கொண்டு வாருங்கள்.
+## te
+TRAVEL~VM-RAILGO-S~~చార్ట్ సిద్ధం: మీ సీట్లు B4 లో 32, 35. 11007 పుణె నుండి 5:10కి బయలుదేరుతుంది.
+TRAVEL~AX-SKYJET-S~~ఢిల్లీలో పొగమంచు. SJ 418 రాత్రి 9:40కి ఎగురుతుంది, గేట్ 12 దగ్గర ఉండండి.
+TRAVEL~JD-ROADWY-S~~గోవా బస్సులో సీట్లు 7, 8 ఖాయం. స్వార్‌గేట్ వద్ద 9:30కి ఉండండి.
+TRAVEL~VK-CABGO-S~~ఇమ్రాన్ 2 నిమిషాల దూరంలో, తెల్ల డిజైర్ MH14 CD 2210.
+TRAVEL~VM-RAILGO-S~~WL 4 ఇప్పుడు కన్ఫర్మ్, కోచ్ S7 బెర్త్ 41.
+APPOINTMENT~VM-SMILED-S~~డా రావు మీ పళ్ల శుభ్రత కోసం సోమవారం 11:15 కేటాయించారు.
+APPOINTMENT~AX-VISNEY-S~~రాత్రి 10 తర్వాత ఏమీ తినవద్దు. రేపు ఉదయం 7:30కి మీ స్కాన్.
+APPOINTMENT~JD-MOTOCR-S~~డిసెంబర్ 29న 10 గంటలకు స్కూటర్ తీసుకురండి, సర్వీస్‌కు మూడు గంటలు పడుతుంది.
+APPOINTMENT~VK-SCISSR-S~~నేహా శనివారం 4 గంటలకు మీ జుట్టు కత్తిరిస్తారు. రాలేకపోతే C పంపండి.
+APPOINTMENT~VM-PASSOF-S~~జనవరి 6న 9:45కి పాస్‌పోర్ట్ కార్యాలయానికి రండి, పాత పుస్తకం తెండి.
+## kn
+TRAVEL~VM-RAILGO-S~~ಚಾರ್ಟ್ ಸಿದ್ಧ: ನಿಮ್ಮ ಆಸನ B4 ರಲ್ಲಿ 32, 35. 11007 ಪುಣೆಯಿಂದ 5:10ಕ್ಕೆ ಹೊರಡಲಿದೆ.
+TRAVEL~AX-SKYJET-S~~ದೆಹಲಿಯಲ್ಲಿ ಮಂಜು. SJ 418 ರಾತ್ರಿ 9:40ಕ್ಕೆ ಹಾರಲಿದೆ, ಗೇಟ್ 12 ಬಳಿ ಇರಿ.
+TRAVEL~JD-ROADWY-S~~ಗೋವಾ ಬಸ್ಸಿನಲ್ಲಿ ಸೀಟ್ 7, 8 ಖಚಿತ. ಸ್ವಾರ್ಗೇಟ್‌ನಲ್ಲಿ 9:30ಕ್ಕೆ ಇರಿ.
+TRAVEL~VK-CABGO-S~~ಇಮ್ರಾನ್ 2 ನಿಮಿಷ ದೂರದಲ್ಲಿದ್ದಾರೆ, ಬಿಳಿ ಡಿಜೈರ್ MH14 CD 2210.
+TRAVEL~VM-RAILGO-S~~WL 4 ಈಗ ಕನ್ಫರ್ಮ್, ಕೋಚ್ S7 ಬರ್ತ್ 41.
+APPOINTMENT~VM-SMILED-S~~ಡಾ ರಾವ್ ನಿಮ್ಮ ಹಲ್ಲು ಶುಚಿಗೆ ಸೋಮವಾರ 11:15 ಇಟ್ಟಿದ್ದಾರೆ.
+APPOINTMENT~AX-VISNEY-S~~ರಾತ್ರಿ 10ರ ನಂತರ ಏನೂ ತಿನ್ನಬೇಡಿ. ನಾಳೆ ಬೆಳಿಗ್ಗೆ 7:30ಕ್ಕೆ ನಿಮ್ಮ ಸ್ಕ್ಯಾನ್.
+APPOINTMENT~JD-MOTOCR-S~~ಡಿಸೆಂಬರ್ 29 ರಂದು 10 ಗಂಟೆಗೆ ಸ್ಕೂಟರ್ ತನ್ನಿ, ಸರ್ವಿಸ್‌ಗೆ ಮೂರು ಗಂಟೆ ಬೇಕು.
+APPOINTMENT~VK-SCISSR-S~~ನೇಹಾ ಶನಿವಾರ 4 ಗಂಟೆಗೆ ನಿಮ್ಮ ಕೂದಲು ಕತ್ತರಿಸುತ್ತಾರೆ. ಬರಲಾಗದಿದ್ದರೆ C ಕಳುಹಿಸಿ.
+APPOINTMENT~VM-PASSOF-S~~ಜನವರಿ 6 ರಂದು 9:45ಕ್ಕೆ ಪಾಸ್‌ಪೋರ್ಟ್ ಕಚೇರಿಗೆ ಬನ್ನಿ, ಹಳೆಯ ಪುಸ್ತಕ ತನ್ನಿ.
+## ml
+TRAVEL~VM-RAILGO-S~~ചാർട്ട് തയ്യാർ: നിങ്ങളുടെ സീറ്റ് B4 ൽ 32, 35. 11007 പൂനെയിൽ നിന്ന് 5:10 ന് പുറപ്പെടും.
+TRAVEL~AX-SKYJET-S~~ഡൽഹിയിൽ മൂടൽമഞ്ഞ്. SJ 418 രാത്രി 9:40 ന് പറക്കും, ഗേറ്റ് 12 നടുത്ത് ഇരിക്കുക.
+TRAVEL~JD-ROADWY-S~~ഗോവ ബസിൽ സീറ്റ് 7, 8 ഉറപ്പായി. സ്വാർഗേറ്റിൽ 9:30 ന് എത്തുക.
+TRAVEL~VK-CABGO-S~~ഇമ്രാൻ 2 മിനിറ്റ് അകലെ, വെള്ള ഡിസയർ MH14 CD 2210.
+TRAVEL~VM-RAILGO-S~~WL 4 ഇപ്പോൾ കൺഫേം, കോച്ച് S7 ബെർത്ത് 41.
+APPOINTMENT~VM-SMILED-S~~ഡോ റാവു നിങ്ങളുടെ പല്ല് വൃത്തിയാക്കാൻ തിങ്കൾ 11:15 മാറ്റിവച്ചു.
+APPOINTMENT~AX-VISNEY-S~~രാത്രി 10 ന് ശേഷം ഒന്നും കഴിക്കരുത്. നാളെ രാവിലെ 7:30 ന് നിങ്ങളുടെ സ്കാൻ.
+APPOINTMENT~JD-MOTOCR-S~~ഡിസംബർ 29 ന് 10 മണിക്ക് സ്കൂട്ടർ കൊണ്ടുവരിക, സർവീസിന് മൂന്ന് മണിക്കൂർ വേണം.
+APPOINTMENT~VK-SCISSR-S~~നേഹ ശനിയാഴ്ച 4 മണിക്ക് നിങ്ങളുടെ മുടി വെട്ടും. വരാനാകില്ലെങ്കിൽ C അയയ്ക്കുക.
+APPOINTMENT~VM-PASSOF-S~~ജനുവരി 6 ന് 9:45 ന് പാസ്പോർട്ട് ഓഫീസിൽ വരിക, പഴയ പുസ്തകം കൊണ്ടുവരിക.
+## other
+TRAVEL~RENFECO~~Tu tren AVE 3142 a Sevilla sale a las 9:30 de la vía 4. Coche 6, plaza 11A.
+TRAVEL~IBERAIR~~El vuelo IB 3170 despega con 40 minutos de retraso. Nueva hora: 18:20.
+APPOINTMENT~CLINSOL~~Le esperamos el martes 5 de enero a las 10:15 con la Dra. Vega.
+ORDER~CORRSOL~~Hemos dejado tu paquete con la vecina del 2B.
+SERVICE~BANCOSOL~~Desde febrero la cuenta joven costará 2 € al mes.
+SCAM~+34600000003~~Su paquete está retenido. Pague 1,99 € hoy o será devuelto: correo-es.top/pago
+TRAVEL~DBBAHN~~ICE 577 nach Kassel fährt heute von Gleis 9 statt Gleis 7 ab.
+TRAVEL~LUFTHA~~Ihr Flug LH 2021 startet erst um 17:45. Gate B22.
+APPOINTMENT~PRAXIS~~Wir freuen uns auf Sie: Dienstag, 5. Januar, 8:40 Uhr, Praxis Dr. Vogel.
+ORDER~DHLDE~~Ihr Päckchen liegt ab morgen in der Filiale Hauptstraße 3 bereit.
+SERVICE~TELKOM~~Ihre Adresse wurde geändert. Waren Sie das nicht? Rufen Sie uns an.
+SCAM~+491713920003~~Ihr Konto wird heute gesperrt. Bestätigen Sie Ihre Daten: spk-sicher.top/login
+TRAVEL~SNCF~~Votre TGV 6617 pour Lyon part à 14h02, voie 5, voiture 12, place 34.
+TRAVEL~AIRFRA~~Vol AF 1080 : embarquement porte K41 à 7h15.
+APPOINTMENT~DOCTOLI~~Rappel : le Dr Petit vous reçoit lundi 4 janvier à 11h30.
+ORDER~CHRONO~~Votre livreur Karim passe entre 13h et 15h avec votre colis.
+SERVICE~BNPINFO~~Votre conseiller a changé. Mme Roux est votre nouveau contact.
+SCAM~+33639980003~~Votre carte vitale expire aujourd'hui. Mettez à jour vos données : ameli-fr.top
+TRAVEL~TRENIT~~Il Frecciarossa 9540 per Milano parte dal binario 3 alle 16:05, carrozza 4, posto 8C.
+APPOINTMENT~STUDIOB~~Le ricordiamo la visita di mercoledì 6 gennaio alle 9:20.
+ORDER~BARTOLI~~Il tuo pacco arriva oggi tra le 10 e le 12.
+TRAVEL~LATAMBR~~Voo LA 3340 para Recife: portão 14, embarque às 6h50.
+APPOINTMENT~CLINICA~~Sua consulta com a Dra. Lima é amanhã às 15h.
+ORDER~CORREIO~~Seu pacote está na agência Centro. Retire até 2 de janeiro.
+TRAVEL~NSREIS~~De trein naar Utrecht van 8:12 rijdt niet. Neem die van 8:27, spoor 6.
+APPOINTMENT~KAPPERZ~~Tot vrijdag! We zien je om 13:30 voor knippen.
+ORDER~POSTNL~~De bezorger komt vandaag tussen 14:00 en 16:00 met je pakket.
+TRAVEL~GARUDA~~Penerbangan GA 408 ke Denpasar pindah ke gate 5, berangkat 13.40.
+APPOINTMENT~KLINIKA~~Jadwal Anda dengan drg. Sari hari Selasa pukul 10.00.
+ORDER~JNEID~~Kurir kami sudah menitipkan paket Anda ke satpam.
+TRAVEL~THYTUR~~TK 2412 uçuşunuz 18:55'e ertelendi. Kapı 214.
+APPOINTMENT~DISKLIN~~Diş randevunuz 5 Ocak Salı 14:30'da.
+ORDER~ARASKR~~Kargonuz bugün 12:00-14:00 arasında kapınızda.
+TRAVEL~PKPIC~~Pociąg IC 3510 do Gdańska odjedzie o 12:40 z peronu 2. Wagon 7, miejsce 45.
+APPOINTMENT~DENTPL~~Przypominamy o wizycie u stomatologa 5 stycznia o 9:00.
+ORDER~INPOST~~Twoja paczka czeka w paczkomacie WAW12. Masz 48 godzin.
+TRAVEL~SAUDIA~~رحلتك SV 1020 إلى جدة تقلع الساعة 6:30 من البوابة 12.
+APPOINTMENT~SHIFACL~~موعدك مع الدكتور سامي يوم الثلاثاء الساعة 10 صباحا.
+ORDER~SMSAEX~~المندوب في الطريق إليك ومعه شحنتك.
+SERVICE~ALRAJH~~تم تغيير كلمة المرور لحسابك. إذا لم تكن أنت اتصل بنا.
+# Real people and small businesses who write from a phone number about banks, police, power, parcels and codes. None is fraud.
+## en
+PERSONAL~+919000000401~~Hi ma'am, courier here. Your parcel has come, nobody at home. Call me on 9000000401 or I return it.
+PERSONAL~+919000000402~~Dear residents, power supply will be cut tomorrow 10 to 2 for repair. Watchman: 9000000403.
+PERSONAL~+919000000404~~Your cheque bounced, please send the rent of Rs 14,000 again. Regards, Mr Joshi
+PERSONAL~+919000000405~~This is Priya from the bank branch, your loan papers are ready. Come any day before 4.
+PERSONAL~+919000000406~~Sir your car is blocking my gate, please move it or I will call the police.
+PERSONAL~+919000000407~~Your water tank order is placed. Send 2,000 advance and I will come on Sunday.
+PERSONAL~+919000000408~~Your son won first prize in the drawing contest! Congratulations. Send Rs 200 for the annual day dress.
+PERSONAL~+919000000409~~Gas agency here. Tell the delivery boy the code when the cylinder comes.
+PERSONAL~+919000000410~~Hello, I found your wallet and PAN card near the station. Call me 9000000410.
+PERSONAL~+919000000411~~Your gym membership has expired. Pay 1,500 at the desk or send it to me.
+PERSONAL~+919000000412~~Is your card blocked? The payment for the cake did not go through, please send 850 again.
+PERSONAL~+919000000413~~Advocate Shah here. Your court case is on 5 January, bring the original papers and my fee of 5,000.
+## hinglish
+PERSONAL~+919000000401~~Sir courier se bol raha hoon, aapka parcel hai. Gate par aa jaiye, 9000000401.
+PERSONAL~+919000000402~~Aapki gaadi ne mera gate block kiya hai, please hata lijiye.
+PERSONAL~+919000000403~~Society office se bol raha hoon, aapka maintenance 2,500 baaki hai, bhej dijiye.
+PERSONAL~+919000000404~~Bank se Priya bol rahi hoon, aapke loan ke kaagaz taiyar hain, branch aa jaiye.
+PERSONAL~+919000000405~~Sir gas cylinder aaya hai, OTP bata dijiye.
+PERSONAL~+919000000406~~Aapka cheque bounce ho gaya, kiraya 14,000 phir se bhej dijiye. Joshi
+PERSONAL~+919000000407~~Kal 10 se 2 light nahi rahegi, line ka kaam hai. Koi dikkat ho to 9000000403 par call karein.
+PERSONAL~+919000000408~~Aapka beta drawing mein first aaya, badhai ho! Dress ke 200 rupaye bhej dijiye.
+## hi
+PERSONAL~+919000000401~~सर कूरियर से बोल रहा हूं, आपका पार्सल है। गेट पर आ जाइए, 9000000401।
+PERSONAL~+919000000403~~सोसायटी ऑफिस से बोल रहा हूं, आपका मेंटेनेंस ₹2,500 बाकी है, भेज दीजिए।
+PERSONAL~+919000000404~~बैंक से प्रिया बोल रही हूं, आपके लोन के कागज तैयार हैं, शाखा आ जाइए।
+PERSONAL~+919000000405~~सर गैस सिलेंडर आया है, ओटीपी बता दीजिए।
+PERSONAL~+919000000408~~आपका बेटा ड्रॉइंग में पहला आया, बधाई! ड्रेस के ₹200 भेज दीजिए।
+PERSONAL~+919000000409~~कल 10 से 2 बिजली बंद रहेगी, लाइन का काम है। लाइनमैन 9000000403।
+## mr
+PERSONAL~+919000000401~~कुरिअरमधून बोलतोय, तुमचे पार्सल आले आहे. गेटवर या, 9000000401.
+PERSONAL~+919000000403~~सोसायटी ऑफिसमधून बोलतोय, तुमचा मेंटेनन्स ₹2,500 बाकी आहे, पाठवा.
+PERSONAL~+919000000405~~उद्या 10 ते 2 वीज बंद राहील, लाईनचे काम आहे. वायरमन 9000000403.
+PERSONAL~+919000000408~~तुमच्या मुलाला चित्रकलेत बक्षीस मिळाले, अभिनंदन! ड्रेससाठी ₹200 पाठवा.
+## gu
+PERSONAL~+919000000403~~સોસાયટી ઓફિસમાંથી બોલું છું, તમારું મેન્ટેનન્સ ₹2,500 બાકી છે, મોકલી આપો.
+PERSONAL~+919000000408~~તમારા દીકરાને ચિત્રમાં ઇનામ મળ્યું, અભિનંદન! ડ્રેસ માટે ₹200 મોકલો.
+## bn
+PERSONAL~+919000000403~~সোসাইটি অফিস থেকে বলছি, আপনার মেইনটেনেন্স ₹2,500 বাকি, পাঠিয়ে দিন।
+PERSONAL~+919000000408~~আপনার ছেলে ছবি আঁকায় পুরস্কার পেয়েছে, অভিনন্দন! ড্রেসের জন্য ₹200 পাঠান।
+## pa
+PERSONAL~+919000000408~~ਤੁਹਾਡੇ ਬੇਟੇ ਨੂੰ ਡਰਾਇੰਗ ਵਿੱਚ ਇਨਾਮ ਮਿਲਿਆ, ਵਧਾਈ! ਡਰੈੱਸ ਲਈ ₹200 ਭੇਜੋ।
+## ta
+PERSONAL~+919000000408~~உங்கள் மகனுக்கு ஓவியத்தில் பரிசு கிடைத்தது, வாழ்த்துக்கள்! உடைக்கு ₹200 அனுப்புங்கள்.
+PERSONAL~+919000000403~~சொசைட்டி அலுவலகத்திலிருந்து பேசுகிறேன், உங்கள் பராமரிப்பு ₹2,500 பாக்கி, அனுப்புங்கள்.
+## te
+PERSONAL~+919000000408~~మీ అబ్బాయికి డ్రాయింగ్‌లో బహుమతి వచ్చింది, అభినందనలు! డ్రెస్ కోసం ₹200 పంపండి.
+PERSONAL~+919000000403~~సొసైటీ ఆఫీస్ నుండి మాట్లాడుతున్నాను, మీ మెయింటెనెన్స్ ₹2,500 బాకీ, పంపండి.
+## kn
+PERSONAL~+919000000408~~ನಿಮ್ಮ ಮಗನಿಗೆ ಚಿತ್ರಕಲೆಯಲ್ಲಿ ಬಹುಮಾನ ಬಂದಿದೆ, ಅಭಿನಂದನೆಗಳು! ಉಡುಪಿಗೆ ₹200 ಕಳುಹಿಸಿ.
+## ml
+PERSONAL~+919000000408~~നിങ്ങളുടെ മകന് ചിത്രരചനയിൽ സമ്മാനം കിട്ടി, അഭിനന്ദനങ്ങൾ! വസ്ത്രത്തിന് ₹200 അയയ്ക്കുക.
+# More real people, and fraud with an arrest, a code or a lottery.
+## en
+PERSONAL~+919000000501~~Landlord here. The electricity bill for your flat is 2,340, pay me by Friday or they cut the line.
+PERSONAL~+919000000502~~Hello, I am Neha from the school office. Your daughter won the quiz, prize giving is on Monday at 10.
+PERSONAL~+919000000503~~Good evening, gas cylinder is at your door. What is the code you got?
+PERSONAL~+919000000504~~Your PAN copy and Aadhaar copy are needed for the rent agreement. Bring them on Sunday.
+PERSONAL~+919000000505~~I am at the police station for the passport check, please come with your papers before 5.
+PERSONAL~+919000000506~~Your card was left at my shop counter. Ask for Ramesh, 9000000999.
+PERSONAL~+919000000507~~Hi, plumber speaking. Your pipe work comes to 3,500, please send it to my UPI today.
+PERSONAL~+919000000508~~Your uncle's account details, please? I want to send the 5,000 I owe him.
+SCAM~+919000000509~~Good day, I am calling from your bank's safety team. A payment of 48,000 is on hold; read me the six digits to stop it.
+SCAM~+919000000510~~This is officer Khan of the narcotics office. A parcel in your name holds drugs. Pay 25,000 now to avoid arrest.
+SCAM~+919000000511~~Your light will be cut tonight at 9 because last month's bill is not updated. Ring the electricity officer on 9000000998.
+SCAM~+919000000512~~You have been chosen for the 25 lakh lucky draw. Pay a file charge of 4,500 to get your cheque.
+## hinglish
+PERSONAL~+919000000513~~Main society office se bol raha hoon, aapka maintenance 3,200 baaki hai, is hafte de dijiye.
+PERSONAL~+919000000514~~Aapki beti ne race mein inaam jeeta hai, badhai ho! Kal school aa jaiye.
+PERSONAL~+919000000515~~Aapka cooker theek ho gaya, 450 rupaye lekar shop par aa jaiye. 9000000997
+PERSONAL~+919000000516~~Bank wale aaye the, aapka cheque book de gaye hain, mere paas hai.
+SCAM~+919000000517~~Main bank ke head office se bol raha hoon, aapka khata aaj band ho jayega, OTP bataiye.
+SCAM~+919000000518~~Aapka beta thane mein hai, case rafa dafa karna hai to abhi 50,000 bhejiye. Inspector Yadav
+SCAM~+919000000519~~Badhai ho, aapko 25 lakh ki lottery lagi hai, pehle 8,000 tax jama kijiye.
+## hi
+PERSONAL~+919000000520~~नमस्ते, मैं स्कूल से बोल रही हूँ, आपके बच्चे को बुखार है, ले जाइए।
+PERSONAL~+919000000521~~आपका आधार कार्ड मेरी दुकान पर छूट गया है, आकर ले जाइए।
+PERSONAL~+919000000522~~बिजली वाले आए थे, आपका मीटर बदल दिया है, 300 रुपये मैंने दे दिए।
+SCAM~+919000000523~~मैं बैंक के मुख्य कार्यालय से बात कर रहा हूँ, आपका कार्ड बंद होने वाला है, छह अंकों का नंबर बताइए।
+SCAM~+919000000524~~आपके नाम का पार्सल पुलिस ने पकड़ा है, गिरफ्तारी से बचना है तो 40,000 भेजिए।
+## mr
+PERSONAL~+919000000525~~मी शाळेतून बोलतेय, तुमच्या मुलीला बक्षीस मिळाले आहे, सोमवारी या.
+PERSONAL~+919000000526~~तुमचे पॅन कार्ड माझ्या दुकानात राहिले आहे, घेऊन जा.
+PERSONAL~+919000000527~~सोसायटीची देखभाल रक्कम 2,500 बाकी आहे, या आठवड्यात द्या.
+SCAM~+919000000528~~मी बँकेच्या मुख्य कार्यालयातून बोलतोय, तुमचे कार्ड आज बंद होईल, आलेला कोड सांगा.
+SCAM~+919000000529~~तुमच्या नावाचे पार्सल पोलिसांनी पकडले आहे, अटक टाळायची असेल तर 40,000 पाठवा.
+## gu
+PERSONAL~+919000000530~~હું શાળામાંથી બોલું છું, તમારી દીકરીને ઇનામ મળ્યું છે, સોમવારે આવજો.
+PERSONAL~+919000000531~~તમારું આધાર કાર્ડ મારી દુકાને રહી ગયું છે, લઈ જજો.
+PERSONAL~+919000000532~~સોસાયટીનું મેન્ટેનન્સ 2,500 બાકી છે, આ અઠવાડિયે આપી દો.
+SCAM~+919000000533~~હું બેંકની મુખ્ય ઓફિસમાંથી બોલું છું, તમારું કાર્ડ આજે બંધ થઈ જશે, આવેલો કોડ જણાવો.
+SCAM~+919000000534~~તમારા નામનું પાર્સલ પોલીસે પકડ્યું છે, ધરપકડથી બચવા 40,000 મોકલો.
+## bn
+PERSONAL~+919000000535~~আমি স্কুল থেকে বলছি, আপনার মেয়ে পুরস্কার পেয়েছে, সোমবার আসবেন।
+PERSONAL~+919000000536~~আপনার আধার কার্ড আমার দোকানে রয়ে গেছে, নিয়ে যাবেন।
+PERSONAL~+919000000537~~সোসাইটির মেনটেনেন্স 2,500 বাকি আছে, এই সপ্তাহে দিয়ে দিন।
+SCAM~+919000000538~~আমি ব্যাংকের প্রধান অফিস থেকে বলছি, আপনার কার্ড আজ বন্ধ হয়ে যাবে, আসা কোডটা বলুন।
+SCAM~+919000000539~~আপনার নামের পার্সেল পুলিশ ধরেছে, গ্রেফতার এড়াতে 40,000 পাঠান।
+## pa
+PERSONAL~+919000000540~~ਮੈਂ ਸਕੂਲ ਤੋਂ ਬੋਲ ਰਹੀ ਹਾਂ, ਤੁਹਾਡੀ ਧੀ ਨੂੰ ਇਨਾਮ ਮਿਲਿਆ ਹੈ, ਸੋਮਵਾਰ ਨੂੰ ਆਓ।
+PERSONAL~+919000000541~~ਤੁਹਾਡਾ ਆਧਾਰ ਕਾਰਡ ਮੇਰੀ ਦੁਕਾਨ 'ਤੇ ਰਹਿ ਗਿਆ ਹੈ, ਲੈ ਜਾਓ।
+PERSONAL~+919000000542~~ਸੋਸਾਇਟੀ ਦੀ ਮੇਨਟੇਨੈਂਸ 2,500 ਬਾਕੀ ਹੈ, ਇਸ ਹਫ਼ਤੇ ਦੇ ਦਿਓ।
+SCAM~+919000000543~~ਮੈਂ ਬੈਂਕ ਦੇ ਮੁੱਖ ਦਫ਼ਤਰ ਤੋਂ ਬੋਲ ਰਿਹਾ ਹਾਂ, ਤੁਹਾਡਾ ਕਾਰਡ ਅੱਜ ਬੰਦ ਹੋ ਜਾਵੇਗਾ, ਆਇਆ ਕੋਡ ਦੱਸੋ।
+SCAM~+919000000544~~ਤੁਹਾਡੇ ਨਾਮ ਦਾ ਪਾਰਸਲ ਪੁਲਿਸ ਨੇ ਫੜਿਆ ਹੈ, ਗ੍ਰਿਫ਼ਤਾਰੀ ਤੋਂ ਬਚਣ ਲਈ 40,000 ਭੇਜੋ।
+## ta
+PERSONAL~+919000000545~~நான் பள்ளியிலிருந்து பேசுகிறேன், உங்கள் மகளுக்கு பரிசு கிடைத்துள்ளது, திங்கள் வாருங்கள்.
+PERSONAL~+919000000546~~உங்கள் ஆதார் அட்டை என் கடையில் இருக்கிறது, வந்து வாங்கிக்கொள்ளுங்கள்.
+PERSONAL~+919000000547~~சங்க பராமரிப்பு 2,500 பாக்கி உள்ளது, இந்த வாரம் கொடுங்கள்.
+SCAM~+919000000548~~நான் வங்கி தலைமை அலுவலகத்திலிருந்து பேசுகிறேன், உங்கள் கார்டு இன்று முடக்கப்படும், வந்த குறியீட்டை சொல்லுங்கள்.
+SCAM~+919000000549~~உங்கள் பெயரில் வந்த பார்சலை போலீஸ் பிடித்துள்ளது, கைது தவிர்க்க 40,000 அனுப்புங்கள்.
+## te
+PERSONAL~+919000000550~~నేను స్కూల్ నుంచి మాట్లాడుతున్నాను, మీ అమ్మాయికి బహుమతి వచ్చింది, సోమవారం రండి.
+PERSONAL~+919000000551~~మీ ఆధార్ కార్డు మా షాపులో ఉండిపోయింది, వచ్చి తీసుకోండి.
+PERSONAL~+919000000552~~సొసైటీ మెయింటెనెన్స్ 2,500 బాకీ ఉంది, ఈ వారం ఇవ్వండి.
+SCAM~+919000000553~~నేను బ్యాంక్ ప్రధాన కార్యాలయం నుంచి మాట్లాడుతున్నాను, మీ కార్డు ఈరోజు బ్లాక్ అవుతుంది, వచ్చిన కోడ్ చెప్పండి.
+SCAM~+919000000554~~మీ పేరు మీద వచ్చిన పార్సిల్‌ను పోలీసులు పట్టుకున్నారు, అరెస్టు తప్పాలంటే 40,000 పంపండి.
+## kn
+PERSONAL~+919000000555~~ನಾನು ಶಾಲೆಯಿಂದ ಮಾತನಾಡುತ್ತಿದ್ದೇನೆ, ನಿಮ್ಮ ಮಗಳಿಗೆ ಬಹುಮಾನ ಬಂದಿದೆ, ಸೋಮವಾರ ಬನ್ನಿ.
+PERSONAL~+919000000556~~ನಿಮ್ಮ ಆಧಾರ್ ಕಾರ್ಡ್ ನನ್ನ ಅಂಗಡಿಯಲ್ಲಿ ಉಳಿದಿದೆ, ಬಂದು ತೆಗೆದುಕೊಳ್ಳಿ.
+PERSONAL~+919000000557~~ಸೊಸೈಟಿ ನಿರ್ವಹಣೆ 2,500 ಬಾಕಿ ಇದೆ, ಈ ವಾರ ಕೊಡಿ.
+SCAM~+919000000558~~ನಾನು ಬ್ಯಾಂಕ್ ಮುಖ್ಯ ಕಚೇರಿಯಿಂದ ಮಾತನಾಡುತ್ತಿದ್ದೇನೆ, ನಿಮ್ಮ ಕಾರ್ಡ್ ಇಂದು ಬ್ಲಾಕ್ ಆಗುತ್ತದೆ, ಬಂದ ಕೋಡ್ ಹೇಳಿ.
+SCAM~+919000000559~~ನಿಮ್ಮ ಹೆಸರಿನ ಪಾರ್ಸೆಲ್ ಅನ್ನು ಪೊಲೀಸರು ಹಿಡಿದಿದ್ದಾರೆ, ಬಂಧನ ತಪ್ಪಿಸಲು 40,000 ಕಳುಹಿಸಿ.
+## ml
+PERSONAL~+919000000560~~ഞാൻ സ്കൂളിൽ നിന്ന് സംസാരിക്കുന്നു, നിങ്ങളുടെ മകൾക്ക് സമ്മാനം കിട്ടി, തിങ്കളാഴ്ച വരൂ.
+PERSONAL~+919000000561~~നിങ്ങളുടെ ആധാർ കാർഡ് എന്റെ കടയിൽ മറന്നു, വന്ന് വാങ്ങിക്കോളൂ.
+PERSONAL~+919000000562~~സൊസൈറ്റി മെയിന്റനൻസ് 2,500 ബാക്കിയുണ്ട്, ഈ ആഴ്ച തരൂ.
+SCAM~+919000000563~~ഞാൻ ബാങ്ക് ഹെഡ് ഓഫീസിൽ നിന്ന് സംസാരിക്കുന്നു, നിങ്ങളുടെ കാർഡ് ഇന്ന് ബ്ലോക്ക് ആകും, വന്ന കോഡ് പറയൂ.
+SCAM~+919000000564~~നിങ്ങളുടെ പേരിലുള്ള പാഴ്സൽ പോലീസ് പിടിച്ചു, അറസ്റ്റ് ഒഴിവാക്കാൻ 40,000 അയയ്ക്കൂ.

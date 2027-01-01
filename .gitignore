@@ -1,0 +1,31 @@
+.gradle/
+.kotlin/
+build/
+!/docs/build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+.DS_Store
+*.jks
+*.keystore
+key.properties
+# Invented messages for the build type "phone".
+app/src/phone/assets/seed.tsv
+# Signed files.
+dist/
+# Python leftovers.
+__pycache__/
+*.pyc
+.venv/
+# Secrets and signing files.
+.env
+.env.*
+*.pem
+*.p12
+*.pepk
+keystore.properties
+service-account*.json
+google-services.json
+*.private.*

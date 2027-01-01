@@ -1,0 +1,104 @@
+# Invented SMS. Tab | topic | INR | merchant | sender | body. A dash means absent.
+# Topic is the spending category for a transaction, the inbox topic otherwise (including non-generic bills).
+# Amount is transaction, bill, payment OTP or cash on delivery. Merchant is the transaction counterparty or biller.
+# The last column marks known misses by field (T tab, C topic, A amount, M merchant). It never replaces the expected answer.
+spend-health|Health|1075|Echo Hearing Clinic|VD-HDFCBK-S|Your HDFC Bank account ending 1503 has been debited for Rs.1,075 at Echo Hearing Clinic. Available Rs 8300.
+spend-health|Health|2450|Valley Radiology|AX-AXISBK-T|POS transaction of INR 2450 successful on card XX0352 at Valley Radiology. TXN 822916.
+spend-health|Health|990|Dr Ivara|VM-ICICIT-T|You paid Rs.990.00 to Dr Ivara through UPI. Account XX1104 debited on 24-Dec-26.
+spend-health|Health|220|Dew Drugstore|VM-KOTAKB-S|Sent ₹220 from account XX1316 to Dew Drugstore. UPI Ref No 443782156201.
+spend-health|Health|425|Healthway Pharmacy|VM-SBIUPI-S|Rs 425.00 debited from A/C XX2988 for UPI payment to Healthway Pharmacy on 15-12-26 at 21:18.
+spend-health|Health|620|Dr. N Obeli|ICICIT|INR 620 spent at Dr. N Obeli on debit card XX0067. If unauthorised, block your card.|M
+spend-health|Health|3450|Clearview Eye Hospital|JK-HDFCBK-T|A/c X3456 debited for INR3,450.00. UPI/P2M/600118442140/CLEARVIEW EYE HOSPITAL/OPD
+spend-health|Health|485|Cedar Pathlabs|VM-PAYTMB-S|Rs 485 paid to Cedar Pathlabs from your wallet. Updated balance Rs 201.70
+spend-health|Health|2790|Willow Cardiology|JM-AXISBK-S|Your Debit Card no XX5416 was used at Willow Cardiology for Rs 2790 on 23/12/2026.
+spend-health|Health|2340|Coral Dental Studio|VK-SBICRD-T|Dear cardholder, Rs 2340 spent on your SBI Card XX7711 at Coral Dental Studio on 18 DEC.
+spend-health|Health|1050|METRODIAGNOSTICS|VMHDFCBK|Rs 1050 debited A/c xx1260 to METRODIAGNOSTICS. UPI ref 414189100921.
+spend-health|Health|14800|Pioneer Medical Insurance|AX-CANBNK-S|Standing instruction processed. INR 14,800 debited from your account XX0907 to Pioneer Medical Insurance.
+spend-health|Health|-|-|AD-GRNLAB-S|Your fasting blood sample will be collected at 7:40 AM tomorrow. Drink only water before collection.
+spend-health|Health|-|-|JM-LILHSP-S|Please collect your histopathology report from the clinic after 4 PM.
+spend-health|Health|-|-|VM-STHOSP-S|OPD token 39 confirmed. Report at Lake Hospital reception at 12:10 tomorrow.
+spend-health|Health|-|-|VD-TOOTHS-S|Your dentist is running late today. New appointment time 18:20.
+spend-health|Health|-|-|TX-DRSITE-S|Your video consultation with Dr Tivona is now live. Open the app to join.
+spend-health|Health|-|-|JD-APOPHR-S|Your refill request was approved. Collect the medicines after 2 pm from our nearest branch.
+spend-health|Health|-|-|VM-HFUNDS-S|We have approved your health insurance claim for day care treatment. No further action is required.
+spend-health|Health|-|-|AD-LOTLAB-S|रुग्णालयात तुमचा रक्त तपासणी अहवाल उपलब्ध आहे. कृपया ओळखपत्र आणा.
+spend-food|Food|65|Street Idli|AX-UBINBI-T|INR 65 debited from savings account XX3329 to Street Idli. UPI txn no 551502420400.
+spend-food|Food|322|Indigo Bites Restaurant|JM-ICICIT-S|An amount of Rs 322 has been spent on Credit Card XX9112 at Indigo Bites Restaurant. Avl limit Rs 51900.
+spend-food|Food|390|Pinecone Cafe|VK-SBIUPI-S|UPI/DR/451145101223/Pinecone Cafe. Your a/c XX3921 has been debited by Rs.390.|M
+spend-food|Food|539|Oakwood Sweets|VM-PAYTMB-S|Payment of Rs 539 successful to Oakwood Sweets from Paytm wallet. Wallet balance Rs 91.
+spend-food|Food|120|Campus Canteen|SBICRD|Spent Rs 120 with your card ending 2723 at CAMPUS CANTEEN on 22 Dec 2026.
+spend-food|Food|288|Veg Thali Corner|VD-KOTAKB-S|Rs.288.00 withdrawn by Debit Card at Veg Thali Corner on 24-Dec. A/C XX5520.|TCM
+spend-food|Food|315|Cocoa Bakery|AX-HDFCBK-T|Success! UPI payment of Rs 315 to Cocoa Bakery from A/c XX2712. Ref 224991221156.
+spend-food|Food|442|Zomato|VM-IDFCFB-S|INR 442.00 debited from account ending 0236 to VPA zomato@example on 20/12. Ref 328109112993.
+spend-food|Food|645|Brown Rice Kitchen|HDFCBK-S|₹645 spent using HDFC Bank credit card XX8141 at Brown Rice Kitchen on 20 Dec. Unbilled Rs 4401.
+spend-food|Food|111|JUNIPERCAFE|AD-ICICIT-T|Rs.111 paid from account XX5433 via UPI to JUNIPERCAFE. Available balance Rs 8000
+spend-food|Food|72|Metro Tea Stall|JD-AXISBK|Debit alert: INR 72 at Metro Tea Stall on card xx8217. Not you? Contact customer care.
+spend-food|Food|250|Spice Parcel Dhaba|VM-SBIBNK-S|Your a/c XX7712 debited with Rs 250.00 towards Spice Parcel Dhaba on 24 Dec.
+spend-food|Food|-|-|VM-EATBNK-S|Reservation for 6 at Cloud Restaurant on Sunday at 7 PM is confirmed. Booking RB152.
+spend-food|Food|-|-|AD-DABBAX-S|Your tiffin subscription is active again from Monday. Thank you for choosing us.
+spend-food|Food|-|-|AX-PEACHS-S|Token 35 at the bakery is ready. Show the receipt at the counter.
+spend-food|Food|-|-|VM-FEASTY-S|Your breakfast order has reached the gate. Collect it in 5 minutes.
+spend-food|Food|-|-|JD-SWIGGY-S|The delivery partner has picked up order #734008. ETA 17 minutes.
+spend-food|Food|-|-|ZM-ZOMATO-S|Sorry about the delay. The restaurant is still preparing your dinner.
+spend-food|Food|-|-|VM-FOODIN-S|आपका टिफिन ऑर्डर भेज दिया गया है। कृपया गेट पर लें।
+spend-food|Food|-|-|VD-BHOTEL-S|உணவகத்தில் உங்கள் முன்பதிவு இன்று இரவு 8 மணிக்கு உறுதி செய்யப்பட்டது.
+money|Groceries|465|Green Basket Kirana|AX-AXISBK-S|NetBanking txn of INR 465 to Green Basket Kirana successful. Your A/C XX2735 is debited.
+money|Groceries|350|Zepto|VM-HDFCBK-T|Rs.350.00 spent on card ending X1417 at ZEPTO on 22-Dec-26. Avl credit INR 11900.
+money|Fuel|1315|Oak Fuel Centre|VM-INDUSB-S|Your card XX1995 was used for INR 1315 at Oak Fuel Centre. Fuel surcharge may apply.|CAM
+money|Fuel|2300|Indian Oil|SBIUPI-S|A/C xx0819 debited by Rs.2300.00. UPI payment successful to Indian Oil on 20 Dec at 16:22.
+money|Travel|560|Coastline Bus Service|AX-HDFCBK-S|You spent Rs 560 at Coastline Bus Service from debit card XX7832.
+money|Travel|153|Rapido|VM-ICICIT-S|UPI transaction to Rapido for Rs.153 successful. Your Bank account X9268 has been debited.
+money|Travel|9230|Air India|VM-SBICRD-T|SBI Credit Card XX0902 used for INR 9230 at AIR INDIA. International transactions are disabled.
+money|Travel|65|FASTag|JD-IDFCFB-S|INR 65 deducted from FASTag wallet for vehicle KA02BA5702 at Tiny Hill Plaza. Balance INR 316.|M
+money|Recharge|579|Airtel|AD-KOTAKB-S|Your a/c XX7411 was debited for Rs 579 towards Airtel recharge. Reference K0912204.
+money|Bills|799|Jio|JD-ICICIT-T|Rs.799 debited by NetBanking from A/c XX7213 to Jio Postpaid. Ref CN60219.
+money|Education|1580|Palm Music Academy|VK-AXISBK-T|Paid Rs 1580 to Palm Music Academy from a/c xx9611 via UPI. Payment complete.
+money|Shopping|4150|Silverline Hardware|AX-ICICIT-S|INR 4,150.00 spent at Silverline Hardware on card ending 8391. Balance INR 18041.
+money|Shopping|1800|Seashore Clothing|VM-HDFCBK-S|Rs 1800 debited from your account XX5169 to Seashore Clothing. Ref 8126943.
+money|EMI/Loan|3270|-|JK-HDFCBK-S|Loan EMI Rs 3270 debited by auto debit from savings A/c XX3017. Available balance Rs 5112.
+money|Refund|635|Flipkart|VM-SBIBNK-S|Your account XX4510 is credited with refund of Rs 635.00 from Flipkart, UTR 192000831592.
+money|Refund|84|-|VD-KOTAKB-S|Rs 84 credited back into account XX1263 due to UPI reversal. Ref 320681920434.
+money|Salary|49200|Quartz Textiles|VM-AXISBK-T|A/c XX1251 credited with Rs 49,200 from Quartz Textiles via NEFT. Narration: SALARY DEC.
+money|Transfer|1850|Skywell Trust|AD-ICICIT-S|IMPS txn complete. Rs 1850 debited from A/c XX7801 to Skywell Trust. Ref 410012887145.
+money|UPI|60|name@example|VMHDFCBKS|Rs 60 debited from account xx0502 to name@example via UPI. For queries visit your nearest branch.
+money|Cash|1500|ATM|VM-SBIBNK-S|INR 1500 withdrawn at ATM from account XX5294. Avl Balance Rs 8755.
+money|Other|810|Pasta Lane Salon|AX-HDFCBK-T|Rs.810 spent on card XX7784 at Pasta Lane Salon, Pune, on 24 Dec.
+money|Other|720|Pizza Point Motors|AD-AXISBK-S|Rs 720 debited from your a/c ending 1774 to Pizza Point Motors on 24/12/26.
+money|Other|2700|Doctor Car Repairs|VM-ICICIT-T|Spent INR 2700 on credit card xx9612 at Doctor Car Repairs.
+money|Other|1400|Gayatri Exports|VM-SBICRD-S|Purchase of Rs.1400 at Gayatri Exports charged to SBI Card ending 8917.|M
+money|Shopping|550|Rainbow Electronics|VK-KOTAKB-S|INR 550 spent at Rainbow Electronics near City Clinic using card xx6712.|M
+bills|-|1499|-|VM-FIBRWY-S|Broadband statement for December generated. Please pay Rs.1499 by 29 Dec to avoid service interruption.
+bills|-|930|-|VD-PWRBIL-S|Your electricity bill is ready. Total due INR 930. Due date 30/12/26. No dues pending from last month.
+bills|Rent|21600|-|JD-LEASEX-S|Reminder: house rent Rs 21,600 is due before 02-Jan-27 for flat 7B.
+bills|Education|9600|-|JM-GRNHIL-S|Dear parent, tuition fees of INR 9600 are due on 4 January. Please pay through the school portal.
+bills|EMI/Loan|3970|-|VM-CRDLND-S|Your next EMI of Rs.3970 is due on 02-Jan-27. Loan ID L4491.
+orders|Shopping|-|-|JD-AMAZON-S|Amazon replacement order AZ76320 left our warehouse and will arrive by 28 December.
+orders|Groceries|-|-|AX-DLVBOX-S|Your grocery order has been dispatched. Track shipment AB62718 on our app.
+orders|Shopping|-|-|VM-MYNTRA-S|Your return pickup is complete for order MY35218. We will inspect the item within 2 days.
+orders|-|1125|-|JD-TRKBOX-S|Cash on delivery: Rs 1125. Shipment XU412913 is out for delivery today. Keep exact change.|A
+orders|-|-|-|VM-COURIY-S|Your parcel CX24871 is out for delivery. Share delivery code 7821 only with our courier.
+travel|-|-|-|AD-IRCTCI-S|PNR 4201568769, Train 12702 from SC to CSMT on 28 Dec at 14:55. Coach B2 seat 43 confirmed.
+travel|-|-|-|JM-AIRIND-S|Your flight AI615 from HYD to BOM on 29-Dec-26 will now depart at 18:40 from gate 2.
+travel|-|-|-|VD-REDBUS-S|Board the bus at Anand Nagar at 10:15 PM on 27 Dec. Ticket ID X57201. Seat U2. Pune to Surat.
+services|-|-|-|VM-CITYRD-G|Traffic diversion near Lake Hospital and Old Market until further notice.
+services|-|-|-|AX-CARDIN-S|Your co-branded card application was approved. Track progress at https://cafe.example/track
+services|-|-|-|JD-AUTOEX-S|Your vehicle service appointment at Doctor Car Repairs is scheduled for Saturday at 10 am.
+services|-|-|-|AX-HDFCBK-S|Your UPI mandate for music streaming has expired. Create a new mandate to continue.
+services|-|-|-|AD-BKGATE-S|Access to gate 2 opposite Grand Restaurant will be restricted this evening.|T
+otp|-|-|-|JD-MEDPLS-S|Your MedPlus sign-in OTP is 218719. Valid for 3 min.
+otp|-|-|-|VM-BIRYAN-S|Use 260141 to verify your phone number on the restaurant app. Never share this OTP.
+otp|-|1200|-|HDFCBK-T|Enter OTP 996117 for payment of INR 1200 to a dental clinic using your HDFC Bank card xx2235.
+otp|-|488|-|VM-SBICRD-T|OTP 779224 for card payment of Rs.488 at Food Bazaar. Do not disclose.
+otp|-|-|-|VM-BNKOTP-S|আপনার লগইন OTP ৫২৯৮১৭। কাউকে জানাবেন না।
+offers|-|-|-|VD-TESTIN-P|Preventive health check at home for just Rs 399! Save 55% by booking today.
+offers|-|-|-|VM-PIEBOX-P|Free pizza with your second order this weekend. Apply code TWOPIE now.
+offers|-|-|-|VM-SWIGGY-P|Pay with any debit card today to get Rs 75 off on Swiggy Instamart. Hurry!
+offers|-|-|-|JD-DRCARE-P|Use coupon SMILE for 20% off your next visit to Pearl Dental Clinic.
+spam|-|-|-|9000000301|HDFC customer alert. Account will be blocked if you do not verify PAN immediately at https://recheck.example
+spam|-|-|-|+919000000302|Your package has been detained. Download shipping.apk from https://dutycheck.example or face police action.
+spam|-|-|-|9000000303|Your SBI account debited Rs 9999. To cancel the transfer, share your UPI PIN now. Call 90000 00303.
+spam|-|-|-|9000000304|Work part time reviewing cafes, earn Rs 4500 per day! Join on WhatsApp 90000 00304
+personal|-|-|-|9000000305|Had lunch? Please take your tablets on time.
+personal|-|-|-|+919000000306|Maine ₹900 transfer kiye, check kar lena. Dinner tum book karo.
+personal|-|-|-|9000000307|Meet us in the hospital canteen after your scan.
+personal|-|-|-|9000000308|काल मी हॉटेलचं बिल भरलं, आज तू भर.

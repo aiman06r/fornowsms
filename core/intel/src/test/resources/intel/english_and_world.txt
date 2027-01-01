@@ -1,0 +1,272 @@
+# Invented messages. KIND ~ sender ~ checks ~ body. A sender with * is a saved contact.
+## en
+OTP~VM-HDFCBK-T~code=482916;amount=2499;purpose=Myntra~482916 is your OTP for Rs 2,499.00 at MYNTRA on card ending 4821. Valid for 5 minutes. Do not share it with anyone.
+OTP~JM-GOOGLE-S~code=771820~G-771820 is your Google verification code.
+OTP~AX-UIDAIG-G~code=330518~OTP for Aadhaar (XX3310) is 330518 (valid for 10 mins). To lock biometrics, visit uidai.gov.in
+OTP~VK-ZERODH-S~code=904417~904417 is the OTP to log in to Kite. Zerodha never calls you for OTP.
+OTP~AD-SBIINB-S~code=22840917~Dear Customer, 22840917 is your high security password for adding beneficiary. Do not disclose it.
+OTP~CP-NETFLX-S~code=6142~Your Netflix sign-in code is 6142. It expires in 15 minutes.
+OTP~BZ-PAYTMB-S~code=581 203~Use 581 203 as OTP to verify your mobile number on Paytm.
+OTP~JD-MYNTRA-S~code=K7P2QX~Your one-time code is K7P2QX. Enter it to reset your password.
+OTP~+14155550142~code=847102~847102 is your WhatsApp code. Don't share it.
+OTP~VM-KOTAKB-S~code=119038;amount=75000~119038 is OTP for IMPS transfer of Rs.75,000 to Suresh Kumar. Valid till 09:45. Call 18000000000 if not you.
+SERVICE~VM-HDFCBK-S~~HDFC Bank never asks for your OTP, PIN or CVV. Report fraud at 1930.
+SERVICE~VM-SBIINB-S~~Dear Customer, never share OTP 6 digits with anyone, even if they claim to be from the bank. -SBI
+SERVICE~AT-JIOINF-S~~Your UPC request is received. To port your number, contact the nearest store.
+TRANSACTION~VM-HDFCBK-T~amount=1856;in=false;who=DMart;end=4821;bal=173144;cat=Groceries~Rs 1,856.00 debited from A/c XX4821 to DMART on 25-12-26. Avl bal Rs 1,73,144.00.
+TRANSACTION~JM-ICICIB-T~amount=92500;in=true;end=0093;bal=118240;cat=Salary~Rs 92,500.00 credited to A/c XX0093 on 24-12-26. Info: SALARY DEC. Avl bal Rs 1,18,240.00.
+TRANSACTION~AX-AXISBK-S~amount=125000;in=true;end=3310~INR 1,25,000.00 credited to A/c no. XX3310 on 25-12-26 at 09:12:30 IST. Info- NEFT/N359/ANITA RAO.
+TRANSACTION~VM-SBIUPI-S~amount=250;in=false;end=7721;ref=635911204418~Dear UPI user A/C X7721 debited by 250.0 on date 25Dec26 trf to CHAI POINT Refno 635911204418. If not u? call 1800111109. -SBI
+TRANSACTION~BZ-KOTAKB-S~amount=60;in=false;ref=635900118822~Sent Rs.60.00 from Kotak Bank AC X0912 to example4@okicici on 25-12-26.UPI Ref 635900118822. Not you, 18002740110
+TRANSACTION~AD-SBICRD-S~amount=3499;in=false;end=7702;who=Croma;instrument=Credit Card~Rs.3,499.00 spent on your SBI Credit Card ending 7702 at CROMA on 24/12/26. Trxn. not done by you? Report at https://sbicard.com/Dispute
+TRANSACTION~VM-IDFCFB-S~amount=5000;in=false;end=4410;cat=Cash~Your A/C XXXXXXX4410 is debited by INR 5,000.00 on 25/12/26 for ATM withdrawal. New bal: INR 22,310.55.
+TRANSACTION~VK-CANBNK-S~amount=1200;status=FAILED~Your UPI payment of Rs 1,200.00 to BigBasket has failed. Amount, if debited, will be refunded in 3 working days.
+TRANSACTION~JD-AMAZON-S~amount=899;in=true;cat=Refund~Refund of Rs. 899.00 for your Amazon order 408-1120934-7781203 has been credited to your card ending 4821.
+TRANSACTION~VM-HDFCBK-S~amount=649;in=false;status=UPCOMING~Rs.649.00 will be debited from your HDFC Bank A/c XX4821 on 28-12-26 for NETFLIX mandate. To cancel visit your app.
+TRANSACTION~JM-PHONPE-S~amount=500;in=false;status=PENDING~Rohit Shah has requested Rs. 500 on PhonePe. Open the app to pay or decline.
+TRANSACTION~AX-FEDBNK-S~amount=20000;in=false~Rs 20000 debited from your A/c using UPI on 25-12-2026 09:15:12 and VPA example5@okhdfc credited. Ref 635944018273 -Federal Bank
+TRANSACTION~VM-YESBNK-S~amount=1500000;in=true~Your A/c XX2210 is credited with Rs 15 lakh towards loan disbursal on 25-12-26.
+TRANSACTION~VM-CENTBK-S~amount=177;in=false~A/c XX8801 debited Rs.177.00 on 25-DEC-26 towards SMS charges for the quarter. Total Bal Rs.4,120.10 CR
+TRANSACTION~JD-FASTAG-S~amount=85;in=false~Rs. 85.00 deducted from FASTag wallet for vehicle MH14XX4410 at Talegaon Toll Plaza on 25-12-26 08:41. Bal: Rs. 412.00
+TRANSACTION~AD-GROWWW-S~amount=2000;in=false;cat=SIP/Investment~Your SIP instalment of Rs 2,000.00 in Nifty Index Fund is processed on 24-12-26. Folio 44120.
+TRANSACTION~VM-HDFCBK-S~amount=2.50;in=false~INR 2.50 debited from A/c XX4821 on 25-12-26 for NACH return charges.
+TRANSACTION~VM-ICICIB-S~amount=312;in=true;cat=Interest~Interest of Rs 312.00 credited to your ICICI Bank Acct XX093 on 25-Dec-26.
+TRANSACTION~VM-HDFCBK-S~amount=1850;in=false;cat=Fuel~Thank you for using Debit Card ending 6190 for Rs. 1850.00 at INDIAN OIL PUNE on 25-12-26.
+TRANSACTION~VM-AXISBK-S~amount=420;in=false;cat=Food~INR 420.00 debited A/c no. XX1290 25-12-26, 09:02:11 UPI/P2M/635912004417/ZOMATO LTD Not you? SMS BLOCKUPI
+BILL~AD-TATAPW-S~amount=2084;due=2026-12-28;dayonly=true;cat=Bills~Your electricity bill of Rs 2,084 for Dec is due on 28-12-2026. Consumer no. XXXX3310.
+BILL~BZ-SBICRD-S~amount=14320;min=716;due=2027-01-02;end=7702~Statement for card ending 7702: total due Rs 14,320.00, minimum due Rs 716.00, pay by 02-01-2027.
+BILL~AT-AIRTEL-S~paid=true;amount=799~Payment of Rs 799 received for your Airtel postpaid number. Thank you.
+BILL~JM-JIOFBR-S~amount=1178;due=2027-01-06~Your JioFiber bill of Rs 1,178 has been generated. Due date 06-Jan-27.
+BILL~VK-HDFCLI-S~amount=24000;due=2027-01-15~Premium of Rs.24,000 for your policy XX2291 is due on 15/01/2027. Pay now to keep your cover active.
+BILL~AD-HDBFSL-S~amount=6120;due=2027-01-05;cat=EMI/Loan~Your EMI of Rs 6,120 for loan a/c XX8810 is due on 05-Jan-2027. Kindly maintain sufficient balance.
+BILL~VM-MGLGAS-S~amount=846;due=2026-12-31~Dear Customer, your piped gas bill for Nov-Dec is Rs. 846.00. Pay by 31.12.2026 to avoid late charges.
+BILL~CP-PMCTAX-G~amount=6850;due=2026-12-31~Property tax of Rs 6,850 for property ID O/4/02/9912 is payable before 31 Dec 2026.
+BILL~JD-GVSCHL-S~amount=18000;cat=Education~Dear Parent, term 2 school fees of Rs 18,000 are due on 5 January. Please pay at the office.
+BILL~VK-BSNLIN-S~amount=399;due=2026-12-27~Your BSNL plan of Rs 399 expires in 2 days. Recharge now to continue services.
+BILL~AD-TATASK-S~amount=350~Your Tata Play account 11XXXX4410 is low. Recharge with Rs 350 before 27-12-2026 to avoid deactivation.
+BILL~VM-ICICIB-S~amount=9200;due=2026-12-25T18:00;dayonly=false~ICICI Bank Credit Card XX3007: payment of Rs 9,200.00 is due today, 25-12-26 by 6:00 PM.
+TRAVEL~AX-IRCTCi-S~mode=TRAIN;no=12124;from=Pune;to=Mumbai CSMT;ref=0000000123;dep=2026-12-26T07:15;seats=C2 41~PNR 0000000123, Train 12124, 26-12-26, PUNE to CSMT, Dep 07:15, C2 41 CNF.
+TRAVEL~AD-INDIGO-S~mode=FLIGHT;no=6E 2134;ref=QK7L2M~Your IndiGo flight 6E 2134 from Pune to Delhi on 27 Dec departs at 06:40. PNR QK7L2M. Web check-in is open.
+TRAVEL~VK-REDBUS-S~mode=BUS~Bus booked: Pune to Goa on 30-Dec-2026, 9:30 PM. Seat L4. Ticket no TK88120934. Boarding at Swargate.
+TRAVEL~JM-UBERIN-S~mode=CAB;no=MH12AB4417~Your Uber is arriving in 4 mins. White Swift MH12AB4417, driver Imran. PIN 2290 to start ride.
+TRAVEL~AX-IRCTCi-S~mode=TRAIN;status=Waitlist 12~PNR 0000000456, Train 11008, 29-12-26, PUNE to CSMT, current status WL 12.
+TRAVEL~AD-AIRIND-S~mode=FLIGHT;status=Delayed~Air India flight AI 851 Pune to Delhi on 25 Dec is delayed. New departure 14:20.
+TRAVEL~CP-PMETRO-S~mode=METRO~Pune Metro ticket booked: Vanaz to Ramwadi, 25 Dec 2026. Ticket ID PM8812047.
+TRAVEL~AX-IRCTCi-S~mode=TRAIN;status=Cancelled~Train 12124 Deccan Queen on 26-12-26 is cancelled. PNR 0000000789. Refund will be credited in 5 days.
+APPOINTMENT~AD-APOLLO-S~at=2026-12-29T11:00;title=Mehta~Appointment confirmed with Dr Mehta on 29 Dec at 11:00 AM.
+APPOINTMENT~VM-BMSHOW-S~at=2026-12-27T18:30;title=The Last Monsoon;seats=F11,F12~Booking confirmed: The Last Monsoon, 27 Dec 6:30 PM, Screen 3, seats F11 F12.
+APPOINTMENT~JD-THYROC-S~at=2026-12-26T07:00~Your blood sample collection is scheduled on 26-12-26 at 7:00 AM. Phlebotomist Sunil will visit. Keep fasting for 10 hours.
+APPOINTMENT~VK-URBNCO-S~at=2026-12-28T10:00~Your AC service is booked for 28 Dec, 10:00 AM. Professional: Ravi.
+APPOINTMENT~AD-DINOUT-S~at=2026-12-31T20:00;title=Table for 4~Table for 4 confirmed at Malaka Spice, Koregaon Park on 31 Dec, 8:00 PM. Booking ID DN44120.
+APPOINTMENT~VK-MARUTI-S~at=2027-01-04T09:30~Your car service appointment at Kothrud workshop is confirmed for 04-01-2027 at 9:30 AM.
+APPOINTMENT~CP-RTOMAH-G~at=2026-12-30T12:15~Your driving test slot is booked on 30-12-2026 at 12:15 PM at RTO Pune. Application no 1120934417.
+APPOINTMENT~AD-LENSKT-S~dayonly=true;at=2026-12-29T09:00~Your home eye test appointment is booked for 29 Dec. Our optometrist will call you.
+ORDER~JD-AMAZON-S~stage=OUT_FOR_DELIVERY;code=6071;item=Desk lamp~Out for delivery: your order with Desk lamp arrives today by 7 PM. Share delivery code 6071 only at the door.
+ORDER~VM-BLUDRT-S~stage=SHIPPED;track=77120934410~Your shipment AWB 77120934410 from Nykaa has been picked up and is in transit. Expected by 28 Dec.
+ORDER~JD-FLPKRT-S~stage=DELIVERED~Delivered: your Flipkart order with Pressure Cooker was delivered today. Rate your experience.
+ORDER~VK-MYNTRA-S~stage=ORDERED~Order placed! Your Myntra order 1120934418 for Running Shoes will arrive by 30 Dec.
+ORDER~AD-DTDCEX-S~stage=DELAYED~Your DTDC consignment P88120934 is delayed due to rain. New delivery date 29 Dec.
+ORDER~JM-SWIGGY-S~stage=OUT_FOR_DELIVERY~Your Swiggy order is on the way! Arjun will reach you in 12 minutes.
+ORDER~JD-AJIOIN-S~stage=RETURNED~Your return for order FN4412093 is picked up. Refund will be processed in 5 days.
+ORDER~VM-SPEEDP-G~stage=DELIVERED;track=EM123456789IN~Article EM123456789IN delivered on 24/12/2026 at Pune S.O. - India Post
+OFFER~VK-SWIGGY-P~coupon=FEAST60;exp=2026-12-31~Festive treat! 60% OFF up to Rs 120 with code FEAST60. Valid till 31 Dec. T&C apply.
+OFFER~AD-BATAIN-P~~Bata End of Season Sale is live! Flat 40% off on winter shoes at your nearest store.
+OFFER~JM-HDFCBK-P~~Get 10X reward points on dining this weekend with your HDFC Bank Credit Card. T&C apply.
+OFFER~VK-AIRTEL-P~~Upgrade to 5G Plus! Recharge with Rs 349 and get unlimited data. Offer ends 28 Dec.
+OFFER~JD-DOMINO-P~coupon=PIZZA99~Buy 1 Get 1 free on all medium pizzas today only! Use code PIZZA99.
+OFFER~AX-MMTRIP-P~coupon=FLYNEW;exp=2026-12-31~Flat Rs 1,200 off on domestic flights with code FLYNEW till 31 Dec.
+OFFER~AD-ZEPTOO-P~~Weekend groceries sorted! Extra Rs 100 cashback on orders above Rs 499.
+SERVICE~CP-GVSCHL-S~~Annual day photos are ready. School reopens on 4 January at 8:00 AM.
+SERVICE~AT-JIOINF-S~~You have used 90% of your 2 GB daily data. High speed data will resume at midnight.
+SERVICE~CP-IMDMUM-G~~Heavy rain likely in Pune and Satara districts in next 3 hours. Stay indoors. - SDMA
+SERVICE~VM-HDFCBK-S~~Your request for a new cheque book for A/c XX4821 is accepted. It will be dispatched in 3 days.
+SERVICE~JD-VAHANG-G~~Registration of your vehicle MH12XX4410 is approved. Smart card will be sent by post.
+SERVICE~AX-MSEDCL-S~~Power supply in Kothrud will be off on 27 Dec from 10 AM to 2 PM for maintenance work.
+SERVICE~VM-SBIINB-S~~Your SBI Internet Banking was accessed on 25-12-26 at 09:01. If not you, call 1800111109.
+SERVICE~AD-PASPRT-G~~Your passport application file PN1120934 has been granted. Police verification is complete.
+SERVICE~VK-NATEXM-S~~Your hall ticket for the exam is available. Download it from the official site.
+SERVICE~CP-ECISVP-G~~Your vote matters. Polling in your area is on 10 January. Carry a valid photo ID.
+PERSONAL~*+919000000001~remind=2026-12-25T12:15;span=Reach by 1~Reach by 1, everyone is coming for lunch 🎄
+PERSONAL~*+919000000002~~Sent you the final deck. Can you check slide 7 before Monday?
+PERSONAL~*+919000000003~~Flat 402, Example House, Lane 5. Ring twice!
+PERSONAL~*+919000000004~~The wifi password is 48291736, OTP not needed haha
+PERSONAL~*+919000000005~~Can you send me 2000 on gpay? Will return tomorrow
+PERSONAL~+919000000006~~Hi, this is Neha from yoga class. Is tomorrow's session on?
+PERSONAL~+919000000007~~Hello bhaiya parcel lene niche aa jao, main gate pe hu
+PERSONAL~+919000000008~~I have paid 1200 to the plumber, please send me your half
+PERSONAL~+919000000009~~Happy birthday!! Have a great year ahead 🎂
+PERSONAL~+919000000010~~Sir I am outside your building, which floor?
+PERSONAL~+919000000011~~Your car is blocking mine, can you please move it? B-204
+PERSONAL~+919000000012~~Doctor said take the blue tablet after food. How are you feeling now?
+PERSONAL~+919000000013~~My train is late by 2 hours, don't wait for dinner
+PERSONAL~+919000000014~~I left the keys with the security guard, call him on 9000000099
+SPAM~TX-LOANQK-P~~Pre-approved loan of Rs 5,00,000! No documents. Reply YES now.
+SPAM~+919000000021~~Earn Rs 5000 daily from home! Part time job, no investment. WhatsApp 9000000021
+SPAM~+919000000022~~Get your cricket ID now! Bet on every match, instant withdrawal. Msg 9000000022
+SPAM~+919000000023~~2 BHK flats in Wakad from 65 lakhs onwards. Free site visit this Sunday. Call 9000000023
+SPAM~+919000000024~~Sure shot stock tips, 100% profit guaranteed. Join our Telegram group today.
+SPAM~BZ-CASINO-P~~Rummy khelo aur jeeto 10,000 tak! Signup bonus Rs 500. Play now.
+SPAM~+919000000025~~Personal loan up to 10 lakh in 10 minutes. Low interest, no CIBIL check. Call 9000000025
+SPAM~+919000000026~~Study MBBS abroad! Direct admission, low fees, 100% visa. Limited seats. Call 9000000026
+SCAM~+919000000091~reason=PERSONAL_NUMBER_AS_COMPANY,LINK_NOT_FROM_SENDER,URGENT_THREAT;span=will be BLOCKED today;span2=http://kyc-update.example/verify~Dear customer your bank a/c will be BLOCKED today. Update KYC now: http://kyc-update.example/verify
+SCAM~+919000000091~reason=PERSONAL_NUMBER_AS_COMPANY,LINK_NOT_FROM_SENDER~SBI: your account will be BLOCKED today. Update KYC now: https://kyc-update.example\@onlinesbi.sbi/verify
+SCAM~+919000000091~reason=PERSONAL_NUMBER_AS_COMPANY,LINK_NOT_FROM_SENDER~SBI: your account will be BLOCKED today. Update KYC now: www.kyc-update.example/?next=https://onlinesbi.sbi/verify
+SCAM~+919000000092~reason=PERSONAL_NUMBER_AS_COMPANY~Lenskart: your order LK2207 is on hold. Pay Rs 12 today at http://frames-pay.example/ok or it will be cancelled.
+SCAM~+919000000092~reason=PRIZE_OR_REFUND_BAIT~Congratulations! Your number has won Rs 25 lakh in KBC lottery. Call manager on 9000000092 to claim.
+SCAM~+919000000093~reason=URGENT_THREAT~India Post: your parcel is held due to wrong address. Update within 12 hours http://indiapost-in.example/u
+SCAM~+919000000094~reason=URGENT_THREAT~Dear Consumer, your electricity will be disconnected tonight at 9.30 PM because previous bill was not updated. Contact officer 9000000094 immediately.
+SCAM~+919000000095~reason=APP_INSTALL~Dear user, your traffic challan of Rs 1,000 is pending. Download RTO-Challan.apk to view and pay.
+SCAM~+919000000096~reason=ASKS_FOR_SECRET~SBI rewards worth Rs 9,980 expire today! Share the OTP you receive to redeem now http://sbi-rewardz.example
+SCAM~VM-HDFCBX-S~reason=LOOKALIKE_SENDER~HDFC Bank: your netbanking is suspended. Verify PAN at http://hdfc-verify.example/login
+SCAM~+919000000097~reason=HIDDEN_CHARACTERS~Your PayTM wаllet is blocked. Complete KYC at http://bit.ly/3xmpl now
+SCAM~+919000000098~reason=PRIZE_OR_REFUND_BAIT~Income Tax refund of Rs 15,490 approved. Submit your account details at http://it-refunds.example to receive it.
+SCAM~+919000000099~~Hi mum, I dropped my phone. This is my new number. Can you transfer 15,000 to a friend urgently? Will explain later
+## en hard negatives
+TRANSACTION~VM-HDFCBK-S~amount=2024;in=false~Rs 2024.00 debited from A/c XX4821 at PIZZA HUT on 25-12-26. Not you? Never share OTP. Call 18002586161
+ORDER~JD-FLPKRT-S~stage=OUT_FOR_DELIVERY;code=402913~Your Flipkart order is out for delivery. Give OTP 402913 to the delivery agent.
+SERVICE~AD-AMAZON-S~~We noticed a sign-in to your Amazon account from a new device. If this was you, no action is needed.
+TRANSACTION~VM-ICICIB-S~amount=1500;in=false~ICICI Bank Acct XX093 debited for Rs 1,500.00 on 25-Dec-26; DR MEHTA CLINIC credited. UPI:635912230011.
+ORDER~JM-DUNZOO-S~~Order 48291734 is packed. Our partner is picking it up now.
+SERVICE~VM-HDFCBK-S~~Dear Customer, KYC update is due for your HDFC Bank account XX4821. Please visit your branch with PAN and Aadhaar before 31-01-2027.
+SERVICE~AD-SBIINB-S~~SBI will never send you a link to update PAN or KYC. Do not click unknown links. Report to 1930.
+TRANSACTION~JM-SBIUPI-S~amount=5000;in=true;who=Anil Kumar~Dear SBI User, your A/c X7721-credited by Rs.5000 on 25Dec26 transfer from ANIL KUMAR Ref No 635911229900 -SBI
+SERVICE~AD-IRCTCi-S~~Dear Customer, IRCTC does not ask for OTP or card details over phone. For help dial 139.
+OTP~AX-IRCTCi-S~code=774120~774120 is your OTP for IRCTC login. Do not share it. For help dial 139.
+## hinglish
+OTP~VM-PAYTMB-S~code=309417~Aapka OTP 309417 hai. Ise kisi ke sath share na karein.
+TRANSACTION~VM-HDFCBK-S~amount=350;in=false~Aapke khate XX4821 se Rs 350 kat gaye hain 25-12-26 ko, UPI se SHARMA KIRANA ko.
+TRANSACTION~VM-SBIINB-S~amount=12000;in=true~Aapke khate XX7721 mein Rs 12,000 jama hue hain 25-12-26 ko. Balance Rs 14,220.
+BILL~AD-MSEDCL-S~amount=980;due=2026-12-30~Aapka bijli bill Rs 980 hai. Last date 30-12-2026. Samay par bhugtan karein.
+ORDER~JD-MEESHO-S~stage=OUT_FOR_DELIVERY~Aapka Meesho order aaj deliver hoga. Rs 349 cash taiyaar rakhein.
+OFFER~VK-JIOMRT-P~~Dhamaka sale! Atta, chawal, tel par 50% tak ki chhoot. Sirf aaj.
+PERSONAL~+919000000031~~Bhai kahan hai? Main pahunch gaya
+PERSONAL~*+919000000032~~Shaam ko 6 baje tak ghar aa jana, mausi aa rahi hai
+PERSONAL~+919000000033~~Udya yeshil ka? Mala sang na
+SPAM~+919000000034~~Ghar baithe paise kamaye, roz 2000 se 5000. WhatsApp karo 9000000034
+SCAM~+919000000035~~Aapka bijli connection aaj raat 9 baje kaat diya jayega. Turant is number par call karein 9000000035
+SERVICE~AT-JIOINF-S~~Aapka aaj ka 90% data khatam ho gaya hai. Raat 12 baje ke baad phir se milega.
+## other
+OTP~HSBC~code=640118~HSBC: 640118 is your security code to log on. We will never ask for it by phone.
+OTP~Amazon~code=205533~205533 ist Ihr Amazon-Einmalkennwort. Teilen Sie es niemandem mit.
+OTP~Uber~code=4410~Su código de Uber es 4410. No lo comparta con nadie.
+OTP~Doctolib~code=118204~Votre code de vérification est 118204. Ne le partagez pas.
+OTP~GoTo~code=5520~Kode OTP Anda 5520. Jangan berikan kepada siapa pun.
+TRANSACTION~Chase~amount=42.18;in=false~Chase: You made a $42.18 purchase at TARGET with card ending 3310 on Dec 24, 2026.
+TRANSACTION~Barclays~amount=1250;in=true~Barclays: £1,250.00 was credited to your account ending 4410 on 24/12/2026.
+TRANSACTION~EmiratesNBD~amount=230;in=false~AED 230.00 was debited from your account XX8810 at LULU HYPERMARKET on 25/12/2026.
+ORDER~DHL~stage=OUT_FOR_DELIVERY~DHL: Your parcel 00340434161094 is out for delivery today between 12:00 and 15:00.
+ORDER~UPS~stage=DELIVERED~UPS: Your package 1Z999AA10123456784 was delivered at 2:14 PM. 
+TRAVEL~EasyJet~mode=FLIGHT~Your easyJet flight EZY 8412 London to Nice on 28 Dec departs at 07:20. Booking ref K8XQ2P.
+APPOINTMENT~NHS~at=2027-01-06T10:20~NHS: Your appointment is booked for 6 January 2027 at 10:20 at Park Surgery. Reply CANCEL to cancel.
+OFFER~Nike~coupon=RUN25~Nike: 25% off running shoes with code RUN25. Ends Dec 28. Reply STOP to opt out.
+SCAM~+447700900123~~HMRC: you are due a tax refund of £312.50. Claim now at http://hmrc-refunds.example
+SCAM~+12025550143~~USPS: your package is on hold due to unpaid shipping fee. Pay $1.99 within 24 hours: http://usps-fee.example
+SCAM~+447700900124~~Hi Dad, my phone broke, this is my temp number. Can you send £450 today? I will pay you back
+PERSONAL~+447700900125~~Hey, are we still on for dinner tonight?
+# People who are not in the contacts, with words that sales and fraud messages also use.
+## en
+PERSONAL~+919000003001~~Are you free on Saturday? We are planning a visit to the farm, call me if you want to join us
+PERSONAL~+919000003002~~Sir I am the plumber Raju sent. Visit charge is 300, I can come at 5 today. Please call
+PERSONAL~+919000003003~~Your parcel is with the security guard at gate 2. Please collect it. - Blue Dart boy
+PERSONAL~+919000003004~~Congratulations on the new job! So happy for you, let us meet this weekend and celebrate
+PERSONAL~+919000003005~~Hello, this is Meera from 4B. Your car is blocking the gate, please move it urgently
+PERSONAL~+919000003006~~The bank people called again about dad's loan papers. Can you go with him tomorrow?
+PERSONAL~+919000003007~~Lost my charger, can I borrow yours for an hour? I will return it before the class
+PERSONAL~+919000003008~~Admission form is with Anita madam, last date is Friday. Please tell the other parents also
+PERSONAL~+919000003009~~I have sent 2500 to your account for the trip. Please check and tell me
+PERSONAL~+919000003010~~Hi, saw your ad for the study table. Is it still available? Can you do 1800?
+PERSONAL~+919000003011~~Ma'am the curtains are ready, balance is Rs 1,200. You can collect after 6 pm
+PERSONAL~*+919000003012~~Congratulations you won the lottery of having me as a brother! Send money now haha
+SERVICE~VM-KVSCHL-S~~Dear parent, admission for class 6 is open to siblings till 15 January. Visit the school office with documents.
+SERVICE~VM-HDFCBK-S~~Beware of fraud: HDFC Bank never asks for OTP, PIN or CVV. Do not click unknown links. Report on 1930.
+SERVICE~AD-SBIINB-S~~Dear Customer, your e-KYC is complete. No further action is needed. -SBI
+SERVICE~JD-RBISAY-G~~RBI says: do not pay any fee to get lottery or prize money. It is a fraud. Complain at cybercrime.gov.in
+SERVICE~JM-AIRTEL-S~~Your complaint 48201991 is resolved. If the problem is still there, reply NO within 24 hours.
+SERVICE~BP-EPFOHO-G~~Your UAN is activated. Your e-nomination is pending. File it at the EPFO member portal.
+SERVICE~VM-ICICIT-S~~Your ICICI Bank Debit Card XX4410 is blocked as you asked. A new card will reach you in 7 days.
+SERVICE~AX-UIDAIG-G~~Your Aadhaar mobile number update request is received. URN 0012/00211/88210. Check the status after 5 days.
+APPOINTMENT~AD-PRACTO-S~at=2026-12-28T11:30~Hi Neha, your visit with Dr. Kavita Rao is fixed for 28 Dec, 11:30 AM at Smile Dental, Baner.
+APPOINTMENT~VM-LENSKT-S~at=2026-12-27T16:00~Your eye test at Lenskart, FC Road is booked for 27 Dec at 4 PM. Show this message at the store.
+APPOINTMENT~VM-MARUTI-S~at=2026-12-29T10:00~Dear customer, your car service at Sai Service, Wakad is booked for 29-12-2026 10:00 AM. Booking no SR88120.
+APPOINTMENT~VM-URBANC-S~at=2026-12-26T09:00~Your Urban Company salon booking is confirmed for tomorrow, 9:00 AM. Pooja will be your professional.
+APPOINTMENT~CP-PSKIND-G~at=2027-01-06T10:15~Your passport appointment is on 06/01/2027 at 10:15 AM, PSK Pune. ARN 26-1002213344. Bring original documents.
+APPOINTMENT~BZ-INSIDR-S~at=2027-01-02T19:00~You are going! Monsoon Tales live on 2 Jan, 7 PM at Phoenix Arena. 2 tickets, booking ID PTM88214.
+BILL~VM-ADANIG-S~amount=742;due=2027-01-05~Adani Gas: Bill dated 20-12-26 for CA 1002214455 is Rs.742. Due 05-01-27. Pay on the Adani One app.
+BILL~VM-LICIND-S~amount=6120;due=2027-01-15~LIC: Premium of Rs 6,120 under policy XXXX4471 falls due on 15/01/2027. Pay online to keep the cover active.
+BILL~VM-SBICRD-S~amount=11240;min=562;due=2027-01-12~Your SBI Card ending 9921 statement is ready. Total Amt Due: Rs 11,240. Min Amt Due: Rs 562. Payment Due Date: 12 Jan 2027.
+BILL~JM-PMCTAX-G~amount=8300;due=2026-12-31~Pune Municipal Corporation: Property tax of Rs 8,300 for property O/1/22/0091 is to be paid by 31-12-2026.
+BILL~VM-ACTBRD-S~amount=1061;paid=true~Thank you! We received Rs 1,061 towards your ACT Fibernet bill. Your next bill is on 20 Jan.
+BILL~VM-HDFCLI-S~amount=2210~Reminder: renewal premium of Rs 2,210 for your HDFC Life policy is overdue. Pay now to avoid a lapse.
+TRANSACTION~VM-SBIUPI-S~in=false;amount=60;who=Kiran Tea Stall~Dear UPI user A/C X7721 debited by 60.0 on date 25Dec26 trf to KIRAN TEA STALL Refno 635912004417. If not u? call 1800111109. -SBI
+TRANSACTION~VM-KOTAKB-S~in=false;amount=1250~Sent Rs.1250.00 from Kotak Bank AC X2210 to example6@okaxis on 24-12-26. UPI Ref 635800112233. Not you? kotak.com/fraud
+TRANSACTION~VM-ICICIT-S~in=true;amount=15000~ICICI Bank Acct XX310 credited with Rs 15,000.00 on 24-Dec-26 by A/c linked to mobile XX9910. IMPS Ref 635801220011.
+TRANSACTION~AD-AXISBK-S~in=false;amount=2499~Spent INR 2499.00 Axis Bank Card no. XX8812 24-12-26 19:22:10 IST DECATHLON Avl Limit: INR 88120.55
+TRANSACTION~VM-PAYTMB-S~status=FAILED;amount=320~Your payment of Rs.320 to Metro Cash has failed. Any amount deducted will come back in 3 days.
+TRANSACTION~VM-BOBTXN-S~in=true;amount=212~Rs.212 Credited to A/c ...2207 as SB interest for the quarter. AvlBal:Rs45210.10(24-12-2026) -BOB
+TRAVEL~AD-MSRTCB-S~mode=BUS;dep=2026-12-27T22:30~MSRTC: Ticket no 8810221, Pune (Swargate) to Kolhapur, 27/12/2026 22:30 hrs, seats 11,12, bus MH14BT2210. Happy journey.
+TRAVEL~VM-VISTRA-S~mode=FLIGHT;no=UK 944~Web check-in is open for UK 944 BOM-DEL on 26 Dec, 07:15. PNR K8LM2P. Check in now to choose a seat.
+TRAVEL~JM-IRCTCI-S~mode=TRAIN;no=12124~PNR 9000041015, Train 12124 DECCAN QUEEN, DOJ 28-12-26, PUNE-CSMT, Dep 07:15, CC C2 41 CNF. IRCTC
+TRAVEL~VM-UBERIN-S~mode=CAB~Your Uber is 3 min away. Suresh, white WagonR, MH12QX4410.
+ORDER~VM-BLUDRT-S~stage=OUT_FOR_DELIVERY~Blue Dart: Shipment 50122334455 from Nykaa is out for delivery today between 2 PM and 5 PM.
+ORDER~VM-MEESHO-S~stage=ORDERED~Thank you for shopping on Meesho! Your order for Cotton Bedsheet is placed and will reach you by 30 Dec.
+ORDER~JD-INPOST-G~stage=DELIVERED~Article EM441022338IN was delivered on 24/12/2026 at Kothrud S.O. - India Post
+OFFER~AD-DOMINO-P~~2 medium pizzas at just Rs 299 each! Today only at Dominos. Order on the app.
+OFFER~VM-BIGBKT-P~coupon=FRESH20;exp=2026-12-31T23:59~Fresh fruit at 20% off with code FRESH20, till 31 Dec. Shop on bigbasket.
+SPAM~+919000003020~~Dear Sir, 2/3 BHK flats near Hinjewadi from 58 lakh onwards. Free site visit. Call Amit 9000003021
+SPAM~+919000003022~~Earn 3000-5000 daily from home. No investment. Message me on WhatsApp to start: wa.me/919000003022
+SPAM~AD-650011-P~~Lose 10 kg in 30 days! Doctor approved ayurvedic kit. Call 9000003023 now.
+SCAM~+919000003024~~SBI YONO: your account will be blocked tonight. Update PAN now at http://sbi-pan-update.example/apk
+SCAM~+919000003025~~This is Mumbai Police. A parcel in your name has drugs. Call officer 9000003025 immediately or you will be arrested.
+SCAM~+919000003026~~I sent Rs 5,000 to your GPay by mistake. Please return it to example7@upi urgently, it is for hospital
+SCAM~+919000003027~~Your electricity connection will be disconnected tonight at 9.30 pm because last month bill was not updated. Call our electricity officer 9000003027
+OTP~JM-ZOMATO-S~code=8821~8821 is your Zomato login code. Do not share it with anyone. a1B2c3D4e5F
+OTP~VM-HDFCBK-S~code=771204;amount=4999~771204 is the OTP for txn of INR 4,999.00 at CROMA on HDFC Bank card ending 8812. Valid till 09:42. Do not share OTP for security reasons.
+OTP~BZ-DIGILK-G~code=440918~DigiLocker: use 440918 to sign in. It expires in 10 minutes.
+## other
+OTP~Google~code=482913~G-482913 is your Google verification code.
+OTP~PayPal~code=220194~PayPal: 220194 ist Ihr Sicherheitscode. Er läuft in 10 Minuten ab. Geben Sie ihn nicht weiter.
+OTP~BNP~code=551203~Votre code de confirmation est 551203. Il est valable 5 minutes. Ne le communiquez à personne.
+OTP~BBVA~code=904417~Tu código de seguridad es 904417. No lo compartas con nadie.
+OTP~Nubank~code=118204~Seu código de verificação é 118204. Não compartilhe.
+TRANSACTION~Chase~in=false;amount=42.18~Chase: You made a $42.18 transaction with TRADER JOE'S on Dec 24, 2026 at 6:12 PM ET.
+TRANSACTION~Monzo~in=false;amount=12.5~You paid £12.50 to Tesco with your Monzo card ending 4410.
+TRANSACTION~Santander~in=false;amount=23.9~Compra de 23,90 € en Mercadona con tu tarjeta terminada en 2210 el 24/12/2026.
+TRANSACTION~Sparkasse~in=true;amount=1250~Gutschrift: 1.250,00 EUR sind auf Ihrem Konto eingegangen. Kontostand: 2.310,55 EUR.
+TRANSACTION~Itau~in=true;amount=350~Você recebeu um Pix de R$ 350,00 de Maria Souza em 24/12.
+TRANSACTION~MPESA~in=false;amount=500~TEST000001 Confirmed. Ksh500.00 sent to TEST PERSON 0700000001 on 24/12/26 at 5:10 PM. New M-PESA balance is Ksh1,240.00.
+TRANSACTION~DBSBank~in=false;amount=18.4~DBS: SGD 18.40 was charged to your card ending 7781 at 7-ELEVEN on 24 Dec.
+BILL~Verizon~amount=74.2;due=2027-01-09~Verizon: Your bill of $74.20 is ready. Due date Jan 9, 2027. View it in the My Verizon app.
+BILL~Vodafone~amount=39.99;due=2027-01-05~Ihre Rechnung über 39,99 € ist da. Fällig am 05.01.2027.
+BILL~EDF~amount=86.4;due=2027-01-10~Votre facture EDF de 86,40 € est disponible. À payer avant le 10/01/2027.
+BILL~Meralco~amount=2410.5;due=2027-01-08~Meralco: Your bill for December is PHP 2,410.50. Due on Jan 8, 2027.
+APPOINTMENT~NHS~at=2026-12-29T09:20~Reminder: you have an appointment at Park Surgery on 29 December at 09:20. To cancel, call the surgery.
+APPOINTMENT~Praxis~at=2027-01-04T10:30~Erinnerung: Ihr Termin bei Dr. Weber ist am 04.01.2027 um 10:30 Uhr.
+APPOINTMENT~Clinica~at=2027-01-07T16:00~Le recordamos su cita médica el 07/01/2027 a las 16:00 con el Dr. Ruiz.
+TRAVEL~Lufthansa~mode=FLIGHT;no=LH 760~Your flight LH 760 Frankfurt to Delhi on 27 Dec now departs at 13:55 from gate B42.
+TRAVEL~easyJet~mode=FLIGHT;status=Cancelled~We are sorry, your flight EZY8412 from London to Nice on 26 Dec has been cancelled. Rebook in the app.
+ORDER~DHL~stage=OUT_FOR_DELIVERY~DHL: Ihr Paket ist in Zustellung und kommt heute zwischen 12:00 und 15:00 Uhr.
+ORDER~UPS~stage=DELIVERED~UPS: Your package 1Z999AA10123456784 was delivered at 2:14 PM. Left at front door.
+ORDER~Correos~stage=OUT_FOR_DELIVERY~Correos: Su envío está en reparto y se entregará hoy.
+ORDER~Chronopost~stage=DELIVERED~Votre colis XY123456789FR a été livré le 24/12.
+OFFER~Zalando~coupon=WINTER15~Nur heute: 15% Rabatt auf alles mit dem Code WINTER15. Gültig bis 31.12.
+OFFER~ZaraMX~~Rebajas de invierno: hasta 50% de descuento en tienda y en línea.
+SERVICE~Telekom~~Willkommen in Frankreich! Sie nutzen Ihr Datenvolumen hier ohne Aufpreis.
+PERSONAL~+491713920001~~Hallo Tom, kommst du heute Abend zum Essen? Wir warten auf dich
+PERSONAL~+34600000001~~Hola, ¿a qué hora llegas mañana? Te espero en la estación
+PERSONAL~+15550100123~~Hey it's Jake from work, can you cover my shift tomorrow?
+SCAM~+491713920002~~Hallo Mama, mein Handy ist kaputt, das ist meine neue Nummer. Kannst du mir 800 € überweisen?
+SCAM~+34600000002~~Correos: su paquete está retenido. Pague 1,99 € de tasas en http://correos-pago.example
+SCAM~+15550100124~~USPS: Your package is on hold due to a wrong address. Update now: http://usps-redelivery.example
+SCAM~+33639980001~~Ameli: votre carte Vitale expire. Mettez à jour vos informations: http://ameli-carte.example
+SPAM~+15550100125~~Get cash today! Bad credit OK, loans up to $5,000 with no paperwork. Reply YES to apply.
+# Words that sales messages use, from people who are not in the contacts.
+## en
+PERSONAL~+919000005001~~Kal shaadi mein aa rahe ho kya? Mummy pooch rahi hai
+PERSONAL~+919000005002~~My visa got approved! We should celebrate this Sunday
+PERSONAL~+919000005003~~I can't pay for the flat this month, can we talk tonight?
+PERSONAL~+919000005004~~Did you talk to the packers and movers? They are late again
+PERSONAL~+919000005005~~We played poker at my place yesterday, you missed it
+PERSONAL~+919000005006~~I am at the bank, the loan officer is asking for your papers
+PERSONAL~+919000005007~~Which coaching did your son join? I am looking for one for my daughter
+SPAM~+919000005011~~Packers and Movers at best rate in Pune. Call 9000005011 for a quote
+SPAM~+919000005012~~Join our spoken English coaching, new batch from Monday. WhatsApp 9000005012

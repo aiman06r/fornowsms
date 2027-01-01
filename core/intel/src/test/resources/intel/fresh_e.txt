@@ -1,0 +1,186 @@
+# Set E: invented, harder wording than sets A, C and D. Written before the fixes that followed its first score.
+## en
+TRANSACTION~VM-ZENBNK-S~amount=2200;in=false~Txn of INR 2,200 authorised at Mehta Opticals. Card 7712. Avl limit INR 61,400.
+TRANSACTION~JD-ZENBNK-S~amount=18500;in=true~Good news, the 18,500 rupees you were waiting for from Lotus Traders is now sitting in savings XX0912.
+TRANSACTION~AX-ZENBNK-S~amount=350;in=false~Quick note: 350.00 INR left account *0912 at 7:41 pm towards KIRTI GENERAL STORES via UPI.
+TRANSACTION~BP-ZENBNK-S~amount=5000;in=false~ATM Kothrud dispensed Rs.5000 against card ending 7712. Not you? Block at 1800 200 1911.
+TRANSACTION~VK-ZENBNK-S~amount=1150~Merchant VELVET SALON tried Rs 1,150 on your card but there wasn't enough limit.
+TRANSACTION~JM-PAYLOO-S~amount=275;in=true~Aarti settled up with you. Rs 275 is in your PayLoo wallet.
+TRANSACTION~TX-ZENBNK-S~amount=72000;in=true~SAL CR 72,000.00 A/C 0912 31-12. BAL 88,120.45
+TRANSACTION~AD-MUTFND-S~amount=3000~Units worth Rs 3,000 allotted in Orchid Midcap Fund, folio 77XX12, NAV 48.11.
+TRANSACTION~VM-ZENBNK-S~amount=99;in=false~Your Cloudbox storage plan auto-renewed for Rs 99 using card 7712.
+TRANSACTION~JD-FASTOL-S~amount=85;in=false~Khed Shivapur plaza: Rs 85 taken from tag of MH14AB9021. Left in tag: Rs 415.
+TRANSACTION~CP-ZENBNK-S~amount=640;in=true~The disputed charge of Rs 640 has been reversed. It will show on card 7712 in your next statement.
+TRANSACTION~VM-ZENBNK-S~amount=15000~Cheque 004512 for Rs 15,000 came back unpaid, reason: signature differs.
+BILL~VM-ZENCRD-S~amount=9310.40~Statement ready: you owe 9,310.40 on card 7712. Clear at least 465 before 8 Jan to stay in good standing.
+BILL~JD-AQUACO-S~amount=612~Water usage Oct-Nov: 18 kL. Rs 612 to be cleared by 5 January.
+BILL~AX-LIFEIN-S~amount=11200~Your cover under policy 55XX881 lapses on 2 Jan unless the premium of Rs 11,200 reaches us.
+BILL~VK-FIBRON-S~amount=943~Heads up! Internet stops on 28 Dec. Renew your 100 Mbps pack for Rs 943.
+BILL~BP-HOMLON-S~amount=23450~Installment no 14 (Rs 23,450) falls on 3 Jan. We will present the mandate that morning.
+BILL~AD-SOCIET-S~amount=3500~Flat B-402: maintenance for Jan-Mar, Rs 3,500, kindly transfer before the 10th.
+BILL~VM-POWERX-S~~Consumer 1701XX, your electricity dues remain pending since November. Supply may be cut after 30 Dec.
+BILL~JM-TUITON-S~amount=4500~Hello parent, January coaching fee of Rs 4,500 is still open for Vihaan.
+ORDER~VM-KARTLY-S~~Running a little late! Your mixer grinder now lands on Monday, 28 Dec.
+ORDER~JD-KARTLY-S~~We knocked, no one opened. The rider will return tomorrow between 10 and 1.
+ORDER~AX-SWIFTC-S~~Consignment SC55120987 cleared Bhiwandi hub at 03:20, next stop Pune.
+ORDER~VK-DINEIN-S~~Chef is on it! Your biryani should reach you in 35 min.
+ORDER~BP-KARTLY-S~~One item from your purchase is out of stock, so we removed it. The rest ships tonight.
+ORDER~AD-MEDZIP-S~~Prescription verified. Medicines leave our store by 6 pm.
+ORDER~VM-KARTLY-S~~Exchange approved for the blue kurta. Hand over the old one when the new one comes.
+ORDER~JM-SWIFTC-S~~Address incomplete for shipment SC55121044. Tell us the landmark to avoid return.
+ORDER~CP-FRSHLY-S~~Milk, bread and 4 more items will be at your doorstep before 7 am.
+ORDER~TX-KARTLY-S~~Signed for by Nandini at 2:14 pm. Hope you like the lamp!
+TRAVEL~VM-RAILGO-S~~Chart prepared. 11008 Deccan Exp, coach D4 seat 31, dep 15:15 CSMT.
+TRAVEL~JD-SKYBLU-S~~Bags for 6E 512 are on belt 4. Welcome to Hyderabad.
+TRAVEL~AX-GOBUSS-S~~Your sleeper to Indore boards opposite Hotel Woodland at 20:40. Conductor: 98XXXX1122.
+TRAVEL~VK-CABBEE-S~~Mahesh is 4 minutes away in a grey Dzire, MH12QR8812.
+TRAVEL~BP-RAILGO-S~~You moved up! WL 14 is now RAC 6 on 12127 for 29 Dec.
+TRAVEL~AD-SKYBLU-S~~Skip the queue: web check-in for BLR-PNQ, 27 Dec 18:20, is open now.
+TRAVEL~VM-STAYIN-S~~See you soon at Lakeview Homestay! Rooms open from 1 pm on 30 Dec, caretaker Suresh will meet you.
+TRAVEL~JM-RAILGO-S~~Due to fog 12138 is expected at Pune 3 h 10 min behind time.
+TRAVEL~CP-CABBEE-S~~Airport drop scheduled: 27 Dec 04:30, pickup from Aundh. Fare estimate Rs 780.
+TRAVEL~TX-VISASV-S~~Seat 22A confirmed on EK 509. Terminal 2, gate closes 03:55.
+APPOINTMENT~VM-SMILEC-S~~Root canal, second sitting: Tuesday 29 Dec, 5:15 pm, Dr Lele.
+APPOINTMENT~JD-HOMEFX-S~~AC serviceman Raju will come home on Saturday between 2 and 4.
+APPOINTMENT~AX-EYECAR-S~~Time for Aaji's cataract review. See us on 4 Jan at 10.
+APPOINTMENT~VK-PASSPT-G~~PSK Mundhwa expects you on 30/12 at 09:45 hrs. Carry originals.
+APPOINTMENT~BP-CUTSNK-S~~Hair spa with Neha, Sunday 11:30 am. Need to change? Tap below.
+APPOINTMENT~AD-SCHOOL-S~~Parent teacher meet for 5B: 2 Jan, 9:20 am, room 14.
+APPOINTMENT~VM-DRIVEG-G~~Learner licence test on 28/12/2026 11:00, RTO Pune, slot 6.
+APPOINTMENT~JM-BKTSHW-S~~Curtain rises 7 pm sharp! Natak at Bal Gandharva on 27 Dec, seats J14-J15.
+APPOINTMENT~CP-VETPET-S~~Bruno is due for his rabies shot on 29 Dec, 6 pm.
+APPOINTMENT~TX-HRTALK-S~~Your interview with Orbit Labs is set for 28 Dec, 2:30 pm on video.
+SERVICE~VM-ZENBNK-S~~A new phone was used to open your ZenBank app at 11:20. If that wasn't you, call us.
+SERVICE~JD-ZENBNK-S~~We've updated your address as asked on 23 Dec.
+SERVICE~AX-ZENBNK-S~~KYC papers received. Verification takes up to 3 working days.
+SERVICE~VK-TELEZO-S~~You have burned through 90% of today's 2 GB.
+SERVICE~BP-POWERX-S~~Feeder work in Baner on Sunday, lights out 9 am to noon.
+SERVICE~AD-COLEGE-S~~Hall tickets for semester 3 can be downloaded from Monday.
+SERVICE~VM-ZENBNK-S~~Complaint 88123 closed. Not happy? Reopen it within 7 days.
+SERVICE~JM-WEATHR-G~~Orange alert: heavy rain likely in Raigad for 24 hours. Avoid ghats.
+SERVICE~CP-TELEZO-S~~SIM swap request received for your number. Reply NO to stop it.
+SERVICE~TX-LIBRAR-S~~The library will open an hour later, at 10, during winter break.
+SERVICE~JX-ZENBNK-S~~Reminder: never tell your card PIN to anyone, even if they say they are from ZenBank.
+OTP~VM-ZENBNK-S~code=804417~804417 lets you add payee Sunil Rao. Expires in 3 min.
+OTP~JD-KARTLY-S~code=2286~Your Kartly passcode: 2286
+OTP~AX-GOVIDX-G~code=915503~Type 915503 on the portal to finish e-sign of your form.
+OTP~VK-ZENBNK-T~code=370912;amount=4999~To pay Rs 4,999 at VOLTKART enter 370912. We never ask for it on call.
+OFFER~VM-KARTLY-P~~Winter wardrobe, half the price! Jackets from 799.
+OFFER~JD-DINEIN-S~~Hungry? Flat 120 off on your next two meals with DINE120.
+OFFER~AX-TELEZO-S~~Add OTT pack at just Rs 49 a month. Dial *121#.
+SPAM~+919000041038~~2/3 BHK near highway, 42 lakh onwards, zero brokerage! Site visit free. Call 90000 41038
+SPAM~+919000041039~~Part time typing from home, earn 25k a month. Msg "WORK" on WhatsApp 9000041039
+SCAM~+919000041040~~Your electricity will be cut at 9:30 tonight as last month bill was not updated. Call officer 9000041040 at once.
+SCAM~+919000041041~~ZenBank: account blocked, update PAN here http://zenbnk-kyc.top/u within today
+PERSONAL~+919000041042~~Reached the clinic, doctor is running late. Start dinner without me
+PERSONAL~+919000041043~~sent you 500 for the cake, check na
+PERSONAL~+919000041044~~Train is stuck at Lonavala again 😩 will call when we move
+PERSONAL~+919000041045~~Did the courier guy come? I told him to leave it with watchman
+PERSONAL~+919000041046~~Bill split: you owe me 340 for yesterday lol
+## hinglish
+TRANSACTION~VM-ZENBNK-S~amount=1200;in=true~Khushkhabri! 1200 rupaye Ramesh ne bheje, aapke khate 0912 mein pahunch gaye.
+TRANSACTION~JD-ZENBNK-S~amount=450;in=false~Aapke card 7712 se 450 rupaye Sharma Medical par lage.
+BILL~AX-POWERX-S~amount=1890~Bijli ka 1890 baaki hai, 3 Jan tak nahi bhara to line kategi.
+ORDER~VK-KARTLY-S~~Aapka saman raste mein hai, shaam 6 tak haath mein hoga.
+TRAVEL~BP-CABBEE-S~~Gaadi neeche khadi hai, safed WagonR MH12TT4410, driver Imran.
+APPOINTMENT~AD-SMILEC-S~~Daant ki safai ke liye kal 4 baje aana hai, Dr Lele.
+SERVICE~VM-TELEZO-S~~Aaj raat 12 se 3 network thoda kamzor rahega, sudhaar chal raha hai.
+PERSONAL~+919000041047~~Doctor ke yahan se nikal gaya, 20 min mein ghar
+## hi
+TRANSACTION~VM-ZENBNK-S~amount=3400;in=false~खाता 0912 से 3,400 रुपये कटे, शर्मा किराना को गए। शेष 12,060 रुपये।
+TRANSACTION~JD-ZENBNK-S~amount=25000;in=true~पेंशन के 25,000 रुपये आपके खाते में पहुंच गए हैं।
+TRANSACTION~AX-ZENBNK-S~amount=800~यूपीआई से 800 रुपये नहीं जा सके। पैसा कटा हो तो 3 दिन में लौट आएगा।
+BILL~VK-POWERX-S~amount=1675~नवंबर का बिजली बिल 1,675 रुपये। 6 जनवरी के बाद जुर्माना लगेगा।
+BILL~BP-LIFEIN-S~amount=5400~आपकी बीमा किस्त 5,400 रुपये की आखिरी तारीख 31 दिसंबर है।
+ORDER~VM-KARTLY-S~~दरवाजे पर कोई नहीं मिला। पैकेट कल फिर लाएंगे।
+ORDER~JD-SWIFTC-S~~आपका सामान पुणे केंद्र से निकल चुका है और आज शाम तक मिलेगा।
+TRAVEL~AX-RAILGO-S~~घने कोहरे के कारण 12138 पंजाब मेल 3 घंटे देर से चल रही है।
+TRAVEL~VK-GOBUSS-S~~इंदौर की बस रात 8:40 पर स्वारगेट से छूटेगी, सीट 14।
+APPOINTMENT~BP-EYECAR-S~~आंखों की जांच 4 जनवरी को सुबह 10 बजे, डॉ. मेहता।
+APPOINTMENT~VM-HOMEFX-S~~एसी ठीक करने मिस्त्री शनिवार 2 से 4 के बीच घर आएगा।
+SERVICE~JD-POWERX-S~~रविवार को बानेर में सुबह 9 से 12 तक बत्ती गुल रहेगी।
+SERVICE~AX-ZENBNK-S~~आपका नया पता दर्ज कर लिया गया है।
+OTP~VK-ZENBNK-S~code=604118~सुनील राव को जोड़ने के लिए 604118 डालें, 3 मिनट तक मान्य।
+PERSONAL~+919000041048~~अस्पताल से निकल गए हैं, रिपोर्ट ठीक है। खाना बना लेना
+## mr
+TRANSACTION~VM-ZENBNK-S~amount=2750;in=false~खाते 0912 मधून 2,750 रुपये गेले, पाटील मेडिकलला दिले.
+TRANSACTION~JD-ZENBNK-S~amount=6000;in=true~सुनीताने पाठवलेले 6,000 रुपये तुमच्या खात्यात आले.
+BILL~AX-AQUACO-S~amount=512~पाण्याचे 512 रुपये अजून बाकी आहेत, 5 जानेवारीपर्यंत भरा.
+ORDER~VK-KARTLY-S~~तुमची वस्तू आज संध्याकाळपर्यंत दारात येईल.
+TRAVEL~BP-GOBUSS-S~~नाशिकची शिवशाही सकाळी 6:15 ला शिवाजीनगरहून निघेल, आसन 9.
+APPOINTMENT~VM-SMILEC-S~~दातांच्या डॉक्टरांकडे मंगळवारी 5:15 ला यायचे आहे.
+SERVICE~JD-SOCIET-S~~उद्या टाकी साफ करणार असल्याने दुपारी पाणी येणार नाही.
+PERSONAL~+919000041049~~पोचलो रे, गाडी खूप उशिरा आली
+## gu
+TRANSACTION~VM-ZENBNK-S~amount=1900;in=false~ખાતા 0912 માંથી 1,900 રૂપિયા પટેલ સ્ટોર્સને ગયા.
+TRANSACTION~JD-ZENBNK-S~amount=7500;in=true~મહેશભાઈએ મોકલેલા 7,500 રૂપિયા તમારા ખાતામાં આવી ગયા.
+BILL~AX-POWERX-S~amount=1340~વીજળીના 1,340 રૂપિયા બાકી છે, 7 જાન્યુઆરી સુધીમાં ભરી દો.
+BILL~VK-LIFEIN-S~amount=4100~વીમાનો હપ્તો 4,100 રૂપિયા 31 ડિસેમ્બરે ભરવાનો છે.
+ORDER~BP-KARTLY-S~~ઘરે કોઈ ન હતું, તમારું પેકેટ કાલે ફરી લાવીશું.
+ORDER~VM-SWIFTC-S~~તમારો સામાન અમદાવાદથી નીકળી ગયો છે, સાંજ સુધીમાં મળશે.
+TRAVEL~JD-GOBUSS-S~~સુરતની બસ રાત્રે 9:30 વાગ્યે ગીતામંદિરથી ઉપડશે, સીટ 7.
+APPOINTMENT~AX-EYECAR-S~~આંખની તપાસ માટે 4 જાન્યુઆરી સવારે 10 વાગ્યે આવજો.
+SERVICE~VK-POWERX-S~~રવિવારે સવારે 9 થી 12 લાઇટ નહીં આવે.
+OTP~BP-ZENBNK-S~code=733209~લોગિન માટે 733209 નાખો. કોઈને કહેશો નહીં.
+PERSONAL~+919000041050~~ડોક્ટરે કહ્યું બધું સારું છે, ઘરે આવું છું
+## bn
+TRANSACTION~VM-ZENBNK-S~amount=2300;in=false~0912 অ্যাকাউন্ট থেকে 2,300 টাকা দত্ত ফার্মেসিতে গেছে।
+TRANSACTION~JD-ZENBNK-S~amount=9000;in=true~রিনা পাঠানো 9,000 টাকা আপনার অ্যাকাউন্টে এসেছে।
+BILL~AX-POWERX-S~amount=1120~বিদ্যুতের 1,120 টাকা বাকি, 7 জানুয়ারির মধ্যে দিন।
+ORDER~VK-KARTLY-S~~বাড়িতে কেউ ছিলেন না, প্যাকেট কাল আবার আনা হবে।
+ORDER~BP-SWIFTC-S~~আপনার জিনিস হাওড়া থেকে রওনা হয়েছে, আজ সন্ধ্যায় পাবেন।
+TRAVEL~VM-RAILGO-S~~কুয়াশার জন্য 12301 রাজধানী 2 ঘণ্টা দেরিতে চলছে।
+APPOINTMENT~JD-SMILEC-S~~মঙ্গলবার বিকেল 5টায় দাঁতের ডাক্তারের কাছে আসবেন।
+SERVICE~AX-POWERX-S~~রবিবার সকাল 9টা থেকে 12টা আলো থাকবে না।
+OTP~VK-ZENBNK-S~code=518834~ঢুকতে 518834 লিখুন। কাউকে বলবেন না।
+PERSONAL~+919000041051~~পৌঁছে গেছি মা, ট্রেন লেট ছিল
+## pa
+TRANSACTION~VM-ZENBNK-S~amount=1600;in=false~ਖਾਤੇ 0912 ਵਿੱਚੋਂ 1,600 ਰੁਪਏ ਸਿੱਧੂ ਸਟੋਰ ਨੂੰ ਗਏ।
+TRANSACTION~JD-ZENBNK-S~amount=8000;in=true~ਜਸਪ੍ਰੀਤ ਦੇ ਭੇਜੇ 8,000 ਰੁਪਏ ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ ਆ ਗਏ।
+BILL~AX-POWERX-S~amount=1410~ਬਿਜਲੀ ਦੇ 1,410 ਰੁਪਏ ਬਾਕੀ ਹਨ, 7 ਜਨਵਰੀ ਤੱਕ ਭਰੋ।
+ORDER~VK-KARTLY-S~~ਘਰ ਕੋਈ ਨਹੀਂ ਸੀ, ਪੈਕੇਟ ਕੱਲ੍ਹ ਫਿਰ ਲਿਆਵਾਂਗੇ।
+TRAVEL~BP-GOBUSS-S~~ਅੰਮ੍ਰਿਤਸਰ ਵਾਲੀ ਬੱਸ ਸਵੇਰੇ 6:15 ਵਜੇ ਚੱਲੇਗੀ, ਸੀਟ 9।
+APPOINTMENT~VM-SMILEC-S~~ਮੰਗਲਵਾਰ 5 ਵਜੇ ਦੰਦਾਂ ਦੇ ਡਾਕਟਰ ਕੋਲ ਆਉਣਾ ਹੈ।
+SERVICE~JD-POWERX-S~~ਐਤਵਾਰ ਸਵੇਰੇ 9 ਤੋਂ 12 ਬੱਤੀ ਬੰਦ ਰਹੇਗੀ।
+PERSONAL~+919000041052~~ਡਾਕਟਰ ਨੇ ਕਿਹਾ ਸਭ ਠੀਕ ਹੈ, ਘਰ ਆ ਰਹੇ ਹਾਂ
+## ta
+TRANSACTION~VM-ZENBNK-S~amount=1450;in=false~கணக்கு 0912 இலிருந்து 1,450 ரூபாய் முருகன் ஸ்டோர்ஸுக்கு சென்றது.
+BILL~JD-POWERX-S~amount=980~மின்சாரத்துக்கு 980 ரூபாய் பாக்கி, ஜனவரி 7க்குள் கட்டவும்.
+ORDER~AX-KARTLY-S~~வீட்டில் யாரும் இல்லை, பொருளை நாளை மீண்டும் கொண்டு வருவோம்.
+SERVICE~VK-POWERX-S~~ஞாயிறு காலை 9 முதல் 12 வரை மின்சாரம் இருக்காது.
+## te
+TRANSACTION~VM-ZENBNK-S~amount=1750;in=true~సురేష్ పంపిన 1,750 రూపాయలు మీ ఖాతాలోకి వచ్చాయి.
+TRAVEL~JD-GOBUSS-S~~విజయవాడ బస్సు ఉదయం 6:15కి బయలుదేరుతుంది, సీటు 9.
+APPOINTMENT~AX-EYECAR-S~~జనవరి 4 ఉదయం 10 గంటలకు కంటి పరీక్షకు రండి.
+## kn
+TRANSACTION~VM-ZENBNK-S~amount=1330;in=false~ಖಾತೆ 0912 ರಿಂದ 1,330 ರೂಪಾಯಿ ರಾವ್ ಸ್ಟೋರ್ಸ್‌ಗೆ ಹೋಗಿದೆ.
+ORDER~JD-KARTLY-S~~ಮನೆಯಲ್ಲಿ ಯಾರೂ ಇರಲಿಲ್ಲ, ಪ್ಯಾಕೆಟ್ ನಾಳೆ ಮತ್ತೆ ತರುತ್ತೇವೆ.
+BILL~AX-AQUACO-S~amount=410~ನೀರಿನ 410 ರೂಪಾಯಿ ಬಾಕಿ ಇದೆ, ಜನವರಿ 5ರೊಳಗೆ ಕಟ್ಟಿ.
+## ml
+TRANSACTION~VM-ZENBNK-S~amount=2650;in=true~അനിൽ അയച്ച 2,650 രൂപ നിങ്ങളുടെ അക്കൗണ്ടിൽ എത്തി.
+TRAVEL~JD-RAILGO-S~~16302 വേണാട് 40 മിനിറ്റ് വൈകിയാണ് ഓടുന്നത്.
+APPOINTMENT~AX-SMILEC-S~~ചൊവ്വാഴ്ച 5 മണിക്ക് പല്ല് ഡോക്ടറെ കാണാൻ വരണം.
+## other
+TRANSACTION~BANORTE~amount=350;in=false~Compra por $350.00 MXN en OXXO con tu tarjeta 7712.
+TRANSACTION~REVOLUT~amount=18.90;in=false~Hai pagato 18,90 € da Bar Centrale.
+TRANSACTION~ENBD~amount=220;in=false~Purchase of AED 220.00 with Debit Card ending 7712 at CARREFOUR. Avl Bal AED 1,905.11
+TRANSACTION~MPESA~amount=1500;in=true~QL55XY Confirmed. You have received Ksh1,500.00 from JOHN KAMAU on 24/12/26.
+ORDER~CORREOS~~Tu paquete llegará hoy entre las 10 y las 13 h.
+ORDER~DHL~~Ihr Paket wurde beim Nachbarn abgegeben.
+ORDER~COLISSIMO~~Votre colis est disponible au point relais Tabac du Port.
+TRAVEL~SNCF~~Votre train TGV 6603 de 08h12 partira avec 15 min de retard, voie 7.
+TRAVEL~DB~~Gleiswechsel: ICE 599 nach München fährt heute von Gleis 12.
+APPOINTMENT~DOCTOLIB~~Rappel : rendez-vous avec Dr Martin le 29 décembre à 14h30.
+APPOINTMENT~CLINICA~~Recuerde su cita con la dentista el 28 de diciembre a las 17:00.
+BILL~MOVISTAR~amount=39.90~Tu factura de diciembre es de 39,90 €. Vence el 5 de enero.
+BILL~VODAFONE~amount=24.99~Ihre Rechnung über 24,99 € ist am 4.1. fällig.
+OTP~GOOGLE~code=482913~G-482913 est votre code de validation Google.
+OTP~BANCOX~code=557120~Tu clave es 557120. No la compartas con nadie.
+SERVICE~ORANGE~~Des travaux sur le réseau sont prévus cette nuit dans votre quartier.
+SERVICE~TELCEL~~Has consumido el 80% de tus datos.
+TRANSACTION~VM-ZENBNK-S~amount=2100;in=true~ଆପଣଙ୍କ ଖାତାରେ 2,100 ଟଙ୍କା ଜମା ହେଲା।
+BILL~JD-POWERX-S~amount=860~ବିଦ୍ୟୁତ୍ ବିଲ୍ 860 ଟଙ୍କା, ଜାନୁଆରୀ 7 ସୁଦ୍ଧା ଦିଅନ୍ତୁ।
+ORDER~AX-KARTLY-S~~آپ کا پارسل آج شام تک پہنچ جائے گا۔
+TRANSACTION~VK-ZENBNK-S~amount=1300;in=false~آپ کے کھاتے سے 1,300 روپے نکالے گئے۔
+TRANSACTION~NABIL~amount=2500;in=true~तपाईंको खातामा रु 2,500 जम्मा भयो।
+APPOINTMENT~VM-EYECAR-S~~চকু পৰীক্ষাৰ বাবে 4 জানুৱাৰী পুৱা 10 বজাত আহিব।

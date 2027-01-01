@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Long press on the launcher icon. The links are DeepLink.toUri() of :core:model. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="compose" android:enabled="true" android:icon="@drawable/ic_shortcut_new" android:shortcutShortLabel="@string/common_new_message">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.dhananjaytech.messages"
+            android:targetClass="com.dhananjaytech.messages.MainActivity" android:data="dtmessages://open/compose" />
+    </shortcut>
+    <shortcut android:shortcutId="search" android:enabled="true" android:icon="@drawable/ic_shortcut_search" android:shortcutShortLabel="@string/common_search">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.dhananjaytech.messages"
+            android:targetClass="com.dhananjaytech.messages.MainActivity" android:data="dtmessages://open/search" />
+    </shortcut>
+    <shortcut android:shortcutId="reminder" android:enabled="true" android:icon="@drawable/ic_shortcut_reminder" android:shortcutShortLabel="@string/common_new_reminder">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.dhananjaytech.messages"
+            android:targetClass="com.dhananjaytech.messages.MainActivity" android:data="dtmessages://open/reminder" />
+    </shortcut>
+</shortcuts>

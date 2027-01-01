@@ -1,0 +1,104 @@
+# Invented SMS. Tab | topic | INR | merchant | sender | body. A dash means absent.
+# Topic is the spending category for a transaction, the inbox topic otherwise (including non-generic bills).
+# Amount is transaction, bill, payment OTP or cash on delivery. Merchant is the transaction counterparty or biller.
+# The last column marks known misses by field (T tab, C topic, A amount, M merchant). It never replaces the expected answer.
+spend-health|Health|1250|Mango Tree Clinic|JD-SBIUPI-S|Paid Rs 1,250 to Mango Tree Clinic. Your account no XX5852 has been debited. UPI ref 559011212908.
+spend-health|Health|1035|PharmEasy|ICICIT-S|Online payment of Rs.1035 at PharmEasy successful. Card used XX7108. Avl credit limit INR 34280.
+spend-health|Health|940|Azure Physiotherapy|VM-AXISBK-T|INR 940 spent at Azure Physiotherapy with Axis Bank debit card ending 5167 on 22 Dec 26.
+spend-health|Health|725|White Petal Dental Care|JM-KOTAKB-S|Spent ₹725 from Card xx9021 at WHITE PETAL DENTAL CARE. Avl Bal ₹29067.
+spend-health|Health|820|Dr. Y Zilva|VM-HDFCBK-T|INR 820 debited from A/C XX4391 to Dr. Y Zilva via UPI. Ref 690715020662.|M
+spend-health|Health|1950|NORTHPATHLABS|AXICICITS|Rs 1950 paid to NORTHPATHLABS from your a/c XX5419 via UPI, ref 456721098471.
+spend-health|Health|230|MedPlus|AX-SBICRD-S|Your SBI card X7455 was used for INR 230 at MEDPLUS on 16 December.|TCAM
+spend-health|Health|680|Greenway Chemist|AX-HDFCBK|Rs 680 debited via UPI from Account XX4119 to Greenway Chemist, Pune. Avl bal 1150.
+spend-health|Health|18900|Niva Bupa|JD-YESBNK-T|Annual premium: INR 18,900 debited from A/c XX0411 by NACH to Niva Bupa. Ref NH1289.
+spend-health|Health|390|City Health Pharmacy|VM-PAYTMB-S|Your wallet has been debited by Rs 390.00 for purchase at City Health Pharmacy. Txn 1059271.
+spend-health|Health|915|Orchid Eye Center|JX-AXISBK-T|POS Rs 915 spent on card XX9043 at Orchid Eye Center on 24/12/26. Remaining spend limit Rs 12000.
+spend-health|Health|6350|Woodland Hospital|HDFCBK|Your A/c xx6203 is debited for Rs 6350.00 to Woodland Hospital. UPI ref 366129118850.
+spend-health|Health|-|-|JD-HEALTH-S|Your MRI appointment at Dawn Diagnostics is confirmed for 28 December at 2:30 pm. Wear comfortable clothing.
+spend-health|Health|-|-|VM-GOODRX-S|Please renew your prescription before collecting the next refill from the pharmacy.
+spend-health|Health|-|-|VM-FITLAB-S|Your lipid profile lab report is ready. A copy has been sent to your email.
+spend-health|Health|-|-|AD-POLICY-S|We've renewed your health insurance plan. Your policy number will stay the same.|M
+spend-health|Health|-|-|AX-CLNCIT-S|Reminder to carry your latest blood test results to the consultation tomorrow.
+spend-health|Health|-|-|JD-APOHOS-S|Your discharge documents are being prepared. Please wait in your room for clearance.
+spend-health|Health|-|-|JM-DLVBOX-S|Your order of medicines from Apollo Pharmacy is out for delivery. Tracking ID PH42818.
+spend-health|Health|-|-|VM-CHECKR-S|कृपया अपनी जांच रिपोर्ट के लिए कल सुबह क्लिनिक से संपर्क करें।
+spend-food|Food|140|Fresh Dosa Centre|AX-AXISBK-S|Payment successful. Rs.140 debited from account XX2298 to Fresh Dosa Centre. UPI no 111380428015.
+spend-food|Food|55|Hilltop Chai|JD-ICICIT-T|A/c XX6032 debited INR 55 for payment to Hilltop Chai via UPI. Avl balance INR 4800.
+spend-food|Food|1720|Forest Grill Restaurant|HDFCBK-T|Rs 1,720.00 debited from a/c XX2769 at Forest Grill Restaurant via debit card. Avl bal Rs 2500.
+spend-food|Food|545|Swiggy|VM-KOTAKB-S|Purchase of INR 545 at Swiggy completed on card ending XX1825. Ref 330209.
+spend-food|Food|682|Zomato|HDFCBK|INR682.00 debited from a/c XX6127. Info:UPI/DR/209548197162/ZOMATO. Avl balance INR 8211.
+spend-food|Food|370|Theobroma|AX-SBICRD-S|INR 370 spent on SBI credit card XX7772 at Theobroma. If you don't recognise this transaction, block card.
+spend-food|Food|190|Lake View Canteen|AD-HDFCBK-T|Sent Rs 190 to Lake View Canteen via UPI from HDFC Bank A/C XX9822. Ref 551638455011.
+spend-food|Food|615|Creekside Bistro|AX-ICICIT-S|Your Card XX3190 has been debited for INR 615 at Creekside Bistro. Available credit Rs 49350.|TC
+spend-food|Food|75|Raja Kachori|VM-SBIUPI-S|Successful UPI txn. A/C No. XX5918 debited by INR 75.00 to Raja Kachori. Ref 417344192041.|TC
+spend-food|Food|850|Spicework Kitchen|JM-AXISBK-S|Net Banking payment to Spicework Kitchen successful. INR 850 debited from A/C XX8305.
+spend-food|Food|145|CORALCAFE|AD-IDFCFB-T|Spent Rs.145 on debit card ending 2209 at CORALCAFE on 21 Dec. Available amount Rs 9205.
+spend-food|Food|705|Dawn Tiffin Services|VM-ICICIT-T|Your A/c XX2376 has been debited for Rs 705 to Dawn Tiffin Services via UPI on 21-12-26.
+spend-food|Food|-|-|VM-COOKED-S|Your table reservation for three is confirmed at Gold Fern Restaurant on Friday at 8:30 pm.
+spend-food|Food|-|-|AD-CAKESX-S|Cake ready for collection at our bakery. Please bring the original receipt.
+spend-food|Food|-|-|TX-TIFFNS-S|कृपया अपना टिफिन दोपहर १२ बजे तक काउंटर से ले जाएँ।
+spend-food|Food|-|-|VD-BOXEAT-S|Your lunch order is ready! Pick up from counter H. Order ID FD8173.
+spend-food|Food|-|-|VM-ZOMATO-S|Thanks for your order. We have changed your delivery partner. Delivery time remains the same.
+spend-food|Food|-|-|VM-SWIGGY-S|Your order at Leaf Dhaba is confirmed. The restaurant needs 20 minutes to prepare it.
+spend-food|Food|-|-|JM-CLDCHN-S|Dinner reservation confirmed for 2 guests at 9:00 PM tomorrow. Ref BXA62.
+spend-food|Food|-|-|AD-MEALBX-S|তোমার খাবার তৈরি। রেস্তোরাঁ থেকে অর্ডারটি নিয়ে যাও।
+money|Travel|680|Urban Taxi|AX-ICICIT-S|INR 680 paid to Urban Taxi from account xx8935. UPI ref 222984110764. No fees charged.
+money|Travel|120|Delhi Metro|VM-HDFCBK-T|Rs 120 debited from account XX2706 for payment to DELHI METRO. Txn no. 5521043.
+money|Travel|895|redBus|JM-AXISBK-T|INR 895 spent at REDBUS on credit card X6227. Ticket ref RB2614.
+money|Travel|3120|IRCTC|VM-YESBNK-S|Rs 3,120 paid via NetBanking to IRCTC from account XX1612. Available balance Rs 32450.
+money|Travel|90|FASTag|JD-ICICIT-S|FASTag: INR 90 deducted as toll for vehicle MH02XY5112 at Western Toll Plaza. Balance Rs 500.
+money|Fuel|2500|Bharat Petroleum|AD-HDFCBK-T|Your card ending 9273 has been debited by Rs 2500.00 at Bharat Petroleum on 22-12-26.
+money|Fuel|350|Meadow Petrol Station|AX-SBIUPI-S|UPI transfer successful to Meadow Petrol Station. Rs 350 debited from A/C XX5602.
+money|Groceries|950|BigBasket|VMHDFCBKT|Rs.950 spent at BigBasket using debit card XX2304 on 20 Dec 26. If not you, call bank.
+money|Groceries|188|Blinkit|AD-AXISBK-T|A/c XX0486 debited with INR 188, UPI/P2M/560114077341/BLINKIT. Balance INR 7100.
+money|Groceries|610|Green Lane Supermarket|JM-ICICIT-S|Card X0379 used at Green Lane Supermarket for INR 610. Transaction successful.
+money|Shopping|1870|Myntra|JD-ICICIT-T|Spent INR 1870 on ICICI Bank Card X6395 at MYNTRA. Available credit Rs 8430.
+money|Shopping|980|Oasis Apparel|AX-AXISBK-S|Sent ₹980 from savings a/c XX1432 to Oasis Apparel on 21-12-26 by UPI.
+money|Bills|2400|Valley Broadband|VM-SBIBNK-T|Rs 2,400 debited from savings A/C XX5018 towards Valley Broadband using Internet Banking.
+money|Recharge|699|Airtel|HDFCBK-S|Rs.699 debited from card XX3425 at Airtel Prepaid on 24/12/2026.
+money|Education|5650|Silver Bell School|AX-KOTAKB-T|UPI payment of Rs 5650 to Silver Bell School successful. A/c XX6638 debited.
+money|Rent|18300|House Rent|VM-ICICIT-S|INR 18300 debited from account XX8452 to House Rent on 19/12/26 by IMPS.
+money|Salary|51900|Orchid IT|AD-HDFCBK-T|Salary payment of Rs.51,900 credited to account XX7225 from Orchid IT. Avl bal Rs 62820.
+money|Refund|410|Swiggy|AX-AXISBK-S|Rs.410 refunded by Swiggy has been credited to your card ending XX6621.
+money|Cash|1000|ATM|VM-SBIBNK-S|Cash of Rs 1000 withdrawn from ATM with debit card X2558. Balance Rs 4190.
+money|UPI|395|name@example|JD-IDFCFB-T|Your A/C XX9637 has been credited by ₹395 from name@example. UPI txn 718081682981.
+money|Other|850|Dosa Lane Motors|HDFCBK-T|Spent Rs 850 using credit card xx4820 at Dosa Lane Motors on Dec 24.
+money|Other|2790|Doctor Bike Garage|VM-ICICIT-S|INR 2790.00 spent using your debit card XX1381 at Doctor Bike Garage.
+money|Other|920|Curry Leaf Builders|JD-HDFCBK-T|Rs 920 debited from a/c XX7721 to Curry Leaf Builders on 17-12-2026. Avl balance Rs 25400.
+money|Shopping|1550|Lotus Tyres|JM-AXISBK-T|Card purchase successful. Rs.1550 debited from card XX3891 at Lotus Tyres.
+money|Shopping|1350|Flipkart|VM-HDFCBK-T|Your Swiggy HDFC Bank Credit Card XX4212 was used at Flipkart for Rs 1350.00 on 23-12-26.
+bills|-|510|Airtel|VM-AIRTEL-S|Postpaid bill issued. Outstanding amount Rs.510. Pay before 01 Jan 27 using Airtel app.
+bills|-|995|-|AX-FUELGS-S|Your monthly gas bill is Rs 995. Pay by 04-Jan-2027. Consumer No. PG1058.
+bills|-|1550|-|JD-URNPWR-S|Electricity bill for consumer 660283 is due on 29/12/26. Total bill amount Rs.1550.
+bills|Education|2510|-|JM-CLGSYS-S|Dear student, college exam fee Rs 2510 is due on 28-12-2026. Pay before the deadline.
+bills|EMI/Loan|6200|-|AX-AUTOFI-S|Loan repayment reminder: EMI amount INR 6200 due on 05-01-2027 for account XX3825.
+orders|-|-|-|AD-EXPBOX-S|Your parcel ABX78032 has been dispatched and should arrive on 30 Dec 2026.
+orders|Shopping|-|-|VM-FLPKRT-S|Flipkart has accepted your return request for order OD781993. Our agent will call you for pickup.
+orders|Groceries|-|-|JD-ZEPTO-S|Zepto order ID ZX2118 is on the way. Track delivery in the app.
+orders|-|380|-|JD-COURIY-S|COD parcel AWB 223001198144 is out for delivery. Please pay Rs 380 in cash.|A
+orders|-|-|-|AX-EXPBOX-S|Share delivery OTP 4822 with our delivery agent when you receive parcel AB52011.
+travel|-|-|-|AD-INDIGO-S|Gate change for flight 6E 805 from CCU to DEL on 30 Dec. New gate 23. PNR KT21HQ.
+travel|-|-|-|VM-IRCTCI-S|PNR 4111830002. Train 12125 from CSMT to PUNE on 31 Dec 2026 at 17:15. Coach C2 27 CNF.
+travel|-|-|-|VM-REDBUS-S|Bus booking confirmed for Mysuru to Bengaluru on 28 Dec at 7:00 AM. Boarding point Palace Road. PNR RB18432.
+services|-|-|-|VK-CIVICX-G|Street lights on Hospital Road will be repaired this evening. Expect short outages.
+services|-|-|-|VM-PARKIN-S|Your reserved parking spot is beside Coral Restaurant, gate B. Use the east entrance.
+services|-|-|-|AD-SVCALL-S|We will send a technician to repair your washing machine tomorrow between 3 and 5 pm.
+services|-|-|-|JD-ICICIT-S|Your request to change the address for your account ending 2234 is complete.
+services|-|-|-|VM-FITCAR-S|Your vehicle inspection at Meadow Motors is due next month. Visit our service centre.
+otp|-|-|-|VM-SWIGGY-S|Login verification code for your Swiggy account is 931414. It will expire in 2 minutes.|TC
+otp|-|-|-|JD-PATREG-S|Your OTP to register for the hospital patient portal is 182576. Do not share this code.
+otp|-|457|-|AX-AXISBK-T|OTP to authorise debit card payment of INR 457 at Zomato is 289715. Do not share with anyone.
+otp|-|1680|-|VM-ICICIT-T|Use OTP 515141 to pay Rs 1680 to Amber Pharmacy with ICICI card ending 9962.
+otp|-|-|-|VM-PINTST-S|आपका लॉगिन OTP ६१४५२८ है। इसे साझा न करें।
+offers|-|-|-|JM-ZOMATO-P|Get a free dessert when you spend Rs 700 at a partner restaurant. Use code HAPPYDAY.
+offers|-|-|-|VM-LABNOW-P|Save up to 35% this week on diagnostic tests. Book online and get free home collection.
+offers|-|-|-|VK-FOODGO-P|Enjoy 25% off your next tiffin subscription. Apply LUNCH25 before checkout.
+offers|-|-|-|AX-CAREIN-P|Protect the whole family with health insurance from Rs 22 per day. Get a quote today!
+offers|-|-|-|AD-CARDIN-P|Weekend cashback offer at Swiggy on debit cards. Spend Rs 800 and get Rs 100 back.
+spam|-|-|-|9000000471|Your ICICI Bank account is locked. Complete KYC urgently by installing https://unlock.example/verify.apk
+spam|-|-|-|9000000472|SBI refund pending. Send card number and CVV to 90000 00472 to receive money now.
+spam|-|-|-|9000000473|Free instant loan for everyone! Earn rewards. Apply today without documents. Call 90000 00473.
+spam|-|-|-|9000000474|You won a prize of Rs 2 lakh in a lucky draw! Pay Rs 499 upfront to claim it. Visit https://claimnow.example|T
+personal|-|-|-|9000000475|I sent 900 for the medicines. Please pick them up after office.
+personal|-|-|-|9000000476|Dinner ka bill maine diya tha. Tum cab ka de dena.
+personal|-|-|-|9000000477|I am at the clinic near your school. Want me to wait for you?

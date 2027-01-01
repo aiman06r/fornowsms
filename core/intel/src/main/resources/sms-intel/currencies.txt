@@ -1,0 +1,40 @@
+# Code | minor digits | symbols and words before or after a number
+INR | 2 | ଟଙ୍କା, টকা, টকাৰ, روپے, روپیہ, روپیے, रुपैयाँ, ₹, rs, inr, re, rupees, rupee, rupaye, rupay, rupaya, रु, रू, रुपये, रुपए, रुपया, रुपयांचे, रुपयांची, रुपयांचा, रुपयांच्या, રૂ, રૂપિયા, ரூ, ரூபாய், రూ, రూపాయలు, రూపాయల, টাকা, টাকার, ₹টাকা, ರೂ, ರೂಪಾಯಿ, ರೂಪಾಯಿಗಳು, രൂപ, രൂ, ਰੁਪਏ, ਰੁ, ਰੁਪਈਏ
+USD | 2 | $, usd, us$
+EUR | 2 | €, eur, euro, euros
+GBP | 2 | £, gbp
+AED | 2 | درهم, aed, dhs, dirham, dirhams
+SAR | 2 | ريال, sar
+QAR | 2 | qar
+KWD | 3 | kwd
+OMR | 3 | omr
+BHD | 3 | bhd
+SGD | 2 | sgd, s$
+MYR | 2 | myr, rm
+AUD | 2 | aud, a$
+CAD | 2 | cad, c$
+NZD | 2 | nzd, nz$
+HKD | 2 | hkd, hk$
+JPY | 0 | jpy, ¥, 円
+CNY | 2 | cny, rmb, 元
+KRW | 0 | krw, ₩, 원
+IDR | 2 | idr, rp
+THB | 2 | thb, ฿, baht
+PHP | 2 | php, ₱
+VND | 0 | vnd, ₫
+BDT | 2 | bdt, ৳, tk
+NPR | 2 | npr
+LKR | 2 | lkr
+PKR | 2 | pkr
+NGN | 2 | ngn, ₦
+KES | 2 | kes, ksh
+GHS | 2 | ghs, gh₵
+ZAR | 2 | zar, r
+BRL | 2 | brl, r$
+MXN | 2 | mxn
+TRY | 2 | try, ₺, tl
+RUB | 2 | rub, ₽, руб
+CHF | 2 | chf
+SEK | 2 | sek
+PLN | 2 | pln, zł
+EGP | 2 | جنيه, egp

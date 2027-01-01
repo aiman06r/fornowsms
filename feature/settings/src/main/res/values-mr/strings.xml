@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="settings_on">सुरू</string>
+    <string name="settings_none">काही नाही</string>
+    <string name="settings_normal">नॉर्मल</string>
+    <string name="settings_removed">%1$s काढले</string>
+    <plurals name="settings_seconds">
+        <item quantity="one">%1$d सेकंद</item>
+        <item quantity="other">%1$d सेकंद</item>
+    </plurals>
+    <plurals name="settings_hours">
+        <item quantity="one">%1$d तास</item>
+        <item quantity="other">%1$d तास</item>
+    </plurals>
+    <plurals name="settings_days">
+        <item quantity="one">%1$d दिवस</item>
+        <item quantity="other">%1$d दिवस</item>
+    </plurals>
+    <plurals name="settings_years">
+        <item quantity="one">%1$d वर्ष</item>
+        <item quantity="other">%1$d वर्षे</item>
+    </plurals>
+    <string name="settings_search">सेटिंग्ज शोधा</string>
+    <string name="settings_notifications">नोटिफिकेशन</string>
+    <string name="settings_swipes">स्वाइप केल्यावर</string>
+    <string name="settings_sending">मेसेज पाठवणे</string>
+    <string name="settings_clean_up">जुने मेसेज हटवा</string>
+    <string name="settings_blocked">स्पॅम आणि ब्लॉक</string>
+    <string name="settings_lock">ॲप लॉक</string>
+    <string name="settings_backup">बॅकअप</string>
+    <string name="settings_health">मेसेज तपासणी</string>
+    <string name="settings_moving">SMS Organizer मधून आणा</string>
+    <string name="settings_about">ॲपबद्दल</string>
+    <string name="settings_health_working">सर्व ठीक</string>
+    <plurals name="settings_to_fix">
+        <item quantity="one">%1$d सुधारायचे</item>
+        <item quantity="other">%1$d सुधारायचे</item>
+    </plurals>
+    <string name="settings_preset_black">पूर्ण काळा</string>
+    <string name="settings_preset_large">मोठे आणि स्पष्ट</string>
+    <string name="settings_find_notifications">sound silent alerts mute ring category otp privacy night quiet do not disturb आवाज सायलेंट अलर्ट म्यूट रिंग कॅटेगरी ओटीपी प्रायव्हसी रात्र शांत व्यत्यय आणू नका नोटिफिकेशन सूचना</string>
+    <string name="settings_find_health">check messages arrive battery autostart missing late not working test तपासा तपासणी मेसेज येत नाही बॅटरी ऑटोस्टार्ट गायब उशीर चालत नाही चाचणी टेस्ट</string>
+    <string name="settings_find_moving">import microsoft google old app switch इंपोर्ट आणा मायक्रोसॉफ्ट गुगल जुने ॲप बदला</string>
+    <string name="settings_find_look">colour color theme dark black light font bubble wallpaper density animation motion glass रंग थीम डार्क काळा लाइट फॉन्ट अक्षरे बबल वॉलपेपर यादी ॲनिमेशन हालचाल काच</string>
+    <string name="settings_find_text_size">letters font bigger smaller large zoom read अक्षरे फॉन्ट मोठे लहान आकार झूम वाचणे</string>
+    <string name="settings_find_home">sections cards bills codes ticket widgets विभाग कार्ड बिले कोड तिकीट विजेट होम</string>
+    <string name="settings_find_tabs">category rules icons order hide bottom bar कॅटेगरी नियम आयकॉन क्रम लपवा खालचा बार टॅब</string>
+    <string name="settings_find_language">hindi marathi gujarati tamil telugu bengali kannada malayalam punjabi english 24 hour clock हिंदी मराठी गुजराती तमिळ तेलुगू बंगाली कन्नड मल्याळम पंजाबी इंग्रजी भाषा 24 तास घड्याळ</string>
+    <string name="settings_find_sim">carrier reply colour name second सिम कंपनी नेटवर्क उत्तर रंग नाव दुसरे</string>
+    <string name="settings_find_swipes">gesture left right archive delete जेश्चर स्वाइप डावीकडे उजवीकडे आर्काइव्ह हटवा डिलीट</string>
+    <string name="settings_find_sending">undo templates footer mms group sent delivered picture download roaming enter पूर्ववत टेम्पलेट सही एमएमएस ग्रुप पाठवले डिलिव्हर फोटो डाउनलोड रोमिंग एंटर</string>
+    <string name="settings_find_clean_up">clean up delete automatic otp codes old offers trash restore storage सफाई हटवा डिलीट आपोआप ओटीपी कोड जुने ऑफर ट्रॅश परत आणा स्टोरेज जागा</string>
+    <string name="settings_find_backup">google drive cloud save encrypt recovery xml file गुगल ड्राइव्ह क्लाउड सेव्ह एन्क्रिप्ट रिकव्हरी पासवर्ड एक्सएमएल फाइल</string>
+    <string name="settings_find_lock">fingerprint face pin privacy security money hide codes फिंगरप्रिंट बोटाचा ठसा चेहरा पिन प्रायव्हसी सुरक्षा पैसे लपवा कोड लॉक</string>
+    <string name="settings_find_blocked">blocked spam scam fraud number word allow list links ब्लॉक स्पॅम फसवणूक फ्रॉड नंबर शब्द अनुमती यादी लिंक</string>
+    <string name="settings_find_developer">home layout sections cards tab bar haptics corners motion speed export settings theme file reset enter key links warn replies codes hide unread badge होम मांडणी विभाग कार्ड टॅब बार व्हायब्रेशन कोपरे ॲनिमेशन वेग एक्स्पोर्ट सेटिंग्ज थीम फाइल रीसेट एंटर की लिंक इशारा उत्तरे कोड लपवा न वाचलेले बॅज</string>
+    <string name="settings_find_about">version open source fonts privacy policy problem rate reset आवृत्ती व्हर्जन ओपन सोर्स फॉन्ट प्रायव्हसी पॉलिसी धोरण समस्या तक्रार रेटिंग रीसेट</string>
+    <string name="settings_find_spendsense">spendsense money budget स्पेंडसेन्स पैसे खर्च बजेट</string>
+    <string name="settings_mode_sound">आवाज</string>
+    <string name="settings_mode_silent">सायलेंट</string>
+    <string name="settings_codes_always">OTP नेहमी दाखवा</string>
+    <string name="settings_codes_wider">सर्व मेसेजचा मजकूरही दाखवायचा?</string>
+    <string name="settings_codes_notifications">नोटिफिकेशन बंद आहेत</string>
+    <string name="settings_codes_channel">OTPच्या नोटिफिकेशन मर्यादित आहेत</string>
+    <string name="settings_codes_lock">लॉक स्क्रीन OTP लपवते</string>
+    <string name="settings_codes_banners">बॅनर बंद आहेत</string>
+    <string name="settings_codes_dnd">‘व्यत्यय आणू नका’ सुरू आहे</string>
+    <string name="settings_lock_text">लॉक स्क्रीनवर</string>
+    <string name="settings_lock_text_all">सर्व दाखवा</string>
+    <string name="settings_lock_text_codes">कोड लपवा</string>
+    <string name="settings_lock_text_none">सर्व लपवा</string>
+    <string name="settings_buttons">बटणे</string>
+    <string name="settings_buttons_title">जास्तीत जास्त तीन बटणे</string>
+    <string name="settings_preview">मेसेज दाखवा</string>
+    <string name="settings_sticky">OTP टिकवून ठेवा</string>
+    <string name="settings_quiet">रात्री शांत</string>
+    <string name="settings_quiet_hours">%1$s ते %2$s</string>
+    <string name="settings_quiet_note">कोड, वैयक्तिक मेसेज आणि फसवणुकीचे इशारे यांचा आवाज तरीही येतो.</string>
+    <string name="settings_vibrate">व्हायब्रेट करा</string>
+    <string name="settings_sounds">या फोनवरील आवाज</string>
+    <string name="settings_button_read">वाचले</string>
+    <string name="settings_button_reply">उत्तर द्या</string>
+    <string name="settings_button_paid">बिल भरले</string>
+    <string name="settings_sample_text">Amazon वरील ₹2,499 साठी तुमचा कोड %1$s आहे</string>
+    <string name="settings_checking">तपासत आहे</string>
+    <string name="settings_health_no_problem">काही समस्या आढळली नाही</string>
+    <string name="settings_health_good">मेसेज येतील</string>
+    <plurals name="settings_health_open">
+        <item quantity="one">%1$d गोष्ट सुधारायची आहे</item>
+        <item quantity="other">%1$d गोष्टी सुधारायच्या आहेत</item>
+    </plurals>
+    <string name="settings_result_ok">ठीक आहे</string>
+    <string name="settings_result_warning">सुधारायला हवे</string>
+    <string name="settings_result_problem">काम करत नाही</string>
+    <string name="settings_check_default">डीफॉल्ट SMS ॲप</string>
+    <string name="settings_check_sms">SMS वाचण्याची अनुमती</string>
+    <string name="settings_check_notifications">नोटिफिकेशनची अनुमती</string>
+    <string name="settings_check_sound">नोटिफिकेशनचा आवाज</string>
+    <string name="settings_check_battery">बॅटरीचे निर्बंध नाहीत</string>
+    <string name="settings_check_battery_bad">बॅटरीवर निर्बंध आहेत</string>
+    <string name="settings_check_battery_look">बॅटरी सेटिंग्ज तपासा</string>
+    <string name="settings_check_autostart">बॅकग्राउंडमध्ये चालते</string>
+    <string name="settings_check_alarms">रिमाइंडर वेळेवर</string>
+    <string name="settings_check_sim">SIM कार्ड</string>
+    <string name="settings_check_index">मेसेज नीट लावलेले</string>
+    <string name="settings_check_yourself">स्वतः तपासा</string>
+    <string name="settings_fix_all">सर्व सुधारा</string>
+    <plurals name="settings_messages_here">
+        <item quantity="one">%1$s मेसेज इथे आहे</item>
+        <item quantity="other">सर्व %1$s मेसेज इथे आहेत</item>
+    </plurals>
+    <plurals name="settings_messages_missing">
+        <item quantity="one">%1$s मेसेज सापडत नाही</item>
+        <item quantity="other">%1$s मेसेज सापडत नाहीत</item>
+    </plurals>
+    <plurals name="settings_messages_failed">
+        <item quantity="one">%1$s मेसेज वाचता आला नाही</item>
+        <item quantity="other">%1$s मेसेज वाचता आले नाहीत</item>
+    </plurals>
+    <string name="settings_sender_unknown">अनोळखी पाठवणारा</string>
+    <string name="settings_test_send">चाचणी नोटिफिकेशन पाठवा</string>
+    <string name="settings_test_again">पुन्हा चाचणी करा</string>
+    <string name="settings_test_shown">तुमच्या फोनने ते दाखवले</string>
+    <string name="settings_test_blocked">तुमच्या फोनने ते ब्लॉक केले</string>
+    <string name="settings_test_channel">चाचणी</string>
+    <string name="settings_test_title">नोटिफिकेशन नीट येत आहेत</string>
+    <string name="settings_steps_title">या फोनमधील सेटिंग्ज</string>
+    <string name="settings_swipe_right">उजवीकडे स्वाइप</string>
+    <string name="settings_swipe_left">डावीकडे स्वाइप</string>
+    <string name="settings_swipe_none">काही नाही</string>
+    <string name="settings_swipe_read">वाचले</string>
+    <string name="settings_sample_name">आशा</string>
+    <string name="settings_sample_message">उद्या घरी येणार आहेस का?</string>
+    <string name="settings_delay">पाठवणे पूर्ववत करण्यासाठी वेळ</string>
+    <string name="settings_signature">सही</string>
+    <string name="settings_quick_replies">झटपट उत्तरे</string>
+    <string name="settings_quick_reply">झटपट उत्तर</string>
+    <string name="settings_quick_add">झटपट उत्तर जोडा</string>
+    <string name="settings_delivery">डिलिव्हरी रिपोर्ट</string>
+    <string name="settings_group_mms">ग्रुप मेसेज MMS म्हणून पाठवा</string>
+    <string name="settings_mms_download">फोटो मेसेज डाउनलोड करा</string>
+    <string name="settings_mms_roaming">रोमिंगमध्येही</string>
+    <string name="settings_scheduled">शेड्यूल केलेले मेसेज</string>
+    <string name="settings_change_time">वेळ बदला</string>
+    <string name="settings_cancel_send">पाठवू नका</string>
+    <string name="settings_codes_after">कोड कधी हटवायचे</string>
+    <string name="settings_offers_expired">ऑफर संपल्यावर हटवा</string>
+    <plurals name="settings_after_days">
+        <item quantity="one">%1$d दिवसानंतर</item>
+        <item quantity="other">%1$d दिवसांनंतर</item>
+    </plurals>
+    <plurals name="settings_after_years">
+        <item quantity="one">%1$d वर्षानंतर</item>
+        <item quantity="other">%1$d वर्षांनंतर</item>
+    </plurals>
+    <string name="settings_rule_add">कॅटेगरीची सफाई करा</string>
+    <string name="settings_rule_edit">सफाईचा नियम</string>
+    <string name="settings_rule_on">रोज चालतो</string>
+    <string name="settings_rule_delete">हा नियम हटवा</string>
+    <string name="settings_older_than">यापेक्षा जुने</string>
+    <plurals name="settings_rule_count">
+        <item quantity="one">आता %1$s मेसेज</item>
+        <item quantity="other">आता %1$s मेसेज</item>
+    </plurals>
+    <plurals name="settings_rule_ask">
+        <item quantity="one">%1$s मेसेज ट्रॅशमध्ये हलवायचा?</item>
+        <item quantity="other">%1$s मेसेज ट्रॅशमध्ये हलवायचे?</item>
+    </plurals>
+    <plurals name="settings_rule_ask_no_bin">
+        <item quantity="one">%1$s मेसेज कायमचा हटवायचा?</item>
+        <item quantity="other">%1$s मेसेज कायमचे हटवायचे?</item>
+    </plurals>
+    <string name="settings_run_now">आता सफाई करा</string>
+    <string name="settings_run_now_count">आता सफाई करा · %1$s</string>
+    <plurals name="settings_clean_note">
+        <item quantity="one">हटवलेले मेसेज %1$d दिवस ट्रॅशमध्ये राहतात. स्टार केलेले मेसेज कधीही हटवले जात नाहीत.</item>
+        <item quantity="other">हटवलेले मेसेज %1$d दिवस ट्रॅशमध्ये राहतात. स्टार केलेले मेसेज कधीही हटवले जात नाहीत.</item>
+    </plurals>
+    <string name="settings_clean_note_no_bin">हटवलेले मेसेज लगेच कायमचे जातात. स्टार केलेले मेसेज कधीही हटवले जात नाहीत.</string>
+    <string name="settings_bin_days">ट्रॅशमधील दिवस</string>
+    <string name="settings_bin_open">ट्रॅश उघडा</string>
+    <string name="settings_bin_off_ask">ट्रॅश बंद करायचा?</string>
+    <string name="settings_bin_off_what">ट्रॅश नसेल तर हटवलेले मेसेज लगेच कायमचे जातात.</string>
+    <string name="settings_turn_off">बंद करा</string>
+    <string name="settings_allow_add">नेहमी अनुमती द्या</string>
+    <string name="settings_allow_list">अनुमती असलेल्यांची यादी</string>
+    <string name="settings_block_title">काय ब्लॉक करायचे</string>
+    <string name="settings_allow_title">कशाला नेहमी अनुमती द्यायची</string>
+    <string name="settings_kind_number">नंबर</string>
+    <string name="settings_kind_word">शब्द</string>
+    <string name="settings_kind_start">सुरुवातीचे अंक</string>
+    <string name="settings_start_hint">उदाहरणार्थ 140</string>
+    <string name="settings_kind_pattern">पॅटर्न</string>
+    <string name="settings_rule_double">आधीच यादीत आहे</string>
+    <string name="settings_strictness">स्पॅम फिल्टर</string>
+    <string name="settings_relaxed">फक्त नक्की स्पॅम असलेले</string>
+    <string name="settings_strict">शंका असलेलेही</string>
+    <string name="settings_scam_warnings">फसवणुकीचे इशारे</string>
+    <string name="settings_caught_today">स्पॅममध्ये नवीन</string>
+    <string name="settings_language_phone">फोनप्रमाणे</string>
+    <string name="settings_time_format">वेळ दाखवण्याची पद्धत</string>
+    <string name="settings_time_phone">फोनप्रमाणे</string>
+    <string name="settings_time_12">12 तासांचे</string>
+    <string name="settings_time_24">24 तासांचे</string>
+    <string name="settings_lock_app">पूर्ण ॲप</string>
+    <string name="settings_lock_chats">लॉक केलेले चॅट</string>
+    <string name="settings_search_chats">चॅट शोधा</string>
+    <string name="settings_hide_sharing">स्क्रीन शेअर करताना कोड लपवा</string>
+    <string name="settings_lock_after">पुन्हा कधी लॉक करायचे</string>
+    <string name="settings_at_once">लगेच</string>
+    <string name="settings_lock_recents">अलीकडील ॲप्समध्ये लपवा</string>
+    <string name="settings_lock_now">आता लॉक करा</string>
+    <string name="settings_no_chats">चॅट नाहीत</string>
+    <string name="settings_no_screen_lock">आधी या फोनवर स्क्रीन लॉक सेट करा</string>
+    <string name="settings_where">कुठे</string>
+    <string name="settings_folder">फोल्डर</string>
+    <string name="settings_place_card">मेमरी कार्ड</string>
+    <string name="settings_place_other">दुसरे ॲप</string>
+    <string name="settings_last_backup">शेवटचा बॅकअप</string>
+    <string name="settings_not_yet">अजून नाही</string>
+    <string name="settings_just_now">आत्ताच</string>
+    <string name="settings_space_used">वापरलेली जागा</string>
+    <plurals name="settings_backups_kept">
+        <item quantity="one">%1$d बॅकअप, %2$s</item>
+        <item quantity="other">%1$d बॅकअप, %2$s</item>
+    </plurals>
+    <string name="settings_test_backup">बॅकअप तपासा</string>
+    <string name="settings_testing">तपासत आहे, %1$d%%</string>
+    <string name="settings_test_drive_loads">Google Drive साठी आधी पूर्ण फाइल डाउनलोड होते.</string>
+    <string name="settings_tested">%1$s तपासला: %2$s वाचता येतात</string>
+    <string name="settings_tested_both">%1$s तपासला: %2$s आणि %3$s वाचता येतात</string>
+    <plurals name="settings_tested_messages">
+        <item quantity="one">%1$s मेसेज</item>
+        <item quantity="other">%1$s मेसेज</item>
+    </plurals>
+    <plurals name="settings_tested_pictures">
+        <item quantity="one">%1$s फोटो</item>
+        <item quantity="other">%1$s फोटो</item>
+    </plurals>
+    <string name="settings_test_bad">%1$s चा बॅकअप वाचता येत नाही. नवीन बॅकअप घ्या.</string>
+    <string name="settings_not_tested">तपासला नाही. %1$s</string>
+    <string name="settings_test_later">तपासला नाही. पुढच्या बॅकअपनंतर पुन्हा प्रयत्न करा.</string>
+    <string name="settings_open_file_warning">पासवर्ड नसेल तर सर्व फाइल पाहण्याची अनुमती असलेली इतर ॲप्स बॅकअप वाचू शकतात.</string>
+    <string name="settings_wifi_only">फक्त Wi-Fi वर</string>
+    <string name="settings_back_up_now">आता बॅकअप घ्या</string>
+    <string name="settings_backing_up">बॅकअप घेत आहे</string>
+    <string name="settings_starting">सुरू होत आहे</string>
+    <string name="settings_backed_up">बॅकअप झाला</string>
+    <string name="settings_continues_tonight">आज रात्री पुढे सुरू राहील, %1$d%%</string>
+    <string name="settings_stopped_at">%1$d%% वर थांबले</string>
+    <string name="settings_restoring">परत आणत आहे</string>
+    <string name="settings_restore_stopped">परत आणणे थांबले</string>
+    <string name="settings_continue">पुढे सुरू ठेवा</string>
+    <string name="settings_give_up">इथेच थांबवा</string>
+    <string name="settings_saving_file">फाइल सेव्ह होत आहे</string>
+    <string name="settings_restored_of">%2$s पैकी %1$s परत आणले</string>
+    <string name="settings_restored_so_far">%1$s परत आणले</string>
+    <string name="settings_progress">%1$s, %3$s पैकी %2$s</string>
+    <string name="settings_backup_note">हे बॅकअप याच फोनवर राहतात.</string>
+    <string name="settings_backup_note_card">हे बॅकअप मेमरी कार्डवर जातात.</string>
+    <string name="settings_backup_note_app">हे बॅकअप %1$s मध्ये राहतात आणि ते ॲप त्यांना अपलोड करू शकते.</string>
+    <string name="settings_more">आणखी पर्याय</string>
+    <string name="settings_schedule">आपोआप बॅकअप</string>
+    <string name="settings_pictures">फोटो</string>
+    <string name="settings_keep_files">किती बॅकअप ठेवायचे</string>
+    <string name="settings_backup_password">बॅकअपचा पासवर्ड</string>
+    <string name="settings_import">इंपोर्ट करा</string>
+    <string name="settings_import_after">मेसेज इंपोर्ट करा</string>
+    <string name="settings_import_messages">SMS Backup &amp; Restore किंवा CSV फाइल</string>
+    <string name="settings_settings_file">सेटिंग्जची फाइल</string>
+    <string name="settings_export_xml">सर्व SMS, XML मध्ये</string>
+    <string name="settings_export_csv">सर्व SMS, CSV मध्ये</string>
+    <string name="settings_export_open">या फाइलना पासवर्ड नाही. ज्याच्याकडे फाइल असेल त्या कोणालाही ती वाचता येते.</string>
+    <string name="settings_export">एक्स्पोर्ट करा</string>
+    <string name="settings_exported">फाइल सेव्ह झाली</string>
+    <string name="settings_drive_ask">Google Drive वर बॅकअप घ्यायचा?</string>
+    <string name="settings_drive_what">तुमचे मेसेज याच फोनवर एन्क्रिप्ट होऊन तुमच्या स्वतःच्या Google Drive वर अपलोड होतील.</string>
+    <string name="settings_drive_password_why">Google Drive वरील बॅकअप या पासवर्डने एन्क्रिप्ट होतात. पासवर्ड आणि रिकव्हरी की दोन्ही हरवल्यास ते कोणालाही उघडता येणार नाहीत.</string>
+    <string name="settings_password_remove_drive">Google Drive वर बॅकअप घेणे बंद होईल.</string>
+    <string name="settings_drive_copies">Google Drive वरील बॅकअप</string>
+    <string name="settings_drive_delete_all">Google Drive वरील सर्व बॅकअप हटवा</string>
+    <string name="settings_sign_out">साइन आउट करा</string>
+    <string name="settings_choose_account">खाते निवडा</string>
+    <string name="settings_choose_folder">फोल्डर निवडा</string>
+    <string name="settings_error_space">बॅकअपसाठी पुरेशी जागा नाही</string>
+    <string name="settings_error_phone_space">फोनमध्ये पुरेशी जागा नाही</string>
+    <string name="settings_free_up">जागा मोकळी करा</string>
+    <string name="settings_delete_old_backups">जुने बॅकअप हटवा</string>
+    <string name="settings_error_folder">बॅकअपचे फोल्डर आता नाही</string>
+    <string name="settings_error_password">पासवर्ड चुकीचा आहे</string>
+    <string name="settings_error_file">ही फाइल वाचता येत नाही</string>
+    <string name="settings_error_stopped">Android ने बॅकअप थांबवला</string>
+    <string name="settings_error_other">जमले नाही</string>
+    <string name="settings_error_backup">शेवटचा बॅकअप झाला नाही</string>
+    <string name="settings_error_incomplete">शेवटचा बॅकअप अपूर्ण आहे: काही फोटो वाचता आले नाहीत</string>
+    <string name="settings_restore_incomplete">काही फोटो वाचता आले नाहीत</string>
+    <string name="settings_error_not_set_up">या आवृत्तीत Google Drive सेट केलेले नाही</string>
+    <string name="settings_error_password_needed">बॅकअपसाठी पासवर्ड आवश्यक आहे</string>
+    <string name="settings_error_newer">हा बॅकअप ॲपच्या नवीन आवृत्तीचा आहे</string>
+    <string name="settings_password">पासवर्ड</string>
+    <string name="settings_new_password">नवीन पासवर्ड</string>
+    <string name="settings_password_again">तोच पासवर्ड पुन्हा</string>
+    <string name="settings_password_differs">दोन्ही पासवर्ड सारखे नाहीत</string>
+    <plurals name="settings_password_short">
+        <item quantity="one">किमान %1$d अक्षर</item>
+        <item quantity="other">किमान %1$d अक्षरे</item>
+    </plurals>
+    <string name="settings_password_remove">पासवर्ड काढा</string>
+    <string name="settings_password_remove_ask">पासवर्ड काढायचा?</string>
+    <string name="settings_password_remove_what">ज्याच्याकडे फाइल असेल त्या कोणालाही नवीन बॅकअप वाचता येईल.</string>
+    <string name="settings_remove">काढा</string>
+    <string name="settings_show_password">पासवर्ड दाखवा</string>
+    <string name="settings_hide_password">पासवर्ड लपवा</string>
+    <string name="settings_turn_on">सुरू करा</string>
+    <string name="settings_recovery_key">रिकव्हरी की</string>
+    <string name="settings_recovery_why">तुम्ही पासवर्ड विसरलात तर फक्त या कीने बॅकअप उघडतो. ती एकदाच दाखवली जाते.</string>
+    <string name="settings_save_file">फाइल म्हणून सेव्ह करा</string>
+    <string name="settings_not_saved">फाइल सेव्ह झाली नाही</string>
+    <string name="settings_recovery_saved">मी सेव्ह केली</string>
+    <string name="settings_restore_where">तुमचे बॅकअप %1$s मध्ये आहेत. सर्वात नवीन फाइल निवडा.</string>
+    <string name="settings_file_on_phone">या फोनवरील फाइल</string>
+    <string name="settings_not_doubled">या फोनवर आधीच असलेले मेसेज दोनदा येत नाहीत.</string>
+    <string name="settings_restore_ask">हा बॅकअप परत आणायचा?</string>
+    <string name="settings_fact_made">कधी घेतला</string>
+    <string name="settings_fact_phone">फोन</string>
+    <string name="settings_fact_new">या फोनवर नवीन</string>
+    <string name="settings_fact_pictures">जोडायचे फोटो</string>
+    <string name="settings_not_in_backup">या बॅकअपमध्ये नाही</string>
+    <string name="settings_import_pictures">जोडलेले फोटो</string>
+    <string name="settings_delete_backup">हा बॅकअप हटवायचा?</string>
+    <string name="settings_delete_named">%1$s हटवा</string>
+    <string name="settings_fact_dates">तारखा</string>
+    <string name="settings_back_up_daily">रोज बॅकअप घ्या</string>
+    <string name="settings_daily_on">रोजचा बॅकअप सुरू आहे</string>
+    <string name="settings_import_added">जोडले</string>
+    <string name="settings_import_failed">वाचता आले नाहीत</string>
+    <string name="settings_moving_drive_how">तो बॅकअप फक्त SMS Organizer उघडू शकते. 17 जानेवारी 2027 पर्यंत तो तिथे परत आणा, त्या दिवशी ते ॲप बंद होईल. मग मेसेज इथे दिसतील.</string>
+    <string name="settings_read_again">सर्व SMS पुन्हा वाचा</string>
+    <string name="settings_read_again_ask">सर्व SMS पुन्हा वाचायचे?</string>
+    <string name="settings_read_again_what">याला काही मिनिटे लागू शकतात. स्टार, पिन केलेले चॅट आणि सेटिंग्ज तसेच राहतात.</string>
+    <string name="settings_read_again_yes">पुन्हा वाचा</string>
+    <string name="settings_reading">वाचत आहे</string>
+    <string name="settings_version">आवृत्ती %1$s</string>
+    <string name="settings_policy">प्रायव्हसी पॉलिसी</string>
+    <string name="settings_policy_web">वेबवर उघडा</string>
+    <string-array name="settings_policy_text">
+        <item>ॲप तुमचे मेसेज याच फोनवर वाचते आणि नीट लावते, म्हणजे कोड, बिले आणि प्रवास शोधता येतात आणि फसवणुकीचा इशारा देता येतो. ॲप बनवणाऱ्यांना ते मिळत नाहीत.</item>
+        <item>यात खाते नाही, जाहिराती नाहीत आणि ट्रॅकिंग नाही. तुम्ही ॲप कसे वापरता याची माहिती ॲप गोळा करत नाही.</item>
+        <item>अॅप फक्त Google शी जोडून तुमच्या Google Drive च्या लपवलेल्या फोल्डरमध्ये बॅकअप साठवते, यादी दाखवते, परत आणते किंवा मिटवते. इतर फाइल दिसत नाहीत. सुरुवातीला बॅकअप बंद असतो. तो सुरू न करताही परत आणता येतो. अपलोडपूर्वी फोनवर एन्क्रिप्शन होते. फक्त पासवर्ड किंवा रिकव्हरी कीने फाइल उघडते. आम्ही ते परत मिळवून देऊ शकत नाही.</item>
+        <item>Google साइन इन करते. खाते ओळखण्यासाठी ईमेल फोनवर राहतो. Google तारीख, आकार आणि फोन मॉडेल पाहू शकते. Google डेटा शेअर होत नाही किंवा जाहिराती वा AI प्रशिक्षणासाठी वापरला जात नाही. Google API Limited Use नियम लागू आहेत. सेटिंग्जमधील बॅकअपमध्ये प्रती मिटवा. साइन आउट केले किंवा अॅप काढले तरी त्या Drive मध्ये राहतात. Google खात्यातून प्रवेश रद्द करू शकता. लपवलेला डेटा मिटवण्यासाठी Drive सेटिंग्जमध्ये अ‍ॅप्स व्यवस्थापित करा उघडा.</item>
+        <item>AI याच फोनवर चालते. आम्हाला क्रॅश अहवाल मिळत नाहीत. Play वरून इंस्टॉल केल्यास Google Play अपडेट तपासते. लिंक इतर अॅपमध्ये उघडतात. SpendSense ला या अॅपचा डेटा मिळत नाही.</item>
+        <item>अॅप फोनवर संपर्कांची नावे आणि नंबर साठवते आणि फोटो दाखवते. तुम्ही जोडल्यावरच संपर्क पाठवते. फोनच्या परवानगीने SIM आणि नंबर ओळखते. Android स्क्रीन लॉक किंवा बोटाचा ठसा तपासते. अॅपला ठसा मिळत नाही.</item>
+        <item>सूचना, अलार्म आणि रीस्टार्टनंतर सुरू होण्याच्या परवानगीने इशारे आणि ठरवलेले मेसेज वेळेवर जातात. फोरग्राउंड सूचनेमुळे मोठे बॅकअप आणि रिस्टोर चालू राहतात. हे अॅप मुलांसाठी नाही.</item>
+        <item>SMS आणि फोटो मेसेज तुमच्या मोबाइल कंपनीमार्फत जातात, जसे प्रत्येक SMS ॲपमध्ये होते. तुम्ही जे पाठवता, शेअर करता किंवा रिपोर्ट करता ते फोनबाहेर जाते.</item>
+        <item>तुमच्या मंजुरीने 1909 च्या तक्रारीत मेसेज, पाठवणारा आणि तारीख जाते. कॉपी, शेअर किंवा नकाशा उघडल्यावर निवडलेल्या अॅपला मजकूर मिळतो. वाचून दाखवण्यासाठी स्पीच अॅपचा ऑफलाइन आवाज वापरतो. मोबाइल कंपनी शुल्क घेऊ शकते.</item>
+        <item>बॅकअप आणि एक्स्पोर्ट तुम्ही निवडलेल्या जागी जातात. ती जागा दुसऱ्या ॲपची असेल, उदाहरणार्थ क्लाउड ॲपची, तर ते त्यांना अपलोड करू शकते. पासवर्ड नसेल तर फाइल मिळालेली कोणतीही व्यक्ती ती वाचू शकते. एक्स्पोर्टला कधीच पासवर्ड नसतो.</item>
+        <item>बॅकअपमध्ये मेसेज, सेटिंग्ज, SIM ची नावे आणि नंबर, नियम, ब्लॉक केलेले प्रेषक, सुधारणा, खात्याची निवड आणि रिमाइंडर असतात. सेटिंग्ज एक्सपोर्टमध्ये नियम आणि ब्लॉक केलेले नंबर असतात. क्लाउड फोल्डर ठरलेल्या वेळेचे बॅकअपही अपलोड करू शकते. मेसेज XML किंवा CSV फाईलमध्ये निर्यात होतात.</item>
+        <item>अॅप काढल्यावर सेटिंग्ज आणि स्थानिक विश्लेषण मिटते. मेसेज Android मध्ये राहतात. बिन सुरू असेल तर मिटवलेले मेसेज आधी तिथे जातात. स्थानिक बॅकअप त्याच्या फोल्डरमध्ये मिटवा. Android नव्या फोनवर स्वाक्षरी आणि झटपट उत्तरांसारख्या सेटिंग्ज नेऊ शकते, मेसेज डेटाबेस नाही.</item>
+        <item>बदल आणि प्रश्नांसाठी ऑनलाइन धोरण पहा. तिथे खाजगी मेसेज पोस्ट करू नका.</item>
+    </string-array>
+    <string name="settings_policy_offline">या आवृत्तीला इंटरनेटची अनुमती नाही.</string>
+    <string name="settings_source">सोर्स कोड</string>
+    <string name="settings_report">समस्या कळवा</string>
+    <string name="settings_rate">ॲपला रेटिंग द्या</string>
+    <string name="settings_sent">फोन सुरू केल्यापासून पाठवलेला डेटा</string>
+    <string name="settings_no_bytes">0 बाइट</string>
+    <string name="settings_reset">सर्व सेटिंग्ज रीसेट करा</string>
+    <string name="settings_reset_ask">सर्व सेटिंग्ज रीसेट करायच्या?</string>
+    <string name="settings_reset_what">तुमचे मेसेज तसेच राहतात. लूक, टॅब, सही, झटपट उत्तरे आणि ॲप लॉक सुरुवातीसारखे होतात.</string>
+    <string name="settings_reset_done">सेटिंग्ज रीसेट झाल्या</string>
+    <string name="settings_privacy_phone">मेसेज याच फोनवर नीट लावले जातात</string>
+    <string name="settings_privacy_online">Google Drive बॅकअप ऐच्छिक आणि एन्क्रिप्ट केलेला आहे. बॅकअप सुरू न करताही तो परत मिळवता येतो.</string>
+    <string name="settings_privacy_offline">ॲपला इंटरनेटची अनुमती नाही</string>
+    <string name="settings_privacy_tracking">जाहिराती नाहीत आणि ट्रॅकिंग नाही</string>
+    <string name="settings_licences">फॉन्ट आणि लायसन्स</string>
+    <string name="settings_show_developer">डेव्हलपर पर्याय दाखवा</string>
+    <string name="settings_no_active_sim">कोणतेही सिम सक्रिय नाही</string>
+    <string name="settings_channel_off">मेसेजच्या सूचना ब्लॉक केल्या आहेत</string>
+</resources>

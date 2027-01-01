@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 12 and later. Nothing of this app goes to Google's cloud backup: messages are private, and the user's own
+  backup (Settings > Backup) is the way to keep them. A cable or Wi-Fi move to a new phone takes the settings only:
+  the message index holds ids of this phone and is built again on the new one.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="." />
+        <exclude domain="file" path="." />
+        <exclude domain="database" path="." />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="external" path="." />
+        <exclude domain="device_root" path="." />
+        <exclude domain="device_file" path="." />
+        <exclude domain="device_database" path="." />
+        <exclude domain="device_sharedpref" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="settings.json" />
+    </device-transfer>
+</data-extraction-rules>

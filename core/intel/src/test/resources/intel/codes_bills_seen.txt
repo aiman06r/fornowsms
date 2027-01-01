@@ -1,0 +1,332 @@
+# Set Q: codes, bills and near misses in new wording. Written before the change that protects codes and bills, and scored before and after it.
+## en
+OTP~AX-MEDIFY-S~code=482615~482615 is the number to type for your card payment of Rs 2,350 at Lotus Books. It lapses in 3 minutes.
+OTP~JD-STRMLY-S~code=9034~Welcome back! Punch in 9034 to open your Greenleaf Clinic record.
+OTP~BP-ZIPRID-S~code=771208~To book your train seat, sign in with 771208. Works for ten minutes, one time only.
+OTP~VK-PORTLX-S~code=305519~Your order at Kartio is almost placed. Enter 305519 on the bank page to approve Rs 899.
+OTP~CP-GOVLNK-S~code=660142~Aadhaar check: 660142. Give it only on the UIDAI page. Lapses at 4:40 pm.
+OTP~TX-KARTIO-S~code=118734~Someone wants to reset the password of your mail. If it is you, the passcode is 118734.
+OTP~JM-JOBNST-S~code=5527~5527 - use this to verify your new number with Zipride before your first trip.
+OTP~VM-ORCHBK-S~code=846093~You asked to link a new phone to a/c XX7061. Key in 846093 to finish. We will never ring you for it.
+OTP~AX-MEDIFY-S~code=290477~Policy e-sign: type 290477 in the box to sign your renewal papers.
+OTP~JD-STRMLY-S~code=713365~One-time code 713365 for net banking. Bill payment to MSEB of Rs 1,240 will go through once you enter it.
+OTP~BP-ZIPRID-S~code=4418~Hey Asha, 4418 gets you into the Fitpod app.
+OTP~VK-PORTLX-S~code=937026~937026. That is your sign-in code for the exam portal. Hall ticket opens after login.
+OTP~CP-GOVLNK-S~code=602871~Mandate of Rs 499 a month to Streamly: approve with 602871 within 5 min.
+OTP~TX-KARTIO-S~code=158840~Autofill failed? Copy this by hand: 158840. It confirms your e-mail for Jobnest.
+OTP~JM-JOBNST-S~code=374952~Do not read this to anyone, not even our staff: 374952. Needed to add Ravi Kale as payee.
+OTP~VM-ORCHBK-S~code=8261~Guest WiFi at Hotel Marigold: your access code is 8261, good for 24 hours.
+OTP~AX-MEDIFY-S~code=520697~New card ending 4410? Set its PIN with 520697, valid till 6 pm today.
+OTP~JD-STRMLY-S~code=043186~Login attempt from Nagpur. If that was you, confirm with 043186.
+OTP~BP-ZIPRID-S~code=699013~Your doctor consult on Medify starts after you verify: 699013.
+OTP~VK-PORTLX-S~code=251478~Enter 251478 to withdraw cash without a card at any ORCHBK ATM. Amount Rs 3,000.
+BILL~CP-SCHLOF-S~amount=1845~Electricity used 5 Nov to 4 Dec: Rs 1,845. Kindly settle by 12 January to avoid a cut.
+BILL~TX-BIJLEE-S~amount=22410~Card 4410 statement: you owe Rs 22,410. At least Rs 1,121 must reach us by 9 Jan.
+BILL~JM-SURAKS-S~amount=6500~Friendly reminder, the January EMI of Rs 6,500 for your scooter loan falls on the 5th.
+BILL~VM-ORCHBK-S~amount=799~Your fibre plan ran out yesterday. Rs 799 brings it back.
+BILL~AX-GASSEV-S~amount=11980~Premium of Rs 11,980 for policy 77120 is still open. Grace period ends 14 Jan.
+BILL~JD-SOCOFC-S~amount=518~Piped gas, meter 20931: 14 units, Rs 518. Last day without fine 8 Jan.
+BILL~BP-JALNGR-S~amount=3200~Society office: flat B-204 has Rs 3,200 maintenance outstanding for the quarter.
+BILL~VK-FIBRLY-S~amount=14250~Second term fees for Aarav are Rs 14,250. The counter is open until 10 January.
+BILL~CP-SCHLOF-S~amount=947~Postpaid 98xxxxxx12: Rs 947 for December. Pay before 3 Jan to keep calls running.
+BILL~TX-BIJLEE-S~amount=4376~Property tax for ward 7, house 118 comes to Rs 4,376. 5% rebate if cleared by 31 Jan.
+BILL~JM-SURAKS-S~amount=268~You have used water worth Rs 268 since October. Amount payable by 11 Jan.
+BILL~VM-ORCHBK-S~amount=1420~We could not collect Rs 1,420 for your power dues. Please clear them by tomorrow evening.
+BILL~AX-GASSEV-S~amount=9999~Your laptop instalment 4 of 9, Rs 9,999, is payable on 2 January. Keep the balance ready.
+BILL~JD-SOCOFC-S~amount=356~DTH pack is about to end. Recharge with Rs 356 by Sunday or channels go off.
+BILL~BP-JALNGR-S~amount=7730~Final reminder: invoice INV-2231 of Rs 7,730 was due on 20 Dec.
+BILL~VK-FIBRLY-S~amount=605~Your phone bill is here. Total Rs 605. Pay on or before 7th Jan.
+BILL~CP-SCHLOF-S~amount=1250~Locker rent of Rs 1,250 is pending at the Kothrud branch. Please pay this month.
+BILL~TX-BIJLEE-S~amount=18600~Rs 18,600 is what you owe on your gold loan interest. Due date 6 Jan 2027.
+BILL~JM-SURAKS-S~amount=432~Late fee of Rs 50 added. New total for connection 5512: Rs 432, payable now.
+BILL~VM-ORCHBK-S~amount=2890~Car insurance ends 9 Jan. Renew for Rs 2,890 to stay covered.
+ORDER~AX-ORCHBK-S~~Order 482913 is packed. Keep Rs 640 ready for the rider.
+ORDER~JD-PAYLOX-S~~We need a landmark for pincode 411038 to bring your parcel ZS7710023.
+OFFER~BP-ZIPSHP-P~~Use code GLOW25 for 25% off face packs till 31 December.
+TRANSACTION~VK-RAILGO-S~~We have received Rs 1,845 for your electricity bill. Receipt 5520917. Thank you.
+OFFER~CP-GOVLNK-P~~Flat Rs 200 off on orders above Rs 999. Ends 30 Dec midnight.
+SERVICE~TX-MEALZO-S~~Your complaint 602817 is closed. Tell us how we did.
+TRAVEL~JM-CLINIQ-S~~PNR 4418820917: coach S4, berth 22. Train leaves at 6:10 am on 28 Dec.
+APPOINTMENT~VM-KARTIO-S~~Token 14 for Dr Menon, Tuesday 5 pm. Come ten minutes early.
+SERVICE~AX-ORCHBK-S~~Your request number is 771205. We will get back in two working days.
+OFFER~JD-PAYLOX-S~~Pay your next power bill with Paylo and win up to Rs 100. Offer closes 5 Jan.
+TRANSACTION~BP-ZIPSHP-S~~Autopay done: Rs 799 paid to Fibrly. Next payment on 25 Jan.
+ORDER~VK-RAILGO-S~~Delivery person will ask for order ID 90341. Your lamp comes by 7 pm.
+SERVICE~CP-GOVLNK-S~~From 1 Feb the late fee on card dues will be Rs 600.
+SERVICE~TX-MEALZO-S~~Branch code for your account has changed to 004417 after the merger.
+OFFER~JM-CLINIQ-P~~Gift voucher 7718-2290 worth Rs 500 is yours. Spend it before 15 Jan.
+TRANSACTION~VM-KARTIO-S~~EMI of Rs 6,500 was paid on 5 Dec. Loan balance Rs 48,200.
+SERVICE~AX-ORCHBK-S~~You changed your login password at 4:12 pm. Not you? Call the number on your card.
+SERVICE~JD-PAYLOX-S~~Meter reader will visit on 3 Jan between 10 and 1. Please keep the gate open.
+TRAVEL~BP-ZIPSHP-S~~Your cab MH12AB4417 is here. Driver Sunil, fare about Rs 240.
+ORDER~VK-RAILGO-S~~Refund of Rs 899 for order KT7741 starts once the shoes reach us by 4 Jan.
+## hinglish
+OTP~CP-GOVLNK-S~code=641908~641908 dabaiye aur apna naya UPI set kijiye. 5 minute mein khatam ho jayega.
+OTP~TX-KARTIO-S~code=2759~Zipride mein login ke liye 2759 likhiye.
+OTP~JM-JOBNST-S~code=380264~Kartio par Rs 1,199 ka payment pakka karne ke liye 380264 daalein.
+OTP~VM-ORCHBK-S~code=917350~Aapka verification number 917350 hai. Bank wale bhi maange to mat dena.
+OTP~AX-MEDIFY-S~code=506682~Password bhool gaye? Naya banane ke liye 506682 use karein.
+OTP~JD-STRMLY-S~code=134097~Train ticket book karne se pehle yeh code bharein: 134097.
+OTP~BP-ZIPRID-S~code=8820~Doctor ki report dekhne ke liye 8820 daaliye, 10 min tak chalega.
+OTP~VK-PORTLX-S~code=725541~Naya payee jodne ka OTP 725541. Kisi ko mat batana.
+OTP~CP-GOVLNK-S~code=469013~Aadhaar se SIM chalu karne ke liye 469013 dukaandaar ki machine mein khud daalein.
+OTP~TX-KARTIO-S~code=093715~Aapke card se Rs 4,500 lagne wale hain. Haan to 093715 enter karein.
+BILL~JM-SURAKS-S~amount=1360~Bijli ka Rs 1,360 bharna reh gaya hai. 9 January tak de dijiye.
+BILL~VM-ORCHBK-S~amount=5200~Is mahine ki kist Rs 5,200 paanch tareekh ko jayegi. Khate mein paise rakhiye.
+BILL~AX-GASSEV-S~amount=699~Aapka internet kal band ho jayega. Rs 699 bhar ke chalu rakhiye.
+BILL~JD-SOCOFC-S~amount=16740~Card ka hisaab aa gaya: kul Rs 16,740, kam se kam Rs 837, 10 Jan tak.
+BILL~BP-JALNGR-S~amount=480~Paani ka bill Rs 480 aaya hai, aakhri din 6 January.
+BILL~VK-FIBRLY-S~amount=2100~Society maintenance Rs 2,100 abhi tak nahi mila. Kripya jama karein.
+BILL~CP-SCHLOF-S~amount=8900~Bacche ki school fees Rs 8,900 baaki hai, 8 Jan se pehle jama karein.
+BILL~TX-BIJLEE-S~amount=399~Mobile ka Rs 399 ka bill ban gaya hai. 4 tareekh tak pay karein.
+BILL~JM-SURAKS-S~amount=7450~Beema ki kist Rs 7,450 due hai. 12 Jan ke baad policy band.
+BILL~VM-ORCHBK-S~amount=905~Gas ka hisaab: 18 unit, Rs 905. 7 January tak chukayein.
+ORDER~AX-ORCHBK-S~~Order 774120 nikal gaya hai, shaam tak pahunchega.
+OFFER~JD-PAYLOX-S~~Coupon SARDI30 lagaiye aur 30% bachaiye, sirf 31 Dec tak.
+TRANSACTION~BP-ZIPSHP-S~~Aapka bijli bill Rs 1,360 jama ho gaya. Dhanyavaad.
+SERVICE~VK-RAILGO-S~~Aapki shikayat number 339018 darj ho gayi hai.
+ORDER~CP-GOVLNK-S~~Pincode 411004 par aapka saaman kal aayega.
+OFFER~TX-MEALZO-S~~Recharge par Rs 50 wapas, offer 2 January tak.
+## hi
+OTP~JM-JOBNST-S~code=582041~582041 लिखकर ₹1,650 का भुगतान पूरा करें। 5 मिनट में बेकार हो जाएगा।
+OTP~VM-ORCHBK-S~code=7306~ज़िपराइड में आने के लिए 7306 डालिए।
+OTP~AX-MEDIFY-S~code=419827~आपका सत्यापन अंक 419827 है। बैंक भी पूछे तो न दें।
+OTP~JD-STRMLY-S~code=260913~नया पासवर्ड बनाना है? 260913 दर्ज करें।
+OTP~BP-ZIPRID-S~code=835570~टिकट बुक करने से पहले 835570 से अपनी पहचान पक्की करें।
+OTP~VK-PORTLX-S~code=9182~डॉक्टर की रिपोर्ट खोलने का कोड 9182 है।
+OTP~CP-GOVLNK-S~code=647205~आधार जाँच के लिए 647205। सिर्फ़ सरकारी वेबसाइट पर डालें।
+OTP~TX-KARTIO-S~code=371196~रमेश को खाते में जोड़ने के लिए यह संख्या भरें: 371196
+OTP~JM-JOBNST-S~code=508834~कार्ड से ₹3,999 लगने वाले हैं। मंज़ूर है तो 508834 भरें।
+OTP~VM-ORCHBK-S~code=024619~आपका एक बार चलने वाला पासवर्ड 024619, दोपहर 3 बजे तक।
+BILL~AX-GASSEV-S~amount=1275~नवंबर की बिजली ₹1,275 की हुई। 10 जनवरी तक जमा कर दें।
+BILL~JD-SOCOFC-S~amount=19340~कार्ड 4410 का हिसाब: कुल ₹19,340, कम से कम ₹967, 8 जनवरी तक।
+BILL~BP-JALNGR-S~amount=4800~घर के कर्ज़ की किस्त ₹4,800 पाँच जनवरी को देनी है।
+BILL~VK-FIBRLY-S~amount=310~पानी का ₹310 अभी नहीं भरा गया है। 6 जनवरी के बाद जुर्माना लगेगा।
+BILL~CP-SCHLOF-S~amount=6720~बीमा की किस्त ₹6,720 बाकी है, 14 जनवरी को पॉलिसी रुक जाएगी।
+BILL~TX-BIJLEE-S~amount=549~आपका इंटरनेट 30 दिसंबर को बंद होगा। चालू रखने के लिए ₹549 भरें।
+BILL~JM-SURAKS-S~amount=2400~सोसायटी का रखरखाव शुल्क ₹2,400 देना बाकी है।
+BILL~VM-ORCHBK-S~amount=7600~आरव की दूसरी तिमाही की फ़ीस ₹7,600, अंतिम तिथि 9 जनवरी।
+BILL~AX-GASSEV-S~amount=688~रसोई गैस: 15 यूनिट, देय राशि ₹688, 7 जनवरी तक।
+BILL~JD-SOCOFC-S~amount=3150~मकान का कर ₹3,150 है। 31 जनवरी से पहले भरने पर छूट।
+ORDER~BP-ZIPSHP-S~~ऑर्डर 551208 निकल चुका है, रात 8 बजे तक आएगा।
+OFFER~VK-RAILGO-S~~कूपन SARDI20 से 20% बचाएँ, 31 दिसंबर तक।
+TRANSACTION~CP-GOVLNK-S~~आपके बिजली बिल के ₹1,275 मिल गए हैं। रसीद 4471902।
+SERVICE~TX-MEALZO-S~~आपकी शिकायत 882014 बंद कर दी गई है।
+ORDER~JM-CLINIQ-S~~पिन कोड 411016 पर पार्सल देने हम कल आएँगे।
+TRAVEL~VM-KARTIO-S~~पीएनआर 2817740921, कोच B2, सीट 31, 29 दिसंबर सुबह 7:05।
+## mr
+OTP~AX-MEDIFY-S~code=730582~730582 टाकून ₹1,420 चे पैसे देणे पूर्ण करा. 5 मिनिटांनी चालणार नाही.
+OTP~JD-STRMLY-S~code=6194~झिपराइडमध्ये येण्यासाठी 6194 टाका.
+OTP~BP-ZIPRID-S~code=285079~तुमचा पडताळणी क्रमांक 285079 आहे. बँकेनेही विचारले तरी देऊ नका.
+OTP~VK-PORTLX-S~code=914630~नवीन पासवर्ड हवा आहे? 914630 भरा.
+OTP~CP-GOVLNK-S~code=507248~तिकीट काढण्याआधी 507248 टाकून ओळख पटवा.
+OTP~TX-KARTIO-S~code=3371~डॉक्टरांचा अहवाल उघडण्यासाठी कोड 3371.
+OTP~JM-JOBNST-S~code=662905~आधार तपासणीसाठी 662905. फक्त सरकारी संकेतस्थळावर टाका.
+OTP~VM-ORCHBK-S~code=148357~सुरेशला खात्याशी जोडण्यासाठी हा आकडा भरा: 148357
+OTP~AX-MEDIFY-S~code=879016~कार्डवरून ₹2,999 जाणार आहेत. मान्य असेल तर 879016 टाका.
+OTP~JD-STRMLY-S~code=051723~एकदाच चालणारा पासवर्ड 051723, दुपारी 4 पर्यंत.
+BILL~BP-JALNGR-S~amount=1190~नोव्हेंबरची वीज ₹1,190 ची झाली. 10 जानेवारीपर्यंत भरा.
+BILL~VK-FIBRLY-S~amount=21050~कार्ड 4410 चा हिशोब: एकूण ₹21,050, किमान ₹1,053, 8 जानेवारीपर्यंत.
+BILL~CP-SCHLOF-S~amount=5400~घरकर्जाचा हप्ता ₹5,400 पाच जानेवारीला द्यायचा आहे.
+BILL~TX-BIJLEE-S~amount=295~पाण्याचे ₹295 अजून भरले नाहीत. 6 जानेवारीनंतर दंड लागेल.
+BILL~JM-SURAKS-S~amount=8130~विम्याचा हप्ता ₹8,130 बाकी आहे, 14 जानेवारीला पॉलिसी थांबेल.
+BILL~VM-ORCHBK-S~amount=599~तुमचे इंटरनेट 30 डिसेंबरला बंद होईल. सुरू ठेवण्यासाठी ₹599 भरा.
+BILL~AX-GASSEV-S~amount=1800~सोसायटीची देखभाल ₹1,800 येणे बाकी आहे.
+BILL~JD-SOCOFC-S~amount=9200~आरवची दुसऱ्या सत्राची फी ₹9,200, शेवटची तारीख 9 जानेवारी.
+BILL~BP-JALNGR-S~amount=640~स्वयंपाकाचा गॅस: 13 युनिट, देय रक्कम ₹640, 7 जानेवारीपर्यंत.
+BILL~VK-FIBRLY-S~amount=2870~घरपट्टी ₹2,870 आहे. 31 जानेवारीआधी भरल्यास सूट.
+ORDER~CP-GOVLNK-S~~ऑर्डर 440917 निघाली आहे, रात्री 8 पर्यंत येईल.
+OFFER~TX-MEALZO-S~~कूपन THANDI20 वापरा आणि 20% वाचवा, 31 डिसेंबरपर्यंत.
+TRANSACTION~JM-CLINIQ-S~~तुमच्या वीज बिलाचे ₹1,190 मिळाले. पावती 3390215.
+SERVICE~VM-KARTIO-S~~तुमची तक्रार 710448 बंद केली आहे.
+ORDER~AX-ORCHBK-S~~पिन कोड 411030 वर पार्सल द्यायला आम्ही उद्या येऊ.
+TRAVEL~JD-PAYLOX-S~~पीएनआर 9000041010, डबा S7, आसन 45, 29 डिसेंबर सकाळी 7:05.
+## gu
+OTP~BP-ZIPRID-S~code=463718~463718 લખીને ₹1,280 ની ચુકવણી પૂરી કરો. 5 મિનિટ પછી નહીં ચાલે.
+OTP~VK-PORTLX-S~code=5820~ઝિપરાઇડમાં આવવા 5820 નાખો.
+OTP~CP-GOVLNK-S~code=790346~તમારો ચકાસણી નંબર 790346 છે. બેંક પૂછે તો પણ ન આપો.
+OTP~TX-KARTIO-S~code=318865~નવો પાસવર્ડ જોઈએ છે? 318865 ભરો.
+OTP~JM-JOBNST-S~code=604127~ટિકિટ લેતા પહેલાં 604127 થી તમારી ઓળખ પાકી કરો.
+OTP~VM-ORCHBK-S~code=2946~ડૉક્ટરનો રિપોર્ટ ખોલવાનો કોડ 2946 છે.
+OTP~AX-MEDIFY-S~code=857093~આધાર તપાસ માટે 857093. ફક્ત સરકારી વેબસાઇટ પર નાખો.
+OTP~JD-STRMLY-S~code=136274~મહેશને ખાતા સાથે જોડવા આ આંકડો ભરો: 136274
+OTP~BP-ZIPRID-S~code=975501~કાર્ડમાંથી ₹3,499 જવાના છે. મંજૂર હોય તો 975501 નાખો.
+OTP~VK-PORTLX-S~code=082639~એક જ વાર ચાલે એવો પાસવર્ડ 082639, બપોરે 3 સુધી.
+BILL~CP-SCHLOF-S~amount=1330~નવેમ્બરની વીજળી ₹1,330 ની થઈ. 10 જાન્યુઆરી સુધી ભરી દો.
+BILL~TX-BIJLEE-S~amount=17890~કાર્ડ 4410 નો હિસાબ: કુલ ₹17,890, ઓછામાં ઓછા ₹895, 8 જાન્યુઆરી સુધી.
+BILL~JM-SURAKS-S~amount=5100~ઘરની લોનનો હપ્તો ₹5,100 પાંચ જાન્યુઆરીએ આપવાનો છે.
+BILL~VM-ORCHBK-S~amount=275~પાણીના ₹275 હજી ભરાયા નથી. 6 જાન્યુઆરી પછી દંડ લાગશે.
+BILL~AX-GASSEV-S~amount=6940~વીમાનો હપ્તો ₹6,940 બાકી છે, 14 જાન્યુઆરીએ પોલિસી અટકશે.
+BILL~JD-SOCOFC-S~amount=499~તમારું ઇન્ટરનેટ 30 ડિસેમ્બરે બંધ થશે. ચાલુ રાખવા ₹499 ભરો.
+BILL~BP-JALNGR-S~amount=1950~સોસાયટીનો જાળવણી ખર્ચ ₹1,950 આપવાનો બાકી છે.
+BILL~VK-FIBRLY-S~amount=8400~આરવની બીજા સત્રની ફી ₹8,400, છેલ્લી તારીખ 9 જાન્યુઆરી.
+BILL~CP-SCHLOF-S~amount=715~રસોઈ ગેસ: 16 યુનિટ, ભરવાની રકમ ₹715, 7 જાન્યુઆરી સુધી.
+BILL~TX-BIJLEE-S~amount=3020~ઘરવેરો ₹3,020 છે. 31 જાન્યુઆરી પહેલાં ભરો તો છૂટ.
+ORDER~JM-CLINIQ-S~~ઓર્ડર 338107 નીકળી ગયો છે, રાત્રે 8 સુધીમાં આવશે.
+OFFER~VM-KARTIO-S~~કૂપન SHIYALO20 થી 20% બચાવો, 31 ડિસેમ્બર સુધી.
+TRANSACTION~AX-ORCHBK-S~~તમારા વીજળી બિલના ₹1,330 મળી ગયા. રસીદ 5528013.
+SERVICE~JD-PAYLOX-S~~તમારી ફરિયાદ 904471 બંધ કરી છે.
+ORDER~BP-ZIPSHP-S~~પિન કોડ 380015 પર પાર્સલ આપવા અમે કાલે આવીશું.
+TRAVEL~VK-RAILGO-S~~પીએનઆર 9000041011, કોચ S3, સીટ 12, 29 ડિસેમ્બર સવારે 7:05.
+## bn
+OTP~CP-GOVLNK-S~code=394620~394620 লিখে ₹1,340 দেওয়া শেষ করুন। 5 মিনিট পরে আর চলবে না।
+OTP~TX-KARTIO-S~code=8053~জিপরাইডে ঢুকতে 8053 দিন।
+OTP~JM-JOBNST-S~code=571984~আপনার যাচাই নম্বর 571984। ব্যাংক চাইলেও দেবেন না।
+OTP~VM-ORCHBK-S~code=206735~নতুন পাসওয়ার্ড চাই? 206735 লিখুন।
+OTP~AX-MEDIFY-S~code=918402~টিকিট কাটার আগে 918402 দিয়ে নিজের পরিচয় নিশ্চিত করুন।
+OTP~JD-STRMLY-S~code=4617~ডাক্তারের রিপোর্ট খোলার কোড 4617।
+OTP~BP-ZIPRID-S~code=730259~আধার যাচাইয়ের জন্য 730259। শুধু সরকারি সাইটে দিন।
+OTP~VK-PORTLX-S~code=145098~রমেশকে অ্যাকাউন্টে যোগ করতে এই সংখ্যাটি লিখুন: 145098
+OTP~CP-GOVLNK-S~code=683371~কার্ড থেকে ₹2,799 যাবে। রাজি থাকলে 683371 দিন।
+OTP~TX-KARTIO-S~code=069514~একবার চলবে এমন পাসওয়ার্ড 069514, বিকেল 3টে পর্যন্ত।
+BILL~JM-SURAKS-S~amount=1210~নভেম্বরের বিদ্যুৎ ₹1,210 হয়েছে। 10 জানুয়ারির মধ্যে জমা দিন।
+BILL~VM-ORCHBK-S~amount=18470~কার্ড 4410-এর হিসাব: মোট ₹18,470, কমপক্ষে ₹924, 8 জানুয়ারির মধ্যে।
+BILL~AX-GASSEV-S~amount=4950~বাড়ির ঋণের কিস্তি ₹4,950 পাঁচই জানুয়ারি দিতে হবে।
+BILL~JD-SOCOFC-S~amount=260~জলের ₹260 এখনও দেওয়া হয়নি। 6 জানুয়ারির পরে জরিমানা হবে।
+BILL~BP-JALNGR-S~amount=7180~বিমার কিস্তি ₹7,180 বাকি, 14 জানুয়ারি পলিসি থেমে যাবে।
+BILL~VK-FIBRLY-S~amount=529~আপনার ইন্টারনেট 30 ডিসেম্বর বন্ধ হবে। চালু রাখতে ₹529 দিন।
+BILL~CP-SCHLOF-S~amount=1700~সোসাইটির রক্ষণাবেক্ষণ খরচ ₹1,700 বাকি আছে।
+BILL~TX-BIJLEE-S~amount=8800~আরবের দ্বিতীয় পর্বের ফি ₹8,800, শেষ তারিখ 9 জানুয়ারি।
+BILL~JM-SURAKS-S~amount=665~রান্নার গ্যাস: 14 ইউনিট, দিতে হবে ₹665, 7 জানুয়ারির মধ্যে।
+BILL~VM-ORCHBK-S~amount=2640~বাড়ির কর ₹2,640। 31 জানুয়ারির আগে দিলে ছাড়।
+ORDER~AX-ORCHBK-S~~অর্ডার 227018 রওনা দিয়েছে, রাত 8টার মধ্যে পৌঁছবে।
+OFFER~JD-PAYLOX-S~~কুপন SHEET20 দিয়ে 20% বাঁচান, 31 ডিসেম্বর পর্যন্ত।
+TRANSACTION~BP-ZIPSHP-S~~আপনার বিদ্যুৎ বিলের ₹1,210 পেয়েছি। রসিদ 6618204।
+SERVICE~VK-RAILGO-S~~আপনার অভিযোগ 550936 বন্ধ করা হয়েছে।
+ORDER~CP-GOVLNK-S~~পিন কোড 700019-এ পার্সেল দিতে আমরা কাল আসব।
+TRAVEL~TX-MEALZO-S~~পিএনআর 3309182746, কোচ B1, সিট 27, 29 ডিসেম্বর সকাল 7:05।
+## pa
+OTP~JM-JOBNST-S~code=618034~618034 ਲਿਖ ਕੇ ₹1,560 ਦਾ ਭੁਗਤਾਨ ਪੂਰਾ ਕਰੋ। 5 ਮਿੰਟ ਬਾਅਦ ਨਹੀਂ ਚੱਲੇਗਾ।
+OTP~VM-ORCHBK-S~code=7492~ਜ਼ਿਪਰਾਈਡ ਵਿੱਚ ਆਉਣ ਲਈ 7492 ਭਰੋ।
+OTP~AX-MEDIFY-S~code=350916~ਤੁਹਾਡਾ ਤਸਦੀਕ ਨੰਬਰ 350916 ਹੈ। ਬੈਂਕ ਵੀ ਪੁੱਛੇ ਤਾਂ ਨਾ ਦਿਓ।
+OTP~JD-STRMLY-S~code=842207~ਨਵਾਂ ਪਾਸਵਰਡ ਚਾਹੀਦਾ ਹੈ? 842207 ਭਰੋ।
+OTP~BP-ZIPRID-S~code=195573~ਟਿਕਟ ਲੈਣ ਤੋਂ ਪਹਿਲਾਂ 195573 ਨਾਲ ਆਪਣੀ ਪਛਾਣ ਪੱਕੀ ਕਰੋ।
+OTP~VK-PORTLX-S~code=6038~ਡਾਕਟਰ ਦੀ ਰਿਪੋਰਟ ਖੋਲ੍ਹਣ ਦਾ ਕੋਡ 6038 ਹੈ।
+OTP~CP-GOVLNK-S~code=427781~ਆਧਾਰ ਜਾਂਚ ਲਈ 427781। ਸਿਰਫ਼ ਸਰਕਾਰੀ ਵੈੱਬਸਾਈਟ 'ਤੇ ਭਰੋ।
+OTP~TX-KARTIO-S~code=903645~ਜਸਬੀਰ ਨੂੰ ਖਾਤੇ ਨਾਲ ਜੋੜਨ ਲਈ ਇਹ ਅੰਕ ਭਰੋ: 903645
+OTP~JM-JOBNST-S~code=571120~ਕਾਰਡ ਵਿੱਚੋਂ ₹2,299 ਜਾਣ ਵਾਲੇ ਹਨ। ਮਨਜ਼ੂਰ ਹੈ ਤਾਂ 571120 ਭਰੋ।
+OTP~VM-ORCHBK-S~code=038462~ਇੱਕ ਵਾਰ ਚੱਲਣ ਵਾਲਾ ਪਾਸਵਰਡ 038462, ਦੁਪਹਿਰ 3 ਵਜੇ ਤੱਕ।
+BILL~AX-GASSEV-S~amount=1480~ਨਵੰਬਰ ਦੀ ਬਿਜਲੀ ₹1,480 ਦੀ ਹੋਈ। 10 ਜਨਵਰੀ ਤੱਕ ਜਮ੍ਹਾ ਕਰਵਾਓ।
+BILL~JD-SOCOFC-S~amount=16320~ਕਾਰਡ 4410 ਦਾ ਹਿਸਾਬ: ਕੁੱਲ ₹16,320, ਘੱਟੋ-ਘੱਟ ₹816, 8 ਜਨਵਰੀ ਤੱਕ।
+BILL~BP-JALNGR-S~amount=5300~ਘਰ ਦੇ ਕਰਜ਼ੇ ਦੀ ਕਿਸ਼ਤ ₹5,300 ਪੰਜ ਜਨਵਰੀ ਨੂੰ ਦੇਣੀ ਹੈ।
+BILL~VK-FIBRLY-S~amount=240~ਪਾਣੀ ਦੇ ₹240 ਅਜੇ ਨਹੀਂ ਭਰੇ ਗਏ। 6 ਜਨਵਰੀ ਤੋਂ ਬਾਅਦ ਜੁਰਮਾਨਾ ਲੱਗੇਗਾ।
+BILL~CP-SCHLOF-S~amount=7050~ਬੀਮੇ ਦੀ ਕਿਸ਼ਤ ₹7,050 ਬਾਕੀ ਹੈ, 14 ਜਨਵਰੀ ਨੂੰ ਪਾਲਿਸੀ ਰੁਕ ਜਾਵੇਗੀ।
+BILL~TX-BIJLEE-S~amount=579~ਤੁਹਾਡਾ ਇੰਟਰਨੈੱਟ 30 ਦਸੰਬਰ ਨੂੰ ਬੰਦ ਹੋਵੇਗਾ। ਚਾਲੂ ਰੱਖਣ ਲਈ ₹579 ਭਰੋ।
+BILL~JM-SURAKS-S~amount=1600~ਸੋਸਾਇਟੀ ਦਾ ਰੱਖ-ਰਖਾਅ ਖਰਚਾ ₹1,600 ਦੇਣਾ ਬਾਕੀ ਹੈ।
+BILL~VM-ORCHBK-S~amount=7900~ਆਰਵ ਦੀ ਦੂਜੀ ਤਿਮਾਹੀ ਦੀ ਫੀਸ ₹7,900, ਆਖਰੀ ਤਾਰੀਖ 9 ਜਨਵਰੀ।
+BILL~AX-GASSEV-S~amount=730~ਰਸੋਈ ਗੈਸ: 16 ਯੂਨਿਟ, ਦੇਣ ਵਾਲੀ ਰਕਮ ₹730, 7 ਜਨਵਰੀ ਤੱਕ।
+BILL~JD-SOCOFC-S~amount=2510~ਘਰ ਦਾ ਟੈਕਸ ₹2,510 ਹੈ। 31 ਜਨਵਰੀ ਤੋਂ ਪਹਿਲਾਂ ਭਰੋ ਤਾਂ ਛੋਟ।
+ORDER~BP-ZIPSHP-S~~ਆਰਡਰ 661930 ਚੱਲ ਪਿਆ ਹੈ, ਰਾਤ 8 ਵਜੇ ਤੱਕ ਆਵੇਗਾ।
+OFFER~VK-RAILGO-S~~ਕੂਪਨ SARDI20 ਨਾਲ 20% ਬਚਾਓ, 31 ਦਸੰਬਰ ਤੱਕ।
+TRANSACTION~CP-GOVLNK-S~~ਤੁਹਾਡੇ ਬਿਜਲੀ ਬਿੱਲ ਦੇ ₹1,480 ਮਿਲ ਗਏ ਹਨ। ਰਸੀਦ 7730461।
+SERVICE~TX-MEALZO-S~~ਤੁਹਾਡੀ ਸ਼ਿਕਾਇਤ 118205 ਬੰਦ ਕਰ ਦਿੱਤੀ ਗਈ ਹੈ।
+ORDER~JM-CLINIQ-S~~ਪਿੰਨ ਕੋਡ 141001 'ਤੇ ਪਾਰਸਲ ਦੇਣ ਅਸੀਂ ਕੱਲ੍ਹ ਆਵਾਂਗੇ।
+TRAVEL~VM-KARTIO-S~~ਪੀਐਨਆਰ 9000041012, ਕੋਚ S5, ਸੀਟ 18, 29 ਦਸੰਬਰ ਸਵੇਰੇ 7:05।
+## ta
+OTP~AX-MEDIFY-S~code=257930~257930 என்று எழுதி ₹1,490 கட்டுவதை முடிக்கவும். 5 நிமிடத்துக்குப் பிறகு செல்லாது.
+OTP~JD-STRMLY-S~code=9517~ஜிப்ரைடில் நுழைய 9517 போடவும்.
+OTP~BP-ZIPRID-S~code=640382~உங்கள் சரிபார்ப்பு எண் 640382. வங்கி கேட்டாலும் கொடுக்காதீர்கள்.
+OTP~VK-PORTLX-S~code=173596~புதிய கடவுச்சொல் வேண்டுமா? 173596 ஐ உள்ளிடவும்.
+OTP~CP-GOVLNK-S~code=806241~டிக்கெட் எடுக்கும் முன் 806241 கொண்டு உங்களை உறுதிப்படுத்தவும்.
+OTP~TX-KARTIO-S~code=3785~மருத்துவர் அறிக்கையைத் திறக்கும் குறியீடு 3785.
+OTP~JM-JOBNST-S~code=594017~ஆதார் சரிபார்ப்புக்கு 594017. அரசு இணையதளத்தில் மட்டும் போடவும்.
+OTP~VM-ORCHBK-S~code=428660~ரமேஷை கணக்கில் சேர்க்க இந்த எண்ணை நிரப்பவும்: 428660
+OTP~AX-MEDIFY-S~code=731158~கார்டிலிருந்து ₹2,650 போகப் போகிறது. சம்மதம் என்றால் 731158 போடவும்.
+OTP~JD-STRMLY-S~code=015927~ஒரு முறை மட்டும் செல்லும் கடவுச்சொல் 015927, மாலை 3 மணி வரை.
+BILL~BP-JALNGR-S~amount=1105~நவம்பர் மின்சாரம் ₹1,105 ஆனது. 10 ஜனவரிக்குள் கட்டிவிடுங்கள்.
+BILL~VK-FIBRLY-S~amount=20180~கார்டு 4410 கணக்கு: மொத்தம் ₹20,180, குறைந்தது ₹1,009, 8 ஜனவரிக்குள்.
+BILL~CP-SCHLOF-S~amount=5650~வீட்டுக் கடன் தவணை ₹5,650 ஜனவரி 5 அன்று கட்ட வேண்டும்.
+BILL~TX-BIJLEE-S~amount=285~தண்ணீருக்கான ₹285 இன்னும் கட்டவில்லை. 6 ஜனவரிக்குப் பின் அபராதம்.
+BILL~JM-SURAKS-S~amount=7340~காப்பீட்டுத் தவணை ₹7,340 பாக்கி, 14 ஜனவரியில் பாலிசி நின்றுவிடும்.
+BILL~VM-ORCHBK-S~amount=569~உங்கள் இணையம் 30 டிசம்பரில் நின்றுவிடும். தொடர ₹569 கட்டுங்கள்.
+BILL~AX-GASSEV-S~amount=1750~குடியிருப்பு பராமரிப்புத் தொகை ₹1,750 நிலுவையில் உள்ளது.
+BILL~JD-SOCOFC-S~amount=9100~ஆரவின் இரண்டாம் பருவக் கட்டணம் ₹9,100, கடைசி நாள் 9 ஜனவரி.
+BILL~BP-JALNGR-S~amount=690~சமையல் எரிவாயு: 15 யூனிட், கட்ட வேண்டிய தொகை ₹690, 7 ஜனவரிக்குள்.
+BILL~VK-FIBRLY-S~amount=2930~வீட்டு வரி ₹2,930. 31 ஜனவரிக்கு முன் கட்டினால் தள்ளுபடி.
+ORDER~CP-GOVLNK-S~~ஆர்டர் 119403 கிளம்பிவிட்டது, இரவு 8 மணிக்குள் வரும்.
+OFFER~TX-MEALZO-S~~கூப்பன் KULIR20 மூலம் 20% சேமியுங்கள், 31 டிசம்பர் வரை.
+TRANSACTION~JM-CLINIQ-S~~உங்கள் மின் கட்டணம் ₹1,105 பெறப்பட்டது. ரசீது 8820417.
+SERVICE~VM-KARTIO-S~~உங்கள் புகார் 662190 முடிக்கப்பட்டது.
+ORDER~AX-ORCHBK-S~~பின் கோடு 600017 க்கு பார்சல் தர நாளை வருகிறோம்.
+TRAVEL~JD-PAYLOX-S~~பிஎன்ஆர் 5518203746, பெட்டி S2, இருக்கை 40, 29 டிசம்பர் காலை 7:05.
+## te
+OTP~BP-ZIPRID-S~code=846172~846172 రాసి ₹1,370 చెల్లింపు పూర్తి చేయండి. 5 నిమిషాల తర్వాత పనిచేయదు.
+OTP~VK-PORTLX-S~code=2608~జిప్‌రైడ్‌లోకి వెళ్లడానికి 2608 నొక్కండి.
+OTP~CP-GOVLNK-S~code=517493~మీ ధృవీకరణ సంఖ్య 517493. బ్యాంక్ అడిగినా ఇవ్వకండి.
+OTP~TX-KARTIO-S~code=930658~కొత్త పాస్‌వర్డ్ కావాలా? 930658 ఎంటర్ చేయండి.
+OTP~JM-JOBNST-S~code=372015~టికెట్ తీసుకునే ముందు 372015 తో మీరేనని నిర్ధారించండి.
+OTP~VM-ORCHBK-S~code=7149~డాక్టర్ రిపోర్ట్ తెరవడానికి కోడ్ 7149.
+OTP~AX-MEDIFY-S~code=268834~ఆధార్ తనిఖీకి 268834. ప్రభుత్వ వెబ్‌సైట్‌లో మాత్రమే వేయండి.
+OTP~JD-STRMLY-S~code=605279~రమేష్‌ను ఖాతాకు జోడించడానికి ఈ సంఖ్య నింపండి: 605279
+OTP~BP-ZIPRID-S~code=194760~కార్డు నుంచి ₹3,250 పోబోతున్నాయి. సరే అంటే 194760 నొక్కండి.
+OTP~VK-PORTLX-S~code=073351~ఒక్కసారి పనిచేసే పాస్‌వర్డ్ 073351, మధ్యాహ్నం 3 వరకు.
+BILL~CP-SCHLOF-S~amount=1260~నవంబర్ కరెంటు ₹1,260 అయింది. 10 జనవరి లోపు కట్టండి.
+BILL~TX-BIJLEE-S~amount=17260~కార్డు 4410 లెక్క: మొత్తం ₹17,260, కనీసం ₹863, 8 జనవరి లోపు.
+BILL~JM-SURAKS-S~amount=5850~ఇంటి అప్పు వాయిదా ₹5,850 జనవరి 5న కట్టాలి.
+BILL~VM-ORCHBK-S~amount=255~నీటి ₹255 ఇంకా కట్టలేదు. 6 జనవరి తర్వాత జరిమానా.
+BILL~AX-GASSEV-S~amount=6890~బీమా వాయిదా ₹6,890 బాకీ, 14 జనవరికి పాలసీ ఆగిపోతుంది.
+BILL~JD-SOCOFC-S~amount=559~మీ ఇంటర్నెట్ 30 డిసెంబర్‌న ఆగిపోతుంది. కొనసాగించడానికి ₹559 కట్టండి.
+BILL~BP-JALNGR-S~amount=1850~సొసైటీ నిర్వహణ ఖర్చు ₹1,850 బాకీ ఉంది.
+BILL~VK-FIBRLY-S~amount=8600~ఆరవ్ రెండో టర్మ్ ఫీజు ₹8,600, చివరి తేదీ 9 జనవరి.
+BILL~CP-SCHLOF-S~amount=705~వంట గ్యాస్: 15 యూనిట్లు, కట్టాల్సిన మొత్తం ₹705, 7 జనవరి లోపు.
+BILL~TX-BIJLEE-S~amount=2760~ఇంటి పన్ను ₹2,760. 31 జనవరి ముందు కడితే తగ్గింపు.
+ORDER~JM-CLINIQ-S~~ఆర్డర్ 883016 బయలుదేరింది, రాత్రి 8 లోపు వస్తుంది.
+OFFER~VM-KARTIO-S~~కూపన్ CHALI20 తో 20% ఆదా చేయండి, 31 డిసెంబర్ వరకు.
+TRANSACTION~AX-ORCHBK-S~~మీ కరెంటు బిల్లు ₹1,260 అందింది. రసీదు 2204719.
+SERVICE~JD-PAYLOX-S~~మీ ఫిర్యాదు 407753 మూసివేశాం.
+ORDER~BP-ZIPSHP-S~~పిన్ కోడ్ 500034 కు పార్సిల్ ఇవ్వడానికి రేపు వస్తాం.
+TRAVEL~VK-RAILGO-S~~పీఎన్ఆర్ 9000041013, కోచ్ B3, సీటు 9, 29 డిసెంబర్ ఉదయం 7:05.
+## kn
+OTP~CP-GOVLNK-S~code=509273~509273 ಬರೆದು ₹1,430 ಪಾವತಿ ಮುಗಿಸಿ. 5 ನಿಮಿಷದ ನಂತರ ನಡೆಯುವುದಿಲ್ಲ.
+OTP~TX-KARTIO-S~code=4836~ಜಿಪ್‌ರೈಡ್ ಒಳಗೆ ಬರಲು 4836 ಹಾಕಿ.
+OTP~JM-JOBNST-S~code=782651~ನಿಮ್ಮ ಪರಿಶೀಲನೆ ಸಂಖ್ಯೆ 782651. ಬ್ಯಾಂಕ್ ಕೇಳಿದರೂ ಕೊಡಬೇಡಿ.
+OTP~VM-ORCHBK-S~code=341908~ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಬೇಕೇ? 341908 ನಮೂದಿಸಿ.
+OTP~AX-MEDIFY-S~code=967420~ಟಿಕೆಟ್ ತೆಗೆದುಕೊಳ್ಳುವ ಮೊದಲು 967420 ಮೂಲಕ ನಿಮ್ಮ ಗುರುತು ಖಚಿತಪಡಿಸಿ.
+OTP~JD-STRMLY-S~code=8315~ವೈದ್ಯರ ವರದಿ ತೆರೆಯುವ ಕೋಡ್ 8315.
+OTP~BP-ZIPRID-S~code=126597~ಆಧಾರ್ ಪರಿಶೀಲನೆಗೆ 126597. ಸರ್ಕಾರಿ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಮಾತ್ರ ಹಾಕಿ.
+OTP~VK-PORTLX-S~code=850364~ರಮೇಶ್ ಅವರನ್ನು ಖಾತೆಗೆ ಸೇರಿಸಲು ಈ ಸಂಖ್ಯೆ ತುಂಬಿ: 850364
+OTP~CP-GOVLNK-S~code=213789~ಕಾರ್ಡ್‌ನಿಂದ ₹2,450 ಹೋಗಲಿದೆ. ಒಪ್ಪಿಗೆ ಇದ್ದರೆ 213789 ಹಾಕಿ.
+OTP~TX-KARTIO-S~code=046182~ಒಮ್ಮೆ ಮಾತ್ರ ನಡೆಯುವ ಪಾಸ್‌ವರ್ಡ್ 046182, ಮಧ್ಯಾಹ್ನ 3 ರವರೆಗೆ.
+BILL~JM-SURAKS-S~amount=1155~ನವೆಂಬರ್ ವಿದ್ಯುತ್ ₹1,155 ಆಗಿದೆ. ಜನವರಿ 10 ರೊಳಗೆ ಕಟ್ಟಿ.
+BILL~VM-ORCHBK-S~amount=18930~ಕಾರ್ಡ್ 4410 ಲೆಕ್ಕ: ಒಟ್ಟು ₹18,930, ಕನಿಷ್ಠ ₹947, ಜನವರಿ 8 ರೊಳಗೆ.
+BILL~AX-GASSEV-S~amount=5550~ಮನೆ ಸಾಲದ ಕಂತು ₹5,550 ಜನವರಿ 5 ರಂದು ಕಟ್ಟಬೇಕು.
+BILL~JD-SOCOFC-S~amount=270~ನೀರಿನ ₹270 ಇನ್ನೂ ಕಟ್ಟಿಲ್ಲ. ಜನವರಿ 6 ರ ನಂತರ ದಂಡ ಬೀಳುತ್ತದೆ.
+BILL~BP-JALNGR-S~amount=7210~ವಿಮೆ ಕಂತು ₹7,210 ಬಾಕಿ, ಜನವರಿ 14 ಕ್ಕೆ ಪಾಲಿಸಿ ನಿಲ್ಲುತ್ತದೆ.
+BILL~VK-FIBRLY-S~amount=539~ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಡಿಸೆಂಬರ್ 30 ರಂದು ನಿಲ್ಲುತ್ತದೆ. ಮುಂದುವರಿಸಲು ₹539 ಕಟ್ಟಿ.
+BILL~CP-SCHLOF-S~amount=1650~ಸೊಸೈಟಿ ನಿರ್ವಹಣಾ ವೆಚ್ಚ ₹1,650 ಬಾಕಿ ಇದೆ.
+BILL~TX-BIJLEE-S~amount=8300~ಆರವ್ ಎರಡನೇ ಅವಧಿಯ ಶುಲ್ಕ ₹8,300, ಕೊನೆಯ ದಿನ ಜನವರಿ 9.
+BILL~JM-SURAKS-S~amount=675~ಅಡುಗೆ ಅನಿಲ: 14 ಯೂನಿಟ್, ಕಟ್ಟಬೇಕಾದ ಮೊತ್ತ ₹675, ಜನವರಿ 7 ರೊಳಗೆ.
+BILL~VM-ORCHBK-S~amount=2830~ಮನೆ ತೆರಿಗೆ ₹2,830. ಜನವರಿ 31 ರ ಮೊದಲು ಕಟ್ಟಿದರೆ ರಿಯಾಯಿತಿ.
+ORDER~AX-ORCHBK-S~~ಆರ್ಡರ್ 772045 ಹೊರಟಿದೆ, ರಾತ್ರಿ 8 ರೊಳಗೆ ಬರುತ್ತದೆ.
+OFFER~JD-PAYLOX-S~~ಕೂಪನ್ CHALI20 ಬಳಸಿ 20% ಉಳಿಸಿ, ಡಿಸೆಂಬರ್ 31 ರವರೆಗೆ.
+TRANSACTION~BP-ZIPSHP-S~~ನಿಮ್ಮ ವಿದ್ಯುತ್ ಬಿಲ್ ₹1,155 ಬಂದಿದೆ, ಧನ್ಯವಾದ. ರಸೀದಿ 9914023.
+SERVICE~VK-RAILGO-S~~ನಿಮ್ಮ ದೂರು 335190 ಮುಚ್ಚಲಾಗಿದೆ.
+ORDER~CP-GOVLNK-S~~ಪಿನ್ ಕೋಡ್ 560034 ಗೆ ಪಾರ್ಸೆಲ್ ಕೊಡಲು ನಾಳೆ ಬರುತ್ತೇವೆ.
+TRAVEL~TX-MEALZO-S~~ಪಿಎನ್ಆರ್ 4410927735, ಕೋಚ್ S6, ಸೀಟ್ 33, ಡಿಸೆಂಬರ್ 29 ಬೆಳಿಗ್ಗೆ 7:05.
+## ml
+OTP~JM-JOBNST-S~code=695804~695804 എഴുതി ₹1,520 അടയ്ക്കുന്നത് പൂർത്തിയാക്കൂ. 5 മിനിറ്റ് കഴിഞ്ഞാൽ നടക്കില്ല.
+OTP~VM-ORCHBK-S~code=1973~സിപ്‌റൈഡിൽ കയറാൻ 1973 നൽകൂ.
+OTP~AX-MEDIFY-S~code=438016~നിങ്ങളുടെ പരിശോധനാ നമ്പർ 438016. ബാങ്ക് ചോദിച്ചാലും കൊടുക്കരുത്.
+OTP~JD-STRMLY-S~code=762549~പുതിയ പാസ്‌വേഡ് വേണോ? 762549 നൽകുക.
+OTP~BP-ZIPRID-S~code=580137~ടിക്കറ്റ് എടുക്കും മുമ്പ് 580137 ഉപയോഗിച്ച് നിങ്ങളാണെന്ന് ഉറപ്പാക്കൂ.
+OTP~VK-PORTLX-S~code=5264~ഡോക്ടറുടെ റിപ്പോർട്ട് തുറക്കാനുള്ള കോഡ് 5264.
+OTP~CP-GOVLNK-S~code=917285~ആധാർ പരിശോധനയ്ക്ക് 917285. സർക്കാർ വെബ്സൈറ്റിൽ മാത്രം നൽകുക.
+OTP~TX-KARTIO-S~code=304692~രമേശിനെ അക്കൗണ്ടിൽ ചേർക്കാൻ ഈ സംഖ്യ പൂരിപ്പിക്കൂ: 304692
+OTP~JM-JOBNST-S~code=851430~കാർഡിൽ നിന്ന് ₹2,850 പോകാൻ പോകുന്നു. സമ്മതമെങ്കിൽ 851430 നൽകൂ.
+OTP~VM-ORCHBK-S~code=029758~ഒരിക്കൽ മാത്രം നടക്കുന്ന പാസ്‌വേഡ് 029758, ഉച്ചയ്ക്ക് 3 വരെ.
+BILL~AX-GASSEV-S~amount=1085~നവംബറിലെ വൈദ്യുതി ₹1,085 ആയി. ജനുവരി 10 നകം അടയ്ക്കൂ.
+BILL~JD-SOCOFC-S~amount=19760~കാർഡ് 4410 കണക്ക്: ആകെ ₹19,760, കുറഞ്ഞത് ₹988, ജനുവരി 8 നകം.
+BILL~BP-JALNGR-S~amount=5750~വീട്ടുവായ്പയുടെ തവണ ₹5,750 ജനുവരി 5 ന് അടയ്ക്കണം.
+BILL~VK-FIBRLY-S~amount=265~വെള്ളത്തിന്റെ ₹265 ഇതുവരെ അടച്ചിട്ടില്ല. ജനുവരി 6 കഴിഞ്ഞാൽ പിഴ.
+BILL~CP-SCHLOF-S~amount=7420~ഇൻഷുറൻസ് തവണ ₹7,420 ബാക്കി, ജനുവരി 14 ന് പോളിസി നിലയ്ക്കും.
+BILL~TX-BIJLEE-S~amount=589~നിങ്ങളുടെ ഇന്റർനെറ്റ് ഡിസംബർ 30 ന് നിലയ്ക്കും. തുടരാൻ ₹589 അടയ്ക്കൂ.
+BILL~JM-SURAKS-S~amount=1900~സൊസൈറ്റി പരിപാലന ചെലവ് ₹1,900 കുടിശ്ശികയാണ്.
+BILL~VM-ORCHBK-S~amount=8700~ആരവിന്റെ രണ്ടാം ടേം ഫീസ് ₹8,700, അവസാന തീയതി ജനുവരി 9.
+BILL~AX-GASSEV-S~amount=655~പാചക വാതകം: 14 യൂണിറ്റ്, അടയ്ക്കേണ്ട തുക ₹655, ജനുവരി 7 നകം.
+BILL~JD-SOCOFC-S~amount=2680~വീട്ടുനികുതി ₹2,680. ജനുവരി 31 ന് മുമ്പ് അടച്ചാൽ ഇളവ്.
+ORDER~BP-ZIPSHP-S~~ഓർഡർ 550827 പുറപ്പെട്ടു, രാത്രി 8 നകം എത്തും.
+OFFER~VK-RAILGO-S~~കൂപ്പൺ THANUP20 ഉപയോഗിച്ച് 20% ലാഭിക്കൂ, ഡിസംബർ 31 വരെ.
+TRANSACTION~CP-GOVLNK-S~~നിങ്ങളുടെ കറന്റ് ബിൽ ₹1,085 ലഭിച്ചു. രസീത് 3308217.
+SERVICE~TX-MEALZO-S~~നിങ്ങളുടെ പരാതി 229164 അവസാനിപ്പിച്ചു.
+ORDER~JM-CLINIQ-S~~പിൻ കോഡ് 682016 ലേക്ക് പാഴ്സൽ തരാൻ നാളെ വരും.
+TRAVEL~VM-KARTIO-S~~പിഎൻആർ 9000041014, കോച്ച് B4, സീറ്റ് 51, ഡിസംബർ 29 രാവിലെ 7:05.

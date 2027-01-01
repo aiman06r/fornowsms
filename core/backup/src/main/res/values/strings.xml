@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="backup_channel">Backup</string>
+    <string name="backup_saving">Backing up messages</string>
+    <string name="backup_restoring">Restoring messages</string>
+    <string name="backup_stop">Stop</string>
+</resources>

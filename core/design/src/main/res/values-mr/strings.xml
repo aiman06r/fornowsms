@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="common_account">खाते</string>
+    <string name="common_account_credit_card">क्रेडिट कार्ड</string>
+    <string name="common_account_current">चालू खाते</string>
+    <string name="common_account_debit_card">डेबिट कार्ड</string>
+    <string name="common_account_loan">कर्ज</string>
+    <string name="common_account_savings">बचत खाते</string>
+    <string name="common_account_wallet">वॉलेट</string>
+    <string name="common_all">सर्व</string>
+    <string name="common_allow">अनुमती द्या</string>
+    <string name="common_allow_notifications">नोटिफिकेशनला अनुमती द्या</string>
+    <string name="common_already_here">आधीच इथे आहेत</string>
+    <string name="common_also_restore_my_look_and_settings">माझा लूक आणि सेटिंग्जही परत आणा</string>
+    <string name="common_locks_need_screen_lock">या फोनवर स्क्रीन लॉक नाही, त्यामुळे तुम्ही लॉक केलेले कोणीही उघडू शकते</string>
+    <string name="common_always_for">%1$s साठी नेहमी</string>
+    <string name="common_amount">रक्कम</string>
+    <string name="common_amount_at">%2$s येथे %1$s</string>
+    <string name="common_amount_hidden">रक्कम लपवली आहे</string>
+    <string name="common_appointment">अपॉइंटमेंट</string>
+    <string name="common_archive">आर्काइव्ह करा</string>
+    <string name="common_archive_place">आर्काइव्ह</string>
+    <string name="common_as_of">%1$s पर्यंतचा</string>
+    <string name="common_audio">ऑडिओ</string>
+    <string name="common_auto">ऑटो</string>
+    <string name="common_available">उपलब्ध</string>
+    <string name="common_back">मागे</string>
+    <string name="common_backup_has_password">या बॅकअपला पासवर्ड आहे</string>
+    <string name="common_balance">बॅलन्स</string>
+    <string name="common_balances">बॅलन्स</string>
+    <string name="common_bill">बिल</string>
+    <string name="common_bin">ट्रॅश</string>
+    <string name="common_block">ब्लॉक करा</string>
+    <string name="common_bus">बस</string>
+    <string name="common_by_time">%1$s पर्यंत</string>
+    <string name="common_call">कॉल करा</string>
+    <string name="common_cancel">रद्द करा</string>
+    <string name="common_category">कॅटेगरी</string>
+    <string name="common_category_bills">बिले</string>
+    <string name="common_category_insurance">विमा</string>
+    <string name="common_category_offers">ऑफर</string>
+    <string name="common_category_orders">ऑर्डर</string>
+    <string name="common_category_other">इतर</string>
+    <string name="common_category_otp">OTP</string>
+    <string name="common_category_personal">वैयक्तिक</string>
+    <string name="common_category_salary">पगार</string>
+    <string name="common_category_services">सेवा</string>
+    <string name="common_category_spam">स्पॅम</string>
+    <string name="common_category_transactions">व्यवहार</string>
+    <string name="common_category_travel">प्रवास</string>
+    <string name="common_chat_look">चॅटचा लूक</string>
+    <string name="common_choose">निवडा</string>
+    <string name="common_choose_a_file">फाइल निवडा</string>
+    <string name="common_close">बंद करा</string>
+    <string name="common_code">कोड</string>
+    <string name="common_code_ticket">कोड कार्ड</string>
+    <string name="common_colour_blue">निळा</string>
+    <string name="common_colour_green">हिरवा</string>
+    <string name="common_colour_teal">मोरपंखी</string>
+    <string name="common_colour_violet">जांभळा</string>
+    <string name="common_confirm_it_is_you">हे तुम्हीच आहात याची खात्री करा</string>
+    <string name="common_contact_card">संपर्क कार्ड</string>
+    <string name="common_copied">कॉपी झाले</string>
+    <string name="common_copy">कॉपी करा</string>
+    <string name="common_copy_code">कोड कॉपी करा</string>
+    <string name="common_copy_pnr">PNR कॉपी करा</string>
+    <string name="common_correct_the_details">तपशील सुधारा</string>
+    <string name="common_daily">रोज</string>
+    <string name="common_date">तारीख</string>
+    <string name="common_day_by_time">%1$s, %2$s पर्यंत</string>
+    <plurals name="common_days_late">
+        <item quantity="one">%1$d दिवस उशीर</item>
+        <item quantity="other">%1$d दिवस उशीर</item>
+    </plurals>
+    <plurals name="common_days_left">
+        <item quantity="one">%1$d दिवस बाकी</item>
+        <item quantity="other">%1$d दिवस बाकी</item>
+    </plurals>
+    <string name="common_delete">हटवा</string>
+    <string name="common_delivery_code">डिलिव्हरी कोड</string>
+    <string name="common_delivery_code_number">डिलिव्हरी कोड %1$s</string>
+    <string name="common_developer_options">डेव्हलपर पर्याय</string>
+    <string name="common_done">झाले</string>
+    <string name="common_dual_sim">ड्युअल SIM</string>
+    <string name="common_due">शेवटची तारीख</string>
+    <string name="common_due_on">%1$s पर्यंत भरा</string>
+    <string name="common_enter_key_sends">एंटर कीने पाठवा</string>
+    <string name="common_event">कार्यक्रम</string>
+    <string name="common_file">फाइल</string>
+    <string name="common_film">सिनेमा</string>
+    <string name="common_fix">सुधारा</string>
+    <string name="common_flight">फ्लाइट</string>
+    <string name="common_google_drive">Google Drive</string>
+    <string name="common_hide_codes_in_list">यादीत कोड लपवा</string>
+    <string name="common_home_layout">होमची मांडणी</string>
+    <plurals name="common_hours">
+        <item quantity="one">%1$d तास</item>
+        <item quantity="other">%1$d तास</item>
+    </plurals>
+    <string name="common_hours_minutes">%1$d तास %2$d मि.</string>
+    <string name="common_language">भाषा</string>
+    <string name="common_last_day">शेवटचा दिवस</string>
+    <string name="common_locked">लॉक आहे</string>
+    <string name="common_look">लूक</string>
+    <string name="common_looking_on_drive">Google Drive वर शोधत आहे</string>
+    <string name="common_mark_all_read">सर्व वाचले</string>
+    <string name="common_mark_done">झाले</string>
+    <string name="common_ignore">दुर्लक्ष करा</string>
+    <string name="common_ignored">दुर्लक्षित</string>
+    <string name="common_mark_paid">बिल भरले</string>
+    <string name="common_mark_delivered">डिलिव्हर झाले म्हणून मार्क करा</string>
+    <string name="common_message">मेसेज</string>
+    <string name="common_messages">मेसेज</string>
+    <plurals name="common_minutes">
+        <item quantity="one">%1$d मिनिट</item>
+        <item quantity="other">%1$d मिनिटे</item>
+    </plurals>
+    <string name="common_mode_black">काळा</string>
+    <string name="common_mode_dark">डार्क</string>
+    <string name="common_mode_light">लाइट</string>
+    <string name="common_money">पैसे</string>
+    <string name="common_money_is_locked">“पैसे” पेज लॉक आहे</string>
+    <string name="common_monthly">दर महिन्याला</string>
+    <string name="common_more">आणखी</string>
+    <string name="common_move">हलवा</string>
+    <string name="common_move_down">खाली हलवा</string>
+    <string name="common_move_up">वर हलवा</string>
+    <string name="common_moves_categories">कॅटेगरी, पुन्हा लावलेल्या</string>
+    <string name="common_moves_drive_question">मेसेज फक्त त्याच्या Google Drive बॅकअपमध्ये आहेत?</string>
+    <string name="common_moves_facts">बिले, प्रवास आणि बॅलन्स, पुन्हा वाचलेले</string>
+    <string name="common_moves_not">हे सोबत येत नाही</string>
+    <string name="common_moves_not_own">स्टार, स्वतःचे फोल्डर आणि स्वतःचे रिमाइंडर</string>
+    <string name="common_moves_sms">या फोनवरील सर्व SMS</string>
+    <string name="common_mute">म्यूट करा</string>
+    <string name="common_name">नाव</string>
+    <string name="common_name_or_number">नाव किंवा नंबर</string>
+    <string name="common_never">कधीही नाही</string>
+    <string name="common_new_message">नवीन मेसेज</string>
+    <string name="common_new_reminder">नवीन रिमाइंडर</string>
+    <string name="common_no">नाही</string>
+    <string name="common_no_backup_on_drive">Google Drive वर बॅकअप सापडला नाही</string>
+    <string name="common_no_balance_yet">अजून बॅलन्स नाही</string>
+    <string name="common_no_date">तारीख नाही</string>
+    <string name="common_no_internet_connection">इंटरनेट कनेक्शन नाही</string>
+    <string name="common_no_messages_yet">अजून मेसेज नाहीत</string>
+    <string name="common_no_wifi_connection">Wi-Fi कनेक्शन नाही</string>
+    <string name="common_not_default_app">हे तुमचे डीफॉल्ट SMS ॲप नाही</string>
+    <string name="common_not_now">आता नको</string>
+    <string name="common_not_spam">स्पॅम नाही</string>
+    <string name="common_not_sure">खात्री नाही</string>
+    <string name="common_nothing_found">काही सापडले नाही</string>
+    <string name="common_off">बंद</string>
+    <string name="common_on_my_way">वाटेत आहे</string>
+    <string name="common_on_the_day">त्याच दिवशी</string>
+    <string name="common_open_settings">सेटिंग्ज उघडा</string>
+    <string name="common_paid">भरले</string>
+    <string name="common_pair">%1$s, %2$s</string>
+    <string name="common_parcel_delayed">उशीर</string>
+    <string name="common_parcel_delivered">डिलिव्हर झाले</string>
+    <string name="common_parcel_on_the_way">वाटेत</string>
+    <string name="common_parcel_ordered">ऑर्डर केले</string>
+    <string name="common_parcel_out">डिलिव्हरीसाठी निघाले</string>
+    <string name="common_parcel_packed">पॅक झाले</string>
+    <string name="common_parcel_returned">परत गेले</string>
+    <string name="common_parcel_shipped">रवाना झाले</string>
+    <string name="common_parcels">पार्सल</string>
+    <string name="common_password_or_recovery_key">पासवर्ड किंवा रिकव्हरी की</string>
+    <string name="common_payment">पेमेंट</string>
+    <string name="common_payment_failed">अयशस्वी झाले</string>
+    <string name="common_payment_pending">पेंडिंग</string>
+    <string name="common_payment_upcoming">होणारे</string>
+    <string name="common_percent">%1$d%%</string>
+    <string name="common_photo">फोटो</string>
+    <string name="common_pin">पिन करा</string>
+    <string name="common_pinned">पिन केलेले</string>
+    <string name="common_pnr_number">PNR %1$s</string>
+    <string name="common_preset_aurora">ऑरोरा</string>
+    <string name="common_preset_classic">क्लासिक</string>
+    <string name="common_preset_compact">कॉम्पॅक्ट</string>
+    <string name="common_preset_material">Material You</string>
+    <string name="common_preset_own">तुमची थीम</string>
+    <string name="common_put_in_spam">स्पॅम</string>
+    <string name="common_reading_the_file">फाइल वाचत आहे</string>
+    <string name="common_received">मिळाले</string>
+    <string name="common_recycle_bin">ट्रॅश</string>
+    <string name="common_remind_at">%1$s वाजता आठवण करा</string>
+    <string name="common_remind_me">आठवण करा</string>
+    <string name="common_reminders">रिमाइंडर</string>
+    <string name="common_remove_named">%1$s काढा</string>
+    <string name="common_remove_star">स्टार काढा</string>
+    <string name="common_reset">रीसेट करा</string>
+    <string name="common_restore">परत आणा</string>
+    <string name="common_restore_a_backup">बॅकअप परत आणा</string>
+    <string name="common_route">%1$s ते %2$s</string>
+    <string name="common_same_as_app">ॲपप्रमाणे</string>
+    <string name="common_same_sim">तेच SIM</string>
+    <string name="common_save">सेव्ह करा</string>
+    <string name="common_scheduled_list">शेड्यूल केलेले</string>
+    <string name="common_search">शोधा</string>
+    <string name="common_seat">सीट</string>
+    <string name="common_seats">सीट</string>
+    <string name="common_select">निवडा</string>
+    <string name="common_sender">पाठवणारा</string>
+    <string name="common_set_default_app">डीफॉल्ट SMS ॲप करा</string>
+    <string name="common_set_default_short">सेट करा</string>
+    <string name="common_settings">सेटिंग्ज</string>
+    <string name="common_settings_imported">सेटिंग्ज इंपोर्ट झाल्या</string>
+    <string name="common_shortcuts">शॉर्टकट</string>
+    <string name="common_show">दाखवा</string>
+    <string name="common_sign_in_to_drive_again">Google Drive मध्ये पुन्हा साइन इन करा</string>
+    <string name="common_sim">SIM</string>
+    <string name="common_sim_slot">SIM %1$d</string>
+    <string name="common_sms_access_is_off">SMS ची अनुमती बंद आहे</string>
+    <string name="common_sorting_your_sms">तुमचे SMS नीट लावत आहे</string>
+    <string name="common_star">स्टार द्या</string>
+    <string name="common_starred_list">स्टार केलेले</string>
+    <string name="common_tabs_and_categories">टॅब आणि कॅटेगरी</string>
+    <string name="common_text_size">अक्षरांचा आकार</string>
+    <string name="common_time">वेळ</string>
+    <string name="common_time_left">%1$s बाकी</string>
+    <string name="common_to_pay">भरायचे आहे</string>
+    <string name="common_today">आज</string>
+    <string name="common_today_inside">आज</string>
+    <string name="common_tomorrow">उद्या</string>
+    <string name="common_tomorrow_inside">उद्या</string>
+    <string name="common_train">ट्रेन</string>
+    <string name="common_trip_arriving">पोहोचत आहे</string>
+    <string name="common_trip_cancelled">रद्द</string>
+    <string name="common_trip_confirmed">कन्फर्म</string>
+    <string name="common_trip_new_time">नवीन वेळ</string>
+    <string name="common_trip_waiting_list">वेटिंग</string>
+    <string name="common_trips">प्रवास</string>
+    <string name="common_try_again">पुन्हा प्रयत्न करा</string>
+    <string name="common_try_our_expense_tracker">आमचे खर्चाचे ॲप वापरून पहा</string>
+    <string name="common_undo">पूर्ववत करा</string>
+    <string name="common_unlock">अनलॉक करा</string>
+    <string name="common_unlock_file">उघडा</string>
+    <string name="common_unlock_money">“पैसे” पेज अनलॉक करा</string>
+    <string name="common_unmute">अनम्यूट करा</string>
+    <string name="common_unpin">पिन काढा</string>
+    <plurals name="common_unread_count">
+        <item quantity="one">%1$d न वाचलेला</item>
+        <item quantity="other">%1$d न वाचलेले</item>
+    </plurals>
+    <string name="common_unread_messages">न वाचलेले</string>
+    <string name="common_video">व्हिडिओ</string>
+    <string name="common_waiting_list_number">वेटिंग %1$s</string>
+    <string name="common_warn_before_links">लिंक उघडण्यापूर्वी सावध करा</string>
+    <string name="common_weekly">दर आठवड्याला</string>
+    <string name="common_yesterday">काल</string>
+    <string-array name="common_steps_xiaomi">
+        <item>%1$s ॲपसाठी ऑटोस्टार्ट सुरू करा</item>
+        <item>ॲपची माहिती, बॅटरी सेव्हर उघडा आणि “कोणतेही निर्बंध नाहीत” निवडा</item>
+        <item>अलीकडील ॲप्स उघडा, %1$s ॲप दाबून धरा आणि लॉक करा</item>
+    </string-array>
+    <string-array name="common_steps_samsung">
+        <item>ॲपची माहिती, बॅटरी उघडा आणि “अनिर्बंधित” निवडा</item>
+        <item>बॅटरी, बॅकग्राउंड वापर मर्यादा उघडा आणि “कधीही स्लीप न होणारी ॲप्स” मध्ये %1$s ॲप जोडा</item>
+    </string-array>
+    <string-array name="common_steps_vivo">
+        <item>%1$s ॲपसाठी ऑटोस्टार्ट सुरू करा</item>
+        <item>बॅटरी, बॅकग्राउंड पॉवर वापर उघडा आणि %1$s ॲपला अनुमती द्या</item>
+        <item>अलीकडील ॲप्स उघडा आणि %1$s ॲप लॉक करा</item>
+    </string-array>
+    <string-array name="common_steps_oppo">
+        <item>%1$s ॲपसाठी ऑटो लाँच सुरू करा</item>
+        <item>ॲपची माहिती, बॅटरी वापर उघडा आणि बॅकग्राउंड ॲक्टिव्हिटीला अनुमती द्या</item>
+        <item>अलीकडील ॲप्स उघडा आणि %1$s ॲप लॉक करा</item>
+    </string-array>
+    <string-array name="common_steps_huawei">
+        <item>ॲप लाँच उघडा आणि %1$s ॲपसाठी ऑटोमॅटिक कंट्रोल बंद करा</item>
+        <item>ऑटो-लाँच, सेकंडरी लाँच आणि बॅकग्राउंडमध्ये चालण्यास अनुमती द्या</item>
+    </string-array>
+    <string-array name="common_steps_transsion">
+        <item>फोन मास्टर उघडा आणि %1$s ॲपसाठी ऑटोस्टार्ट सुरू करा</item>
+        <item>ॲपची माहिती, बॅटरी उघडा आणि “अनिर्बंधित” निवडा</item>
+    </string-array>
+    <string-array name="common_steps_other">
+        <item>ॲपची माहिती, बॅटरी उघडा आणि “अनिर्बंधित” निवडा</item>
+        <item>“वापरले नसल्यास ॲप ॲक्टिव्हिटी थांबवा” बंद करा</item>
+    </string-array>
+    <string name="design_copy_code">%1$s कॉपी करा</string>
+    <string name="design_copied_code">%1$s कॉपी झाले</string>
+    <string name="design_open_message">मेसेज उघडा</string>
+    <string name="design_clear">मजकूर पुसा</string>
+    <string name="design_clear_name">%1$s काढा</string>
+    <string name="design_reorder">क्रम बदला</string>
+    <string name="design_yesterday_inside">काल</string>
+    <string name="design_phone_full">फोनमध्ये जागा नाही, त्यामुळे काहीही बदलले नाही</string>
+    <string name="design_later_time">नंतरची वेळ निवडा</string>
+    <string name="design_previous_month">मागचा महिना</string>
+    <string name="design_next_month">पुढचा महिना</string>
+    <string name="design_hour">तास</string>
+    <string name="design_minute">मिनिट</string>
+    <string name="design_step_up">%1$s वाढवा</string>
+    <string name="design_step_down">%1$s कमी करा</string>
+    <string name="design_cat_food">खाणे</string>
+    <string name="design_cat_education">शिक्षण</string>
+    <string name="design_cat_health">आरोग्य</string>
+    <string name="design_cat_entertainment">मनोरंजन</string>
+    <string name="design_cat_shopping">खरेदी</string>
+    <string name="design_cat_groceries">किराणा</string>
+    <string name="design_cat_fuel">इंधन</string>
+    <string name="design_cat_recharge">रिचार्ज</string>
+    <string name="design_cat_upi">UPI</string>
+    <string name="design_cat_transfer">ट्रान्सफर</string>
+    <string name="design_cat_emi_loan">EMI/कर्ज</string>
+    <string name="design_cat_rent">भाडे</string>
+    <string name="design_cat_cash">रोख</string>
+    <string name="design_cat_gifts_rewards">भेट व रिवॉर्ड</string>
+    <string name="design_cat_refund">रिफंड</string>
+    <string name="design_cat_cashback">कॅशबॅक</string>
+    <string name="design_cat_part_time_work">पार्ट-टाइम काम</string>
+    <string name="design_cat_commission">कमिशन</string>
+    <string name="design_cat_interest">व्याज</string>
+    <string name="design_cat_sip_investment">SIP/गुंतवणूक</string>
+    <string name="design_cat_business">व्यवसाय</string>
+    <string name="design_cat_pets">पाळीव प्राणी</string>
+    <string name="design_cat_gas">गॅस</string>
+    <string name="design_cat_electricity">वीज</string>
+    <string name="design_cat_internet">इंटरनेट</string>
+    <string name="design_cat_subscriptions">सबस्क्रिप्शन</string>
+    <string name="design_cat_fitness">फिटनेस</string>
+    <string name="design_cat_personal_care">पर्सनल केअर</string>
+    <string name="design_cat_kids">मुले</string>
+    <string name="design_cat_household">घरखर्च</string>
+    <string name="design_cat_repairs">दुरुस्ती</string>
+    <string name="design_cat_clothing">कपडे</string>
+    <string name="design_cat_electronics">इलेक्ट्रॉनिक्स</string>
+    <string name="design_cat_taxi">टॅक्सी</string>
+    <string name="design_cat_medical">औषधोपचार</string>
+    <string name="design_cat_donations">देणगी</string>
+    <string name="design_cat_taxes">टॅक्स</string>
+    <string name="design_cat_coffee">कॉफी</string>
+    <string name="design_cat_sports">खेळ</string>
+    <string name="design_cat_gold">सोने</string>
+    <string name="design_language">mr</string>
+</resources>

@@ -1,0 +1,36 @@
+# Month, weekday and relative-day words. "number | words"
+[month]
+1 | jan, january, जनवरी, जानेवारी, જાન્યુઆરી, ஜனவரி, జనవరి, জানুয়ারি, জানুয়ারী, ಜನವರಿ, ജനുവരി, ਜਨਵਰੀ, enero, janvier, januar, janeiro, ଜାନୁଆରୀ, ଜାନୁଆରି, জানুৱাৰী, جنوری
+2 | feb, february, फरवरी, फ़रवरी, फेब्रुवारी, ફેબ્રુઆરી, பிப்ரவரி, ఫిబ్రవరి, ফেব্রুয়ারি, ফেব্রুয়ারী, ಫೆಬ್ರವರಿ, ഫെബ്രുവരി, ਫਰਵਰੀ, ਫ਼ਰਵਰੀ, febrero, février, februar, fevereiro, ଫେବୃଆରୀ, ଫେବୃଆରି, ফেব্ৰুৱাৰী, فروری
+3 | mar, march, मार्च, માર્ચ, மார்ச், మార్చి, মার্চ, ಮಾರ್ಚ್, മാർച്ച്, ਮਾਰਚ, marzo, mars, märz, março, ମାର୍ଚ୍ଚ, মাৰ্চ, مارچ
+4 | apr, april, अप्रैल, एप्रिल, એપ્રિલ, ஏப்ரல், ఏప్రిల్, এপ্রিল, ಏಪ್ರಿಲ್, ഏപ്രിൽ, ਅਪ੍ਰੈਲ, abril, avril, ଅପ୍ରେଲ, এপ্ৰিল, اپریل
+5 | may, मई, मे, મે, மே, మే, মে, ಮೇ, മെയ്, മേയ്, ਮਈ, mayo, mai, maio, ମଇ, মে', مئی
+6 | jun, june, जून, જૂન, ஜூன், జూన్, জুন, ಜೂನ್, ജൂൺ, ਜੂਨ, junio, juin, juni, junho, ଜୁନ, جون
+7 | jul, july, जुलाई, जुलै, જુલાઈ, ஜூலை, జూలై, জুলাই, ಜುಲೈ, ജൂലൈ, ਜੁਲਾਈ, julio, juillet, juli, julho, ଜୁଲାଇ, جولائی
+8 | aug, august, अगस्त, ऑगस्ट, ઓગસ્ટ, ஆகஸ்ட், ఆగస్టు, ఆగస్ట్, আগস্ট, ಆಗಸ್ಟ್, ഓഗസ്റ്റ്, ਅਗਸਤ, agosto, août, ଅଗଷ୍ଟ, আগষ্ট, اگست
+9 | sep, sept, september, सितंबर, सितम्बर, सप्टेंबर, સપ્ટેમ્બર, செப்டம்பர், సెప్టెంబర్, সেপ্টেম্বর, ಸೆಪ್ಟೆಂಬರ್, സെപ്റ്റംബർ, ਸਤੰਬਰ, septiembre, septembre, setembro, ସେପ୍ଟେମ୍ବର, ছেপ্টেম্বৰ, ستمبر
+10 | oct, october, अक्टूबर, ऑक्टोबर, ઓક્ટોબર, அக்டோபர், అక్టోబర్, অক্টোবর, ಅಕ್ಟೋಬರ್, ഒക്ടോബർ, ਅਕਤੂਬਰ, octubre, octobre, oktober, outubro, ଅକ୍ଟୋବର, অক্টোবৰ, اکتوبر
+11 | nov, november, नवंबर, नवम्बर, नोव्हेंबर, નવેમ્બર, நவம்பர், నవంబర్, নভেম্বর, ನವೆಂಬರ್, നവംബർ, ਨਵੰਬਰ, noviembre, novembre, novembro, ନଭେମ୍ବର, নৱেম্বৰ, نومبر
+12 | dec, december, दिसंबर, दिसम्बर, डिसेंबर, ડિસેમ્બર, டிசம்பர், డిసెంబర్, ডিসেম্বর, ಡಿಸೆಂಬರ್, ഡിസംബർ, ਦਸੰਬਰ, diciembre, décembre, dezember, dezembro, ଡିସେମ୍ବର, ডিচেম্বৰ, دسمبر
+[weekday]
+1 | mon, monday, somvar, somvaar, सोमवार, સોમવાર, திங்கள், సోమవారం, সোমবার, ಸೋಮವಾರ, തിങ്കൾ, ਸੋਮਵਾਰ, ସୋମବାର, সোমবাৰ, پیر, சோமவாரம், lunes, lundi, montag, lunedì, segunda-feira, maandag, senin, pazartesi, poniedziałek, الاثنين
+2 | tue, tues, tuesday, mangalvar, mangalvaar, मंगलवार, मंगळवार, મંગળવાર, செவ்வாய், మంగళవారం, মঙ্গলবার, ಮಂಗಳವಾರ, ചൊവ്വ, ਮੰਗਲਵਾਰ, ମଙ୍ଗଳବାର, মঙলবাৰ, منگل, martes, mardi, dienstag, martedì, terça-feira, dinsdag, selasa, salı, wtorek, الثلاثاء
+3 | wed, wednesday, budhvar, budhwar, बुधवार, બુધવાર, புதன், బుధవారం, বুধবার, ಬುಧವಾರ, ബുധൻ, ਬੁੱਧਵਾਰ, ବୁଧବାର, বুধবাৰ, بدھ, miércoles, mercredi, mittwoch, mercoledì, quarta-feira, woensdag, rabu, çarşamba, środa, środę, الأربعاء
+4 | thu, thur, thurs, thursday, guruvar, guruwar, गुरुवार, गुरूवार, ગુરુવાર, வியாழன், గురువారం, বৃহস্পতিবার, ಗುರುವಾರ, വ്യാഴം, ਵੀਰਵਾਰ, ଗୁରୁବାର, বৃহস্পতিবাৰ, جمعرات, वीरवार, jueves, jeudi, donnerstag, giovedì, quinta-feira, donderdag, kamis, perşembe, czwartek, الخميس
+5 | fri, friday, shukravar, shukrawar, शुक्रवार, શુક્રવાર, வெள்ளி, శుక్రవారం, শুক্রবার, ಶುಕ್ರವಾರ, വെള്ളി, ਸ਼ੁੱਕਰਵਾਰ, ଶୁକ୍ରବାର, শুক্ৰবাৰ, جمعہ, viernes, vendredi, freitag, venerdì, sexta-feira, vrijdag, jumat, cuma, piątek, الجمعة
+6 | sat, saturday, shanivar, shaniwar, शनिवार, શનિવાર, சனிக்கிழமை, శనివారం, শনিবার, ಶನಿವಾರ, ശനിയാഴ്ച, ਸ਼ਨੀਵਾਰ, ਸ਼ਨਿੱਚਰਵਾਰ, ଶନିବାର, শনিবাৰ, ہفتہ, sábado, samedi, samstag, sonnabend, sabato, zaterdag, sabtu, cumartesi, sobota, sobotę, السبت
+7 | sun, sunday, ravivar, raviwar, itvar, रविवार, इतवार, રવિવાર, ஞாயிறு, ఆదివారం, রবিবার, ಭಾನುವಾರ, ഞായർ, ਐਤਵਾਰ, ରବିବାର, দেওবাৰ, اتوار, domingo, dimanche, sonntag, domenica, zondag, minggu, pazar, niedziela, niedzielę, الأحد
+[relative]
+0 | today, tonight, tonite, aaj, aj, आज, આજે, இன்று, ఈరోజు, ఈ రోజు, আজ, ಇಂದು, ಇವತ್ತು, ഇന്ന്, ਅੱਜ, hoy, aujourd'hui, heute, hoje, ଆଜି, আজি, آج, आज, oggi, vandaag, hari ini, bugün, dziś, dzisiaj, اليوم
+1 | tomorrow, tmrw, tmw, tomo, tomm, tomorow, 2moro, kal, कल!, उद्या, udya, કાલે, આવતીકાલે, நாளை, రేపు, আগামীকাল, ನಾಳೆ, നാളെ, ਕੱਲ੍ਹ, ਭਲਕੇ, mañana, demain, morgen, amanhã, ଆସନ୍ତାକାଲି, କାଲି, কাইলৈ, কাইলৈ, کل, भोलि, কাল!, domani, besok, yarın, jutro, غدا
+2 | day after tomorrow, parso, parson, परसों, परवा, parwa, પરમદિવસે, நாளை மறுநாள், ఎల్లుండి, পরশু, ನಾಡಿದ್ದು, മറ്റന്നാൾ, ਪਰਸੋਂ, ପଅରଦିନ, پرسوں
+[daypart]
+1 | morning, subah, sakali, सुबह, सकाळी, सकाळ, સવારે, காலை, ఉదయం, সকাল, ಬೆಳಿಗ್ಗೆ, ಬೆಳಗ್ಗೆ, രാവിലെ, ਸਵੇਰੇ, ସକାଳ, ৰাতিপুৱা, صبح, बिहान
+2 | afternoon, dopahar, dupari, dopaher, दोपहर, दुपारी, બપોરે, மதியம், மாலை நேரம், మధ్యాహ్నం, দুপুর, ಮಧ್ಯಾಹ್ನ, ഉച്ചയ്ക്ക്, ഉച്ചക്ക്, ਦੁਪਹਿਰ, lunch, ଅପରାହ୍ନ, দুপৰীয়া, دوپہر
+3 | evening, eve, sham, shaam, sandhyakali, शाम, संध्याकाळी, सायंकाळी, સાંજે, மாலை, సాయంత్రం, সন্ধ্যা, বিকেল, বিকাল, ಸಂಜೆ, വൈകിട്ട്, വൈകുന്നേരം, ਸ਼ਾਮ, ସନ୍ଧ୍ୟା, গধূলি, আবেলি, شام, साँझ
+4 | night, tonight, raat, ratri, रात, रात्री, રાત્રે, இரவு, రాత్రి, রাত, ರಾತ್ರಿ, രാത്രി, ਰਾਤ, dinner, ରାତି, ৰাতি, رات
+[oclock]
+0 | o'clock, oclock, baje, bje, bajey, vajta, vajata, vajle, vajle paryant, बजे, वाजता, वाजेपर्यंत, वाजले, वाजे, વાગ્યે, વાગે, மணிக்கு, மணி, గంటలకు, గంటల, টায়, টার, টা, ಗಂಟೆಗೆ, ಗಂಟೆ, മണിക്ക്, ਵਜੇ, ଟାରେ, ଟା, বজাত, টাত, بجے, बजेदेखि
+[noon]
+12 | noon, 12 noon, midday
+0 | midnight, 12 midnight

@@ -1,0 +1,204 @@
+# Set F: invented after the last change to words and rules of round 4, scored once. Never used to improve a rule or to learn weights.
+## en
+TRANSACTION~VM-ORCHBK-S~amount=1340;in=false~Your purchase at Lotus Stationers for Rs 1,340 went through. A/c ends 7061. Clear balance Rs 8,904.
+TRANSACTION~AX-ORCHBK-S~amount=52000;in=true~Hello! Your December pay of Rs 52,000 from Tarang Textiles is now in a/c 7061.
+TRANSACTION~JD-ORCHBK-S~amount=6000;in=true~Cheque 004512 for Rs 6,000 that you gave us on Monday is cleared and added to a/c 7061.
+TRANSACTION~VK-ORCHBK-S~amount=3200;in=false~Cheque no 118 written by you for Rs 3,200 has been passed. A/c 7061.
+TRANSACTION~BP-ORCHBK-S~amount=85;in=false~Toll of Rs 85 at Urse, car MH12AB9090. Tag has Rs 640 left.
+TRANSACTION~TX-ORCHBK-S~amount=2500;in=false~Rs 2,500 could not be sent to Kavya Rao because her bank is down. Nothing was taken from you.
+TRANSACTION~CP-ORCHBK-S~amount=1500;in=true~Merchant Lotus Stationers has reversed Rs 1,500. You will find it in a/c 7061.
+TRANSACTION~VM-ORCHBK-S~amount=700;in=false~We are still checking your UPI payment of Rs 700 to Bala Tea Stall. Please do not pay twice.
+TRANSACTION~JM-FINPAY-S~amount=250;in=true~Neel chipped in Rs 250 for dinner. Your FinPay wallet now holds Rs 910.
+TRANSACTION~JM-FINPAY-S~amount=1000;in=true~You topped up FinPay with Rs 1,000 from card 5512.
+TRANSACTION~AD-ORCHBK-S~amount=4000;in=false~A sum of Rs 4,000 was handed out at our ATM in Wakad on card 5512, 7:12 pm.
+TRANSACTION~AD-ORCHMF-S~amount=5000;in=false~We invested Rs 5,000 for you in Orchid Flexi Fund. Units reach your folio by Friday.
+TRANSACTION~VM-ORCHBK-S~amount=299;in=false~Heads up: Rs 299 for TuneBox goes from card 5512 tomorrow under your standing instruction.
+TRANSACTION~CHASEB~amount=42.18;in=false~A charge of $42.18 at GREEN GROCER was made with your card ending 0042.
+TRANSACTION~MONZOB~amount=15;in=true~Priya sent you £15.00 for "tickets". It is ready to spend.
+BILL~JD-ORCHCD-S~amount=9875~Your card 5512 statement is out. Pay Rs 9,875 in full by 11 Jan and avoid interest.
+BILL~VM-SUNPWR-S~amount=2045~Reading 4412 to 4630. You used 218 units, Rs 2,045 payable up to 9 Jan.
+BILL~AX-SUNPWR-S~amount=2045~We have got Rs 2,045 against consumer 880712 for December. Thanks for paying on time.
+BILL~VK-HARMLN-S~amount=8300~Reminder 2: the December EMI of Rs 8,300 for your bike loan is late by 6 days.
+BILL~BP-LILYIN-S~amount=15600~Renew your car cover before midnight on 30 Dec. Premium Rs 15,600.
+BILL~TX-CITYWT-S~amount=640~Water charges for flat C-302: Rs 640, last day 5 Jan. A late fee of 2% follows.
+BILL~CP-NETFIB-S~amount=943~Your fibre bill of Rs 943 is generated. Auto pay is off, so please pay by hand before 6 Jan.
+BILL~VM-TELBEE-S~~Only 2 days left on your unlimited pack. Recharge with 299 to keep calling.
+BILL~JD-GRNACR-S~amount=4100~Society dues for Jan to Mar: Rs 4,100. Pay at the gate office or online before the 10th.
+BILL~BRITGS~amount=88.4~Your gas and electricity bill is £88.40. We'll take it by Direct Debit on or after 4 January.
+ORDER~JD-NESTLY-S~~The curtains from order NS20817 left our Bhiwandi hub this morning. Expect them on Thursday.
+ORDER~VM-NESTLY-S~~Rs 1,960 to be handed to the delivery person for order NS20822. Exact change helps.
+ORDER~AX-NESTLY-S~~Return pickup of the table lamp failed as nobody was home. We come again on 27 Dec.
+ORDER~VK-NESTLY-S~~We received the lamp you sent back. Rs 1,150 will be on its way to you once our team looks at it.
+ORDER~BP-SWIFTX-S~~Out with our agent Mahesh, 90000 00161. Shipment 77120945 reaches you before 5.
+ORDER~TX-SWIFTX-S~~Left with your neighbour in C-304. Shipment 77120945.
+ORDER~CP-TIFFIN-S~~Lunch is being cooked! Order 3381 from Annapurna, about 25 minutes.
+ORDER~VM-TIFFIN-S~~Annapurna could not take order 3385. Your Rs 260 is on its way back and nothing will come today.
+ORDER~JM-FRESHB-S~~Your basket for tomorrow 7 to 9 am is locked. 11 items, Rs 734, pay online or in cash.
+ORDER~AD-GIZMOO-S~~Sorry, the earbuds are delayed by the supplier. New date: 3 Jan. You can cancel for free.
+ORDER~JD-GIZMOO-S~~Order GZ5561 is confirmed and paid (Rs 3,499). Invoice is in the app.
+ORDER~ROYALM~~Royal Mail: we have your item and will deliver it today between 11:20 and 13:20.
+ORDER~VM-SWIFTX-S~~Tell our agent 4471 when you take the box. Shipment 77120951.
+TRAVEL~AX-ZIPAIR-S~~ZP check: flight 6E 5321 to Jaipur now takes off at 18:55, gate 42B. Sorry for the wait.
+TRAVEL~VM-ZIPAIR-S~~You paid Rs 5,480. Pune to Jaipur, 6E 5321, 30 Dec, two adults. Booking code R7TQ2M.
+TRAVEL~JD-RAILYT-S~~Waitlist moved: your two berths are now S7 33 and 36. PNR 4419902217, train 11301.
+TRAVEL~BP-RAILYT-S~~Train 11301 is 50 min behind time and will come on platform 2.
+TRAVEL~TX-HILLBS-S~~Bus to Mahabaleshwar leaves Swargate stand at 6:15 am. Your seats are 9 and 10. Bus no MH12CD4455.
+TRAVEL~CP-HILLBS-S~~We had to call off tomorrow's 6:15 bus. Your fare of Rs 780 comes back within a week.
+TRAVEL~VM-RIDEGO-S~code=5528~Sanjay is outside in a white Dzire, MH14EF2020. Start code 5528.
+TRAVEL~JD-RIDEGO-S~~Thanks for the ride to Aundh. You paid Rs 214 in cash.
+TRAVEL~UNITED~~UA 1186 to Denver: boarding group 3 starts 2:05 PM at gate C9.
+APPOINTMENT~JD-SMILEC-S~~See you on Saturday at 11:40 for your root canal with Dr Pinto. Come 10 min early.
+APPOINTMENT~VM-SMILEC-S~~Dr Pinto is away on Saturday. We have shifted you to Monday, same hour.
+APPOINTMENT~AX-REELCN-S~~2 seats for Monsoon Letters: Audi 3, 29 Dec, 6:50 pm, D7 and D8. Popcorn combo added.
+APPOINTMENT~VK-COOLAC-S~~Our technician Imtiaz will be at your home on 27 Dec, 2 to 4 pm, for the AC.
+APPOINTMENT~BP-SPICEH-S~~Your table for five at Spice Harbour is held for 8:15 tonight.
+APPOINTMENT~TX-PASSPT-S~~Bring originals to the passport office on 31 Dec, 9:45 am. Token A112.
+APPOINTMENT~NHSUKX~~Your flu jab is booked for 6 January at 10:20, Hillside Surgery. Text CANCEL if you cannot come.
+OTP~VM-ORCHBK-S~code=118364~118364 is what we need from you to finish the payment of Rs 1,340 at Lotus Stationers. Gone in 5 min.
+OTP~AX-NESTLY-S~code=70912~Hi Neel, type 70912 to get into your Nestly account.
+OTP~GITLAB~code=552810~Your sign-in number: 552810
+OTP~JD-RAILYT-S~code=904417~Use 904417 to reset your Railyatri password. Keep it to yourself.
+OTP~VM-GOVPRT-G~code=335871~335871 confirms your mobile for the land records portal. Good for 10 minutes.
+SERVICE~VM-ORCHBK-S~~From 1 Feb, more than 3 cash deposits in a month will cost Rs 50 each.
+SERVICE~AX-ORCHBK-S~~The new PIN for card 5512 is set. Tell us at once if someone else did it.
+SERVICE~JD-ORCHBK-S~~Your home branch moves to Lane 5, Baner from 2 Jan. Account number and IFSC stay the same.
+SERVICE~VK-ORCHBK-S~~We could not process your address change because the photo of the bill was not clear. Upload it again.
+SERVICE~BP-ORCHBK-S~~Net banking rests from 1 am to 4 am on 28 Dec for an upgrade.
+SERVICE~TX-LILYIN-S~~Claim LC2201 for Rs 22,300 is with our doctor for review. We will write by 2 Jan.
+SERVICE~CP-SUNPWR-S~~No power in Kothrud on 27 Dec, 10 to 1, because of cable work.
+SERVICE~VM-GREENH-S~~School stays shut on 28 Dec because of heavy fog. Online classes at the usual hours.
+SERVICE~JM-TELBEE-S~~You have used 90% of today's data. Speed drops after 2 GB.
+SERVICE~AD-MAHDIS-G~~Cold wave in Nashik and Pune till 28 Dec. Keep children and old people indoors.
+SERVICE~JD-CITYHP-S~~Your blood report is ready. See it with your patient number on our site.
+SERVICE~VM-UNIPUN-S~~Exam form for semester 5 opens on 2 Jan and closes on 12 Jan.
+SERVICE~MYCNCL~~Bins: no collection on 1 January. We will come on 3 January instead.
+OFFER~VM-NESTLY-P~~The year-end home sale is on: up to 45% less on sofas and rugs till 31 Dec.
+OFFER~AX-TIFFIN-S~~Friday treat: free lassi with every thali above Rs 249. Use LASSI at checkout.
+OFFER~JD-ORCHCD-S~~Shop for Rs 5,000 this week with card 5512 and get a Rs 500 voucher.
+OFFER~VM-TELBEE-P~~Switch to the family plan and save Rs 200 each month. Four SIMs, one price.
+OFFER~GAPUSA~~Extra 30% off everything online, today only. Code JOLLY30. Reply STOP to end.
+SPAM~+919000000171~~Government approved plots near the new airport from Rs 18 lakh. Free site visit on Sunday. Sameer 9000000171
+SPAM~AD-CASHKW-P~~Need cash? Personal loan in 15 minutes, no papers, bad score fine. Call 9000000172.
+SPAM~+919000000173~~Hi, this is Riya from HR. Part time work, rate hotels online, Rs 3,000 to 5,000 daily. WhatsApp me.
+SPAM~BP-RUMMYZ-P~~Rs 1,000 joining bonus! Play rummy, win cash, withdraw at once.
+SPAM~+919000000174~~Join our free stock group. Yesterday's call gave 38% profit. t.me/bigbulltips
+SCAM~+919000000175~~Your electricity connection will stop at 9 pm because the last bill is not updated in our system. Phone the officer on 9000000176 now.
+SCAM~VM-KYCHLP~~Your Orchid Bank card is locked. Unlock it now: orchid-kyc.top/unlock or lose your balance.
+SCAM~+919000000177~~I am calling from the bank head office. To stop the wrong charge of Rs 7,999 tell me the OTP that came now.
+SCAM~+447700900222~~Hi Dad, I dropped my phone in water, use this number now. I must pay my rent of £640 today, can you send it?
+SCAM~+919000000178~~Congratulations, your number won Rs 25 lakh in the KBC draw. Send Rs 5,000 tax to claim the money.
+PERSONAL~+919000000181~~Reached the station, mumma. Will eat and call you from the hostel.
+PERSONAL~+919000000182~~can u pick my parcel from the guard, im stuck in a meeting till 7
+PERSONAL~+919000000183~~I sent you the 1200 for the gift, check once and tell me
+PERSONAL~+919000000184~~Flight landed, waiting for bags. Where did you park?
+## hinglish
+TRANSACTION~VM-ORCHBK-S~amount=1500;in=true~Aapke khate 7061 mein Neha ne 1500 rupaye daale. Kul 6,420 bache hain.
+TRANSACTION~AX-ORCHBK-S~amount=620;in=false~Khata 7061 se 620 rupaye nikle, Bala Tea Stall ko gaye.
+BILL~VM-SUNPWR-S~amount=1890~Bijli ka bill 1,890 rupaye bana hai, 9 Jan tak jama kar dijiye.
+ORDER~JD-NESTLY-S~~Aapke parde nikal chuke hain, guruvar tak ghar aa jayenge.
+ORDER~JD-NESTLY-S~~Lamp wapas le liya gaya hai. Dekhne ke baad 1,150 rupaye laut jayenge.
+TRAVEL~JD-RAILYT-S~~Gaadi 11301 aaj 50 minute der se hai, platform 2 par lagegi.
+APPOINTMENT~JD-SMILEC-S~~Dr Pinto shanivar 11:40 par aapse milenge. File saath layein.
+SERVICE~VM-ORCHBK-S~~1 Feb se mahine mein 3 se zyada cash jama karne par 50 rupaye lagenge.
+SCAM~+919000000191~~Sir main bank se bol raha hoon, aapka card band hone wala hai, OTP bataiye abhi.
+PERSONAL~+919000000192~~Bhai kal ka match dekha kya? Milte hain shaam ko
+## hi
+TRANSACTION~VM-ORCHBK-S~amount=1500;in=true~नेहा ने आपके खाते 7061 में ₹1,500 भेजे। अब ₹6,420 हैं।
+TRANSACTION~AX-ORCHBK-S~amount=620;in=false~खाता 7061 से ₹620 बाला टी स्टॉल को गए। बैलेंस ₹5,800।
+TRANSACTION~JD-ORCHBK-S~amount=4000;in=false~वाकड़ एटीएम से आपने ₹4,000 निकाले। खाते में ₹2,100 शेष।
+BILL~VM-SUNPWR-S~amount=1890~बिजली का बिल ₹1,890 बना है। 9 जनवरी तक जमा कर दीजिए।
+ORDER~JD-NESTLY-S~~आपके पर्दे भिवंडी से निकल चुके हैं, गुरुवार को मिलेंगे।
+ORDER~JD-NESTLY-S~~डिलीवरी वाले को ₹1,960 देने होंगे। छुट्टे रखें।
+TRAVEL~JD-RAILYT-S~~गाड़ी 11301 आज 50 मिनट देर से है, प्लेटफॉर्म 2 पर आएगी।
+APPOINTMENT~JD-SMILEC-S~~डॉ. पिंटो शनिवार 11:40 बजे आपको देखेंगे। पुरानी फाइल लाएँ।
+SERVICE~VM-ORCHBK-S~~1 फरवरी से महीने में 3 से ज्यादा बार नकद जमा करने पर ₹50 लगेंगे।
+OTP~VM-ORCHBK-S~code=118364~118364 डालकर ₹1,340 का भुगतान पूरा करें। 5 मिनट तक चलेगा।
+SCAM~+919000000193~~आपकी लॉटरी लगी है, ₹25 लाख पाने के लिए ₹5,000 टैक्स इस नंबर पर भेजें।
+## mr
+TRANSACTION~VM-ORCHBK-S~amount=1500;in=true~नेहाने तुमच्या खात्यात 7061 ₹1,500 पाठवले. आता ₹6,420 आहेत.
+TRANSACTION~AX-ORCHBK-S~amount=620;in=false~खाते 7061 मधून ₹620 बाला टी स्टॉलला गेले.
+BILL~VM-SUNPWR-S~amount=1890~वीज बिल ₹1,890 झाले आहे. 9 जानेवारीपर्यंत भरा.
+ORDER~JD-NESTLY-S~~तुमचे पडदे भिवंडीहून निघाले आहेत, गुरुवारी पोहोचतील.
+ORDER~JD-NESTLY-S~~दिवा परत घेतला आहे. पाहणीनंतर ₹1,150 परत येतील.
+TRAVEL~JD-RAILYT-S~~गाडी 11301 आज 50 मिनिटे उशिरा, फलाट 2 वर येईल.
+APPOINTMENT~JD-SMILEC-S~~डॉ. पिंटो शनिवारी 11:40 वाजता तुम्हाला तपासतील.
+SERVICE~VM-ORCHBK-S~~1 फेब्रुवारीपासून महिन्यात 3 पेक्षा जास्त वेळा रोख भरल्यास ₹50 लागतील.
+SPAM~+919000000194~~विमानतळाजवळ प्लॉट फक्त ₹18 लाखांपासून. रविवारी मोफत साइट भेट. संपर्क 9000000194
+## gu
+TRANSACTION~VM-ORCHBK-S~amount=1500;in=true~નેહાએ તમારા ખાતા 7061 માં ₹1,500 મોકલ્યા. હવે ₹6,420 છે.
+TRANSACTION~AX-ORCHBK-S~amount=620;in=false~ખાતા 7061 માંથી ₹620 બાલા ટી સ્ટોલને ગયા.
+BILL~VM-SUNPWR-S~amount=1890~વીજળીનું બિલ ₹1,890 આવ્યું છે. 9 જાન્યુઆરી સુધીમાં ભરી દો.
+ORDER~JD-NESTLY-S~~તમારા પડદા ભિવંડીથી નીકળી ગયા છે, ગુરુવારે પહોંચશે.
+ORDER~JD-NESTLY-S~~ડિલિવરી કરનારને ₹1,960 આપવાના રહેશે.
+TRAVEL~JD-RAILYT-S~~ગાડી 11301 આજે 50 મિનિટ મોડી છે, પ્લેટફોર્મ 2 પર આવશે.
+APPOINTMENT~JD-SMILEC-S~~ડૉ. પિન્ટો શનિવારે 11:40 વાગ્યે તમને મળશે.
+SERVICE~VM-ORCHBK-S~~1 ફેબ્રુઆરીથી મહિનામાં 3 થી વધુ વખત રોકડ જમા કરવા પર ₹50 લાગશે.
+## bn
+TRANSACTION~VM-ORCHBK-S~amount=1500;in=true~নেহা আপনার 7061 অ্যাকাউন্টে ₹1,500 পাঠিয়েছেন। এখন ₹6,420 আছে।
+TRANSACTION~AX-ORCHBK-S~amount=620;in=false~7061 অ্যাকাউন্ট থেকে ₹620 বালা টি স্টলে গেছে।
+BILL~VM-SUNPWR-S~amount=1890~বিদ্যুতের বিল ₹1,890 হয়েছে। 9 জানুয়ারির মধ্যে মিটিয়ে দিন।
+ORDER~JD-NESTLY-S~~আপনার পর্দা ভিওয়ান্ডি থেকে রওনা দিয়েছে, বৃহস্পতিবার পৌঁছাবে।
+ORDER~JD-NESTLY-S~~বাতিটা ফেরত নেওয়া হয়েছে। দেখার পর ₹1,150 ফিরে পাবেন।
+TRAVEL~JD-RAILYT-S~~গাড়ি 11301 আজ 50 মিনিট দেরিতে, 2 নম্বর প্ল্যাটফর্মে আসবে।
+APPOINTMENT~JD-SMILEC-S~~ডাঃ পিন্টো শনিবার 11:40-এ আপনাকে দেখবেন।
+SERVICE~VM-ORCHBK-S~~1 ফেব্রুয়ারি থেকে মাসে 3 বারের বেশি নগদ জমা দিলে ₹50 লাগবে।
+## pa
+TRANSACTION~VM-ORCHBK-S~amount=1500;in=true~ਨੇਹਾ ਨੇ ਤੁਹਾਡੇ ਖਾਤੇ 7061 ਵਿੱਚ ₹1,500 ਭੇਜੇ। ਹੁਣ ₹6,420 ਹਨ।
+TRANSACTION~AX-ORCHBK-S~amount=620;in=false~ਖਾਤੇ 7061 ਵਿੱਚੋਂ ₹620 ਬਾਲਾ ਟੀ ਸਟਾਲ ਨੂੰ ਗਏ।
+BILL~VM-SUNPWR-S~amount=1890~ਬਿਜਲੀ ਦਾ ਬਿੱਲ ₹1,890 ਬਣਿਆ ਹੈ। 9 ਜਨਵਰੀ ਤੱਕ ਜਮ੍ਹਾਂ ਕਰੋ।
+ORDER~JD-NESTLY-S~~ਤੁਹਾਡੇ ਪਰਦੇ ਭਿਵੰਡੀ ਤੋਂ ਨਿਕਲ ਗਏ ਹਨ, ਵੀਰਵਾਰ ਨੂੰ ਪਹੁੰਚਣਗੇ।
+TRAVEL~JD-RAILYT-S~~ਗੱਡੀ 11301 ਅੱਜ 50 ਮਿੰਟ ਲੇਟ ਹੈ, ਪਲੇਟਫਾਰਮ 2 ਤੇ ਆਵੇਗੀ।
+APPOINTMENT~JD-SMILEC-S~~ਡਾ. ਪਿੰਟੋ ਸ਼ਨੀਵਾਰ 11:40 ਵਜੇ ਤੁਹਾਨੂੰ ਵੇਖਣਗੇ।
+SERVICE~VM-ORCHBK-S~~1 ਫਰਵਰੀ ਤੋਂ ਮਹੀਨੇ ਵਿੱਚ 3 ਤੋਂ ਵੱਧ ਵਾਰ ਨਕਦ ਜਮ੍ਹਾਂ ਕਰਨ ਤੇ ₹50 ਲੱਗਣਗੇ।
+## ta
+TRANSACTION~VM-ORCHBK-S~amount=1500;in=true~நேஹா உங்கள் கணக்கு 7061க்கு ₹1,500 அனுப்பினார். இப்போது ₹6,420 உள்ளது.
+TRANSACTION~AX-ORCHBK-S~amount=620;in=false~கணக்கு 7061 இலிருந்து ₹620 பாலா டீ ஸ்டாலுக்குப் போனது.
+BILL~VM-SUNPWR-S~amount=1890~மின் கட்டணம் ₹1,890 வந்துள்ளது. ஜனவரி 9க்குள் கட்டுங்கள்.
+ORDER~JD-NESTLY-S~~உங்கள் திரைச்சீலைகள் கிளம்பிவிட்டன, வியாழக்கிழமை வந்து சேரும்.
+ORDER~JD-NESTLY-S~~பொருள் கொண்டு வருபவரிடம் ₹1,960 கொடுக்க வேண்டும்.
+TRAVEL~JD-RAILYT-S~~ரயில் 11301 இன்று 50 நிமிடம் தாமதம், நடைமேடை 2க்கு வரும்.
+APPOINTMENT~JD-SMILEC-S~~டாக்டர் பின்டோ சனிக்கிழமை 11:40 மணிக்கு உங்களைப் பார்ப்பார்.
+SERVICE~VM-ORCHBK-S~~பிப்ரவரி 1 முதல் மாதத்தில் 3 முறைக்கு மேல் ரொக்கம் செலுத்தினால் ₹50 கட்டணம்.
+## te
+TRANSACTION~VM-ORCHBK-S~amount=1500;in=true~నేహా మీ ఖాతా 7061 కు ₹1,500 పంపారు. ఇప్పుడు ₹6,420 ఉన్నాయి.
+TRANSACTION~AX-ORCHBK-S~amount=620;in=false~ఖాతా 7061 నుండి ₹620 బాలా టీ స్టాల్‌కు వెళ్లాయి.
+BILL~VM-SUNPWR-S~amount=1890~కరెంటు బిల్లు ₹1,890 వచ్చింది. జనవరి 9 లోగా కట్టండి.
+ORDER~JD-NESTLY-S~~మీ కర్టెన్లు బయలుదేరాయి, గురువారం చేరుతాయి.
+TRAVEL~JD-RAILYT-S~~రైలు 11301 ఈరోజు 50 నిమిషాలు ఆలస్యం, 2వ ప్లాట్‌ఫామ్‌కు వస్తుంది.
+APPOINTMENT~JD-SMILEC-S~~డాక్టర్ పింటో శనివారం 11:40 కు మిమ్మల్ని చూస్తారు.
+SERVICE~VM-ORCHBK-S~~ఫిబ్రవరి 1 నుండి నెలకు 3 సార్లకు మించి నగదు జమ చేస్తే ₹50 పడుతుంది.
+## kn
+TRANSACTION~VM-ORCHBK-S~amount=1500;in=true~ನೇಹಾ ನಿಮ್ಮ ಖಾತೆ 7061 ಗೆ ₹1,500 ಕಳುಹಿಸಿದ್ದಾರೆ. ಈಗ ₹6,420 ಇದೆ.
+TRANSACTION~AX-ORCHBK-S~amount=620;in=false~ಖಾತೆ 7061 ರಿಂದ ₹620 ಬಾಲಾ ಟೀ ಸ್ಟಾಲ್‌ಗೆ ಹೋಯಿತು.
+BILL~VM-SUNPWR-S~amount=1890~ಕರೆಂಟ್ ಬಿಲ್ ₹1,890 ಬಂದಿದೆ. ಜನವರಿ 9 ರೊಳಗೆ ಕಟ್ಟಿ.
+ORDER~JD-NESTLY-S~~ನಿಮ್ಮ ಪರದೆಗಳು ಹೊರಟಿವೆ, ಗುರುವಾರ ತಲುಪುತ್ತವೆ.
+TRAVEL~JD-RAILYT-S~~ರೈಲು 11301 ಇಂದು 50 ನಿಮಿಷ ತಡ, ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ 2 ಕ್ಕೆ ಬರುತ್ತದೆ.
+APPOINTMENT~JD-SMILEC-S~~ಡಾ. ಪಿಂಟೋ ಶನಿವಾರ 11:40 ಕ್ಕೆ ನಿಮ್ಮನ್ನು ನೋಡುತ್ತಾರೆ.
+SERVICE~VM-ORCHBK-S~~ಫೆಬ್ರವರಿ 1 ರಿಂದ ತಿಂಗಳಿಗೆ 3 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಬಾರಿ ನಗದು ಜಮಾ ಮಾಡಿದರೆ ₹50 ಆಗುತ್ತದೆ.
+## ml
+TRANSACTION~VM-ORCHBK-S~amount=1500;in=true~നേഹ നിങ്ങളുടെ 7061 അക്കൗണ്ടിലേക്ക് ₹1,500 അയച്ചു. ഇപ്പോൾ ₹6,420 ഉണ്ട്.
+TRANSACTION~AX-ORCHBK-S~amount=620;in=false~7061 അക്കൗണ്ടിൽ നിന്ന് ₹620 ബാല ടീ സ്റ്റാളിലേക്ക് പോയി.
+BILL~VM-SUNPWR-S~amount=1890~കറന്റ് ബിൽ ₹1,890 ആയി. ജനുവരി 9നകം അടയ്ക്കൂ.
+ORDER~JD-NESTLY-S~~നിങ്ങളുടെ കർട്ടനുകൾ പുറപ്പെട്ടു, വ്യാഴാഴ്ച എത്തും.
+TRAVEL~JD-RAILYT-S~~ട്രെയിൻ 11301 ഇന്ന് 50 മിനിറ്റ് വൈകും, പ്ലാറ്റ്ഫോം 2ൽ വരും.
+APPOINTMENT~JD-SMILEC-S~~ഡോ. പിന്റോ ശനിയാഴ്ച 11:40ന് നിങ്ങളെ കാണും.
+SERVICE~VM-ORCHBK-S~~ഫെബ്രുവരി 1 മുതൽ മാസത്തിൽ 3 തവണയിൽ കൂടുതൽ പണം നിക്ഷേപിച്ചാൽ ₹50 ഈടാക്കും.
+## other
+TRANSACTION~SANTAN~amount=36.2;in=false~Pago de 36,20 € en Librería Sol con tu tarjeta 0042, hoy 18:20.
+TRANSACTION~SPARKA~amount=250;in=true~250,00 € von Jonas Weber sind auf Ihrem Konto 7061 angekommen.
+TRANSACTION~BNPPAR~amount=60;in=false~Retrait de 60,00 € au distributeur Gare du Nord, carte 0042.
+TRANSACTION~NUBANK~amount=95;in=true~Você recebeu um Pix de R$ 95,00 de Carla Dias.
+BILL~ENDESA~amount=54.1~Tu recibo de gas es de 54,10 €. Tienes hasta el 12 de enero para pagarlo.
+BILL~ORANGE~amount=29.99~Votre facture mobile de 29,99 € est disponible, à régler avant le 8 janvier.
+ORDER~DHLDEU~~Ihr Paket ist heute zwischen 12 und 14 Uhr bei Ihnen. Sendung 44120988.
+ORDER~CORREO~~Tu envío 7712 está en la oficina. Recógelo con tu DNI antes del 3 de enero.
+ORDER~JNEEXP~~Paket 88120 sudah diterima oleh satpam. Terima kasih.
+TRAVEL~RENFES~~Tu tren a Valencia lleva 25 minutos de retraso. Vía 6.
+TRAVEL~SNCFFR~~TGV 6611 à 14h04 : quai 11, voiture 5, place 42.
+TRAVEL~THYAIR~~TK 2310 uçuşunuz 16:40 kapı 204'ten kalkacak.
+APPOINTMENT~PRAXIS~~Ihr Zahnarzttermin ist am 8. Januar um 9:15 Uhr. Bitte Karte mitbringen.
+APPOINTMENT~DOCTOL~~Rappel : rendez-vous avec le Dr Morel jeudi à 16h30.
+SERVICE~AQUAES~~Mañana de 9 a 13 h no habrá agua en su calle por obras.
+SERVICE~BANKNL~~Uw nieuwe pincode is ingesteld. Was u dit niet? Bel ons.
+OTP~BANKSA~code=660214~رمز الدخول 660214 صالح لمدة 5 دقائق. لا تعطه لأحد.
+OFFER~ZARAIT~~Saldi: fino al 50% su tutto, solo online fino a domenica.

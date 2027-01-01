@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="settings_not_stored">ফোনে জায়গা নেই। পরিবর্তন সেভ রাখতে জায়গা খালি করুন।</string>
+    <string name="update_there">আপডেট এসেছে</string>
+    <string name="update_now">আপডেট করুন</string>
+    <string name="update_later">পরে</string>
+    <string name="update_ready">আপডেট ডাউনলোড হয়েছে</string>
+    <string name="update_restart">আপডেট করতে রিস্টার্ট করুন</string>
+    <plurals name="undo_done">
+        <item quantity="one">হয়ে গেছে</item>
+        <item quantity="other">হয়ে গেছে</item>
+    </plurals>
+    <plurals name="undo_archive">
+        <item quantity="one">আর্কাইভ করা হয়েছে</item>
+        <item quantity="other">%1$dটি আর্কাইভ করা হয়েছে</item>
+    </plurals>
+    <plurals name="undo_delete">
+        <item quantity="one">মোছা হয়েছে</item>
+        <item quantity="other">%1$dটি মোছা হয়েছে</item>
+    </plurals>
+    <plurals name="undo_spam">
+        <item quantity="one">স্প্যামে সরানো হয়েছে</item>
+        <item quantity="other">%1$dটি স্প্যামে সরানো হয়েছে</item>
+    </plurals>
+    <plurals name="undo_block">
+        <item quantity="one">ব্লক করা হয়েছে</item>
+        <item quantity="other">%1$dটি ব্লক করা হয়েছে</item>
+    </plurals>
+    <plurals name="undo_move">
+        <item quantity="one">সরানো হয়েছে</item>
+        <item quantity="other">%1$dটি সরানো হয়েছে</item>
+    </plurals>
+    <plurals name="undo_read">
+        <item quantity="one">পড়া হয়েছে</item>
+        <item quantity="other">%1$dটি পড়া হয়েছে</item>
+    </plurals>
+    <plurals name="undo_ignored">
+        <item quantity="one">উপেক্ষা করা হয়েছে</item>
+        <item quantity="other">%1$dটি উপেক্ষা করা হয়েছে</item>
+    </plurals>
+    <plurals name="undo_pin">
+        <item quantity="one">পিন বদলানো হয়েছে</item>
+        <item quantity="other">%1$dটি পিন বদলানো হয়েছে</item>
+    </plurals>
+    <plurals name="undo_mute">
+        <item quantity="one">মিউট বদলানো হয়েছে</item>
+        <item quantity="other">%1$dটি মিউট বদলানো হয়েছে</item>
+    </plurals>
+    <plurals name="undo_reminder_done">
+        <item quantity="one">রিমাইন্ডারের কাজ হয়ে গেছে</item>
+        <item quantity="other">%1$dটি রিমাইন্ডারের কাজ হয়ে গেছে</item>
+    </plurals>
+    <plurals name="undo_send">
+        <item quantity="one">পাঠানো হচ্ছে…</item>
+        <item quantity="other">%1$dটি পাঠানো হচ্ছে…</item>
+    </plurals>
+</resources>

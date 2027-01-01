@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- CONNECT_GOOGLE_DRIVE | Blue | add_to_drive | Material Symbols Rounded, Apache-2.0 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="30dp"
+    android:height="30dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960">
+    <path android:pathData="M614.4,0C735.37,0 795.86,0 842.06,23.54C882.7,44.25 915.75,77.3 936.46,117.94C960,164.14 960,224.63 960,345.6L960,614.4C960,735.37 960,795.86 936.46,842.06C915.75,882.7 882.7,915.75 842.06,936.46C795.86,960 735.37,960 614.4,960L345.6,960C224.63,960 164.14,960 117.94,936.46C77.3,915.75 44.25,882.7 23.54,842.06C0,795.86 0,735.37 0,614.4L0,345.6C0,224.63 0,164.14 23.54,117.94C44.25,77.3 77.3,44.25 117.94,23.54C164.14,0 224.63,0 345.6,0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="480" android:startY="0"
+                android:endX="480" android:endY="960"
+                android:startColor="#FF1A87FF"
+                android:endColor="#FF0070EB" />
+        </aapt:attr>
+    </path>
+    <group android:scaleX="0.75" android:scaleY="0.75" android:translateX="120" android:translateY="840">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M262.8-114.02q-48.84 0-90.87-24.05-42.04-24.06-66.09-66.3-24.06-42-24.68-89.55-.62-47.56 24.34-89.28l36.89-62.73h185.5l192.2 331.91H262.8Zm-80.63-400.05L323.7-756.59q24.71-41.95 65.91-65.79 41.19-23.84 89.89-23.84t89.77 23.84q41.08 23.84 65.8 65.79l49.13 82.98-91.63 159.54h-410.4Zm559.26 360.05h-87.6q-13.71 0-23.05-9.27-9.35-9.28-9.35-23.06t9.35-23q9.34-9.22 23.05-9.22h87.6v-87.6q0-13.71 9.4-23.05 9.39-9.35 23.17-9.35 13.78 0 23 9.35 9.22 9.34 9.22 23.05v87.6h87.61q13.7 0 23.05 9.4 9.34 9.39 9.34 23.17 0 13.78-9.34 22.88-9.35 9.1-23.05 9.1h-87.61v87.85q0 13.7-9.4 22.93-9.39 9.22-23.17 9.22-13.78 0-23-9.22-9.22-9.23-9.22-22.93v-87.85ZM592.46-379.91l131.28-226.57 91.91 159.11q-60.76-8.96-119 7.85-58.24 16.8-104.19 59.61Z" />
+    </group>
+</vector>

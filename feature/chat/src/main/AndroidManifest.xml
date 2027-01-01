@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- For the fingerprint, face or PIN that opens a lock. -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+
+    <!-- "Read aloud" speaks with the voice of the phone. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <application>
+        <!-- Hands a new photo or contact card to the camera and to the message sender. Nothing else is shared. -->
+        <provider
+            android:name="com.dhananjaytech.messages.chat.write.ChatFiles"
+            android:authorities="${applicationId}.chat.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/chat_files" />
+        </provider>
+    </application>
+</manifest>

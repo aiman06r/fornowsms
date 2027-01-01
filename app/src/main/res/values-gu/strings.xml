@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="settings_not_stored">ફોન ભરાઈ ગયો છે. તમારા ફેરફાર સેવ કરવા જગ્યા ખાલી કરો.</string>
+    <string name="update_there">નવું અપડેટ ઉપલબ્ધ છે</string>
+    <string name="update_now">અપડેટ કરો</string>
+    <string name="update_later">પછીથી</string>
+    <string name="update_ready">અપડેટ ડાઉનલોડ થઈ ગયું છે</string>
+    <string name="update_restart">અપડેટ કરવા ફરી શરૂ કરો</string>
+    <plurals name="undo_done">
+        <item quantity="one">થઈ ગયું</item>
+        <item quantity="other">થઈ ગયું</item>
+    </plurals>
+    <plurals name="undo_archive">
+        <item quantity="one">આર્કાઇવ કર્યું</item>
+        <item quantity="other">%1$d આર્કાઇવ કર્યા</item>
+    </plurals>
+    <plurals name="undo_delete">
+        <item quantity="one">ડિલીટ કર્યું</item>
+        <item quantity="other">%1$d ડિલીટ કર્યા</item>
+    </plurals>
+    <plurals name="undo_spam">
+        <item quantity="one">સ્પામમાં ખસેડ્યું</item>
+        <item quantity="other">%1$d સ્પામમાં ખસેડ્યા</item>
+    </plurals>
+    <plurals name="undo_block">
+        <item quantity="one">બ્લૉક કર્યું</item>
+        <item quantity="other">%1$d બ્લૉક કર્યા</item>
+    </plurals>
+    <plurals name="undo_move">
+        <item quantity="one">ખસેડ્યું</item>
+        <item quantity="other">%1$d ખસેડ્યા</item>
+    </plurals>
+    <plurals name="undo_read">
+        <item quantity="one">વાંચેલું કર્યું</item>
+        <item quantity="other">%1$d વાંચેલા કર્યા</item>
+    </plurals>
+    <plurals name="undo_ignored">
+        <item quantity="one">અવગણ્યું</item>
+        <item quantity="other">%1$d અવગણ્યા</item>
+    </plurals>
+    <plurals name="undo_pin">
+        <item quantity="one">પિનમાં ફેરફાર થયો</item>
+        <item quantity="other">%1$d ચૅટના પિનમાં ફેરફાર થયો</item>
+    </plurals>
+    <plurals name="undo_mute">
+        <item quantity="one">મ્યૂટમાં ફેરફાર થયો</item>
+        <item quantity="other">%1$d ચૅટના મ્યૂટમાં ફેરફાર થયો</item>
+    </plurals>
+    <plurals name="undo_reminder_done">
+        <item quantity="one">રિમાઇન્ડર પૂરું થયું</item>
+        <item quantity="other">%1$d રિમાઇન્ડર પૂરાં થયાં</item>
+    </plurals>
+    <plurals name="undo_send">
+        <item quantity="one">મોકલાય છે…</item>
+        <item quantity="other">%1$d મોકલાય છે…</item>
+    </plurals>
+</resources>

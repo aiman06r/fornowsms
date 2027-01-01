@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The only place with the name of the app. docs/build/NAME.md says how to change it. -->
+<resources>
+    <string name="app_name" translatable="false">Taar</string>
+</resources>

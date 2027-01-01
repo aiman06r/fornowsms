@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="start_step">%2$d पैकी पायरी %1$d</string>
+    <string name="start_continue">पुढे सुरू ठेवा</string>
+    <string name="start_skip">वगळा</string>
+    <string name="start_ok">ठीक आहे</string>
+    <string name="start_language_phone">फोनची भाषा</string>
+    <string name="start_title_pockets">प्रत्येक SMS आपल्या जागी</string>
+    <string name="start_private">तुमचे SMS याच फोनवर नीट लावले जातात</string>
+    <string name="start_begin">सुरू करा</string>
+    <string name="start_tab_school">शाळा</string>
+    <string name="start_fact_paid">−₹1,856</string>
+    <string name="start_fact_due">28 डिसें</string>
+    <string name="start_fact_train">7:15 AM</string>
+    <string name="start_fact_order">7 PM पर्यंत</string>
+    <string name="start_fact_offer">60% सूट</string>
+    <string name="start_fact_school">4 जाने</string>
+    <string name="start_title_compare">जुने SMS सोबत येतात</string>
+    <string name="start_from_other">आधी</string>
+    <string name="start_from_organizer_ask">SMS Organizer मधून येत आहात?</string>
+    <string name="start_compare">आधीचे आणि नंतरचे यांची तुलना करा</string>
+    <string name="start_compare_state">%2$d पैकी %1$d नीट लावले</string>
+    <string name="start_sorted_train">डेक्कन क्वीन</string>
+    <string name="start_sorted_food">Swiggy</string>
+    <string name="start_sorted_power_fact">28 डिसें पर्यंत भरा</string>
+    <string name="start_sorted_salary_fact">+₹92,500</string>
+    <string name="start_not_moved">स्टार, फोल्डर, रिमाइंडर</string>
+    <string name="start_not_moved_value">सोबत येत नाहीत</string>
+    <string name="start_drive_only">जुने SMS फक्त Google Drive मध्ये आहेत?</string>
+    <string name="start_drive_by">17 जाने पर्यंत परत आणा</string>
+    <string name="start_rcs_row">RCS चॅट</string>
+    <string name="start_rcs_row_value">आधी बंद करा</string>
+    <string name="start_organizer_title">SMS Organizer मधून</string>
+    <string name="start_drive_text">तो बॅकअप फक्त SMS Organizer उघडू शकते. ते ॲप 17 जानेवारी 2027 रोजी बंद होण्यापूर्वी तो आधी तिथे परत आणा. मग मेसेज इथे दिसतील.</string>
+    <string name="start_rcs_title">आधी RCS बंद करा</string>
+    <string-array name="start_rcs_steps">
+        <item>Google Messages मध्ये वर उजवीकडे तुमच्या फोटोवर टॅप करा</item>
+        <item>मेसेज सेटिंग्ज उघडा, मग RCS चॅट उघडा</item>
+        <item>RCS चॅट बंद करा</item>
+    </string-array>
+    <string name="start_rcs_text">नाहीतर काही उत्तरे या ॲपमध्ये कदाचित येणार नाहीत.</string>
+    <string name="start_rcs_open">Google Messages उघडा</string>
+    <string name="start_title_look">तुमच्या आवडीप्रमाणे</string>
+    <string name="start_colour_amber">ॲम्बर</string>
+    <string name="start_colour_rose">गुलाबी</string>
+    <string name="start_colour_graphite">गडद राखाडी</string>
+    <string name="start_sim_name">SIM %1$d चे नाव</string>
+    <string name="start_sim_colour">SIM %1$d चा रंग बदला</string>
+    <string name="start_preview">तुमच्या इनबॉक्सचा प्रीव्ह्यू</string>
+    <string name="start_mini_person">आई</string>
+    <string name="start_mini_person_text">1 पर्यंत पोहोच, सगळे येत आहेत</string>
+    <string name="start_mini_person_time">9:32 AM</string>
+    <string name="start_mini_bank_text">DMart ला दिले</string>
+    <string name="start_mini_bank_time">9:18 AM</string>
+    <string name="start_mini_power_text">28 डिसें पर्यंत भरा, 3 दिवस बाकी</string>
+    <string name="start_mini_power_time">8:55 AM</string>
+    <string name="start_mini_power_amount">₹2,084</string>
+    <string name="start_mini_ask">केक आणशील का?</string>
+    <string name="start_mini_order_time">8:40 AM</string>
+    <string name="start_mini_train_text">डेक्कन क्वीन, उद्या</string>
+    <string name="start_mini_train_time">8:12 AM</string>
+    <string name="start_banner_notify">आईचा नवीन SMS</string>
+    <string name="start_banner_battery">फोन स्लीपमध्ये असताना आला</string>
+    <string name="start_contacts_title">तुमच्या संपर्कांची नावे दाखवा</string>
+    <string name="start_contacts_allow">संपर्क पाहण्याची अनुमती द्या</string>
+    <string name="start_notify_title">SMS आला की कळेल</string>
+    <string name="start_battery_title">फोन स्लीपमध्ये असतानाही SMS मिळवा</string>
+    <string name="start_restricted_title">प्रतिबंधित सेटिंग्जना अनुमती द्या</string>
+    <string-array name="start_restricted_steps">
+        <item>ॲपची माहिती उघडा</item>
+        <item>वर उजवीकडे ⋮ वर टॅप करा</item>
+        <item>“प्रतिबंधित सेटिंग्जना अनुमती द्या” वर टॅप करा</item>
+    </string-array>
+    <string name="start_restricted_open">ॲपची माहिती उघडा</string>
+    <string name="start_numbered">%1$d. %2$s</string>
+    <string name="start_import_done">सर्व नीट लावले</string>
+    <string name="start_import_count">%2$s पैकी %1$s</string>
+    <string name="start_import_spoken">%2$s पैकी %1$s SMS नीट लावले</string>
+    <string name="start_open_inbox">इनबॉक्स उघडा</string>
+    <string name="start_restore_where">तुमचे बॅकअप Documents &gt; Messages मध्ये आहेत. सर्वात नवीन फाइल निवडा.</string>
+    <string name="start_restore_found">%2$s मधील %1$s SMS, %3$s</string>
+    <string name="start_restore_new">%1$s अजून या फोनवर नाहीत</string>
+    <string name="start_restore_none_new">ते सर्व आधीच या फोनवर आहेत</string>
+    <string name="start_restore_incomplete">काही फोटो वाचता आले नाहीत</string>
+    <string name="start_restore_other">दुसरी फाइल निवडा</string>
+    <string name="start_restore_wrong">त्याने बॅकअप उघडला नाही</string>
+    <string name="start_restore_bad">ही फाइल या ॲपचा बॅकअप नाही</string>
+    <string name="start_restore_newer">हा बॅकअप ॲपच्या नवीन आवृत्तीने घेतला आहे. आधी ॲप अपडेट करा.</string>
+    <string name="start_restore_failed">बॅकअप परत आणता आला नाही</string>
+    <string name="start_restoring_title">तुमचे SMS परत आणत आहे</string>
+</resources>

@@ -1,0 +1,110 @@
+# More wordings for the practice exam. The columns are those of reminders.txt. All messages are invented.
+
+## Bills, dues and renewals
+BILL 2027-01-06|?|1240|?|VM-TPDDLS-S|Dear Consumer, e-bill for CA 60012345678 dt 23-12-2026 amt Rs.1240.00 is due by 06-01-2027. Pay online and win assured gifts. TPDDL
+BILL 2027-01-04|?|649|?|AD-ACTFIB-S|Hi! Your ACT Fibernet invoice of Rs. 649.00 is here. Kindly pay by 04 Jan 2027 to enjoy uninterrupted service.
+BILL 2026-12-31|?|2360|?|VM-PMCTAX-G|PMC: Property tax of Rs. 2360 for property O/A/12/00123 is pending. Pay before 31-12-2026 and get 5% rebate.
+BILL 2027-01-05|Education|22000|?|AX-VIDYAN-S|Dear Parent, 3rd installment of school fees Rs 22,000 for Aarav (Std 5) to be paid by 05/01/2027. Ignore if paid.|C
+~BILL 2026-12-31|?|399|?|JM-JIOINF-S|Your Jio plan of Rs 399 expires on 31-Dec-26. Recharge now to keep your unlimited benefits.
+BILL 2027-01-03|EMI/Loan|3210|?|AX-HOMCRD-S|Home Credit: aapki EMI Rs 3210 ki last date 03-01-2027 hai. Samay par bhugtan karein aur late fee se bachein.
+INSURANCE 2027-01-02|?|8450|?|VM-ACKOIN-S|Your car insurance for MH12XX0001 expires on 02 Jan 2027. Renew at Rs 8,450 today and save up to 20%.
+CARD 2027-01-11|?|18240.50|?|VM-KOTAKB-S|Statement for Kotak Credit Card x7788 is generated. TAD Rs 18,240.50, MAD Rs 912.03, payable by 11-Jan-2027. Convert to EMI at 1.2% p.m.
+BILL 2026-12-28|?|520|?|AX-NMMCWT-G|Water bill no 7781 of Rs 520 is overdue. Clear it by 28 Dec to avoid disconnection.
+BILL 2027-01-01|Rent|15500|?|AX-NOBRKR-S|Your rent of Rs 15,500 is due on 1 Jan. Pay by credit card and earn reward points.
+~BILL 2026-12-29|?|1180|?|VM-HDFCBK-S|Autopay alert: Rs 1,180.00 for TORRENT POWER will be debited from A/c XX2204 on 29-12-2026. Maintain balance.
+BILL 2027-01-10|?|2150|?|AX-MYGATE-S|Maintenance invoice for flat B-1204, Jan 2027: Rs 2,150. Please pay on or before 10th January.
+BILL 2027-01-08|?|1330|?|VM-MSEDCL-S|महावितरण: आपले वीज बिल रु. 1330 असून देय दिनांक 08-01-2027 आहे. वेळेत भरणा करा.
+BILL 2027-01-07|?|870|?|VM-BSESRP-S|आपका बिजली बिल ₹870 है। अंतिम तिथि 07-01-2027 है। कृपया समय पर भुगतान करें।
+
+## Paid already
+-|?|1240|?|VM-TPDDLS-S|Thank you! We have received Rs.1240.00 for CA 60012345678 on 24-12-2026. Next bill will be generated on 22-01-2027. TPDDL
+-|?|3210|?|AX-HOMCRD-S|Home Credit: Aapki EMI Rs 3210 mil gayi hai. Agli EMI 03-02-2027 ko hai. Dhanyavaad.
+-|?|649|?|AD-ACTFIB-S|Payment of Rs. 649.00 against your ACT invoice is successful. Receipt no 77123.
+-|?|?|?|VM-LICIND-S|Dear Policyholder, premium for policy 88xxxx12 is received. Next premium falls due on 28-06-2027.
+-|?|22000|?|AX-VIDYAN-S|Fee receipt: Rs 22,000 received for Aarav, Std 5. Term 4 fees open in April.
+
+## Offers that look like bills
+-|?|?|?|VM-HDFCBK-P|Your Diwali purchases can be paid in EMIs! Convert Rs 34,500 now, EMI from Rs 3,066. Valid till 30-12-2026.
+-|?|?|?|AX-BAJAJF-P|Buy the latest phone, pay just Rs 1,667 per month. Zero down payment. Visit us before 31 Dec.
+-|?|?|?|VM-AIRTEL-P|Upgrade alert! Get Airtel Xstream at Rs 599 per month with 22 OTTs. Installation free till 31 Dec.
+-|?|?|?|VM-CREDIN-P|Pay your rent on CRED before 1 Jan and get Rs 500 cashback on your first payment.
+-|?|?|?|AX-TATAIG-P|Medical costs are rising. Cover your family for Rs 10 lakh from Rs 21 a day. Premium goes up on 1 Jan.
+-|?|?|?|AX-ALLENS-P|Admissions 2027-28: scholarship test on 10 Jan. Pay Rs 99 to register by 5 Jan.
+-|?|?|?|VM-LICIND-P|Last few days! Buy LIC New Jeevan plan, premium only Rs 1,200 per month, before 31-12-2026.
+-|?|?|?|VM-PAYTMB-P|Pay electricity bill of Rs 500 or more and get Rs 50 back. Offer till 5 Jan.
+-|?|?|?|AX-CULTFT-P|New year, new you! Cult membership at 40% less. Rs 9,990 for a year. Ends 2 Jan.
+-|?|?|?|AX-KISSHT-P|Paise ki zaroorat? Rs 50,000 ka loan 5 minute me. EMI sirf Rs 2,150. Aaj hi apply karein.
+
+## Notices
+-|?|?|?|VM-MSEDCL-S|Power supply will be off on 29-12-2026 from 10 am to 2 pm in your area for maintenance work. MSEDCL
+-|?|?|?|VM-SBIINB-S|SBI YONO will not be available on 28-12-2026 from 1 am to 4 am due to maintenance.
+-|?|?|?|AX-HDFCBK-S|HDFC Bank branches will remain closed on 26-12-2026 and 27-12-2026.
+-|?|?|?|VM-UIDAIG-G|Update your Aadhaar documents free of cost till 14 June 2027 on the myAadhaar portal.
+-|?|?|?|AX-ICICIT-S|Your Debit Card XX1122 expires on 31-01-2027. A new card is sent to your address.
+-|?|?|?|AX-EPFOHO-G|Your EPF passbook is updated. Employer contribution of Rs 1,800 for Nov 2026 is credited.
+-|?|?|?|VM-INCTAX-G|Last date to file belated ITR for AY 2026-27 is 31-12-2026. Ignore if filed. Income Tax Dept
+-|?|?|?|AX-VIDYAN-S|School will remain closed from 26-12-2026 to 01-01-2027 for winter vacation.
+
+## Visits and bookings
+DOCTOR 2026-12-29T11:15|Health|-|-|AX-RUBYHC-S|Ruby Hall Clinic: your consultation with Dr Neela Shah is booked for 29-Dec-2026 at 11:15 AM. Report 15 min early.
+DOCTOR 2026-12-30T10:30|Health|-|-|AX-RUBYHC-S|Your appointment with Dr Neela Shah on 29 Dec has been rescheduled to 30 Dec at 10:30 AM.
+-|Health|-|-|AX-RUBYHC-S|Dr Neela Shah is not available on 29 Dec. Your appointment stands cancelled. Please call to book again.
+DOCTOR 2026-12-27T08:00|Health|-|-|AX-REDCLF-S|Redcliffe Labs: home sample collection is confirmed for 27 Dec, 8:00 AM. Keep 10 hours fasting.
+-|Health|-|-|AX-REDCLF-S|Your blood test reports of 24-12-2026 are ready. View them in the app.
+~EVENT 2026-12-28T20:30|Food|-|-|AX-EZDINR-S|Table for 4 at Spice Verandah is confirmed on 28 Dec 2026, 8:30 PM. Show this SMS at the entrance.
+~EVENT 2026-12-29|?|?|?|AX-URBNCL-S|Urban Company: your AC service is scheduled on 29 Dec between 2 PM and 4 PM.
+FILM 2026-12-27T18:45|Entertainment|-|-|AX-BMSHOW-S|Booking confirmed! Kaveri Nights, 27 Dec 2026, 6:45 PM, PVR Phoenix, Screen 4, Seats F7, F8. ID WXYZ123.
+-|?|-|-|AX-BMSHOW-P|Kaveri Nights releases this Friday! Book your seats from Rs 149.
+-|?|-|-|AX-RUBYHC-S|Free eye check-up camp on 3 Jan 2027, 9 am to 1 pm at Ruby Hall Clinic. All are welcome.
+
+## Parcels and journeys
+~PARCEL 2026-12-27|?|?|-|VM-DELHVR-S|Your Nykaa package 14455667788 will be delivered by 27 Dec. Track: https://delhivery.example/t
+-|?|?|-|VM-DELHVR-S|Package 14455667788 has been handed over to you on 24 Dec. Tell us how we did.
+-|?|?|-|AX-MYNTRA-S|Your return for order 7781 is picked up. Refund of Rs 899 will be processed by 30 Dec.
+-|?|?|-|AX-AMAZON-S|Return window for your item closes on 30 Dec. Start a return in Your Orders.
+-|?|?|-|AX-CROMAS-S|The extended warranty of your TV ends on 15-01-2027. Extend it for Rs 1,499.
+TRAIN 2026-12-31T06:10|?|?|-|AX-IRCTCI-S|PNR 0000000456, Train 12123, DOJ 31-12-2026, CSMT-PUNE, Dep 06:10, S5 32, CNF. Fare Rs 315.
+BUS 2026-12-28T22:00|?|?|-|AX-REDBUS-S|Your bus from Pune to Goa leaves on 28 Dec 2026 at 10:00 PM from Swargate. Seat L4. TIN TS88120331.
+-|?|?|-|AX-REDBUS-S|Pune to Goa buses from Rs 499 this new year. Travel till 5 Jan. Code NY27.
+-|?|?|-|AX-IRCTCI-S|How was your journey on train 12123 on 24-12-2026? Rate cleanliness and food.
+
+## A second round: bills
+BILL 2027-01-09|?|1764|?|VM-VICARE-S|Vi postpaid: bill of Rs 1764.00 for 90000 01234 is generated on 25-12-2026. Pay by 09-01-2027 to avoid late fee.
+CARD 2027-01-04|?|7120|?|VM-AXISBK-S|Reminder! Payment for Axis Bank Credit Card XX9012 is due on 04-01-2027. Total amount due: INR 7120, min amount due: INR 356. Ignore if paid.
+BILL 2027-01-02|?|905|?|AD-TPWODL-S|Bijli bill Rs 905 baki hai. 02-01-2027 se pehle jama karein, nahi to connection kat jayega. TPWODL
+BILL 2026-12-30|?|1500|?|AX-SMTTUT-S|Dear parent, December tuition fee of Rs 1,500 is still pending. Kindly pay by 30 Dec. Smart Tutorials
+~BILL 2026-12-29|?|2500|?|VM-GROWWW-S|Your SIP of Rs 2,500 in Nova Flexi Cap Fund will be deducted on 29 Dec 2026. Please keep sufficient balance.
+BILL 2027-01-05|EMI/Loan|6730|?|VM-HDBFSL-S|Dear customer, EMI of Rs. 6730/- for loan a/c 5567xxxx is due on 05/01/2027. Keep your bank account funded. HDB Financial
+BILL 2026-12-31|?|300|?|AX-LIBRRY-S|City Library: your membership ends on 31 Dec 2026. Renewal fee Rs 300. Please renew to keep borrowing.
+INSURANCE 2027-01-15|?|11200|?|VM-LICIND-S|LIC: premium of Rs 11,200 under policy no 88xxxx12 is due on 15-01-2027. Pay online at licindia.in
+BILL 2027-01-06|?|1105|?|VM-MNGLGS-S|MNGL: गॅस बिल रु. 1105, शेवटची तारीख 06-01-2027. कृपया वेळेत भरा.
+
+## A second round: nothing to pay
+-|?|1764|?|VM-VICARE-S|Hi! Payment of Rs 1764 for your Vi number 90000 01234 has been received. Thank you for paying on time.
+-|?|?|?|VM-VICARE-P|Hello! Port to Vi postpaid at only Rs 451 a month and enjoy 3 months of Prime. Ends 31-12-2026.
+-|?|?|?|AX-CRDPRO-P|You are eligible for a lifetime free credit card with a limit of Rs 3,00,000. Apply before 30 Dec.
+-|?|?|?|AX-SLICEP-P|Need cash before the new year? Borrow Rs 20,000 and repay Rs 3,600 per month. Offer ends 31 Dec.
+-|?|?|?|AX-ZEPTOW-P|Your Rs 150 free cash is waiting! Order above Rs 499 before 27 Dec to use it.
+-|?|?|?|AX-DECATH-P|End of season sale till 10 Jan. Cycles from Rs 6,999, easy EMI on all cards.
+-|?|?|?|VM-SBICRD-S|Your request to convert Rs 12,000 into 6 EMIs is accepted. The EMI will show in your next statement.
+-|?|?|?|VM-HDFCBK-S|Interest rate on your home loan is revised from 8.50% to 8.25% with effect from 01-01-2027.
+-|?|?|?|VM-AXISBK-S|Annual charges of Rs 500 on card XX9012 are reversed as you requested.
+-|?|?|?|AX-ADANIE-S|Meter reading for your connection will be taken on 28-12-2026. Please keep the meter accessible.
+-|?|?|?|VM-NPCIBH-S|UPI AutoPay mandate of up to Rs 1,000 for Nova Music is created on 25-12-2026. You can cancel it at any time.
+-|?|?|?|AX-CLSTCH-S|Class 5 maths test on 4 Jan and science test on 6 Jan. Syllabus is in the school app.
+-|?|?|?|AX-PNBSMS-S|Dear customer, submit your life certificate before 31-12-2026 to continue your pension.
+-|?|?|?|VM-FKARTX-P|Big Bachat Days end on 28 Dec! TVs from Rs 7,999, washing machines at Rs 399 per month.
+
+## A second round: visits, parcels, journeys
+DOCTOR 2027-01-04T17:30|Health|-|-|AX-SMILED-S|Smile Dental Clinic: reminder of your appointment on 4 Jan 2027 at 5:30 PM with Dr Vikas Patil.
+-|Health|-|-|AX-SMILED-S|Thank you for visiting Smile Dental Clinic on 24 Dec. Please rate your visit.
+-|?|-|-|AX-SMILED-P|Teeth whitening at Rs 1,999 till 31 Dec. Book an appointment today.
+DOCTOR 2026-12-28T09:00|Health|-|-|AX-COWINR-G|Your child's vaccination appointment is confirmed for 28-12-2026, 9:00 AM at City Health Centre.
+~EVENT 2026-12-30T11:00|?|-|-|AX-HYUNDI-S|Your car service is booked for 30 Dec 2026, 11:00 AM at Nova Motors.
+-|?|-|-|AX-HYUNDI-S|Your car is due for its free service. Book a slot on the app before 15 Jan.
+~PARCEL 2026-12-26|?|?|-|AX-FKARTE-S|Arriving tomorrow: your Flipkart order with Nova Mixer. Pay Rs 1,849 on delivery.
+-|?|?|-|AX-FKARTE-S|Delivered! Your Flipkart order with Nova Mixer reached you today. Happy with it? Leave a review.
+-|?|?|-|AX-FKARTE-S|Your order with Nova Mixer is cancelled as you asked. Refund of Rs 1,849 will reach your bank by 30 Dec.
+FLIGHT 2027-01-02T14:20|?|?|-|AX-INDIGO-S|Your IndiGo flight 6E 5312 BOM-DEL on 02 Jan 2027 departs at 14:20. PNR A1B2C3. Web check-in is open.
+-|?|?|-|AX-INDIGO-P|IndiGo sale! Fly Mumbai to Delhi from Rs 1,999. Book by 31 Dec for travel till 30 Jan.
+-|?|?|-|AX-INDIGO-S|We hope you enjoyed flight 6E 5312. Share your feedback at goindigo.in

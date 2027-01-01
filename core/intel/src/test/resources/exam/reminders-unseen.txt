@@ -1,0 +1,113 @@
+# Invented SMS, the honest check of reminders.txt: written before the first repair, and read for the first time after the last one.
+# Same columns as reminders.txt. Received on Friday 25 December 2026, 09:41 in India.
+## Bills
+BILL 2027-01-11|-|1684|KSEB|VM-KSEBLT-S|KSEB: Con# 1155667788 bill Rs 1684 dtd 22-Dec-26. Pay before 11-Jan-27 without surcharge. DC date 21-Jan-27.
+BILL 2026-12-30|-|2999|Airtel|AX-AIRTEL-S|Your Airtel Black bill is generated for Rs 2,999. Kindly clear it by 30th Dec 2026 to keep all your services active.
+BILL 2027-01-02|-|428|MTNL|BP-MTNLIN-S|MTNL Tel 022-00001234 bill dated 12/12/2026 Rs.428 payable by 02/01/2027. Please ignore if paid already.
+BILL 2026-12-24|-|1322|DHBVN|AD-DHBVNL-S|DHBVN: Bill of Rs. 1322 for A/c 4455667788 was due on 24-12-2026. Supply may be disconnected any time. Pay today.
+BILL 2027-01-14|-|512|Indraprastha Gas|VM-IGLGAS-S|IGL PNG bill: BP 700033221, amount Rs 512, due on 14 Jan 2027. Read your meter and send the reading before 05 Jan 2027.
+BILL 2027-01-20|-|1840|BWSSB|VK-BWSSBK-G|BWSSB water & sewerage charges Rs 1840 for RR W-22011 for Nov-Dec 2026. Last date for payment is 20-01-2027.
+BILL 2026-12-28|-|707|Hathway|VM-HATHWY-S|Your internet subscription with Hathway expires in 3 days. Renewal amount: Rs 707. Pay to avoid disconnection.|N
+CARD 2027-01-07|-|61890|Axis Bank Credit Card|JD-AXISBK-S|Axis Bank Credit Card no. XX8812 statement for Dec 2026: Total Payment Due INR 61890.00 Dr., Minimum Payment Due INR 3094.50 Dr., Payment Due Date 07-01-2027.
+CARD 2027-01-03|-|4475|IndusInd Bank Credit Card|VM-INDUSB-S|IndusInd Bank Credit Card ending 6677: Your statement is ready. Amt due Rs 4,475.00; Min amt Rs 224.00; Due by 03-Jan-27.|K
+CARD 2026-12-27|-|10300|SBI Card|AX-SBICRD-S|Friendly reminder: Rs 10,300 is due on your SBI Card ending 4431 on 27 Dec 2026. You may pay a minimum of Rs 515.
+CARD 2027-01-15|-|2260|Federal Bank Credit Card|VM-FEDBNK-S|Your Federal Bank credit card XX1199 bill of Rs 2,260 is generated on 24/12/2026. MAD Rs 113. Due date 15/01/2027.
+BILL 2027-01-05|EMI/Loan|6999|Home Credit|VM-HOMECR-S|Home Credit: Aapki EMI Rs 6999 ka bhugtan 05-01-2027 tak karein. Loan no 3300112233. Late fee se bachein.
+BILL 2026-12-28|EMI/Loan|2310|KreditBee|AX-KRTBEE-S|Your KreditBee EMI of Rs 2310 is due in 3 days. Pay early to improve your credit score.
+BILL 2027-01-03|EMI/Loan|9125|Shriram Finance|VK-SHRIRM-S|Shriram Finance: vehicle loan instalment Rs 9125 due 03/01/2027 for agreement PU0099. Overdue charges Rs 0.
+INSURANCE 2027-01-06|-|3275|SBI Life|VM-SBILIF-S|SBI Life policy 1K0099887: renewal premium of Rs 3,275 is due on 06/01/2027. Pay on time to keep your life cover.
+INSURANCE 2026-12-31|?|2890|?|VM-DIGITG-S|Your two wheeler insurance policy D0099 ends on 31 December 2026. Pay Rs 2,890 to renew it and stay covered.
+BILL 2027-01-08|Education|32000|?|VK-ORCINT-S|Orchid International School: Fee for Quarter 4 Rs 32,000 is payable by 08 Jan 2027. A fine of Rs 50 a day applies later.
+BILL 2026-12-29|Education|1750|?|AX-MUSACD-S|Your child's music class fee Rs 1750 for January is pending. Please pay before 29-12-2026. Sur Academy
+BILL 2027-01-05|Rent|4200|?|VK-GRNSOC-S|Green Meadows Society: maintenance for Q4 Rs 4,200, due 5 Jan 2027. Interest of 21% p.a. on late payment.
+BILL -|-|1500|-|VK-BTPTRF-G|Your vehicle KA01XX0002 has 2 pending traffic fines of total Rs 1500. Pay on the Bengaluru Traffic Police site.|NAT
+BILL 2026-12-29|Recharge|?|BSNL|BP-BSNLPR-S|Your BSNL plan validity ends on 29-12-2026. Recharge with STV 197 for Rs 197 to keep getting calls.
+BILL 2026-12-27|Recharge|?|Airtel|VM-AIRTEL-S|2 days left! Your Airtel pack on 90000 04321 gets over on 27 Dec 26. Recharge with Rs 379 on Airtel Thanks app.
+BILL 2026-12-31|-|1735|?|VM-MPPKVV-S|आपके विद्युत कनेक्शन N3344 का बिल राशि रु 1735 है। भुगतान की अंतिम तिथि 31-12-2026 है।
+BILL 2027-01-05|EMI/Loan|5600|?|VM-BAJAJF-S|आपकी लोन EMI ₹5,600 की देय तिथि 05-01-2027 है। कृपया खाते में पर्याप्त बैलेंस रखें। बजाज फाइनेंस
+BILL 2027-01-09|-|540|?|VK-PMCWTR-G|पाणीपट्टी बिल रु. 540 भरण्याची अंतिम तारीख 09-01-2027 आहे. पुणे महानगरपालिका
+BILL 2027-01-08|?|999|?|VM-NWSPPR-S|Your newspaper subscription bill Rs 999 for Jan-Dec 2027 is due by 08-01-2027. Pay your local agent.
+## Paid, planned or moved
+-|-|1684|KSEB|VM-KSEBLT-S|KSEB: Payment of Rs 1684 for Con# 1155667788 is received on 24-12-2026. Receipt KS99120. Thank you.
+-|?|61890|?|JD-AXISBK-S|Thank you for the payment of INR 61890.00 towards your Axis Bank Credit Card XX8812 on 23-12-26.
+-|Bills|707|Hathway|VM-ICICIT-T|INR 707.00 spent on ICICI Bank Card XX7003 on 24-Dec-26 at HATHWAY. Avl Limit: INR 80,410.00.
+-|EMI/Loan|2310|KreditBee|AX-KRTBEE-S|EMI of Rs 2310 received successfully for your KreditBee loan. Next EMI is on 28-01-2027.|F
+-|Education|32000|?|VK-ORCINT-S|Orchid International School: We thank you for the payment of Rs 32,000 towards Quarter 4 fee on 22-12-2026.
+~BILL 2026-12-27|Subscriptions|199|?|VM-AXISBK-S|Rs 199.00 will be debited from your Axis Bank a/c XX5567 on 27-12-26 for Google Play subscription under AutoPay.
+~BILL 2027-01-02|?|3000|?|VM-KFINTC-S|Reminder: Your SIP instalment of Rs 3000 in Nippon India Growth Fund will be processed on 02-Jan-2027.
+~BILL 2026-12-28|?|842|?|VM-PHONPE-S|AutoPay for your electricity bill of Rs 842 is set for 28 Dec 2026. The amount will be deducted from your bank account.
+-|Rent|14500|?|VM-SBIUPI-T|A/c X9910 debited by Rs 14500 on 24Dec26 for House Rent Jan 2027. Ref 635833112200. If not you, call 1800111109.
+-|Salary|38500|?|VM-ICICIT-T|ICICI Bank Acct XX7781 credited with salary of Rs 38,500.00 on 24-Dec-26 from Tara Textiles. Avl Bal Rs 51,220.
+## Offers and vouchers
+-|-|-|-|VM-FLPKRT-P|SuperCoins alert! 420 coins expire on 31 Dec 2026. Use them to pay for your next recharge.
+-|-|-|-|AX-ICICIB-P|2,900 ICICI Bank Reward Points worth Rs 725 are due to expire on 31/12/2026. Redeem now on iShop.
+-|-|-|-|VM-TATNEU-P|Your 310 NeuCoins lapse in 4 days. Pay any bill on Tata Neu and use them before 29-12-2026.|SO
+-|-|-|-|JD-BIGBKT-P|Voucher of Rs 200 on your next BigBasket bill above Rs 1500. Valid up to 02-01-2027. Code BB200.
+-|-|-|-|VM-UBERIN-P|Your Rs 60 ride credit runs out on 28 Dec. Book an Uber today.
+-|-|-|-|VM-STRBKS-P|Your Starbucks birthday reward is due to end on 30 December. Visit any store and enjoy a free drink.
+-|-|-|-|AD-MONYVW-P|MoneyView: Loan of Rs 1,20,000 ready for you. Repay with EMI of Rs 5,890. Offer closes on 28/12/2026.
+-|-|-|-|VK-PAISAB-P|Lifetime free credit card with Rs 2,000 welcome voucher. Last date to apply 31 December 2026.
+-|-|-|-|VM-YESBNK-P|Convert Rs 22,500 spent on your YES BANK Credit Card XX8080 to 12 EMIs of Rs 2,041. Convert before 05-01-2027.
+-|-|-|-|AX-MUTHOT-P|Gold loan at just 0.83% per month. Get Rs 6,100 per gram. Offer till 31-12-2026 at your nearest Muthoot branch.
+-|-|-|-|VM-RELDIG-P|Pay just Rs 1,999 a month and take home a new laptop. Offer ends 03 Jan 2027 at Reliance Digital.
+-|-|-|-|TX-KALYAN-P|Zero making charges on gold till 27-12-2026. Pay advance of Rs 5,000 and lock today's rate.|SO
+-|-|-|-|AD-APOPHR-P|Flat 25% off on medicines till 31 Dec 2026. Min bill Rs 800. Use code MED25 on Apollo 247.
+-|-|-|-|VM-PLCYBZ-P|Health cover of Rs 10 lakh from Rs 512 per month. Rates go up on 1 January. Pay now and lock the price.
+-|-|-|-|VM-STDYIQ-P|New batch from 05-01-2027. Pay fee of Rs 1,499 before 31-12-2026 and get test series free.|SO
+-|-|-|-|AX-GOIBIB-P|Hotel stays from Rs 899! Book before 28 Dec, pay at the hotel later.
+-|-|-|-|VM-AIRTEL-P|Upgrade to Airtel postpaid at Rs 449 and enjoy Netflix. First bill free if you switch by 31-12-2026.
+-|-|-|-|VM-PAYTMB-P|Pay your credit card bill on Paytm before the due date and win gold worth Rs 100. Valid till 10 Jan 2027.|SO
+-|-|-|-|VM-JIOINF-P|नए साल का ऑफर! ₹349 के रिचार्ज पर ₹50 कैशबैक। ऑफर 31 दिसंबर 2026 तक।
+-|-|-|-|AX-SHPRSM-P|फक्त 2 दिवस! सर्व साड्यांवर 30% सूट. 27 डिसेंबर 2026 पर्यंत. आजच भेट द्या.
+-|-|-|-|VM-DISHTV-P|Dish TV dhamaka: 3 mahine ka pack Rs 799 mein, saath mein HD free. Offer 31-12-2026 tak.
+## Codes, refunds, failures, balances, requests
+-|-|1684|-|VM-SBIINB-T|OTP 662019 for online payment of Rs 1684.00 to KSEB with SBI Debit Card XX0044. Valid for 5 mins. Do not share.
+-|-|4475|-|VM-CREDIN-S|902211 is your OTP to pay Rs 4,475 credit card bill due on 03 Jan on CRED. Do not share it.
+-|Refund|799|Flipkart|VM-AXISBK-T|INR 799.00 credited to A/c XX5567 on 24-12-26 being refund from FLIPKART. Avl Bal INR 40,911.
+-|?|1120|?|VM-AIRIND-S|Your refund of INR 1120 for booking ZX8PL2 is under process and will be credited by 05-01-2027.
+-|?|320|?|VM-BMSHOW-S|Refund of Rs 320 for your cancelled booking is initiated. It takes 5 to 7 working days.|A
+-|?|2000|?|VM-HDFCBK-S|Your payment of Rs 2000.00 to Lotus Stores via HDFC Bank Card XX4021 was declined on 25-12-26 due to wrong PIN.
+-|-|-|-|VM-CANBNK-S|Canara Bank: A/c XX3004 has balance of Rs 6,440.20 on 24-12-2026. Dial 18004250018 for help.
+-|-|-|-|VM-BOBTXN-S|Balance in your BOB A/c XX1188 has gone below the minimum of Rs 2000. Deposit funds by 31-12-2026 to avoid charges.
+-|?|750|?|VM-PAYTMB-S|Kunal sent you a payment request of Rs 750 on Paytm. It is valid till 27-12-2026. Pay only if you know them.
+-|-|-|-|AX-FASTAG-S|FASTag of KA01XX0002 is about to be blacklisted as the balance is Rs 12. Recharge soon for a smooth journey.
+## Phishing
+-|-|?|?|9000004411|Electricity Dept: Your bill of Rs 870 is not updated in our system. Power cut tonight 10 PM. Contact officer 90000 04411.
+-|-|?|?|9000004412|Your SBI YONO account will be blocked today. Update PAN by 26-12-2026 at https://yono-pan.example/login
+-|-|?|?|9000004413|Your gas connection will be disconnected on 26-12-2026 for unpaid bill of Rs 340. Install the app https://gas-pay.example/g.apk to pay.
+-|-|?|?|9000004414|HDFC credit card due Rs 24,560 last date today. Pay with 50% waiver, call 90000 04414 for settlement link.|F
+-|-|?|?|9000004415|RTO notice: unpaid challan Rs 2,000. Court date 28-12-2026. Pay at https://rto-echallan.example/pay to close the case.
+## Appointments, events, travel, deliveries
+DOCTOR 2026-12-30T16:45|Health|-|-|VM-MANIPL-S|Manipal Hospitals: Your OPD visit with Dr Ishwar is booked on 30-Dec-2026, 04:45 PM. Token no 14.
+DOCTOR 2026-12-27T08:30|Health|-|-|VM-THYROC-S|Thyrocare: Blood sample pickup is confirmed on 27-12-2026 at 8:30 AM. Do not eat for 10 hours before it.
+DOCTOR 2027-01-05T12:00|Health|-|-|VK-PETVET-S|Your dental cleaning appointment is on 5 January 2027 at 12 noon with Dr Lavanya. White Pearl Dental.
+EVENT 2027-01-04T14:00|?|-|-|VK-RTOMAH-G|Your driving test slot is on 04-01-2027 at 2:00 PM at RTO Pune. Carry your learner licence.
+EVENT 2026-12-27T11:00|-|-|-|VM-URBNCL-S|AC service booked with Urban Company on Sunday, 27 Dec at 11:00 AM. Amount payable after service: Rs 599.
+FILM 2026-12-27T18:00|Entertainment|-|-|VM-PVRCIN-S|PVR INOX: Your tickets for Moonlit Road on 27-12-2026, 6:00 PM, Audi 3, seats F11,F12. Booking ID PX88001.
+~EVENT 2027-01-15T11:00|?|-|-|VK-HSGSOC-S|Notice: AGM of Lakeview CHS on 15-01-2027 at 11:00 AM in the club house. Please clear dues before the meeting.|K
+TRAIN 2027-01-02T21:15|-|-|-|VM-IRCTCI-S|PNR 2811223344, Train 17614, Pune to Nanded, 02-01-2027, dep 21:15, SL S5 33 CNF. Have a safe journey.
+FLIGHT 2026-12-29T07:55|-|-|-|VM-AIRIND-S|Air India AI 852 from Pune to Delhi on 29-Dec-2026 will depart at 07:55. Booking ZX8PL2. Reach the airport 2 hours before.
+PARCEL 2026-12-28|-|-|-|VM-DTDCEX-S|DTDC: Consignment P11223344 from Bengaluru is in transit. Expected delivery 28-12-2026.
+PARCEL 2026-12-25|Shopping|899|-|AX-EKARTL-S|Your Flipkart parcel FMPC0011223344 arrives today. Pay Rs 899 in cash or by UPI to the delivery partner.|A
+-|-|-|-|VM-DLHVRY-S|Shipment 14120098700011 was delivered to the security desk on 24-12-2026. Thank you for choosing Delhivery.
+~PARCEL -|Food|-|-|VM-SWIGGY-S|Your order from Spice Lane is picked up by our delivery partner and will reach you by 1:15 PM.
+## Notices
+-|-|-|-|VM-SBIINB-S|SBI branches will be closed on 26-12-2026 and 27-12-2026. Use YONO SBI for your banking needs.
+-|-|-|-|VK-UIDAIN-G|Free update of Aadhaar documents online is open till 14-06-2027. After that a fee of Rs 50 applies.
+-|-|-|-|VM-ZERODH-S|Bonus issue: record date for Tara Steel is 05-01-2027. No action needed. Zerodha|C
+-|-|-|-|VM-AIRTEL-S|From 01-01-2027 the price of your plan changes from Rs 299 to Rs 319. Your current pack is not affected.
+-|-|-|-|VM-HDFCBK-S|Your HDFC Bank Debit Card XX2204 expires on 31-12-2026. A new card is sent to your address.
+-|Education|-|-|VM-SNVSCL-S|Annual day is on 9 January 2027. Pupils should come in costume by 4 PM. Sunvalley School
+-|Health|-|-|VM-MEDPLS-S|Dear customer, your prescription refill is ready for pickup at MedPlus Aundh.|F
+-|-|-|-|9000001301|Kal maintenance bharna hai 3500, society group mein likha hai. Tu bhar dega?
+-|-|-|-|9000001302|Book club on 3 Jan at 5 pm at my place. Bring some snacks!
+-|-|-|-|9000001303|EMI cut gayi kya? Mera 8500 kal kata.
+## Spending
+-|Food|275|?|VM-HDFCBK-T|Rs.275.00 debited from A/c XX2204 on 24-12-26 to VPA royalbiryani@example Royal Biryani House. UPI Ref 635812987654.
+-|Health|2600|?|VM-ICICIT-T|INR 2,600.00 spent using ICICI Bank Card XX7003 on 22-Dec-26 on SPARSH CHILDREN HOSPITAL. Avl Limit: INR 77,000.
+-|Health|185|?|VM-SBIUPI-T|Dear UPI user A/c X9910 debited by Rs 185 on 23Dec26 trf to Jeevan Medical Stores Refno 635700112211.
+-|Groceries|540|?|VM-KOTAKB-T|Sent Rs.540.00 from Kotak Bank AC X4412 to Sri Balaji Kirana on 24-12-26. UPI Ref 635800221100.
+-|Entertainment|299|?|VM-AXISBK-T|INR 299 debited from A/c XX5567 on 23-12-26 to JIOHOTSTAR by AutoPay. Avl Bal INR 40,612.
+-|Fuel|800|?|VM-PNBSMS-T|A/c XX3321 debited INR 800.00 dt 23-12-26 to Shivam Petroleum thru UPI:635700889900. Bal INR 8,430.
+-|Travel|1240|?|VM-SBICRD-T|Rs.1,240.00 spent on your SBI Credit Card ending 4431 at REDBUS on 22/12/26.
+-|Food|620|?|VM-IDFCFB-T|Your A/C XX6651 is debited by INR 620.00 on 23/12/26 for UPI txn to MARATHA KHANAVAL. New bal INR 2,584.|C

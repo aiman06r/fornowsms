@@ -1,0 +1,110 @@
+# Station and airport codes. "kind | code | name"
+rail | CSMT | Mumbai CSMT
+rail | CSTM | Mumbai CSMT
+rail | LTT | Mumbai LTT
+rail | BCT | Mumbai Central
+rail | MMCT | Mumbai Central
+rail | BDTS | Bandra Terminus
+rail | DR | Dadar
+rail | TNA | Thane
+rail | KYN | Kalyan
+rail | PUNE | Pune
+rail | NDLS | New Delhi
+rail | DLI | Delhi
+rail | NZM | Hazrat Nizamuddin
+rail | ANVT | Anand Vihar Terminal
+rail | HWH | Howrah
+rail | SDAH | Sealdah
+rail | MAS | Chennai Central
+rail | MS | Chennai Egmore
+rail | SBC | KSR Bengaluru
+rail | YPR | Yesvantpur
+rail | SMVB | SMVT Bengaluru
+rail | SC | Secunderabad
+rail | HYB | Hyderabad
+rail | KCG | Kacheguda
+rail | ADI | Ahmedabad
+rail | ST | Surat
+rail | BRC | Vadodara
+rail | JP | Jaipur
+rail | JU | Jodhpur
+rail | UDZ | Udaipur City
+rail | LKO | Lucknow
+rail | LJN | Lucknow Junction
+rail | CNB | Kanpur Central
+rail | BSB | Varanasi
+rail | PRYJ | Prayagraj
+rail | PNBE | Patna
+rail | BPL | Bhopal
+rail | RKMP | Rani Kamlapati
+rail | INDB | Indore
+rail | NGP | Nagpur
+rail | NK | Nashik Road
+rail | SUR | Solapur
+rail | KOP | Kolhapur
+rail | MAO | Madgaon
+rail | BBS | Bhubaneswar
+rail | GHY | Guwahati
+rail | CDG | Chandigarh
+rail | ASR | Amritsar
+rail | LDH | Ludhiana
+rail | JAT | Jammu Tawi
+rail | ERS | Ernakulam
+rail | TVC | Thiruvananthapuram
+rail | CLT | Kozhikode
+rail | CBE | Coimbatore
+rail | MDU | Madurai
+rail | TPTY | Tirupati
+rail | VSKP | Visakhapatnam
+rail | BZA | Vijayawada
+rail | MYS | Mysuru
+rail | UBL | Hubballi
+rail | RNC | Ranchi
+rail | R | Raipur
+rail | AGC | Agra Cantt
+rail | GWL | Gwalior
+rail | DDN | Dehradun
+rail | HW | Haridwar
+air | BOM | Mumbai
+air | DEL | Delhi
+air | BLR | Bengaluru
+air | HYD | Hyderabad
+air | MAA | Chennai
+air | CCU | Kolkata
+air | PNQ | Pune
+air | GOI | Goa
+air | GOX | Goa Mopa
+air | AMD | Ahmedabad
+air | COK | Kochi
+air | TRV | Thiruvananthapuram
+air | JAI | Jaipur
+air | LKO | Lucknow
+air | PAT | Patna
+air | IXC | Chandigarh
+air | NAG | Nagpur
+air | IDR | Indore
+air | BBI | Bhubaneswar
+air | GAU | Guwahati
+air | VNS | Varanasi
+air | SXR | Srinagar
+air | ATQ | Amritsar
+air | STV | Surat
+air | BDQ | Vadodara
+air | UDR | Udaipur
+air | VTZ | Visakhapatnam
+air | CJB | Coimbatore
+air | IXB | Bagdogra
+air | IXR | Ranchi
+air | RPR | Raipur
+air | DED | Dehradun
+air | DXB | Dubai
+air | AUH | Abu Dhabi
+air | SIN | Singapore
+air | BKK | Bangkok
+air | LHR | London Heathrow
+air | JFK | New York JFK
+air | SFO | San Francisco
+air | DOH | Doha
+air | KTM | Kathmandu
+air | CMB | Colombo
+air | KUL | Kuala Lumpur

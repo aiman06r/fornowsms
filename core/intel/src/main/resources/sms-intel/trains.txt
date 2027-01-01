@@ -1,0 +1,38 @@
+# Well-known trains. "number | name"
+12123 | Deccan Queen
+12124 | Deccan Queen
+12951 | Mumbai Rajdhani
+12952 | Mumbai Rajdhani
+12301 | Howrah Rajdhani
+12302 | Howrah Rajdhani
+12001 | Bhopal Shatabdi
+12002 | Bhopal Shatabdi
+12009 | Mumbai Ahmedabad Shatabdi
+12010 | Mumbai Ahmedabad Shatabdi
+12127 | Mumbai Pune Intercity
+12128 | Mumbai Pune Intercity
+12137 | Punjab Mail
+12138 | Punjab Mail
+12859 | Gitanjali Express
+12860 | Gitanjali Express
+12621 | Tamil Nadu Express
+12622 | Tamil Nadu Express
+12627 | Karnataka Express
+12628 | Karnataka Express
+12723 | Telangana Express
+12724 | Telangana Express
+12903 | Golden Temple Mail
+12904 | Golden Temple Mail
+12909 | Garib Rath
+10103 | Mandovi Express
+10104 | Mandovi Express
+10111 | Konkan Kanya Express
+10112 | Konkan Kanya Express
+11007 | Deccan Express
+11008 | Deccan Express
+11301 | Udyan Express
+11302 | Udyan Express
+12105 | Vidarbha Express
+12106 | Vidarbha Express
+12289 | Nagpur Duronto
+12290 | Nagpur Duronto

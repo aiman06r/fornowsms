@@ -1,0 +1,282 @@
+{
+ "version": "v10-test-1",
+ "model": "model.tflite",
+ "lengths": [
+  64,
+  128,
+  256
+ ],
+ "input": "ids",
+ "pad": 0,
+ "bos": 2,
+ "kinds": [
+  "PERSONAL",
+  "TRANSACTION",
+  "OTP",
+  "BILL",
+  "TRAVEL",
+  "ORDER",
+  "APPOINTMENT",
+  "OFFER",
+  "SERVICE",
+  "SPAM",
+  "SCAM"
+ ],
+ "money": [
+  "done",
+  "failed",
+  "pending",
+  "request",
+  "upcoming",
+  "due",
+  "balance",
+  "offer",
+  "none"
+ ],
+ "direction": [
+  "in",
+  "out",
+  "-"
+ ],
+ "roles": [
+  "amount",
+  "balance",
+  "limit",
+  "min_due",
+  "fee",
+  "other_amount",
+  "account",
+  "party",
+  "ref",
+  "code",
+  "date",
+  "time",
+  "other_date",
+  "from",
+  "to",
+  "place",
+  "number",
+  "pnr",
+  "seat",
+  "tracking",
+  "coupon",
+  "phone",
+  "link",
+  "person"
+ ],
+ "token_classes": 49,
+ "temperature": {
+  "kind": 1.0,
+  "money": 1.0,
+  "direction": 1.0,
+  "roles": 1.0
+ },
+ "trust": {
+  "kind": {
+   "PERSONAL": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "TRANSACTION": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "OTP": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "BILL": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "TRAVEL": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "ORDER": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "APPOINTMENT": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "OFFER": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "SERVICE": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "SPAM": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "SCAM": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   }
+  },
+  "money": {
+   "done": {
+    "alone": 0.7,
+    "over_rules": 0.95,
+    "veto": 0.9
+   },
+   "failed": {
+    "alone": 0.7,
+    "over_rules": 0.95,
+    "veto": 0.9
+   },
+   "pending": {
+    "alone": 0.7,
+    "over_rules": 0.95,
+    "veto": 0.9
+   },
+   "request": {
+    "alone": 0.7,
+    "over_rules": 0.95,
+    "veto": 0.9
+   },
+   "upcoming": {
+    "alone": 0.7,
+    "over_rules": 0.95,
+    "veto": 0.9
+   },
+   "due": {
+    "alone": 0.7,
+    "over_rules": 0.95,
+    "veto": 0.9
+   },
+   "balance": {
+    "alone": 0.7,
+    "over_rules": 0.95,
+    "veto": 0.9
+   },
+   "offer": {
+    "alone": 0.7,
+    "over_rules": 0.95,
+    "veto": 0.9
+   },
+   "none": {
+    "alone": 0.7,
+    "over_rules": 0.95,
+    "veto": 0.9
+   }
+  },
+  "direction": {
+   "in": {
+    "alone": 0.7,
+    "over_rules": 0.95
+   },
+   "out": {
+    "alone": 0.7,
+    "over_rules": 0.95
+   },
+   "-": {
+    "alone": 0.7,
+    "over_rules": 0.95
+   }
+  },
+  "roles": {
+   "amount": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "balance": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "limit": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "min_due": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "fee": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "other_amount": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "account": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "party": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "ref": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "code": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "date": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "time": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "other_date": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "from": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "to": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "place": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "number": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "pnr": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "seat": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "tracking": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "coupon": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "phone": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "link": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   },
+   "person": {
+    "alone": 0.6,
+    "over_rules": 0.9
+   }
+  }
+ },
+ "contract": 2
+}

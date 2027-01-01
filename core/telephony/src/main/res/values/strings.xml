@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tel_channel_group_messages">Messages</string>
+    <string name="tel_channel_group_chats">Chats</string>
+    <string name="tel_category_personal">Personal</string>
+    <string name="tel_category_money">Transactions</string>
+    <string name="tel_category_otp">OTP</string>
+    <string name="tel_category_bills">Bills</string>
+    <string name="tel_category_travel">Travel</string>
+    <string name="tel_category_orders">Orders</string>
+    <string name="tel_category_services">Services</string>
+    <string name="tel_category_offers">Offers</string>
+    <string name="tel_category_spam">Spam</string>
+    <string name="tel_category_other">Other</string>
+    <string name="tel_channel_new">New messages</string>
+    <!-- The same words as settings_sticky -->
+    <string name="tel_channel_sticky">Sticky OTPs</string>
+    <string name="tel_channel_scam">Scam warnings</string>
+    <string name="tel_channel_reminders">Reminders</string>
+    <string name="tel_channel_failed">Not sent</string>
+
+    <string name="tel_new_message">New message</string>
+    <string name="tel_picture_message">Picture message</string>
+    <string name="tel_picture_waiting">Picture message. Tap to download</string>
+    <!-- In place of the number when the network gave none. It is also stored as the sender. -->
+    <string name="tel_unknown_sender">Unknown sender</string>
+    <!-- A SIM whose carrier is not known. %1$s is the number of its slot: "SIM 1" -->
+    <string name="tel_sim_slot">SIM %1$s</string>
+    <string name="tel_unreadable">This message could not be read</string>
+    <string name="tel_picture_unreadable">A picture message could not be read</string>
+    <string name="tel_scheduled_lost">Scheduled messages may be missing</string>
+    <string name="tel_you">You</string>
+    <string name="tel_photo">Photo</string>
+    <string name="tel_video">Video</string>
+    <string name="tel_file">File</string>
+
+    <!-- %1$s is the name of the sender: "Code from Swiggy" -->
+    <string name="tel_code_from">Code from %1$s</string>
+    <string name="tel_code_hidden">Code hidden</string>
+    <string name="tel_copied">Copied</string>
+    <string name="tel_delivery_code">Delivery code</string>
+    <string name="tel_scam_title">Likely a scam</string>
+    <!-- %1$s is the sender, %2$s the reason, one sentence or two: "+91 90000 00001: Asks for a secret" -->
+    <string name="tel_scam_from">%1$s: %2$s</string>
+    <!-- Two sentences, neither has a full stop of its own: "Asks for a secret. Pushes you to act fast". Use the mark that ends a sentence in your language. -->
+    <string name="tel_two_sentences">%1$s. %2$s</string>
+    <string name="tel_scam_personal_number">Personal number, claims to be a company</string>
+    <string name="tel_scam_link">The link is not from this sender</string>
+    <string name="tel_scam_short_link">The link hides where it goes</string>
+    <string name="tel_scam_threat">Pushes you to act fast</string>
+    <string name="tel_scam_secret">Asks for a secret</string>
+    <string name="tel_scam_bait">Promises a prize or refund</string>
+    <string name="tel_scam_app">Wants you to install an app</string>
+    <string name="tel_scam_lookalike">The sender name imitates another one</string>
+    <string name="tel_scam_hidden">Hidden characters in the text</string>
+    <string name="tel_scam_looks_like">This looks like fraud</string>
+    <string name="tel_link_removed">[link]</string>
+
+    <!-- %1$s is a day: "Due 28 Dec" -->
+    <string name="tel_due">Due %1$s</string>
+    <string name="tel_due_today">Due today</string>
+    <string name="tel_due_tomorrow">Due tomorrow</string>
+    <!-- %1$s is a day: "Was due 20 Dec" -->
+    <string name="tel_overdue">Was due %1$s</string>
+    <!-- While Money is locked, in place of the message. The name of the other side can follow: "Payment · Zepto" -->
+    <string name="tel_payment">Payment</string>
+    <string name="tel_payment_failed">Payment failed</string>
+    <string name="tel_payment_pending">Payment pending</string>
+    <string name="tel_payment_upcoming">Upcoming payment</string>
+    <string name="tel_bill">Bill</string>
+    <string name="tel_bill_paid">Bill paid</string>
+    <!-- On the locked phone or behind a lock, in place of the reminder's own words -->
+    <string name="tel_reminder">Reminder</string>
+    <string name="tel_paid_done">Paid</string>
+    <!-- %1$s is a day: "Reminder set, 26 Dec" -->
+    <string name="tel_reminder_set">Reminder set, %1$s</string>
+    <!-- %1$s is a number, or several with commas: "Not sent to +91 90000 00001" -->
+    <string name="tel_not_sent_to">Not sent to %1$s</string>
+    <string name="tel_error_airplane">Airplane mode is on</string>
+    <string name="tel_error_service">No network</string>
+    <string name="tel_error_sim">The SIM is not in the phone</string>
+    <string name="tel_error_many">Too many messages at once</string>
+    <string name="tel_error_large">Too large for a picture message</string>
+    <string name="tel_error_role">This is not the default SMS app</string>
+
+    <string name="tel_action_copy">Copy</string>
+    <string name="tel_action_read">Mark read</string>
+    <string name="tel_action_reply">Reply</string>
+    <!-- %1$s is the name of a SIM: "Reply with Airtel" -->
+    <string name="tel_reply_with">Reply with %1$s</string>
+    <string name="tel_action_delete">Delete</string>
+    <string name="tel_action_archive">Archive</string>
+    <string name="tel_action_call">Call</string>
+    <string name="tel_action_paid">Paid</string>
+    <string name="tel_action_done">Done</string>
+    <string name="tel_action_remind">Remind me</string>
+    <string name="tel_action_tonight">Tonight</string>
+    <!-- A button. %1$s is the time in the user's clock: "Tomorrow, 9 am" or "Tomorrow, 09:00" -->
+    <string name="tel_action_tomorrow">Tomorrow, %1$s</string>
+    <string name="tel_action_block">Block</string>
+    <string name="tel_action_why">See why</string>
+    <string name="tel_action_retry">Try again</string>
+    <string name="tel_action_download">Download</string>
+    <string name="tel_downloading">Downloading</string>
+
+    <string name="tel_test_title">Test message</string>
+    <string name="tel_test_text">Notifications work</string>
+</resources>

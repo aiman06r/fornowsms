@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="settings_not_stored">ఫోన్ నిండిపోయింది. మీ మార్పులు ఉండాలంటే కొంత స్పేస్ ఖాళీ చేయండి.</string>
+    <string name="update_there">కొత్త అప్‌డేట్ అందుబాటులో ఉంది</string>
+    <string name="update_now">అప్‌డేట్ చేయండి</string>
+    <string name="update_later">తర్వాత</string>
+    <string name="update_ready">అప్‌డేట్ డౌన్‌లోడ్ అయింది</string>
+    <string name="update_restart">అప్‌డేట్ కోసం రీస్టార్ట్ చేయండి</string>
+    <plurals name="undo_done">
+        <item quantity="one">పూర్తయింది</item>
+        <item quantity="other">పూర్తయింది</item>
+    </plurals>
+    <plurals name="undo_archive">
+        <item quantity="one">ఆర్కైవ్ అయింది</item>
+        <item quantity="other">%1$d ఆర్కైవ్ అయ్యాయి</item>
+    </plurals>
+    <plurals name="undo_delete">
+        <item quantity="one">తొలగించారు</item>
+        <item quantity="other">%1$d తొలగించారు</item>
+    </plurals>
+    <plurals name="undo_spam">
+        <item quantity="one">స్పామ్‌కు తరలించారు</item>
+        <item quantity="other">%1$d స్పామ్‌కు తరలించారు</item>
+    </plurals>
+    <plurals name="undo_block">
+        <item quantity="one">బ్లాక్ చేశారు</item>
+        <item quantity="other">%1$d బ్లాక్ చేశారు</item>
+    </plurals>
+    <plurals name="undo_move">
+        <item quantity="one">తరలించారు</item>
+        <item quantity="other">%1$d తరలించారు</item>
+    </plurals>
+    <plurals name="undo_read">
+        <item quantity="one">చదివినట్లు గుర్తు పెట్టారు</item>
+        <item quantity="other">%1$d చదివినట్లు గుర్తు పెట్టారు</item>
+    </plurals>
+    <plurals name="undo_ignored">
+        <item quantity="one">విస్మరించబడింది</item>
+        <item quantity="other">%1$d విస్మరించబడ్డాయి</item>
+    </plurals>
+    <plurals name="undo_pin">
+        <item quantity="one">పిన్ మారింది</item>
+        <item quantity="other">%1$d పిన్‌లు మారాయి</item>
+    </plurals>
+    <plurals name="undo_mute">
+        <item quantity="one">మ్యూట్ మారింది</item>
+        <item quantity="other">%1$d మ్యూట్‌లు మారాయి</item>
+    </plurals>
+    <plurals name="undo_reminder_done">
+        <item quantity="one">రిమైండర్ పూర్తయింది</item>
+        <item quantity="other">%1$d రిమైండర్‌లు పూర్తయ్యాయి</item>
+    </plurals>
+    <plurals name="undo_send">
+        <item quantity="one">పంపుతోంది…</item>
+        <item quantity="other">%1$d పంపుతోంది…</item>
+    </plurals>
+</resources>

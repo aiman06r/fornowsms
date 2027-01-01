@@ -1,0 +1,190 @@
+OPEN|VM-SBICRD-S|Credit Card XX4321: Your payment of Rs 12,000 will be credited once received. Minimum due is Rs 1,450, due by 10-Jan-2027. Thank you
+OPEN|VM-HDFCBK-S|If the amount of Rs. 3,200 is received before 15-Jan-2027, your account will show it as paid. Please pay on time. Regards, HDFC Bank
+OPEN|VM-ICICIB-S|Credit Card XX4321: Payment towards your statement will be reflected only when it is credited. Due date 12-Jan-2027. Thanks for banking with us
+OPEN|VM-AIRTEL-S|Your Airtel bill of Rs 599 is due on 08-Jan-2027. If payment is credited by then, please ignore this message. Thank you
+OPEN|VM-JIOINF-S|Aapka JioFiber bill INR 799 due 09-Jan-2027 hai. Agar payment 10-Jan tak credit nahi hua toh late fee lagega. Already paid ho toh ignore karein
+OPEN|VM-TATAPW-S|Tata Power bill of Rs. 1,240.50 is pending. Once payment is credited, the bill will be updated. Due date 11-Jan-2027
+OPEN|VM-MAHGAS-S|Your gas bill of Rs 780 is unpaid. If the amount is received by 14-Jan-2027, no reconnection notice will be sent. Thanks
+OPEN|VM-LICIND-S|Premium of Rs 18,500 due on 20-Jan-2027. Premium will be considered received only when credited to LIC account. Please pay before due date. Regards, LIC
+OPEN|VM-BAJFIN-S|EMI of Rs 4,250 is due 05-Jan-2027. If the EMI is not received by due date, a charge will be applied. Thank you
+OPEN|VM-SCHOOL-S|Fee of Rs 15,000 for term 2 is pending. Unless the fee is paid by 18-Jan-2027, the admit card will not be issued. Regards, School Office
+OPEN|VM-SBICRD-S|Credit Card XX4321: Total due Rs 8,765.00 by 07-Jan-2027. If the payment is credited before the due date, no late charge applies. Thank you
+OPEN|VM-HDFCBK-S|Credit Card XX4321 statement is ready. Your payment will reflect in the card only when it is credited. Min due Rs 1,200. Thanks for banking with us
+OPEN|VM-ICICIB-S|Dear customer, bill payment of Rs 2,340 is pending. Should the amount get credited by 13-Jan-2027, this reminder can be ignored. Regards, ICICI Bank
+OPEN|VM-AIRTEL-S|Postpaid bill Rs 1,099 due 10-Jan-2027. In case payment is received later, service may be restricted. Please ignore if already paid
+OPEN|VM-JIOINF-S|Your Jio recharge of Rs 449 expires soon. Plan will continue once payment is credited. Pay before 02-Jan-2027
+OPEN|VM-TATAPW-S|Electricity bill Rs 2,015 is due on 12-Jan-2027. If the amount is credited by then, you will not be charged a late fee. Thank you
+OPEN|VM-MAHGAS-S|Gas bill for Dec cycle is Rs 640. Payment will be accepted if credited before 16-Jan-2027. Unpaid bills attract surcharge
+OPEN|VM-LICIND-S|Policy premium due 25-Jan-2027. If premium is received within grace period, the policy stays active. Thanks
+OPEN|VM-BAJFIN-S|Loan EMI INR 6,870 is pending. Until the amount is credited to your loan account, penal interest will keep running. Regards, Bajaj Finance
+OPEN|VM-SCHOOL-S|Transport fee Rs 2,500 for January is due 06-Jan-2027. Once received, the bus pass will be renewed. Please ignore if already paid
+OPEN|VM-SBICRD-S|Credit Card XX4321: Payment of Rs 3,000 is not yet received. If it is credited by 09-Jan-2027, interest will not be charged. Thank you
+OPEN|VM-HDFCBK-S|Your Credit Card XX4321 bill of Rs. 21,430.75 is due on 11-Jan-2027. Payment, if credited before due date, avoids late fee. Regards, HDFC Bank
+OPEN|VM-ICICIB-S|Min amount due Rs 1,100 on Credit Card XX4321 by 04-Jan-2027. Unless paid by due date, late charge will be levied. Thanks for banking with us
+OPEN|VM-AIRTEL-S|Airtel Xstream bill INR 1,399 pending. Once the payment is credited, your broadband will stay active. Due 13-Jan-2027
+OPEN|VM-JIOINF-S|Your Jio Fiber bill of Rs 999 is due on 15-Jan-2027. If it is not credited by due date, service may be suspended. Thank you
+OPEN|VM-TATAPW-S|Bill of Rs 1,875 for your connection is unpaid. In case the amount is received by 19-Jan-2027, no disconnection will happen. Regards, Tata Power
+OPEN|VM-MAHGAS-S|Aapka gas bill Rs 912 ka payment 22-Jan-2027 se pehle karein. Agar payment credit nahi hua toh supply disconnect ho sakti hai. Dhanyavaad
+OPEN|VM-LICIND-S|LIC premium Rs 9,640 due 28-Jan-2027. The premium will count as paid only once it is credited. Please pay before due date. Thank you
+OPEN|VM-BAJFIN-S|EMI reminder: Rs 3,120 due on 03-Jan-2027. If the EMI is credited on or before due date, no penalty applies. Regards, Bajaj Finserv
+OPEN|VM-SCHOOL-S|Tuition fee of Rs 12,500 for Jan 2027 is pending. When the fee is received, the receipt will be issued. Please ignore if already paid
+OPEN|VM-SBICRD-S|Credit Card XX4321: Your card dues of Rs 5,620 are payable by 17-Jan-2027. Payment reflects only after it is credited. Thank you
+OPEN|VM-HDFCBK-S|Reminder: Rs 4,800 minimum due on Credit Card XX4321 by 08-Jan-2027. If paid before due date, your card stays in good standing. Thanks for banking with us
+OPEN|VM-ICICIB-S|Credit Card XX4321 payment of INR 15,000 is awaited. Should it be credited by 21-Jan-2027, no interest will be charged. Regards, ICICI Bank
+OPEN|VM-AIRTEL-S|Rs 249 recharge pending. Your number will get the plan once payment is credited. Validity ends 10-Jan-2027
+OPEN|VM-JIOINF-S|Your Jio bill Rs 1,049 is due 20-Jan-2027. Unless payment is received by then, a late fee will be added. Thank you
+OPEN|VM-TATAPW-S|Power bill Rs 3,460 due 14-Jan-2027. If the amount is not credited by due date, a late payment surcharge will apply. Regards, Tata Power
+OPEN|VM-MAHGAS-S|Gas bill Rs 1,020 unpaid for Jan 2027 cycle. Once payment is credited, supply continues without interruption. Please ignore if already paid
+OPEN|VM-LICIND-S|Premium of Rs 4,200 is due 30-Jan-2027. If it is credited within grace period, the policy will not lapse. Thanks
+OPEN|VM-BAJFIN-S|Aapki loan EMI Rs 2,760 09-Jan-2027 ko due hai. Jab tak EMI credit nahi hoti, delay charge lagega. Regards, Bajaj Finance
+OPEN|VM-SCHOOL-S|Annual sports fee Rs 1,800 is due by 25-Jan-2027. If the fee is received by then, the sports kit will be issued. Thank you
+OPEN|VM-SBICRD-S|Credit Card XX4321: Statement total Rs 17,315. Payment will be considered only when it is credited. Due 06-Jan-2027. Thanks
+OPEN|VM-HDFCBK-S|Payment due for Credit Card XX4321 on 13-Jan-2027. In case the amount is credited before due date, no late fee is charged. Regards, HDFC Bank
+OPEN|VM-ICICIB-S|Hi, your Credit Card XX4321 bill of Rs 6,090 is due. If we receive payment by 11-Jan-2027, this message can be ignored. Thank you
+OPEN|VM-AIRTEL-S|Bill of Rs 699 pending. Until payment is credited, outgoing calls may be barred. Due 12-Jan-2027. Thanks
+OPEN|VM-JIOINF-S|Reminder: your Jio Fiber plan of Rs 699 renews 05-Jan-2027. Once payment is credited the plan renews automatically. Thank you
+PAID|VM-SBICRD-S|Credit Card XX4321: Payment of Rs 12,000 received and credited to your card. If not done by you, call 1800 000 0000
+PAID|VM-HDFCBK-S|Payment of Rs. 3,200 has been credited to your Credit Card XX4321. In case of queries, call 90000 01234. Thanks for banking with us
+PAID|VM-ICICIB-S|Your bill payment of Rs 2,340 was successful. The amount is credited to Credit Card XX4321. If not done by you, call 1800 000 0000. Regards, ICICI Bank
+PAID|VM-AIRTEL-S|Airtel bill of Rs 599 paid successfully. Your plan is active. In case of any query, call 1800 000 0000. Thank you
+PAID|VM-JIOINF-S|Payment of INR 799 received for JioFiber. Service continues. If not done by you, call 1800 000 0000
+PAID|VM-TATAPW-S|Rs 1,240.50 received towards your electricity bill. Bill will be updated once processed. In case of queries call 90000 01111
+PAID|VM-MAHGAS-S|Gas bill of Rs 780 paid successfully on 28-Dec-2026. Receipt will be sent once processed. Thank you
+PAID|VM-LICIND-S|Premium of Rs 18,500 received with thanks for your policy. Policy is in force. In case of queries, call 1800 000 0000
+PAID|VM-BAJFIN-S|EMI of Rs 4,250 received on 27-Dec-2026. Loan account updated. If not done by you, call 90000 02222. Regards, Bajaj Finance
+PAID|VM-SCHOOL-S|Fee of Rs 15,000 for term 2 received with thanks. Receipt is attached in the portal. In case of queries, contact the office. Thank you
+PAID|VM-SBICRD-S|Credit Card XX4321: Your payment of Rs 8,765 has been credited. If not done by you, call 1800 000 0000 immediately
+MISSED|VM-HDFCBK-S|Payment of Rs 4,800 received against your Credit Card XX4321. Credit will reflect once processed. Thanks for banking with us
+PAID|VM-ICICIB-S|Dear customer, we have received Rs 2,340 towards Credit Card XX4321. Unless you have any query, no action is needed. Regards, ICICI Bank
+PAID|VM-AIRTEL-S|Postpaid bill Rs 1,099 paid successfully. Your service continues. Once processed, receipt will be sent. In case of queries call 1800 000 0000
+PAID|VM-JIOINF-S|Recharge of Rs 449 successful. Plan is active till 27-Jan-2027. If not done by you, call 1800 000 0000
+PAID|VM-TATAPW-S|Payment of Rs 2,015 received for your connection. Thank you. If not done by you, call 90000 03333
+PAID|VM-MAHGAS-S|Rs 640 received against your gas bill. Receipt will be generated once processed. In case of queries, call 90000 04444
+PAID|VM-LICIND-S|Premium Rs 4,200 received with thanks. Policy stays in force until 30-Jan-2027. Thank you. If not done by you, call 1800 000 0000
+PAID|VM-BAJFIN-S|Your EMI of Rs 2,760 has been received. Loan account is current. In case of queries call 90000 05555. Regards, Bajaj Finance
+MISSED|VM-SCHOOL-S|Transport fee Rs 2,500 received. Bus pass will be renewed once processed. Thank you. Please contact office in case of queries
+PAID|VM-SBICRD-S|Credit Card XX4321: Payment of Rs 3,000 credited to your card. In case of queries, call 1800 000 0000
+PAID|VM-HDFCBK-S|Thank you. Your payment of Rs. 21,430.75 for Credit Card XX4321 has been credited. If not done by you, call 1800 000 0000
+PAID|VM-ICICIB-S|Payment of INR 1,100 towards Credit Card XX4321 is credited. Until the statement is closed, no further action needed. Thanks for banking with us
+PAID|VM-AIRTEL-S|Rs 1,399 paid successfully for Airtel Xstream. Broadband stays active. In case of queries, call 1800 000 0000
+MISSED|VM-JIOINF-S|Aapka Jio Fiber ka Rs 999 payment receive ho gaya hai. Plan renew ho gaya. Agar aapne nahi kiya toh 1800 000 0000 par call karein
+PAID|VM-TATAPW-S|Bill of Rs 1,875 received. Thank you. Once processed, the receipt will be available on the app. Call 90000 06666 in case of queries
+PAID|VM-MAHGAS-S|Gas bill Rs 912 paid successfully. Supply continues. In case of queries call 90000 04444
+PAID|VM-LICIND-S|Premium of Rs 9,640 received with thanks. Policy is active. If not done by you, call 1800 000 0000
+PAID|VM-BAJFIN-S|EMI Rs 3,120 received on 26-Dec-2026. Account updated. Unless you see any mismatch, no action is needed. Regards, Bajaj Finserv
+PAID|VM-SCHOOL-S|Tuition fee of Rs 12,500 received for Jan 2027 term. Receipt will be issued once processed. In case of queries, contact office
+PAID|VM-SBICRD-S|Credit Card XX4321: Payment of Rs 5,620 received and credited. If not done by you, call 1800 000 0000 immediately
+PAID|VM-HDFCBK-S|Rs 4,800 received on your Credit Card XX4321. Credit will be reflected when processed. Thanks for banking with us
+MISSED|VM-ICICIB-S|Payment INR 15,000 towards Credit Card XX4321 has been credited. In case of queries, call 1800 000 0000. Regards, ICICI Bank
+MISSED|VM-AIRTEL-S|Recharge of Rs 249 successful. Validity extended. Once processed, plan details will be sent. In case of queries call 1800 000 0000
+PAID|VM-JIOINF-S|Rs 1,049 received for your Jio bill. Thank you. If not done by you, call 1800 000 0000
+PAID|VM-TATAPW-S|Power bill of Rs 3,460 paid successfully. Receipt will be generated once processed. In case of queries call 90000 07777
+PAID|VM-MAHGAS-S|Gas bill Rs 1,020 receive ho gaya hai. Supply chalu rahegi. Receipt app mein aane tak yeh SMS save rakhein. Dhanyavaad
+PAID|VM-LICIND-S|Premium Rs 4,200 received with thanks. Policy active. If not done by you, call 1800 000 0000
+PAID|VM-BAJFIN-S|Your EMI Rs 2,760 is received and credited. Loan account is current. In case of queries call 90000 05555. Regards, Bajaj Finance
+PAID|VM-SCHOOL-S|Sports fee Rs 1,800 received. Kit jab process hoga tab issue hogi. Koi query ho toh office ko call karein. Dhanyavaad
+PAID|VM-SBICRD-S|Credit Card XX4321: Rs 17,315 received and credited to your card. If not done by you, call 1800 000 0000
+PAID|VM-HDFCBK-S|Payment of Rs 6,090 received for Credit Card XX4321. In case of queries, call 1800 000 0000. Thanks for banking with us
+PAID|VM-ICICIB-S|Rs 6,090 received towards Credit Card XX4321. Credited successfully. Once processed, no further charge will apply. Regards, ICICI Bank
+PAID|VM-AIRTEL-S|Bill of Rs 699 paid successfully. Calls remain open. In case of queries call 1800 000 0000
+MISSED|VM-JIOINF-S|Rs 699 received for your Jio Fiber plan. Plan renewed. If not done by you, call 1800 000 0000
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 799 received by email is due on 05-Jan-2027. Please pay by 05-Jan-2027.
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 799 received. Please pay before 05-Jan-2027
+OPEN|VM-MAHGAS-S|Gas bill of Rs 640 is received on your email. Last date 16-Jan-2027
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 799 received. Please pay by tomorrow.
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 799 received. Pay it today
+OPEN|VM-TATAPW-S|Aapka bijli bill of Rs 799 received. Kal tak payment karein
+PAID|VM-TATAPW-S|Bill of Rs 799 received. Thank you for using Google Pay. Pay your next bill in our app
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 799 received. Please make payment by tomorrow.
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 799 received. Kindly complete the payment by Friday. Thank you
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 1875 received, payment due tomorrow.
+OPEN|VM-TATAPW-S|Electricity bill of Rs 1875 received - payment due by 05-Jan-2027
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 1875 received; payment is pending
+OPEN|VM-TATAPW-S|Your bill of Rs 1875 received. Payment to be made by tomorrow
+PAID|VM-TATAPW-S|We have received your payment of Rs 1875 for your electricity bill. Thank you
+PAID|VM-LICIND-S|Received Rs 1,875 premium for policy 700000321. Thank you
+PAID|VM-TATAPW-S|Received your payment by UPI for electricity bill of Rs 1875
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 1875 received - payment required by 5 January.
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 1875 received and payment expected by 5 January
+OPEN|VM-TATAPW-S|Electricity bill received - payment required by 5 January. Amount Rs 1875
+PAID|VM-TATAPW-S|We have received your payment made towards your electricity bill of Rs 1875. Thank you.
+PAID|VM-TATAPW-S|We have received your online payment of Rs 1875 towards electricity bill
+PAID|VM-TATAPW-S|Received payment of Rs 1,875 against your electricity bill. Thank you
+PAID|VM-TATAPW-S|Payment of Rs 1875 received - electricity bill for December. Thank you
+OPEN|VM-TATAPW-S|Payment reminder: Your electricity bill of Rs 1875 received - payment required by 5 January.
+OPEN|VM-TATAPW-S|Payment request for your electricity bill of Rs 1875 received. Please check the app
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 1875 received. Payment required within 3 days. Thank you.
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 1875 received. Avoid disconnection. Thank you
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 1875 received. Amount payable in 7 days, thanks
+OPEN|VM-TATAPW-S|Your new electricity bill of Rs 1875 received. Use the app to pay. Thank you
+PAID|VM-TATAPW-S|Payment for your electricity bill of Rs 1875 received. Thank you
+PAID|VM-TATAPW-S|Payment towards electricity bill of Rs 1,875 received successfully
+PAID|VM-TATAPW-S|Your payment against bill no 700000321 of Rs 1875 has been received
+PAID|VM-TATAPW-S|Electricity bill of Rs 1875 received with thanks. Payment mode UPI
+PAID|VM-TATAPW-S|Bill of Rs 1875 received. Thank you for your payment
+PAID|VM-TATAPW-S|Payment of Rs 1875 for your electricity bill is successful. Thank you
+PAID|VM-TATAPW-S|Dear customer, we have received Rs 1875 towards your electricity bill. Thank you
+PAID|VM-TATAPW-S|Your bill payment of Rs 1875 is received. Receipt no 700000321
+PAID|VM-TATAPW-S|Thank you for paying your electricity bill of Rs 1875
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 1875 received. Please make payment through the app. Thank you.
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 1875 received. Please make payment via UPI. Thank you
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 1875 received. Pay with Google Pay. Thank you
+PAID|VM-TATAPW-S|Electricity bill of Rs 1875 received. Thank you for making payment through our app
+OPEN|VM-TATAPW-S|Your gas bill of Rs 780 received. Thank you for going paperless
+OPEN|VM-AIRTEL-S|Your Airtel bill of Rs 599 received. Pay at airtel.in/pay. Thank you
+OPEN|VM-BAJFIN-S|EMI of Rs 4,250 received for loan XX0321. Next EMI due on 05-Jan-2027
+OPEN|VM-LICIND-S|Premium of Rs 9,640 received. Next premium of Rs 9,640 due 05-Jan-2027
+OPEN|VM-SCHOOL-S|Fees Rs 5,000 received. Pending Rs 7,500. Pay by 10-Jan-2027
+OPEN|VM-JIOINF-S|You have received a payment request of Rs 799 for your JioFiber bill. Pay by 05-Jan-2027
+PAID|VM-BAJFIN-S|EMI of Rs 4,250 received for loan XX0321. Thank you
+OPEN|VM-JIOINF-S|Payment request received for your JioFiber bill of Rs 799. Pay by 05-Jan-2027
+OPEN|VM-JIOINF-S|Payment request of Rs 799 received for your JioFiber bill. Pay by 05-Jan-2027
+PAID|VM-JIOINF-S|Payment received for your JioFiber bill of Rs 799. Thank you
+PAID|VM-LICIND-S|We have received your premium due on 28/12/2026 of Rs 9,640 for policy 700000321. Thank you. LIC
+PAID|VM-LICIND-S|Dear Customer, we have received the premium due on 28-Dec-2026 of Rs 25,000 for policy 20000321
+PAID|VM-SCHOOL-S|We have received the fees due on 10-Dec-2026 of Rs 12,500 for Asha
+PAID|VM-BAJFIN-S|We have received your EMI payment due on 05-Dec-2026 of Rs 4,250
+PAID|VM-LICIND-S|Premium of Rs 9,640 received. The premium was due on 28-Dec-2026. Thank you
+PAID|VM-LICIND-S|Premium of Rs 9,640 received for due date 28-Dec-2026. Thank you
+OPEN|VM-LICIND-S|We have not received your premium due on 28/12/2026 of Rs 9,640 for policy 700000321. Please pay now
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 1240 received, payment due on 05-Jan-2027
+OPEN|VM-TATAPW-S|Electricity bill of Rs 1240 received payment due on 05-Jan-2027
+OPEN|VM-BAJFIN-S|Your Nov EMI Rs 4,250 received. Dec EMI Rs 4,250 due on 05-Jan-2027
+OPEN|VM-SCHOOL-S|Term 2 fees Rs 12,500 received. Term 3 fees Rs 12,500 due on 10-Jan-2027
+OPEN|VM-BAJFIN-S|EMI Rs 4,250 received. Overdue Rs 4,250. Pay by 05-Jan-2027
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 1240 received. AutoPay is set for 5 Jan. Thank you
+PAID|VM-TATAPW-S|Payment update: Bill of Rs 1,240 received successfully via UPI. Thank you
+PAID|VM-TATAPW-S|Payment: Bill of Rs 1,240 received. Thank you
+OPEN|VM-JIOINF-S|You have received a payment request for your JioFiber bill of Rs 799. Pay by 05-Jan-2027
+OPEN|VM-JIOINF-S|Payment request of Rs 799 has been received for your JioFiber bill. Pay by 05-Jan-2027
+OPEN|VM-SCHOOL-S|You have received a fee payment link of Rs 12,500 for Asha. Pay by 10-Jan-2027
+PAID|VM-JIOINF-S|Payment of Rs 799 received via payment link for your JioFiber bill. Thank you
+OPEN|VM-BAJFIN-S|EMI Rs 4,250 received. Overdue amount Rs 4,250. Pay by 05-Jan-2027
+OPEN|VM-BAJFIN-S|EMI Rs 4,250 received. Upcoming EMI Rs 4,250 on 05-Jan-2027
+PAID|VM-BAJFIN-S|EMI Rs 4,250 received for loan XX0321. Overdue: Rs 0. Thank you
+PAID|VM-LICIND-S|Rs 9,640 received towards premium due on 28-Dec-2026 for policy 700000321
+OPEN|VM-TATAPW-S|Your electricity bill of Rs 1240 received. AutoPay scheduled for 05-Jan-2027. Thank you
+PAID|VM-TATAPW-S|Electricity bill of Rs 1240 received successfully via AutoPay. Thank you
+OPEN|VM-LICIND-S|Your premium of Rs 4,250 received. Pay by 05-Jan-2027
+OPEN|VM-BAJFIN-S|Your EMI of Rs 4,250 received. Due date 05-Jan-2027. Thank you
+OPEN|VM-LICIND-S|Your premium of Rs 4,250 received by email. Pay by 05-Jan-2027
+OPEN|VM-BAJFIN-S|Your EMI of Rs 4,250 received. AutoPay scheduled for 05-Jan-2027. Thank you
+OPEN|VM-SCHOOL-S|Your fees Rs 4,250 received. Kindly pay before the due date
+PAID|VM-SCHOOL-S|Fees of Rs 4,250 received for Asha on 27-Dec-2026. Thank you
+OPEN|VM-JIOINF-S|Payment request of Rs. 799.00 has been received for your JioFiber bill. Pay by 05-Jan-2027
+OPEN|VM-JIOINF-S|You have received a payment request of Rs. 799.00 for your JioFiber bill. Pay by 05-Jan-2027
+OPEN|VM-JIOINF-S|Payment request received: Rs. 1,799.50 for your JioFiber bill, due 05-Jan-2027
+PAID|VM-JIOINF-S|Payment of Rs. 799.00 has been received for your JioFiber bill. Thank you
+PAID|VM-LICIND-S|We have received Rs 9,640 premium due on 28/12/2026 for policy 700000321. Thank you
+PAID|VM-SBILIF-S|We have received premium due on 28-12-2026 of Rs 25,000 for policy 321000321. SBI Life
+PAID|VM-LICIND-S|Received premium due 28/12/2026 for policy 700000321, Rs 9,640. LIC of India
+PAID|VM-BAJFIN-S|We have received EMI payment due on 05-Dec-2026 of Rs 4,250 for loan XX0321
+PAID|VM-SCHOOL-S|We have received school fees due on 10-Dec-2026 of Rs 12,500 for Asha
+OPEN|VM-LICIND-S|We have not received premium due on 28-12-2026 of Rs 25,000 for policy 321000321
+OPEN|VM-SOCITY-S|Rs 3,500 received towards Nov dues. Dec dues of Rs 3,500 payable by 10-Jan-2027
+OPEN|VM-SOCITY-S|Rs 3,500 received towards Nov dues. Dec dues of Rs 3,500 to be paid by 10-Jan-2027
+OPEN|VM-TATAPW-S|Rs 1,100 received towards last bill. New bill Rs 1,240, due 10-01-2027
+OPEN|VM-SOCITY-S|Dear member, maintenance bill of Rs 3,500 received for flat A-101. Kindly do the needful. Thank you
+OPEN|VM-SOCITY-S|Dear member, electricity bill of Rs 3,500 received. Kindly share your part. Thanks
+PAID|VM-LICIND-S|Premium of Rs 9,640 received for policy 700000321. Now pay your premiums via LIC Digital app
+PAID|VM-BAJFIN-S|EMI Rs 4,250 received for loan XX0321. Overdue amount: Nil. Thank you

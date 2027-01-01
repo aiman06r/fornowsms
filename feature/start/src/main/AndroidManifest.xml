@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- First start asks which SMS app was used before, to show the right help. -->
+    <queries>
+        <package android:name="com.microsoft.android.smsorganizer" />
+        <package android:name="com.google.android.apps.messaging" />
+    </queries>
+</manifest>

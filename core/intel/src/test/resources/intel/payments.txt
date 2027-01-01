@@ -1,0 +1,1025 @@
+# Invented payment messages, in the shape of real ones: type~sender~want~body.
+# want: "D 450" money out, "C 500" money in, "N" no payment. "lender": a paid bill is right too.
+# en
+# en
+## en
+upi~VM-HDFCBK-S~D 450~Sent Rs.450.00\nFrom HDFC Bank A/C *4821\nTo RAMESH TEA STALL\nOn 25/12/26\nRef 636012345871\nNot You?\nCall 18002586161/SMS BLOCK UPI to 9000041055
+upi~AX-ICICIT-S~D 1299~ICICI Bank Acct XX318 debited for Rs 1299.00 on 25-Dec-26; URBAN SHOES credited. UPI:636098127733. Call 18002662 for dispute. SMS BLOCK 318 to 9000041056.
+upi~JD-SBIUPI-S~D 75~Dear UPI user A/C X7735 debited by 75.0 on date 25Dec26 trf to SUNITA FRUITS Refno 636044120987. If not u? call 1800111109. -SBI
+upi~AD-KOTAKB-S~D 2200~Sent Rs.2200.00 from Kotak Bank AC X6109 to example9@oksbi on 25-12-26.UPI Ref 636077120045. Not you, https://kotak.com/KBANKT/Fraud
+upi~BP-AXISBK-S~D 640~INR 640.00 debited\nA/c no. XX2290\n25-12-26, 13:04:22\nUPI/P2M/636088201177/BLUE LEAF CAFE\nNot you? SMS BLOCKUPI Cust ID to 919000041057\nAxis Bank
+upi~VK-BOBTXN-S~D 3500~Rs.3500.00 Dr. from A/C XXXXXX5510 and Cr. to example10@ybl. Ref:636055182290. AvlBal:Rs18220.47(2026:12:25 11:42:08). Not you? Call 18005700-BOB
+upi~VM-PNBSMS-S~D 180~A/c XX8812 debited INR 180.00 Dt 25-12-26 10:22 thru UPI:636019827744.Bal INR 5520.10 Not u?Fwd this SMS to 9000041058 to block UPI.PNB
+upi~AX-CANBNK-S~D 900~Rs.900.00 paid thru A/C XX3345 on 25-12-26 14:10:55 to LAXMI MEDICALS, UPI Ref 636091827364. If not done, SMS BLOCKUPI to 9000041059.-Canara Bank
+upi~TX-UNIONB-S~D 1500~A/c *7720 Debited for Rs:1500.00 on 25-12-2026 12:31:09 by Mob Bk ref no 636020011928 Avl Bal Rs:22014.90.If not you, Call 1800222243 -Union Bank of India
+upi~VM-IDFCFB-S~D 260~Your A/C XXXXXXX4471 is debited by INR 260.00 on 25/12/26 11:19. New Bal :INR 9310.55. For dispute call 180010888. IDFC FIRST Bank
+upi~AD-FEDBNK-S~D 320~Rs 320.00 debited via UPI on 25-12-2026 09:45:10 to VPA example11@okaxis. Ref No 636012098812. Small txns? Use UPI Lite! -Federal Bank
+upi~VM-INDBNK-S~D 5000~A/c *9910 debited Rs. 5000.00 on 25-12-26 to Kavita Rao. UPI:636045120912. Not you? SMS BLOCK to 9000041060, Dial 1930 for Cyber Fraud - Indian Bank
+upiin~VM-HDFCBK-S~C 2500~Credit Alert!\nRs.2500.00 credited to HDFC Bank A/c XX4821 on 25-12-26 from VPA example12@okicici (UPI 636081120934)
+upiin~AX-ICICIT-S~C 780~Dear Customer, Acct XX318 is credited with Rs 780.00 on 25-Dec-26 from NILESH PATIL. UPI:636071209812-ICICI Bank.
+upiin~JD-SBIUPI-S~C 12000~Dear SBI User, your A/c X7735-credited by Rs.12000 on 25Dec26 transfer from ANITA DESHMUKH Ref No 636012120987 -SBI
+upiin~AD-KOTAKB-S~C 350~Received Rs.350.00 in your Kotak Bank AC X6109 from example13@okhdfcbank on 25-12-26.UPI Ref:636010982211.
+upiin~BP-AXISBK-S~C 4100~INR 4100.00 credited\nA/c no. XX2290\n25-12-26, 16:20:01 IST\nUPI/P2A/636012988120/FARHAN ALI/HDFC BANK - Axis Bank
+upiin~VK-BOBTXN-S~C 999~Dear BOB UPI User: Your account is credited with INR 999.00 on 2026-12-25 10:02:11 AM by UPI Ref No 636019982710; AvlBal: Rs19219.47 - BOB
+upiin~VM-PNBSMS-S~C 60~Ac XX8812 credited with Rs.60.00, 25-12-2026 08:11:55 thru UPI:636010000912. Aval Bal 5580.10 CR Helpline 18001800-PNB
+card~VM-HDFCBK-S~D 1849.5~Spent Rs.1849.50 On HDFC Bank Card 9921 At DECATHLON On 2026-12-25:12:41:08.Not You? To Block+Reissue Call 18002586161/SMS BLOCK CC 9921 to 9000041055
+card~AX-ICICIT-S~D 3299~INR 3,299.00 spent using ICICI Bank Card XX7005 on 25-Dec-26 on MYNTRA DESIGNS. Avl Limit: INR 1,46,701.00. If not you, call 1800 2662/SMS BLOCK 7005 to 9000041056.
+card~BP-AXISBK-S~D 512~Spent INR 512\nAxis Bank Card no. XX8831\n25-12-26 19:02:44 IST\nZEPTO\nAvl Limit: INR 88488\nNot you? SMS BLOCK 8831 to 919000041057
+card~JD-SBICRD-S~D 2100~Rs.2,100.00 spent on your SBI Credit Card ending 4410 at BIG BASKET on 25/12/26. Trxn. not done by you? Report at https://sbicard.com/Dispute
+card~VM-HDFCBK-S~D 799~ALERT: You've spent Rs.799.00 via Debit Card xx1129 at NETMEDS on 25 Dec 2026 10:05. Avl bal: Rs.6,120.44. Not you? Call 18002586161
+card~AD-KOTAKB-S~D 1450~INR 1,450 used on Kotak Credit Card x3390 at WESTSIDE on 25-DEC-26. Avl limit INR 71,200. Not you? Call 18602662666
+card~VM-RBLCRD-S~D 6400~Txn of INR 6,400.00 made on RBL Bank Credit Card (2217) at CROMA on 25-12-2026. Avl Limit: INR 43,600. Not you? Call 022-62327777
+card~AX-YESBNK-S~D 88~INR 88.00 spent on YES BANK Card X5512 @UPI_CORNER STORE 25-12-2026 07:15:20 am. Avl Lmt INR 1,09,912.00. SMS BLKCC 5512 to 9000041061 if not you
+card~VM-INDUSB-S~D 2750~INR 2,750.00 spent on IndusInd Card XX6611 on 25-12-26 at PETRO PLAZA. Avl Lmt: INR 52,250. Not you? Call 18602677777
+card~VM-ONECRD-S~D 430~Hi! You've spent Rs. 430.00 at THE BOOK NOOK on your One Credit Card ending in XX7702. Need help? Reach us from the app.
+atm~VM-HDFCBK-S~D 5000~Withdrawn Rs.5000 From HDFC Bank Card x1129 At +CONNAUGHT PLACE ATM On 2026-12-25:17:02:11 Bal Rs.11210.33 Not You? Call 18002586161
+atm~JD-SBIINB-S~D 10000~Your A/C XXXXX117735 has been debited by Rs 10000 by ATM withdrawal at S1BW000123 on 25Dec26. Avl Bal Rs 14,320.55. If not withdrawn by you, fwd to 9000041062. -SBI
+atm~AX-CANBNK-S~D 2000~An amount of INR 2,000.00 has been DEBITED to your account XXX345 on 25/12/2026 towards ATM Cash Wdl. Total Avail.bal INR 7,410.00. - Canara Bank
+atm~VK-BOBTXN-S~D 4500~Rs.4500 withdrawn from A/C ...5510 at BOB ATM MG ROAD on 25-12-2026 18:20. Avlbl Amt:Rs.13720.47 - Bank of Baroda
+atm~VM-NDCCBK-S~D 3000~ATM WDL Rs 3000 frm A/c XX2207 on 25/12/26 at 09:14. Bal Rs 860.00. Nashik DCC Bank
+cash~VM-PNBSMS-S~C 25000~Ac XX8812 credited with INR 25,000.00 on 25-12-26 by Cash Deposit at branch LAJPAT NAGAR. Bal INR 30,520.10 CR. PNB
+cash~JD-SBIINB-S~C 8000~Your a/c no. XXXXX7735 is credited by Rs.8,000.00 on 25-12-26 by cash deposit through CDM S5NE00121. Avl Bal Rs 22,320.55 -SBI
+neft~VM-HDFCBK-S~C 45250~Update! INR 45,250.00 deposited in HDFC Bank A/c XX4821 on 25-DEC-26 for NEFT Cr-ICIC0SF0002-ORBIT TRADERS-HARISH K-ICIN62635. Avl bal INR 52,110.20. Cheque deposits in A/C are subject to clearing
+neft~AX-ICICIT-S~D 18000~Your ICICI Bank Acct XX318 has been debited with Rs 18,000.00 on 25-Dec-26 towards NEFT to Sharma Properties. Ref ICN11982271. Avl Bal Rs 40,218.70
+neft~BP-AXISBK-S~D 60000~INR 60,000.00 transferred from A/c XX2290 to beneficiary Skyline Interiors via IMPS on 25-12-26. RRN 636012001199. Bal INR 1,12,300.10 - Axis Bank
+neft~VM-HDFCBK-S~D 7500~IMPS INR 7,500.00\nsent from HDFC Bank A/c XX4821 on 25-12-26\nTo A/c xxxxxxxx9031\nRef-636044128812\nNot you?Call 18002586161/SMS BLOCK OB to 9000041055
+neft~JD-SBIINB-S~C 1500~Dear Customer, INR 1,500.00 credited to your A/c No XX7735 on 25/12/2026 through NEFT with UTR CNRBN62026122512 by GREEN VALLEY SOCIETY, INFO: BATCHID:0009 REFUND DEPOSIT-SBI
+salary~VM-HDFCBK-S~C 68400~Update! INR 68,400.00 deposited in HDFC Bank A/c XX4821 on 25-DEC-26 for Salary DEC26-NORTHWIND SOFT PVT LTD. Avl bal INR 74,910.65.
+salary~AX-ICICIT-S~C 52100~Your salary of Rs 52,100.00 has been credited to ICICI Bank Acct XX318 on 25-Dec-26. Info: SAL-ZENITH FOODS. Avl Bal Rs 58,318.70.
+salary~VM-IDFCFB-S~C 31000~INR 31,000.00 credited to A/C XX4471 on 25/12/26 towards SALARY NOV ARREARS. New bal INR 40,310.55. IDFC FIRST Bank
+salary~VM-PENSON-G~C 22410~Pension for Dec 2026 Rs 22,410 credited to your bank a/c ending 9902 on 24-12-26. PPO 3300128. CPAO
+lender~VM-BAJAJF-S~D 4310~Dear Customer, EMI of Rs.4,310 for your loan A/c 4120PL0098 has been received on 25-12-26 through NACH. Thank you. Bajaj Finance
+emi~VM-HDFCBK-S~D 12850~UPDATE: INR 12,850.00 debited from HDFC Bank XX4821 on 05-DEC-26. Info: ACH D- HOME LOAN EMI-88210033. Avl bal:INR 39,400.20
+emi~AX-ICICIT-S~D 9120~Dear Customer, ICICI Bank Acct XX318 debited Rs 9,120.00 on 25-Dec-26 InfoACH*CAR LOAN EMI. Avl Bal Rs 31,098.70.
+emi~JD-SBIINB-S~D 6200~Your A/C XXXXX117735 Debited INR 6,200.00 on 25/12/26 -Transferred to LOAN A/C 33120098. Avl Balance INR 8,120.55-SBI
+mandate~VM-HDFCBK-S~D 649~Your AutoPay (E-mandate) txn for NETFLIX is successful!\nRs.649.00 debited from HDFC Bank Debit Card 1129 on 25/12/26\nManage: hdfcbank.com/mandate
+mandate~AX-ICICIT-S~D 119~Your account has been successfully debited with Rs 119.00 on 25-Dec-26 towards SPOTIFY for AutoPay payment, RRN 636012776612-ICICI Bank.
+mandate~BP-AXISBK-S~D 5000~INR 5000.00 debited from A/c XX2290 on 25-12-26 by NACH for PARAG FLEXI SIP. UMRN AXIS9000041063. Axis Bank
+sip~VM-GROWWZ-S~D 2000~Your SIP instalment of Rs 2,000 in Nifty Index Fund is successful. Units will be allotted in 2 days. Amount debited from your bank a/c XX4821. -Groww
+sip~VM-CAMSMF-S~C 18500~Redemption of Rs 18,500.00 from Folio 991200/12 has been credited to your bank A/c XX4821 on 24-Dec-26. -CAMS
+sip~VM-ZERODH-S~D 10000~Rs 10,000.00 has been added to your Zerodha account from your bank XX2290 via UPI on 25-12-26.
+interest~JD-SBIINB-S~C 412~Your A/C XXXXX117735 Credited INR 412.00 on 25/12/26 -CREDIT INTEREST. Avl Bal INR 8,532.55-SBI
+interest~VM-HDFCBK-S~C 1310.75~INR 1,310.75 credited to A/c XX4821 on 25-DEC-26 towards Interest on FD 5030012. Avl bal INR 76,221.40 -HDFC Bank
+interest~VM-ICICDI-S~C 236~Dividend of Rs. 236.00 from TATA POWER credited to your A/c XX318 on 24-12-26 via NACH.
+charge~VM-PNBSMS-S~D 17.7~Ac XX8812 debited INR 17.70 Dt 25-12-26 towards SMS CHRG Q3. Bal INR 5502.40. PNB
+charge~AX-CANBNK-S~D 236~INR 236.00 has been debited from your a/c XX3345 on 25/12/26 as non-maintenance charges for Nov. Avl bal INR 7,174.00 -Canara Bank
+charge~AD-KOTAKB-S~D 590~Annual fee of Rs.590 (incl GST) for Debit Card x3390 has been charged to your Kotak AC X6109 on 25-12-26.
+cheque~VM-HDFCBK-S~D 15000~Cheque No. 000124 for INR 15,000.00 paid from A/c XX4821 on 25-12-26. Avl bal INR 24,400.20. HDFC Bank
+cheque~VK-BOBTXN-S~C 32000~Your cheque no 552210 of Rs.32000.00 has been cleared and credited to A/C XX5510 on 25-12-26. Avl Bal Rs 45,720.47 -BOB
+wallet~VM-PAYTMB-S~D 120~Paid Rs.120 to Metro Juice Centre from Paytm Wallet. Updated Balance: Rs 341.20. Txn ID 88120012991. 
+wallet~VM-PAYTMB-S~C 500~Rs 500 added to your Paytm Wallet from A/c XX4821. Wallet balance: Rs 841.20. Order ID 9000041064
+wallet~AD-MOBIKW-S~D 199~Rs.199 paid to Jio Recharge using MobiKwik Wallet. Txn ID MBK8812009. Bal: Rs.41
+wallet~AX-AMZPAY-S~D 356~Rs 356.00 was paid using your Amazon Pay balance for order at PHARMEASY on 25-12-26. Remaining balance Rs 144.00.
+wallet~VM-PHONPE-S~C 45~Cashback of Rs.45 has been credited to your PhonePe wallet for your electricity payment. Balance Rs.45
+fastag~VM-PAYTMB-S~D 110~Rs.110 paid for toll at Khed Shivapur Toll Plaza for vehicle MH12AB4410 on 25-12-26 11:31. FASTag bal Rs.420. -Paytm
+fastag~AX-ICICIT-S~D 85~Rs 85.00 debited from your ICICI Bank FASTag 7120XX for toll at VASHI PLAZA on 25-12-26 09:12:01. Avl Bal Rs 215.00
+fastag~VM-IDFCFB-S~D 65~Dear Customer, your FASTag linked to KA05MN2201 is debited with INR 65 at Attibele Toll on 25/12/26 08:02. Wallet Bal INR 310. IDFC FIRST Bank
+fastag~VM-HDFCBK-S~C 1000~Rs.1000 credited to your HDFC Bank FASTag wallet for vehicle GJ01KK7712 on 25-12-26. Avl bal Rs.1085. Drive safe!
+refund~VM-HDFCBK-S~C 1299~Refund of Rs.1,299.00 from AJIO has been credited to your HDFC Bank Credit Card ending 9921 on 25-12-26.
+refund~AX-ICICIT-S~C 3299~Dear Customer, refund of INR 3,299.00 from MYNTRA DESIGNS is credited to your ICICI Bank Credit Card XX7005 on 25-DEC-26.
+refund~VM-AMAZON-S~C 749~Refund processed: Rs 749.00 has been credited to your bank account ending 4821 for the returned item (Steel Bottle). Ref 36009981
+refund~VM-IRCTCI-S~C 1140~Refund of Rs 1140 for cancelled PNR 4412098812 has been credited to your account on 24-12-26. -IRCTC
+reversal~AD-KOTAKB-S~C 2200~Rs.2200.00 reversed to your Kotak Bank AC X6109 on 25-12-26 for failed UPI txn 636077120045. Avl bal Rs 9,410.
+reversal~JD-SBIUPI-S~C 75~Dear Customer, your A/C X7735 is credited by Rs 75.00 on 25Dec26 towards reversal of UPI txn 636044120987. -SBI
+reversal~BP-AXISBK-S~C 10000~INR 10000.00 credited to A/c XX2290 on 25-12-26. Info: REV ATM WDL 24-12-26 not dispensed. Bal INR 34,300.10 -Axis Bank
+bill~VM-HDFCBK-S~D 1420~Rs.1420.00 debited from A/c XX4821 on 25-12-26 for BillPay to TATA POWER. Ref BP00912281. Avl bal Rs 22,980.20 -HDFC Bank
+bill~AX-ICICIT-S~D 799~Payment of Rs 799.00 made to AIRTEL BROADBAND from ICICI Bank Acct XX318 on 25-Dec-26. Txn ID 71200981.
+cardbill~VM-HDFCBK-S~D 8200~Rs.8,200.00 debited from HDFC Bank A/c XX4821 on 25-12-26 towards Credit Card payment 9921. Ref 6360012. Avl bal Rs.14,780.20
+failed~VM-HDFCBK-S~N~Txn of Rs.450.00 to RAMESH TEA STALL from HDFC Bank A/C *4821 on 25/12/26 has failed. If debited, amount will be reversed within 3 working days. Ref 636012345871
+failed~JD-SBIUPI-S~N~Dear UPI user, your transaction of Rs 75.0 on 25Dec26 to SUNITA FRUITS could not be completed due to technical issue at the beneficiary bank. Your A/c X7735 has not been debited. -SBI
+failed~AX-ICICIT-S~N~Transaction of INR 3,299.00 on ICICI Bank Card XX7005 at MYNTRA DESIGNS on 25-Dec-26 was declined due to incorrect PIN. Avl Limit INR 1,46,701.00.
+failed~BP-AXISBK-S~N~Your ATM withdrawal request for INR 10,000 on 25-12-26 was not completed. No amount has been debited from A/c XX2290. Axis Bank
+failed~VM-PNBSMS-S~N~ACH mandate of Rs 4310.00 from BAJAJ FINANCE on Ac XX8812 returned unpaid due to insufficient balance on 05-12-26. PNB
+failed~VK-BOBTXN-S~N~Dear Customer, cheque no 552210 for Rs.32000.00 deposited in A/C XX5510 has been returned. Reason: funds insufficient. -BOB
+failed~AD-KOTAKB-S~N~Your payment of Rs.2200 to example9@oksbi was unsuccessful as the UPI PIN was wrong. Try again. Kotak Bank
+failed~VM-JIOPAY-S~N~Recharge of Rs 239 for 9000041065 failed. Money deducted, if any, will be refunded to the source account in 5-7 days. -Jio
+failed~VM-PAYTMB-S~N~Payment of Rs.120 to Metro Juice Centre declined by your bank. You have not been charged. Please retry. -Paytm
+failed~AX-YESBNK-S~N~Alert: INR 88.00 transaction at CORNER STORE on YES BANK Card X5512 not approved, limit exceeded. 25-12-2026
+failed~VM-IDFCFB-S~N~FASTag recharge of INR 500 could not be processed on 25/12/26. Your account was not debited. IDFC FIRST Bank
+failed~VM-HDFCBK-S~N~Money Transfer:Rs 7500.00 to A/c x9031 via IMPS on 25-12-26 cancelled by you. HDFC Bank
+pending~AD-KOTAKB-S~N~Your UPI payment of Rs.2200.00 to example9@oksbi is pending with the beneficiary bank. We will update you within 48 hours. Ref 636077120045
+pending~VM-FLPKRT-S~N~Refund of Rs 1,499 for your returned Mixer Grinder is initiated. It will reflect in your bank account by 31 Dec. -Flipkart
+pending~VM-IRCTCI-S~N~Your refund of Rs 1140 for PNR 4412098812 is under process and will be credited in 3-4 working days. -IRCTC
+pending~AX-ICICIT-S~N~We have received your dispute for INR 3,299.00 on Card XX7005. The amount is under review; you will hear from us in 7 days. ICICI Bank
+pending~VK-BOBTXN-S~N~Cheque no 552210 for Rs.32000.00 received for collection in A/C XX5510 on 25-12-26. Funds will be available after clearing. -BOB
+pending~BP-AXISBK-S~N~NEFT request of INR 60,000.00 to Skyline Interiors accepted on 25-12-26 and awaiting settlement. You will get an SMS once the account is debited. Axis Bank
+pending~VM-PAYTMB-S~N~Hold on! Your transfer of Rs 900 to Farhan is still processing. Do not pay again. We will confirm shortly. -Paytm
+pending~VM-SWIGGY-S~N~Refund update: Rs 312 for order 88120091 is on its way and should reach your bank in 2-3 days. -Swiggy
+request~VM-PHONPE-S~N~KIRANA CORNER has requested Rs.340 from you on PhonePe. Open the app to pay or decline before 26 Dec.
+request~AD-KOTAKB-S~N~Collect request of Rs.1500.00 from example14@ybl received on your UPI ID. Approve it in the app only if you know the sender. Kotak Bank
+request~VM-HDFCBK-S~N~Dear Customer, FLIPKART has raised a UPI request for Rs.899.00. On approving, the amount will be debited from A/C *4821. -HDFC Bank
+request~VM-SOCITY-S~N~Kindly transfer Rs 3,200 towards Diwali fund to the society account XX9012 and share the screenshot with the office.
+request~VM-LICIND-S~N~Pay your premium of Rs.8,420 for policy 991200812 through UPI or netbanking. Ignore if already paid. -LIC
+upcoming~VM-HDFCBK-S~N~Rs.649.00 will be debited from HDFC Bank Debit Card 1129 on 28/12/26 for NETFLIX AutoPay. To cancel visit hdfcbank.com/mandate
+upcoming~AX-ICICIT-S~N~Upcoming mandate: your Acct XX318 is set for a debit of Rs 119.00 on 28-Dec-26 towards SPOTIFY. Keep enough balance. ICICI Bank
+upcoming~BP-AXISBK-S~N~Reminder: your SIP of INR 5000.00 is due for debit from A/c XX2290 on 01-01-27. Please keep funds ready. Axis Bank
+upcoming~VM-BAJAJF-S~N~Your EMI of Rs.4,310 for loan 4120PL0098 will be presented to your bank on 05-01-27. Maintain sufficient balance to avoid bounce charges.
+upcoming~JD-SBIINB-S~N~E-mandate for Rs 299.00 in favour of HOTSTAR has been registered on your A/C X7735. First debit on 02Jan27. -SBI
+upcoming~VM-HDFCBK-S~N~You have successfully set up AutoPay of up to Rs.15,000.00 for GOOGLE PLAY on HDFC Bank Card 9921. No amount is debited now.
+upcoming~VM-NPSCRA-S~N~Your standing instruction of Rs 3,000 for NPS will run on 30-12-26 from A/c XX4821.
+bill~VM-TPOWER-S~N~Your electricity bill of Rs 1,420.00 for CA 90012288 is generated. Due date 05-01-27. Pay on the app. -Tata Power
+bill~VM-HDFCBK-S~N~HDFC Bank Credit Card XX9921 statement: Total due Rs.18,240.00, Min due Rs.912.00, pay by 08-JAN-27. Ignore if paid.
+bill~VM-AIRTEL-S~N~Your Airtel broadband bill of Rs 942.82 is due on 28-Dec-26. Pay now to keep your service on.
+bill~JD-SBICRD-S~N~E-statement of SBI Credit Card ending 4410 dated 24/12/26 has been mailed. TAD Rs 7,204, MAD Rs 360. Due 12/01/27.
+bill~VM-MAHGAS-S~N~Gas bill Rs 612 for BP 3300129 not paid yet. Last date was 22 Dec. Please pay to avoid late fee.
+bill~VM-DPSSCH-S~N~Dear Parent, Term 3 fee of Rs 12,500 for Aarav is outstanding. Kindly pay by 05 Jan.
+balance~VM-HDFCBK-S~N~Available Bal in HDFC Bank A/c XX4821 as on yesterday:24-DEC-26 is INR 24,400.20. Cheques are subject to clearing. For updated A/C Bal dial 18002703333
+balance~JD-SBIINB-S~N~Dear Customer, the balance in your A/c XX7735 as on 25/12/26 is Rs 14,320.55. -SBI
+balance~VM-PNBSMS-S~N~Ac XX8812 Bal: INR 5,502.40 CR as on 25-12-26 14:00. Min balance required INR 2,000. PNB
+balance~AX-CANBNK-S~N~Your account XX3345 has a balance of INR 7,174.00, below the average balance of INR 10,000 for Dec. Charges may apply. -Canara Bank
+balance~VM-PAYTMB-S~N~You have Rs 841.20 in your Paytm Wallet. Use it for your next recharge. 
+balance~AX-ICICIT-S~N~FASTag low balance: only Rs 85.00 left in tag 7120XX. Recharge to avoid double toll. ICICI Bank
+balance~VM-EPFOHO-G~N~EPF passbook balance against MH/BAN/00012345 is Rs. 2,41,880. Contribution for due month Nov-26 is awaited.
+balance~VM-NDCCBK-S~N~A/c XX2207 closing balance on 24/12/26 Rs 860.00 Cr. Nashik DCC Bank
+balance~VM-HDFCBK-S~N~Funds in your FD 5030012: principal Rs.2,00,000, value today Rs.2,08,310. Matures on 14-03-27. HDFC Bank
+balance~BP-AXISBK-S~N~Last 3 txns A/c XX2290: 25/12 UPI -640.00, 24/12 NEFT +4100.00, 23/12 ATM -2000.00. Clear Bal INR 34,300.10
+limit~JD-SBICRD-S~N~Congratulations! Credit limit on your SBI Card ending 4410 is increased to Rs 1,20,000 from Rs 80,000.
+limit~VM-HDFCBK-S~N~UPI limit for your A/C *4821 has been changed to Rs.50,000 per day on 25-12-26. Not you? Call 18002586161
+limit~AX-ICICIT-S~N~International usage limit of INR 75,000 is now enabled on your ICICI Bank Card XX7005.
+limit~VM-IDFCFB-S~N~Your request to reduce the ATM limit to INR 10,000 has been accepted for Debit Card XX4471. IDFC FIRST Bank
+offer~VK-HDFCBK-P~N~Get Rs.500 cashback on spends of Rs.5,000 with your HDFC Bank Credit Card this week. T&C apply.
+offer~AX-BAJAJF-P~N~Pre-approved personal loan of Rs 3,50,000 is waiting for you. Money in your account in 24 hours. Apply: bajaj.example/l
+offer~VM-ICICIT-S~N~Convert your spend of INR 12,400.00 at CROMA on Card XX7005 into 6 EMIs of INR 2,180. SMS EMI 7005 to 5676766.
+offer~VK-PAYTMB-P~N~Pay your electricity bill on Paytm and win up to Rs 1000 cashback. Offer till 31 Dec.
+offer~VK-AMZPAY-P~N~Add Rs 1000 to your Amazon Pay balance and get Rs 100 back. Valid today only.
+info~VM-HDFCBK-S~N~Beneficiary Skyline Interiors (A/c x9031) added to your NetBanking. You can transfer up to Rs.50,000 in the first 24 hrs.
+info~VM-ICICIT-S~N~Loan of Rs 2,00,000 sanctioned under ref LN00912. Sign the agreement on the app to get the money. ICICI Bank
+info~JD-SBIINB-S~N~Your TDS of Rs 1,240 for FY 26-27 is updated in Form 16A. Download it from onlinesbi. -SBI
+mixed~VM-HDFCBK-S~C 4300~Rs.4,300.00 credited to A/c XX4821 on 25-12-26. Your loan EMI of Rs.12,850 is due on 05-01-27. Avl bal Rs 28,700.20 -HDFC Bank
+mixed~AX-ICICIT-S~D 540~Rs 540.00 debited from Acct XX318 on 25-Dec-26, incl. fee of Rs 40.00, for ATM use abroad. Avl Bal Rs 39,678.70. ICICI Bank
+mixed~BP-AXISBK-S~D 2000~INR 2,000.00 debited from A/c XX2290 for IMPS to Ravi K. Charges INR 5.90 apply. Bal INR 32,294.20. Limit left today INR 48,000
+mixed~VM-HDFCBK-S~C 2150~You've received Rs.2,150.00 (Rs.2,200.00 less Rs.50.00 fee) in A/c XX4821 from PAYGATE SETTLEMENT on 25-12-26.
+unclear~VM-NDCCBK-S~N~A/c XX2207 entry Rs 1,200.00 dated 25/12/26 corrected. Contact branch for details. Nashik DCC Bank
+unclear~VM-HDFCBK-S~N~Transaction alert for A/c XX4821: Rs.990.00 on 25-12-26. View details in the app. HDFC Bank
+# hinglish
+## hinglish
+upi~VM-SBIUPI-S~D 220~Aapke SBI A/c X7735 se Rs 220 UPI dwara RAJU DHABA ko bheje gaye. Ref 636044120987. Aap nahi? 1800111109 par call karein.
+upi~VM-HDFCBK-S~D 1500~Rs.1500 aapke HDFC Bank A/c XX4821 se kat gaye hain. UPI Ref 636012345871. Bacha hua balance Rs.6,210.
+upi~VM-PHONPE-S~D 60~Payment ho gaya! Aapne Rs.60 Sharma Pan Shop ko diye. Txn ID T26122511204.
+upi~AX-PAYTMB-S~D 349~Rs 349 ka bhugtan safal raha, City Medical ko mil gaya. Paytm se 25 Dec ko kiya gaya.
+upi~VM-BOBTXN-S~D 5000~Khata XX5510 se Rs 5000 Mahesh Yadav ke khate mein bhej diye gaye. Ref 636055182290. -BOB
+upiin~VM-SBIUPI-S~C 700~Aapke khate X7735 mein Rs 700 aaye hain, Pooja Singh ne UPI se bheje. Ref 636010982211 -SBI
+upiin~AX-PAYTMB-S~C 1200~Rs 1200 mil gaye! Irfan Khan ne aapke bank khate XX4821 mein bheje hain. Paytm
+upiin~VM-HDFCBK-S~C 85~HDFC Bank: A/c XX4821 mein Rs.85.00 jama hue 25-12-26 ko, VPA example15@okaxis se. 
+upiin~VM-PNBSMS-S~C 3000~Khata XX8812 mein Rs 3000 jama ho gaye hain. Kul balance Rs 8,520.10. PNB
+card~VM-HDFCBK-S~D 1849~Aapke HDFC Bank Card 9921 se Rs.1849 DECATHLON par kharch hue. Aapne nahi kiya to 18002586161 par call karein.
+card~JD-SBICRD-S~D 2100~SBI Card 4410 se BIG BAZAAR par Rs 2,100 ki kharidari hui, 25/12/26. Bachi limit Rs 77,900.
+card~AX-ICICIT-S~D 410~Card XX7005 swipe hua: Rs 410 Cafe Mocha ko gaye. Aap nahi the? 18002662
+atm~JD-SBIINB-S~D 4000~ATM se Rs 4000 nikale gaye, khata X7735, 25Dec26. Balance Rs 10,320. Aapne nahi nikale to turant batayein -SBI
+atm~VM-NDCCBK-S~D 1000~Aapke khate XX2207 se ATM ke zariye Rs 1000 nikle. Shesh Rs 2,860.
+cash~VM-PNBSMS-S~C 15000~Branch mein Rs 15,000 nakad jama kiya gaya, khata XX8812. Naya balance Rs 23,520. PNB
+salary~VM-HDFCBK-S~C 28500~Aapki December salary Rs.28,500 A/c XX4821 mein aa gayi hai. HDFC Bank
+salary~VM-KISANS-G~C 2000~PM-KISAN ki kist Rs 2000 aapke bank khate XX3312 mein bhej di gayi hai.
+lender~VM-BAJAJF-S~D 4310~Aapki Rs.4,310 ki EMI safaltapoorvak kat gayi hai, loan 4120PL0098. Dhanyavaad. Bajaj Finance
+emi~VM-HDFCBK-S~D 9200~Bike loan ki kist Rs.9200 A/c XX4821 se 05-12-26 ko kaat li gayi. HDFC Bank
+mandate~VM-ICICIT-S~D 149~AutoPay ho gaya: HOTSTAR ke liye Rs 149 Acct XX318 se kate. ICICI Bank
+interest~JD-SBIINB-S~C 212~Aapke bachat khate X7735 mein byaaj ke Rs 212 jama kiye gaye. -SBI
+charge~VM-PNBSMS-S~D 118~Minimum balance na rakhne par Rs 118 ka charge khate XX8812 se kaata gaya. PNB
+wallet~VM-PAYTMB-S~C 300~Aapke Paytm Wallet mein Rs 300 add ho gaye. Ab balance Rs 641.
+wallet~VM-PHONPE-S~D 199~Wallet se Rs.199 ka mobile recharge ho gaya, 98200XXXXX. Bacha balance Rs.42
+fastag~VM-PAYTMB-S~D 110~Khed Shivapur toll par aapke FASTag se Rs.110 kate. Gaadi MH12AB4410. Balance Rs.420
+fastag~VM-HDFCBK-S~C 500~FASTag recharge safal! Rs.500 tag wallet mein jud gaye, GJ01KK7712. Kul Rs.585
+refund~VM-MEESHO-S~C 312~Aapka Rs 312 ka refund bank khate mein aa chuka hai. Order 88120091. Meesho
+refund~VM-HDFCBK-S~C 1299~AJIO se Rs.1,299 ka refund aapke Card 9921 par jama ho gaya hai. HDFC Bank
+reversal~VM-SBIUPI-S~C 220~Fail hui UPI payment ke Rs 220 aapke khate X7735 mein wapas jama kar diye gaye hain. -SBI
+bill~VM-PAYTMB-S~D 1420~Bijli bill ke Rs 1420 jama ho gaye, Tata Power. Rs 1420 aapke A/c XX4821 se kate. Paytm
+failed~VM-SBIUPI-S~N~Aapki Rs 220 ki UPI payment fail ho gayi. Khate se paise nahi kate hain. Dobara koshish karein -SBI
+failed~VM-PHONPE-S~N~Rs.60 ka payment nahi ho paya. Agar paise kate hain to 3 din mein wapas aa jayenge. PhonePe
+failed~VM-HDFCBK-S~N~Card 9921 par Rs.1849 ka transaction decline hua, galat PIN. HDFC Bank
+failed~VM-BAJAJF-S~N~Aapki Rs.4,310 ki EMI bounce ho gayi, khate mein paise kam the. Aaj hi bharein. Bajaj Finance
+failed~JD-SBIINB-S~N~ATM se Rs 4000 nahi nikle. Aapke khate X7735 se koi rashi nahi kati. -SBI
+pending~VM-MEESHO-S~N~Aapka Rs 312 ka refund shuru ho gaya hai, 5 din mein khate mein aa jayega. Meesho
+pending~VM-PAYTMB-S~N~Rs 900 ka payment abhi atka hua hai. Bank se jawab ka intezaar hai. Dobara pay na karein. Paytm
+pending~VM-PHONPE-S~N~Farhan ko Rs.500 bhejne ki prakriya chal rahi hai, thodi der mein status batayenge.
+request~VM-PHONPE-S~N~Kirana Corner ne aapse Rs.340 maange hain. App kholkar pay karein ya mana karein.
+request~VM-SOCITY-S~N~Kripya Rs 3200 maintenance society ke khate XX9012 mein jama karein aur receipt lein.
+request~VM-GPAYIN-S~N~Neha Gupta ko Rs 850 chahiye. Google Pay kholein aur request dekhein.
+upcoming~VM-HDFCBK-S~N~NETFLIX AutoPay ke liye Rs.649 aapke card 1129 se 28/12/26 ko katenge. Balance rakhein. HDFC Bank
+upcoming~VM-BAJAJF-S~N~Aapki Rs.4,310 ki EMI 5 January ko kategi. Khate mein paise rakhna na bhoolein. Bajaj Finance
+upcoming~VM-SBIUPI-S~N~Rs 299 ka mandate HOTSTAR ke liye ban gaya hai. Pehli kist 02Jan27 ko jayegi. -SBI
+bill~VM-MSEDCL-S~N~Aapka bijli bill Rs 1,420 aa gaya hai. 05-01-27 tak bhar dein. Mahavitaran
+bill~VM-HDFCBK-S~N~Credit Card 9921 ka kul bakaya Rs.18,240, kam se kam Rs.912 bharein 08 Jan tak.
+balance~JD-SBIINB-S~N~Aapke khate X7735 mein Rs 14,320.55 bache hain, 25/12/26. -SBI
+balance~VM-PAYTMB-S~N~Aapke Paytm Wallet mein Rs 641 pade hain. Agli recharge mein use karein.
+balance~VM-NDCCBK-S~N~Khata XX2207 ka aaj ka shesh Rs 2,860.00 hai. Nashik DCC Bank
+balance~VM-ICICIT-S~N~FASTag mein sirf Rs 85 bache hain. Double toll se bachne ke liye recharge karein.
+limit~VM-SBICRD-S~N~Badhai ho! Aapke SBI Card 4410 ki limit Rs 1,20,000 kar di gayi hai.
+offer~VK-PAYTMB-P~N~Bijli bill bharo aur Rs 100 tak cashback pao. Aaj hi Paytm karo.
+offer~VK-BAJAJF-P~N~Rs 2 lakh tak ka loan 10 minute mein khate mein. Abhi apply karein.
+mixed~VM-HDFCBK-S~C 4300~A/c XX4821 mein Rs.4,300 aaye. Kul balance Rs.28,700. Aapki EMI Rs.12,850 5 Jan ko hai.
+mixed~VM-SBIUPI-S~D 505~Khate X7735 se Rs 505 kate, isme Rs 5 charge shamil hai. Balance Rs 9,815 -SBI
+# ind1
+## hi
+upi~VM-SBIUPI-S~D 220~आपके खाते X7735 से ₹220.00 यूपीआई द्वारा राजू ढाबा को भेजे गए। संदर्भ 636044120987। आपने नहीं किया? 1800111109 -SBI
+upi~VM-BOBTXN-S~D 5000~खाता XX5510 से रु. 5,000.00 डेबिट कर महेश यादव को ट्रांसफर किए गए। दिनांक 25-12-26। उपलब्ध शेष रु. 13,220.47 -BOB
+upiin~VM-HDFCBK-S~C 700~एचडीएफसी बैंक खाता XX4821 में ₹700.00 जमा हुए, 25-12-26, पूजा सिंह की ओर से यूपीआई 636010982211।
+upiin~AX-PAYTMB-S~C 1200~इरफान खान ने आपको ₹1,200 भेजे हैं। राशि आपके बैंक खाते XX4821 में पहुंच गई है। Paytm
+card~JD-SBICRD-S~D 2100~आपके एसबीआई कार्ड 4410 से बिग बाजार पर ₹2,100 खर्च किए गए। शेष लिमिट ₹77,900।
+atm~JD-SBIINB-S~D 4000~आपके खाते X7735 से एटीएम द्वारा ₹4,000 निकाले गए, 25/12/26। शेष ₹10,320.55 -SBI
+neft~VM-PNBSMS-S~C 45250~खाता XX8812 में एनईएफटी से ₹45,250.00 प्राप्त हुए, ऑर्बिट ट्रेडर्स। शेष ₹50,830.10 पीएनबी
+salary~VM-HDFCBK-S~C 28500~आपका दिसंबर का वेतन ₹28,500 खाता XX4821 में जमा कर दिया गया है।
+gov~VM-KISANS-G~C 2000~पीएम-किसान की 21वीं किस्त के ₹2,000 आपके बैंक खाते XX3312 में भेज दिए गए हैं।
+emi~VM-HDFCBK-S~D 9200~बाइक लोन की ₹9,200 की किस्त आपके खाते XX4821 से 05-12-26 को काट ली गई है।
+fastag~AX-ICICIT-S~D 85~वाशी टोल पर आपके फास्टैग से ₹85 कटे। वाहन MH12AB4410। शेष राशि ₹215।
+refund~VM-MEESHO-S~C 312~ऑर्डर 88120091 का ₹312 का रिफंड आपके बैंक खाते में जमा हो गया है। मीशो
+reversal~VM-SBIUPI-S~C 220~असफल यूपीआई भुगतान के ₹220 आपके खाते X7735 में वापस जमा कर दिए गए हैं। -SBI
+wallet~VM-PAYTMB-S~C 300~आपके पेटीएम वॉलेट में ₹300 जोड़ दिए गए हैं। अब कुल शेष ₹641।
+cash~VM-PNBSMS-S~C 15000~शाखा में ₹15,000 नकद जमा किए गए, खाता XX8812। नया शेष ₹23,520। पीएनबी
+interest~JD-SBIINB-S~C 212~आपके बचत खाते X7735 में ब्याज के ₹212 जमा किए गए। -SBI
+charge~VM-PNBSMS-S~D 118~न्यूनतम शेष न रखने पर ₹118 शुल्क खाता XX8812 से काटा गया। पीएनबी
+bill~VM-PAYTMB-S~D 1420~टाटा पावर को ₹1,420 का बिजली बिल भुगतान सफल। राशि आपके खाते XX4821 से कटी। Paytm
+failed~VM-SBIUPI-S~N~आपका ₹220 का यूपीआई भुगतान असफल रहा। खाते से कोई राशि नहीं कटी है। -SBI
+failed~JD-SBIINB-S~N~एटीएम से ₹4,000 की निकासी पूरी नहीं हो सकी। आपके खाते X7735 से पैसे नहीं काटे गए। -SBI
+failed~VM-HDFCBK-S~N~कार्ड 9921 पर ₹1,849 का लेनदेन अस्वीकार किया गया, गलत पिन। एचडीएफसी बैंक
+pending~VM-MEESHO-S~N~आपका ₹312 का रिफंड शुरू कर दिया गया है, 5 दिनों में खाते में आ जाएगा। मीशो
+pending~VM-PAYTMB-S~N~₹900 का भुगतान अभी प्रक्रिया में है। बैंक के जवाब की प्रतीक्षा है, दोबारा भुगतान न करें।
+request~VM-PHONPE-S~N~किराना कॉर्नर ने आपसे ₹340 का अनुरोध किया है। ऐप खोलकर भुगतान करें या अस्वीकार करें।
+request~VM-SOCITY-S~N~कृपया ₹3,200 रखरखाव शुल्क सोसायटी के खाते XX9012 में जमा करें और रसीद लें।
+upcoming~VM-HDFCBK-S~N~नेटफ्लिक्स ऑटोपे के लिए ₹649 आपके कार्ड 1129 से 28/12/26 को काटे जाएंगे। पर्याप्त शेष रखें।
+upcoming~VM-SBIUPI-S~N~हॉटस्टार के लिए ₹299 का मैंडेट आपके खाते X7735 पर पंजीकृत हो गया है। पहली कटौती 02-01-27 को।
+bill~VM-MSEDCL-S~N~आपका बिजली बिल ₹1,420 जारी हुआ है। 05-01-27 तक भुगतान करें।
+bill~VM-HDFCBK-S~N~क्रेडिट कार्ड 9921 का कुल देय ₹18,240, न्यूनतम देय ₹912। अंतिम तिथि 08 जनवरी।
+balance~JD-SBIINB-S~N~आपके खाते X7735 में 25/12/26 को उपलब्ध शेष ₹14,320.55 है। -SBI
+balance~VM-PAYTMB-S~N~आपके पेटीएम वॉलेट में ₹641 हैं। अगले रिचार्ज में इस्तेमाल करें।
+balance~VM-ICICIT-S~N~फास्टैग में केवल ₹85 बचे हैं। दोगुने टोल से बचने के लिए रिचार्ज करें।
+limit~JD-SBICRD-S~N~बधाई! आपके एसबीआई कार्ड 4410 की क्रेडिट सीमा बढ़ाकर ₹1,20,000 कर दी गई है।
+offer~VK-PAYTMB-P~N~बिजली बिल भरें और ₹100 तक कैशबैक पाएं। आज ही पेटीएम करें।
+## mr
+upi~VM-MAHABK-S~D 220~तुमच्या खाते XX7735 मधून ₹220.00 यूपीआयद्वारे राजू धाबा यांना पाठवले. संदर्भ 636044120987. -महाबँक
+upi~VM-SBIUPI-S~D 5000~खाते X5510 मधून रु. 5,000 वजा झाले, महेश यादव यांना ट्रान्सफर. दि. 25-12-26. शिल्लक रु. 13,220 -SBI
+upiin~VM-HDFCBK-S~C 700~तुमच्या खात्यात XX4821 ₹700.00 जमा झाले, पूजा पाटील यांच्याकडून, यूपीआय 636010982211.
+upiin~AX-PAYTMB-S~C 1200~इरफान खान यांनी तुम्हाला ₹1,200 पाठवले. रक्कम तुमच्या बँक खात्यात XX4821 जमा झाली आहे. Paytm
+card~JD-SBICRD-S~D 2100~तुमच्या एसबीआय कार्ड 4410 वरून बिग बाजार येथे ₹2,100 खर्च झाले. उर्वरित मर्यादा ₹77,900.
+atm~VM-MAHABK-S~D 4000~तुमच्या खाते XX7735 मधून एटीएमद्वारे ₹4,000 काढण्यात आले. शिल्लक ₹10,320.55. -महाबँक
+neft~VM-NDCCBK-S~C 45250~खाते XX2207 मध्ये एनईएफटीद्वारे ₹45,250 जमा, ऑर्बिट ट्रेडर्स. शिल्लक ₹50,830. नाशिक जिल्हा बँक
+salary~VM-HDFCBK-S~C 28500~तुमचा डिसेंबरचा पगार ₹28,500 खाते XX4821 मध्ये जमा करण्यात आला आहे.
+emi~VM-HDFCBK-S~D 9200~बाईक कर्जाचा ₹9,200 चा हप्ता तुमच्या खाते XX4821 मधून 05-12-26 रोजी कापण्यात आला.
+fastag~AX-ICICIT-S~D 85~वाशी टोल नाक्यावर तुमच्या फास्टॅगमधून ₹85 कापले. वाहन MH12AB4410. शिल्लक ₹215.
+refund~VM-MEESHO-S~C 312~ऑर्डर 88120091 चा ₹312 परतावा तुमच्या बँक खात्यात जमा झाला आहे. मीशो
+reversal~VM-SBIUPI-S~C 220~अयशस्वी यूपीआय व्यवहाराचे ₹220 तुमच्या खात्यात X7735 परत जमा केले आहेत. -SBI
+wallet~VM-PAYTMB-S~C 300~तुमच्या पेटीएम वॉलेटमध्ये ₹300 जमा झाले. आता एकूण शिल्लक ₹641.
+cash~VM-MAHABK-S~C 15000~शाखेत ₹15,000 रोख जमा करण्यात आली, खाते XX7735. नवीन शिल्लक ₹25,320. -महाबँक
+interest~VM-MAHABK-S~C 212~तुमच्या बचत खात्यात XX7735 व्याजाचे ₹212 जमा झाले. -महाबँक
+charge~VM-MAHABK-S~D 118~किमान शिल्लक न ठेवल्याबद्दल ₹118 शुल्क खाते XX7735 मधून वजा केले. -महाबँक
+bill~VM-PAYTMB-S~D 1420~महावितरणला ₹1,420 वीज बिल भरले. रक्कम तुमच्या खाते XX4821 मधून वजा झाली. Paytm
+failed~VM-SBIUPI-S~N~तुमचा ₹220 चा यूपीआय व्यवहार अयशस्वी झाला. खात्यातून रक्कम वजा झालेली नाही. -SBI
+failed~VM-MAHABK-S~N~एटीएममधून ₹4,000 निघाले नाहीत. तुमच्या खाते XX7735 मधून पैसे कापले गेले नाहीत. -महाबँक
+pending~VM-MEESHO-S~N~तुमचा ₹312 चा परतावा सुरू केला आहे, 5 दिवसांत खात्यात जमा होईल. मीशो
+pending~VM-PAYTMB-S~N~₹900 चे पेमेंट अजून प्रक्रियेत आहे. बँकेच्या उत्तराची वाट पाहत आहोत, पुन्हा पैसे देऊ नका.
+request~VM-PHONPE-S~N~किराणा कॉर्नर यांनी तुमच्याकडे ₹340 मागितले आहेत. ॲप उघडून पैसे द्या किंवा नकार द्या.
+request~VM-SOCITY-S~N~कृपया ₹3,200 देखभाल शुल्क सोसायटीच्या खात्यात XX9012 जमा करा आणि पावती घ्या.
+upcoming~VM-HDFCBK-S~N~नेटफ्लिक्स ऑटोपेसाठी ₹649 तुमच्या कार्ड 1129 मधून 28/12/26 रोजी कापले जातील. पुरेशी शिल्लक ठेवा.
+upcoming~VM-SBIUPI-S~N~हॉटस्टारसाठी ₹299 चे मँडेट तुमच्या खाते X7735 वर नोंदवले आहे. पहिली कपात 02-01-27 रोजी.
+bill~VM-MSEDCL-S~N~तुमचे वीज बिल ₹1,420 तयार आहे. 05-01-27 पर्यंत भरा. महावितरण
+bill~VM-HDFCBK-S~N~क्रेडिट कार्ड 9921 ची एकूण देय रक्कम ₹18,240, किमान देय ₹912. शेवटची तारीख 08 जानेवारी.
+balance~VM-MAHABK-S~N~तुमच्या खाते XX7735 मध्ये 25/12/26 रोजी ₹14,320.55 शिल्लक आहे. -महाबँक
+balance~VM-PAYTMB-S~N~तुमच्या पेटीएम वॉलेटमध्ये ₹641 आहेत. पुढील रिचार्जसाठी वापरा.
+limit~JD-SBICRD-S~N~अभिनंदन! तुमच्या एसबीआय कार्ड 4410 ची क्रेडिट मर्यादा ₹1,20,000 केली आहे.
+offer~VK-PAYTMB-P~N~वीज बिल भरा आणि ₹100 पर्यंत कॅशबॅक मिळवा. आजच वापरा.
+## gu
+upi~VM-BOBTXN-S~D 220~તમારા ખાતા XX7735 માંથી ₹220.00 યુપીઆઈ દ્વારા રાજુ ઢાબાને મોકલ્યા. સંદર્ભ 636044120987. -BOB
+upi~VM-SBIUPI-S~D 5000~ખાતા X5510 માંથી રૂ. 5,000 ડેબિટ થયા, મહેશ યાદવને ટ્રાન્સફર. તા. 25-12-26. બેલેન્સ રૂ. 13,220 -SBI
+upiin~VM-HDFCBK-S~C 700~તમારા ખાતા XX4821 માં ₹700.00 જમા થયા, પૂજા પટેલ તરફથી, યુપીઆઈ 636010982211.
+upiin~AX-PAYTMB-S~C 1200~ઇરફાન ખાને તમને ₹1,200 મોકલ્યા છે. રકમ તમારા બેંક ખાતા XX4821 માં આવી ગઈ છે. Paytm
+card~JD-SBICRD-S~D 2100~તમારા એસબીઆઈ કાર્ડ 4410 થી બિગ બજારમાં ₹2,100 ખર્ચ થયા. બાકી લિમિટ ₹77,900.
+atm~VM-BOBTXN-S~D 4000~તમારા ખાતા XX7735 માંથી એટીએમ દ્વારા ₹4,000 ઉપાડવામાં આવ્યા. બેલેન્સ ₹10,320.55. -BOB
+neft~VM-BOBTXN-S~C 45250~ખાતા XX7735 માં એનઈએફટી દ્વારા ₹45,250 જમા, ઓર્બિટ ટ્રેડર્સ. બેલેન્સ ₹50,830. -BOB
+salary~VM-HDFCBK-S~C 28500~તમારો ડિસેમ્બરનો પગાર ₹28,500 ખાતા XX4821 માં જમા કરવામાં આવ્યો છે.
+emi~VM-HDFCBK-S~D 9200~બાઇક લોનનો ₹9,200 નો હપ્તો તમારા ખાતા XX4821 માંથી 05-12-26 ના રોજ કાપવામાં આવ્યો.
+fastag~AX-ICICIT-S~D 85~વાશી ટોલ પર તમારા ફાસ્ટેગમાંથી ₹85 કપાયા. વાહન GJ01KK7712. બેલેન્સ ₹215.
+refund~VM-MEESHO-S~C 312~ઓર્ડર 88120091 નું ₹312 રિફંડ તમારા બેંક ખાતામાં જમા થઈ ગયું છે. મીશો
+reversal~VM-SBIUPI-S~C 220~નિષ્ફળ યુપીઆઈ ચુકવણીના ₹220 તમારા ખાતા X7735 માં પાછા જમા કર્યા છે. -SBI
+wallet~VM-PAYTMB-S~C 300~તમારા પેટીએમ વૉલેટમાં ₹300 ઉમેરાયા. હવે કુલ બેલેન્સ ₹641.
+cash~VM-BOBTXN-S~C 15000~શાખામાં ₹15,000 રોકડ જમા કરાવ્યા, ખાતું XX7735. નવું બેલેન્સ ₹25,320. -BOB
+interest~VM-BOBTXN-S~C 212~તમારા બચત ખાતા XX7735 માં વ્યાજના ₹212 જમા થયા. -BOB
+charge~VM-BOBTXN-S~D 118~લઘુત્તમ બેલેન્સ ન રાખવા બદલ ₹118 ચાર્જ ખાતા XX7735 માંથી કાપ્યો. -BOB
+bill~VM-PAYTMB-S~D 1420~ટોરેન્ટ પાવરને ₹1,420 વીજ બિલ ચૂકવ્યું. રકમ તમારા ખાતા XX4821 માંથી કપાઈ. Paytm
+failed~VM-SBIUPI-S~N~તમારી ₹220 ની યુપીઆઈ ચુકવણી નિષ્ફળ ગઈ. ખાતામાંથી કોઈ રકમ કપાઈ નથી. -SBI
+failed~VM-BOBTXN-S~N~એટીએમમાંથી ₹4,000 નીકળ્યા નથી. તમારા ખાતા XX7735 માંથી પૈસા કપાયા નથી. -BOB
+pending~VM-MEESHO-S~N~તમારું ₹312 નું રિફંડ શરૂ કર્યું છે, 5 દિવસમાં ખાતામાં આવી જશે. મીશો
+pending~VM-PAYTMB-S~N~₹900 ની ચુકવણી હજી પ્રક્રિયામાં છે. બેંકના જવાબની રાહ જોઈ રહ્યા છીએ, ફરી ચુકવણી ન કરો.
+request~VM-PHONPE-S~N~કિરાણા કોર્નરે તમારી પાસે ₹340 માંગ્યા છે. એપ ખોલીને ચૂકવો અથવા નકારો.
+request~VM-SOCITY-S~N~કૃપા કરી ₹3,200 મેન્ટેનન્સ સોસાયટીના ખાતા XX9012 માં જમા કરો અને રસીદ લો.
+upcoming~VM-HDFCBK-S~N~નેટફ્લિક્સ ઓટોપે માટે ₹649 તમારા કાર્ડ 1129 માંથી 28/12/26 ના રોજ કપાશે. પૂરતું બેલેન્સ રાખો.
+upcoming~VM-SBIUPI-S~N~હોટસ્ટાર માટે ₹299 નું મેન્ડેટ તમારા ખાતા X7735 પર નોંધાયું છે. પહેલી કપાત 02-01-27 ના રોજ.
+bill~VM-TORPOW-S~N~તમારું વીજ બિલ ₹1,420 તૈયાર છે. 05-01-27 સુધીમાં ભરો.
+bill~VM-HDFCBK-S~N~ક્રેડિટ કાર્ડ 9921 ની કુલ બાકી રકમ ₹18,240, ન્યૂનતમ ₹912. છેલ્લી તારીખ 08 જાન્યુઆરી.
+balance~VM-BOBTXN-S~N~તમારા ખાતા XX7735 માં 25/12/26 ના રોજ ₹14,320.55 બેલેન્સ છે. -BOB
+balance~VM-PAYTMB-S~N~તમારા પેટીએમ વૉલેટમાં ₹641 છે. આગલા રિચાર્જ માટે વાપરો.
+limit~JD-SBICRD-S~N~અભિનંદન! તમારા એસબીઆઈ કાર્ડ 4410 ની ક્રેડિટ મર્યાદા ₹1,20,000 કરવામાં આવી છે.
+offer~VK-PAYTMB-P~N~વીજ બિલ ભરો અને ₹100 સુધી કેશબેક મેળવો. આજે જ વાપરો.
+## pa
+upi~VM-PNBSMS-S~D 220~ਤੁਹਾਡੇ ਖਾਤੇ XX7735 ਵਿੱਚੋਂ ₹220.00 ਯੂਪੀਆਈ ਰਾਹੀਂ ਰਾਜੂ ਢਾਬਾ ਨੂੰ ਭੇਜੇ ਗਏ। ਹਵਾਲਾ 636044120987। -PNB
+upi~VM-SBIUPI-S~D 5000~ਖਾਤਾ X5510 ਵਿੱਚੋਂ ਰੁ. 5,000 ਡੈਬਿਟ ਹੋਏ, ਮਹੇਸ਼ ਯਾਦਵ ਨੂੰ ਟ੍ਰਾਂਸਫਰ। ਮਿਤੀ 25-12-26। ਬਕਾਇਆ ਰੁ. 13,220 -SBI
+upiin~VM-HDFCBK-S~C 700~ਤੁਹਾਡੇ ਖਾਤੇ XX4821 ਵਿੱਚ ₹700.00 ਜਮ੍ਹਾਂ ਹੋਏ, ਪੂਜਾ ਕੌਰ ਵੱਲੋਂ, ਯੂਪੀਆਈ 636010982211।
+upiin~AX-PAYTMB-S~C 1200~ਇਰਫਾਨ ਖਾਨ ਨੇ ਤੁਹਾਨੂੰ ₹1,200 ਭੇਜੇ ਹਨ। ਰਕਮ ਤੁਹਾਡੇ ਬੈਂਕ ਖਾਤੇ XX4821 ਵਿੱਚ ਆ ਗਈ ਹੈ। Paytm
+card~JD-SBICRD-S~D 2100~ਤੁਹਾਡੇ ਐਸਬੀਆਈ ਕਾਰਡ 4410 ਤੋਂ ਬਿਗ ਬਾਜ਼ਾਰ ਵਿਖੇ ₹2,100 ਖਰਚ ਹੋਏ। ਬਾਕੀ ਲਿਮਿਟ ₹77,900।
+atm~VM-PNBSMS-S~D 4000~ਤੁਹਾਡੇ ਖਾਤੇ XX7735 ਵਿੱਚੋਂ ਏਟੀਐਮ ਰਾਹੀਂ ₹4,000 ਕਢਵਾਏ ਗਏ। ਬਕਾਇਆ ₹10,320.55। -PNB
+neft~VM-PNBSMS-S~C 45250~ਖਾਤਾ XX7735 ਵਿੱਚ ਐਨਈਐਫਟੀ ਰਾਹੀਂ ₹45,250 ਜਮ੍ਹਾਂ, ਔਰਬਿਟ ਟਰੇਡਰਜ਼। ਬਕਾਇਆ ₹50,830। -PNB
+salary~VM-HDFCBK-S~C 28500~ਤੁਹਾਡੀ ਦਸੰਬਰ ਦੀ ਤਨਖਾਹ ₹28,500 ਖਾਤੇ XX4821 ਵਿੱਚ ਜਮ੍ਹਾਂ ਕਰ ਦਿੱਤੀ ਗਈ ਹੈ।
+emi~VM-HDFCBK-S~D 9200~ਮੋਟਰਸਾਈਕਲ ਕਰਜ਼ੇ ਦੀ ₹9,200 ਦੀ ਕਿਸ਼ਤ ਤੁਹਾਡੇ ਖਾਤੇ XX4821 ਵਿੱਚੋਂ 05-12-26 ਨੂੰ ਕੱਟੀ ਗਈ।
+fastag~AX-ICICIT-S~D 85~ਵਾਸ਼ੀ ਟੋਲ 'ਤੇ ਤੁਹਾਡੇ ਫਾਸਟੈਗ ਵਿੱਚੋਂ ₹85 ਕੱਟੇ ਗਏ। ਗੱਡੀ PB10KK7712। ਬਕਾਇਆ ₹215।
+refund~VM-MEESHO-S~C 312~ਆਰਡਰ 88120091 ਦਾ ₹312 ਰਿਫੰਡ ਤੁਹਾਡੇ ਬੈਂਕ ਖਾਤੇ ਵਿੱਚ ਜਮ੍ਹਾਂ ਹੋ ਗਿਆ ਹੈ। ਮੀਸ਼ੋ
+reversal~VM-SBIUPI-S~C 220~ਅਸਫਲ ਯੂਪੀਆਈ ਭੁਗਤਾਨ ਦੇ ₹220 ਤੁਹਾਡੇ ਖਾਤੇ X7735 ਵਿੱਚ ਵਾਪਸ ਜਮ੍ਹਾਂ ਕਰ ਦਿੱਤੇ ਗਏ ਹਨ। -SBI
+wallet~VM-PAYTMB-S~C 300~ਤੁਹਾਡੇ ਪੇਟੀਐਮ ਵਾਲਿਟ ਵਿੱਚ ₹300 ਪਾ ਦਿੱਤੇ ਗਏ ਹਨ। ਹੁਣ ਕੁੱਲ ਬਕਾਇਆ ₹641।
+cash~VM-PNBSMS-S~C 15000~ਸ਼ਾਖਾ ਵਿੱਚ ₹15,000 ਨਕਦ ਜਮ੍ਹਾਂ ਕਰਵਾਏ ਗਏ, ਖਾਤਾ XX7735। ਨਵਾਂ ਬਕਾਇਆ ₹25,320। -PNB
+interest~VM-PNBSMS-S~C 212~ਤੁਹਾਡੇ ਬਚਤ ਖਾਤੇ XX7735 ਵਿੱਚ ਵਿਆਜ ਦੇ ₹212 ਜਮ੍ਹਾਂ ਹੋਏ। -PNB
+charge~VM-PNBSMS-S~D 118~ਘੱਟੋ-ਘੱਟ ਬਕਾਇਆ ਨਾ ਰੱਖਣ 'ਤੇ ₹118 ਚਾਰਜ ਖਾਤੇ XX7735 ਵਿੱਚੋਂ ਕੱਟਿਆ ਗਿਆ। -PNB
+failed~VM-SBIUPI-S~N~ਤੁਹਾਡਾ ₹220 ਦਾ ਯੂਪੀਆਈ ਭੁਗਤਾਨ ਅਸਫਲ ਰਿਹਾ। ਖਾਤੇ ਵਿੱਚੋਂ ਕੋਈ ਰਕਮ ਨਹੀਂ ਕੱਟੀ ਗਈ। -SBI
+failed~VM-PNBSMS-S~N~ਏਟੀਐਮ ਤੋਂ ₹4,000 ਨਹੀਂ ਨਿਕਲੇ। ਤੁਹਾਡੇ ਖਾਤੇ XX7735 ਵਿੱਚੋਂ ਪੈਸੇ ਨਹੀਂ ਕੱਟੇ ਗਏ। -PNB
+pending~VM-MEESHO-S~N~ਤੁਹਾਡਾ ₹312 ਦਾ ਰਿਫੰਡ ਸ਼ੁਰੂ ਕਰ ਦਿੱਤਾ ਹੈ, 5 ਦਿਨਾਂ ਵਿੱਚ ਖਾਤੇ ਵਿੱਚ ਆ ਜਾਵੇਗਾ। ਮੀਸ਼ੋ
+pending~VM-PAYTMB-S~N~₹900 ਦਾ ਭੁਗਤਾਨ ਅਜੇ ਪ੍ਰਕਿਰਿਆ ਵਿੱਚ ਹੈ। ਬੈਂਕ ਦੇ ਜਵਾਬ ਦੀ ਉਡੀਕ ਹੈ, ਦੁਬਾਰਾ ਭੁਗਤਾਨ ਨਾ ਕਰੋ।
+request~VM-PHONPE-S~N~ਕਿਰਾਨਾ ਕਾਰਨਰ ਨੇ ਤੁਹਾਡੇ ਤੋਂ ₹340 ਮੰਗੇ ਹਨ। ਐਪ ਖੋਲ੍ਹ ਕੇ ਭੁਗਤਾਨ ਕਰੋ ਜਾਂ ਇਨਕਾਰ ਕਰੋ।
+request~VM-SOCITY-S~N~ਕਿਰਪਾ ਕਰਕੇ ₹3,200 ਰੱਖ-ਰਖਾਅ ਸੁਸਾਇਟੀ ਦੇ ਖਾਤੇ XX9012 ਵਿੱਚ ਜਮ੍ਹਾਂ ਕਰੋ ਅਤੇ ਰਸੀਦ ਲਓ।
+upcoming~VM-HDFCBK-S~N~ਨੈੱਟਫਲਿਕਸ ਆਟੋਪੇ ਲਈ ₹649 ਤੁਹਾਡੇ ਕਾਰਡ 1129 ਤੋਂ 28/12/26 ਨੂੰ ਕੱਟੇ ਜਾਣਗੇ। ਲੋੜੀਂਦਾ ਬਕਾਇਆ ਰੱਖੋ।
+upcoming~VM-SBIUPI-S~N~ਹੌਟਸਟਾਰ ਲਈ ₹299 ਦਾ ਮੈਂਡੇਟ ਤੁਹਾਡੇ ਖਾਤੇ X7735 'ਤੇ ਦਰਜ ਹੋ ਗਿਆ ਹੈ। ਪਹਿਲੀ ਕਟੌਤੀ 02-01-27 ਨੂੰ।
+bill~VM-PSPCLT-S~N~ਤੁਹਾਡਾ ਬਿਜਲੀ ਬਿੱਲ ₹1,420 ਤਿਆਰ ਹੈ। 05-01-27 ਤੱਕ ਭਰੋ।
+bill~VM-HDFCBK-S~N~ਕ੍ਰੈਡਿਟ ਕਾਰਡ 9921 ਦੀ ਕੁੱਲ ਬਕਾਇਆ ਰਕਮ ₹18,240, ਘੱਟੋ-ਘੱਟ ₹912। ਆਖਰੀ ਮਿਤੀ 08 ਜਨਵਰੀ।
+balance~VM-PNBSMS-S~N~ਤੁਹਾਡੇ ਖਾਤੇ XX7735 ਵਿੱਚ 25/12/26 ਨੂੰ ₹14,320.55 ਬਕਾਇਆ ਹੈ। -PNB
+balance~VM-PAYTMB-S~N~ਤੁਹਾਡੇ ਪੇਟੀਐਮ ਵਾਲਿਟ ਵਿੱਚ ₹641 ਹਨ। ਅਗਲੇ ਰੀਚਾਰਜ ਲਈ ਵਰਤੋ।
+limit~JD-SBICRD-S~N~ਵਧਾਈ ਹੋਵੇ! ਤੁਹਾਡੇ ਐਸਬੀਆਈ ਕਾਰਡ 4410 ਦੀ ਕ੍ਰੈਡਿਟ ਸੀਮਾ ₹1,20,000 ਕਰ ਦਿੱਤੀ ਗਈ ਹੈ।
+offer~VK-PAYTMB-P~N~ਬਿਜਲੀ ਬਿੱਲ ਭਰੋ ਅਤੇ ₹100 ਤੱਕ ਕੈਸ਼ਬੈਕ ਪਾਓ। ਅੱਜ ਹੀ ਵਰਤੋ।
+# ind2
+## ta
+upi~VM-INDBNK-S~D 220~உங்கள் கணக்கு XX7735 இலிருந்து ₹220.00 யுபிஐ மூலம் ராஜு தாபாவுக்கு அனுப்பப்பட்டது. குறிப்பு 636044120987. -இந்தியன் வங்கி
+upi~VM-SBIUPI-S~D 5000~கணக்கு X5510 இல் ரூ. 5,000 டெபிட் செய்யப்பட்டது, மகேஷுக்கு பரிமாற்றம். தேதி 25-12-26. இருப்பு ரூ. 13,220 -SBI
+upiin~VM-HDFCBK-S~C 700~உங்கள் கணக்கு XX4821 இல் ₹700.00 வரவு வைக்கப்பட்டது, பூஜா அனுப்பியது, யுபிஐ 636010982211.
+upiin~AX-PAYTMB-S~C 1200~இர்பான் கான் உங்களுக்கு ₹1,200 அனுப்பினார். தொகை உங்கள் வங்கிக் கணக்கில் XX4821 சேர்ந்தது. Paytm
+card~JD-SBICRD-S~D 2100~உங்கள் எஸ்பிஐ கார்டு 4410 மூலம் பிக் பஜாரில் ₹2,100 செலவிடப்பட்டது. மீதமுள்ள வரம்பு ₹77,900.
+atm~VM-INDBNK-S~D 4000~உங்கள் கணக்கு XX7735 இலிருந்து ஏடிஎம் மூலம் ₹4,000 எடுக்கப்பட்டது. இருப்பு ₹10,320.55. -இந்தியன் வங்கி
+neft~VM-INDBNK-S~C 45250~கணக்கு XX7735 இல் என்இஎஃப்டி மூலம் ₹45,250 வரவு, ஆர்பிட் டிரேடர்ஸ். இருப்பு ₹50,830.
+salary~VM-HDFCBK-S~C 28500~உங்கள் டிசம்பர் மாத சம்பளம் ₹28,500 கணக்கு XX4821 இல் வரவு வைக்கப்பட்டுள்ளது.
+emi~VM-HDFCBK-S~D 9200~பைக் கடனின் ₹9,200 தவணை உங்கள் கணக்கு XX4821 இலிருந்து 05-12-26 அன்று கழிக்கப்பட்டது.
+fastag~AX-ICICIT-S~D 85~வாஷி சுங்கச்சாவடியில் உங்கள் பாஸ்டேக்கில் இருந்து ₹85 கழிக்கப்பட்டது. வாகனம் TN10KK7712. இருப்பு ₹215.
+refund~VM-MEESHO-S~C 312~ஆர்டர் 88120091 க்கான ₹312 ரீஃபண்ட் உங்கள் வங்கிக் கணக்கில் வரவு வைக்கப்பட்டது. மீஷோ
+reversal~VM-SBIUPI-S~C 220~தோல்வியடைந்த யுபிஐ பரிவர்த்தனையின் ₹220 உங்கள் கணக்கு X7735 இல் திரும்ப வரவு வைக்கப்பட்டது. -SBI
+wallet~VM-PAYTMB-S~C 300~உங்கள் பேடிஎம் வாலட்டில் ₹300 சேர்க்கப்பட்டது. இப்போது மொத்த இருப்பு ₹641.
+cash~VM-INDBNK-S~C 15000~கிளையில் ₹15,000 ரொக்கம் டெபாசிட் செய்யப்பட்டது, கணக்கு XX7735. புதிய இருப்பு ₹25,320.
+interest~VM-INDBNK-S~C 212~உங்கள் சேமிப்புக் கணக்கு XX7735 இல் வட்டி ₹212 வரவு வைக்கப்பட்டது.
+charge~VM-INDBNK-S~D 118~குறைந்தபட்ச இருப்பு இல்லாததால் ₹118 கட்டணம் கணக்கு XX7735 இலிருந்து பிடித்தம் செய்யப்பட்டது.
+failed~VM-SBIUPI-S~N~உங்கள் ₹220 யுபிஐ கட்டணம் தோல்வியடைந்தது. கணக்கிலிருந்து எந்தத் தொகையும் கழிக்கப்படவில்லை. -SBI
+failed~VM-INDBNK-S~N~ஏடிஎம்மில் இருந்து ₹4,000 வரவில்லை. உங்கள் கணக்கு XX7735 இலிருந்து பணம் எடுக்கப்படவில்லை.
+pending~VM-MEESHO-S~N~உங்கள் ₹312 ரீஃபண்ட் தொடங்கப்பட்டுள்ளது, 5 நாட்களில் கணக்கில் வந்துவிடும். மீஷோ
+pending~VM-PAYTMB-S~N~₹900 கட்டணம் இன்னும் செயலாக்கத்தில் உள்ளது. வங்கியின் பதிலுக்குக் காத்திருக்கிறோம், மீண்டும் செலுத்த வேண்டாம்.
+request~VM-PHONPE-S~N~கிரானா கார்னர் உங்களிடம் ₹340 கேட்டுள்ளார். செயலியைத் திறந்து செலுத்தவும் அல்லது நிராகரிக்கவும்.
+request~VM-SOCITY-S~N~தயவுசெய்து ₹3,200 பராமரிப்புக் கட்டணத்தை சங்கக் கணக்கு XX9012 இல் செலுத்தவும்.
+upcoming~VM-HDFCBK-S~N~நெட்ஃபிளிக்ஸ் ஆட்டோபேக்காக ₹649 உங்கள் கார்டு 1129 இலிருந்து 28/12/26 அன்று கழிக்கப்படும். போதிய இருப்பு வைக்கவும்.
+upcoming~VM-SBIUPI-S~N~ஹாட்ஸ்டாருக்கான ₹299 மேண்டேட் உங்கள் கணக்கு X7735 இல் பதிவு செய்யப்பட்டது. முதல் பிடித்தம் 02-01-27.
+bill~VM-TNEBLT-S~N~உங்கள் மின் கட்டணம் ₹1,420. 05-01-27 க்குள் செலுத்தவும்.
+bill~VM-HDFCBK-S~N~கிரெடிட் கார்டு 9921 மொத்த நிலுவை ₹18,240, குறைந்தபட்சம் ₹912. கடைசி தேதி 08 ஜனவரி.
+balance~VM-INDBNK-S~N~உங்கள் கணக்கு XX7735 இல் 25/12/26 அன்று இருப்பு ₹14,320.55 உள்ளது.
+balance~VM-PAYTMB-S~N~உங்கள் பேடிஎம் வாலட்டில் ₹641 உள்ளது. அடுத்த ரீசார்ஜுக்குப் பயன்படுத்துங்கள்.
+limit~JD-SBICRD-S~N~வாழ்த்துகள்! உங்கள் எஸ்பிஐ கார்டு 4410 கடன் வரம்பு ₹1,20,000 ஆக உயர்த்தப்பட்டது.
+offer~VK-PAYTMB-P~N~மின் கட்டணம் செலுத்தி ₹100 வரை கேஷ்பேக் பெறுங்கள். இன்றே பயன்படுத்துங்கள்.
+## te
+upi~VM-SBIUPI-S~D 220~మీ ఖాతా X7735 నుండి ₹220.00 యూపీఐ ద్వారా రాజు ధాబాకు పంపబడింది. రిఫరెన్స్ 636044120987. -SBI
+upi~VM-UNIONB-S~D 5000~ఖాతా XX5510 నుండి రూ. 5,000 డెబిట్ అయ్యాయి, మహేష్‌కు బదిలీ. తేదీ 25-12-26. బ్యాలెన్స్ రూ. 13,220.
+upiin~VM-HDFCBK-S~C 700~మీ ఖాతా XX4821 లో ₹700.00 జమ అయ్యాయి, పూజ నుండి, యూపీఐ 636010982211.
+upiin~AX-PAYTMB-S~C 1200~ఇర్ఫాన్ ఖాన్ మీకు ₹1,200 పంపారు. మొత్తం మీ బ్యాంక్ ఖాతా XX4821 కి చేరింది. Paytm
+card~JD-SBICRD-S~D 2100~మీ ఎస్‌బీఐ కార్డ్ 4410 తో బిగ్ బజార్‌లో ₹2,100 ఖర్చు చేశారు. మిగిలిన పరిమితి ₹77,900.
+atm~VM-UNIONB-S~D 4000~మీ ఖాతా XX7735 నుండి ఏటీఎం ద్వారా ₹4,000 విత్‌డ్రా చేయబడింది. బ్యాలెన్స్ ₹10,320.55.
+neft~VM-UNIONB-S~C 45250~ఖాతా XX7735 లో ఎన్‌ఈఎఫ్‌టీ ద్వారా ₹45,250 జమ, ఆర్బిట్ ట్రేడర్స్. బ్యాలెన్స్ ₹50,830.
+salary~VM-HDFCBK-S~C 28500~మీ డిసెంబర్ జీతం ₹28,500 ఖాతా XX4821 లో జమ చేయబడింది.
+emi~VM-HDFCBK-S~D 9200~బైక్ లోన్ వాయిదా ₹9,200 మీ ఖాతా XX4821 నుండి 05-12-26 న కట్ అయింది.
+fastag~AX-ICICIT-S~D 85~వాషి టోల్ వద్ద మీ ఫాస్టాగ్ నుండి ₹85 కట్ అయ్యాయి. వాహనం TS10KK7712. బ్యాలెన్స్ ₹215.
+refund~VM-MEESHO-S~C 312~ఆర్డర్ 88120091 కి సంబంధించిన ₹312 రీఫండ్ మీ బ్యాంక్ ఖాతాలో జమ అయింది. మీషో
+reversal~VM-SBIUPI-S~C 220~విఫలమైన యూపీఐ చెల్లింపు ₹220 మీ ఖాతా X7735 లో తిరిగి జమ చేయబడింది. -SBI
+wallet~VM-PAYTMB-S~C 300~మీ పేటీఎం వాలెట్‌కి ₹300 జోడించబడ్డాయి. ఇప్పుడు మొత్తం బ్యాలెన్స్ ₹641.
+cash~VM-UNIONB-S~C 15000~శాఖలో ₹15,000 నగదు డిపాజిట్ చేయబడింది, ఖాతా XX7735. కొత్త బ్యాలెన్స్ ₹25,320.
+interest~VM-UNIONB-S~C 212~మీ పొదుపు ఖాతా XX7735 లో వడ్డీ ₹212 జమ అయింది.
+charge~VM-UNIONB-S~D 118~కనీస బ్యాలెన్స్ లేనందుకు ₹118 ఛార్జీ ఖాతా XX7735 నుండి తీసుకోబడింది.
+failed~VM-SBIUPI-S~N~మీ ₹220 యూపీఐ చెల్లింపు విఫలమైంది. ఖాతా నుండి డబ్బు కట్ కాలేదు. -SBI
+failed~VM-UNIONB-S~N~ఏటీఎం నుండి ₹4,000 రాలేదు. మీ ఖాతా XX7735 నుండి డబ్బు డెబిట్ కాలేదు.
+pending~VM-MEESHO-S~N~మీ ₹312 రీఫండ్ ప్రారంభించాం, 5 రోజుల్లో ఖాతాలోకి వస్తుంది. మీషో
+pending~VM-PAYTMB-S~N~₹900 చెల్లింపు ఇంకా ప్రాసెస్‌లో ఉంది. బ్యాంక్ సమాధానం కోసం వేచి ఉన్నాం, మళ్లీ చెల్లించవద్దు.
+request~VM-PHONPE-S~N~కిరాణా కార్నర్ మిమ్మల్ని ₹340 అడిగారు. యాప్ తెరిచి చెల్లించండి లేదా తిరస్కరించండి.
+request~VM-SOCITY-S~N~దయచేసి ₹3,200 నిర్వహణ రుసుమును సొసైటీ ఖాతా XX9012 లో జమ చేయండి.
+upcoming~VM-HDFCBK-S~N~నెట్‌ఫ్లిక్స్ ఆటోపే కోసం ₹649 మీ కార్డ్ 1129 నుండి 28/12/26 న కట్ అవుతాయి. తగిన బ్యాలెన్స్ ఉంచండి.
+upcoming~VM-SBIUPI-S~N~హాట్‌స్టార్ కోసం ₹299 మాండేట్ మీ ఖాతా X7735 పై నమోదైంది. మొదటి కోత 02-01-27 న.
+bill~VM-TSSPDC-S~N~మీ కరెంటు బిల్లు ₹1,420 వచ్చింది. 05-01-27 లోపు చెల్లించండి.
+bill~VM-HDFCBK-S~N~క్రెడిట్ కార్డ్ 9921 మొత్తం బకాయి ₹18,240, కనీసం ₹912. చివరి తేదీ 08 జనవరి.
+balance~VM-UNIONB-S~N~మీ ఖాతా XX7735 లో 25/12/26 నాటికి బ్యాలెన్స్ ₹14,320.55 ఉంది.
+balance~VM-PAYTMB-S~N~మీ పేటీఎం వాలెట్‌లో ₹641 ఉన్నాయి. తదుపరి రీఛార్జ్‌కు వాడండి.
+limit~JD-SBICRD-S~N~అభినందనలు! మీ ఎస్‌బీఐ కార్డ్ 4410 క్రెడిట్ పరిమితి ₹1,20,000 కి పెంచబడింది.
+offer~VK-PAYTMB-P~N~కరెంటు బిల్లు చెల్లించి ₹100 వరకు క్యాష్‌బ్యాక్ పొందండి. ఈరోజే వాడండి.
+## bn
+upi~VM-SBIUPI-S~D 220~আপনার অ্যাকাউন্ট X7735 থেকে ₹220.00 ইউপিআই-এর মাধ্যমে রাজু ধাবাকে পাঠানো হয়েছে। রেফ 636044120987। -SBI
+upi~VM-UCOBNK-S~D 5000~অ্যাকাউন্ট XX5510 থেকে টাকা 5,000 ডেবিট হয়েছে, মহেশ যাদবকে ট্রান্সফার। তারিখ 25-12-26। ব্যালেন্স ₹13,220।
+upiin~VM-HDFCBK-S~C 700~আপনার অ্যাকাউন্ট XX4821-এ ₹700.00 জমা হয়েছে, পূজা সেনের কাছ থেকে, ইউপিআই 636010982211।
+upiin~AX-PAYTMB-S~C 1200~ইরফান খান আপনাকে ₹1,200 পাঠিয়েছেন। টাকা আপনার ব্যাঙ্ক অ্যাকাউন্ট XX4821-এ এসে গেছে। Paytm
+card~JD-SBICRD-S~D 2100~আপনার এসবিআই কার্ড 4410 দিয়ে বিগ বাজারে ₹2,100 খরচ হয়েছে। বাকি লিমিট ₹77,900।
+atm~VM-UCOBNK-S~D 4000~আপনার অ্যাকাউন্ট XX7735 থেকে এটিএমে ₹4,000 তোলা হয়েছে। ব্যালেন্স ₹10,320.55।
+neft~VM-UCOBNK-S~C 45250~অ্যাকাউন্ট XX7735-এ এনইএফটি-তে ₹45,250 জমা, অরবিট ট্রেডার্স। ব্যালেন্স ₹50,830।
+salary~VM-HDFCBK-S~C 28500~আপনার ডিসেম্বরের বেতন ₹28,500 অ্যাকাউন্ট XX4821-এ জমা করা হয়েছে।
+emi~VM-HDFCBK-S~D 9200~বাইক লোনের ₹9,200 কিস্তি আপনার অ্যাকাউন্ট XX4821 থেকে 05-12-26 তারিখে কেটে নেওয়া হয়েছে।
+fastag~AX-ICICIT-S~D 85~ভাশি টোলে আপনার ফাস্ট্যাগ থেকে ₹85 কাটা হয়েছে। গাড়ি WB10KK7712। ব্যালেন্স ₹215।
+refund~VM-MEESHO-S~C 312~অর্ডার 88120091-এর ₹312 রিফান্ড আপনার ব্যাঙ্ক অ্যাকাউন্টে জমা হয়েছে। মিশো
+reversal~VM-SBIUPI-S~C 220~ব্যর্থ ইউপিআই পেমেন্টের ₹220 আপনার অ্যাকাউন্ট X7735-এ ফেরত জমা হয়েছে। -SBI
+wallet~VM-PAYTMB-S~C 300~আপনার পেটিএম ওয়ালেটে ₹300 যোগ করা হয়েছে। এখন মোট ব্যালেন্স ₹641।
+cash~VM-UCOBNK-S~C 15000~শাখায় ₹15,000 নগদ জমা করা হয়েছে, অ্যাকাউন্ট XX7735। নতুন ব্যালেন্স ₹25,320।
+interest~VM-UCOBNK-S~C 212~আপনার সেভিংস অ্যাকাউন্ট XX7735-এ সুদ বাবদ ₹212 জমা হয়েছে।
+charge~VM-UCOBNK-S~D 118~ন্যূনতম ব্যালেন্স না রাখায় ₹118 চার্জ অ্যাকাউন্ট XX7735 থেকে কাটা হয়েছে।
+failed~VM-SBIUPI-S~N~আপনার ₹220 ইউপিআই পেমেন্ট ব্যর্থ হয়েছে। অ্যাকাউন্ট থেকে কোনো টাকা কাটা হয়নি। -SBI
+failed~VM-UCOBNK-S~N~এটিএম থেকে ₹4,000 বেরোয়নি। আপনার অ্যাকাউন্ট XX7735 থেকে টাকা কাটেনি।
+pending~VM-MEESHO-S~N~আপনার ₹312 রিফান্ড শুরু হয়েছে, 5 দিনের মধ্যে অ্যাকাউন্টে চলে আসবে। মিশো
+pending~VM-PAYTMB-S~N~₹900 পেমেন্ট এখনও প্রক্রিয়াধীন। ব্যাঙ্কের উত্তরের অপেক্ষায় আছি, আবার টাকা দেবেন না।
+request~VM-PHONPE-S~N~কিরানা কর্নার আপনার কাছে ₹340 চেয়েছে। অ্যাপ খুলে টাকা দিন অথবা বাতিল করুন।
+request~VM-SOCITY-S~N~অনুগ্রহ করে ₹3,200 রক্ষণাবেক্ষণ চার্জ সোসাইটির অ্যাকাউন্ট XX9012-এ জমা দিন।
+upcoming~VM-HDFCBK-S~N~নেটফ্লিক্স অটোপে-র জন্য ₹649 আপনার কার্ড 1129 থেকে 28/12/26 তারিখে কাটা হবে। যথেষ্ট ব্যালেন্স রাখুন।
+upcoming~VM-SBIUPI-S~N~হটস্টারের জন্য ₹299-এর ম্যান্ডেট আপনার অ্যাকাউন্ট X7735-এ নথিভুক্ত হয়েছে। প্রথম কাটা 02-01-27।
+bill~VM-CESCLT-S~N~আপনার বিদ্যুৎ বিল ₹1,420 তৈরি হয়েছে। 05-01-27-এর মধ্যে দিন।
+bill~VM-HDFCBK-S~N~ক্রেডিট কার্ড 9921-এর মোট বকেয়া ₹18,240, ন্যূনতম ₹912। শেষ তারিখ 08 জানুয়ারি।
+balance~VM-UCOBNK-S~N~আপনার অ্যাকাউন্ট XX7735-এ 25/12/26 তারিখে ব্যালেন্স ₹14,320.55 আছে।
+balance~VM-PAYTMB-S~N~আপনার পেটিএম ওয়ালেটে ₹641 আছে। পরের রিচার্জে ব্যবহার করুন।
+limit~JD-SBICRD-S~N~অভিনন্দন! আপনার এসবিআই কার্ড 4410-এর ক্রেডিট সীমা বাড়িয়ে ₹1,20,000 করা হয়েছে।
+offer~VK-PAYTMB-P~N~বিদ্যুৎ বিল দিন আর ₹100 পর্যন্ত ক্যাশব্যাক পান। আজই ব্যবহার করুন।
+## kn
+upi~VM-CANBNK-S~D 220~ನಿಮ್ಮ ಖಾತೆ XX7735 ಇಂದ ₹220.00 ಯುಪಿಐ ಮೂಲಕ ರಾಜು ಢಾಬಾಗೆ ಕಳುಹಿಸಲಾಗಿದೆ. ಉಲ್ಲೇಖ 636044120987. -ಕೆನರಾ
+upi~VM-SBIUPI-S~D 5000~ಖಾತೆ X5510 ಇಂದ ರೂ. 5,000 ಡೆಬಿಟ್ ಆಗಿದೆ, ಮಹೇಶ್‌ಗೆ ವರ್ಗಾವಣೆ. ದಿನಾಂಕ 25-12-26. ಬ್ಯಾಲೆನ್ಸ್ ರೂ. 13,220 -SBI
+upiin~VM-HDFCBK-S~C 700~ನಿಮ್ಮ ಖಾತೆ XX4821 ಗೆ ₹700.00 ಜಮಾ ಆಗಿದೆ, ಪೂಜಾ ಅವರಿಂದ, ಯುಪಿಐ 636010982211.
+upiin~AX-PAYTMB-S~C 1200~ಇರ್ಫಾನ್ ಖಾನ್ ನಿಮಗೆ ₹1,200 ಕಳುಹಿಸಿದ್ದಾರೆ. ಹಣ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆ XX4821 ಗೆ ಬಂದಿದೆ. Paytm
+card~JD-SBICRD-S~D 2100~ನಿಮ್ಮ ಎಸ್‌ಬಿಐ ಕಾರ್ಡ್ 4410 ಬಳಸಿ ಬಿಗ್ ಬಜಾರ್‌ನಲ್ಲಿ ₹2,100 ಖರ್ಚು ಮಾಡಲಾಗಿದೆ. ಉಳಿದ ಮಿತಿ ₹77,900.
+atm~VM-CANBNK-S~D 4000~ನಿಮ್ಮ ಖಾತೆ XX7735 ಇಂದ ಎಟಿಎಂ ಮೂಲಕ ₹4,000 ಹಿಂಪಡೆಯಲಾಗಿದೆ. ಬ್ಯಾಲೆನ್ಸ್ ₹10,320.55.
+neft~VM-CANBNK-S~C 45250~ಖಾತೆ XX7735 ಗೆ ಎನ್‌ಇಎಫ್‌ಟಿ ಮೂಲಕ ₹45,250 ಜಮಾ, ಆರ್ಬಿಟ್ ಟ್ರೇಡರ್ಸ್. ಬ್ಯಾಲೆನ್ಸ್ ₹50,830.
+salary~VM-HDFCBK-S~C 28500~ನಿಮ್ಮ ಡಿಸೆಂಬರ್ ಸಂಬಳ ₹28,500 ಖಾತೆ XX4821 ಗೆ ಜಮಾ ಮಾಡಲಾಗಿದೆ.
+emi~VM-HDFCBK-S~D 9200~ಬೈಕ್ ಸಾಲದ ₹9,200 ಕಂತು ನಿಮ್ಮ ಖಾತೆ XX4821 ಇಂದ 05-12-26 ರಂದು ಕಡಿತಗೊಂಡಿದೆ.
+fastag~AX-ICICIT-S~D 85~ವಾಶಿ ಟೋಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಫಾಸ್ಟ್ಯಾಗ್‌ನಿಂದ ₹85 ಕಡಿತವಾಗಿದೆ. ವಾಹನ KA10KK7712. ಬ್ಯಾಲೆನ್ಸ್ ₹215.
+refund~VM-MEESHO-S~C 312~ಆರ್ಡರ್ 88120091 ರ ₹312 ಮರುಪಾವತಿ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮಾ ಆಗಿದೆ. ಮೀಶೋ
+reversal~VM-SBIUPI-S~C 220~ವಿಫಲವಾದ ಯುಪಿಐ ಪಾವತಿಯ ₹220 ನಿಮ್ಮ ಖಾತೆ X7735 ಗೆ ಮರಳಿ ಜಮಾ ಮಾಡಲಾಗಿದೆ. -SBI
+wallet~VM-PAYTMB-S~C 300~ನಿಮ್ಮ ಪೇಟಿಎಂ ವಾಲೆಟ್‌ಗೆ ₹300 ಸೇರಿಸಲಾಗಿದೆ. ಈಗ ಒಟ್ಟು ಬ್ಯಾಲೆನ್ಸ್ ₹641.
+cash~VM-CANBNK-S~C 15000~ಶಾಖೆಯಲ್ಲಿ ₹15,000 ನಗದು ಠೇವಣಿ ಮಾಡಲಾಗಿದೆ, ಖಾತೆ XX7735. ಹೊಸ ಬ್ಯಾಲೆನ್ಸ್ ₹25,320.
+interest~VM-CANBNK-S~C 212~ನಿಮ್ಮ ಉಳಿತಾಯ ಖಾತೆ XX7735 ಗೆ ಬಡ್ಡಿ ₹212 ಜಮಾ ಆಗಿದೆ.
+charge~VM-CANBNK-S~D 118~ಕನಿಷ್ಠ ಬ್ಯಾಲೆನ್ಸ್ ಇಲ್ಲದ ಕಾರಣ ₹118 ಶುಲ್ಕ ಖಾತೆ XX7735 ಇಂದ ಕಡಿತಗೊಳಿಸಲಾಗಿದೆ.
+failed~VM-SBIUPI-S~N~ನಿಮ್ಮ ₹220 ಯುಪಿಐ ಪಾವತಿ ವಿಫಲವಾಗಿದೆ. ಖಾತೆಯಿಂದ ಯಾವುದೇ ಹಣ ಕಡಿತವಾಗಿಲ್ಲ. -SBI
+failed~VM-CANBNK-S~N~ಎಟಿಎಂನಿಂದ ₹4,000 ಬಂದಿಲ್ಲ. ನಿಮ್ಮ ಖಾತೆ XX7735 ಇಂದ ಹಣ ಕಡಿತಗೊಂಡಿಲ್ಲ.
+pending~VM-MEESHO-S~N~ನಿಮ್ಮ ₹312 ಮರುಪಾವತಿ ಪ್ರಾರಂಭವಾಗಿದೆ, 5 ದಿನಗಳಲ್ಲಿ ಖಾತೆಗೆ ಬರುತ್ತದೆ. ಮೀಶೋ
+pending~VM-PAYTMB-S~N~₹900 ಪಾವತಿ ಇನ್ನೂ ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿದೆ. ಬ್ಯಾಂಕ್ ಉತ್ತರಕ್ಕಾಗಿ ಕಾಯುತ್ತಿದ್ದೇವೆ, ಮತ್ತೆ ಪಾವತಿಸಬೇಡಿ.
+request~VM-PHONPE-S~N~ಕಿರಾಣಾ ಕಾರ್ನರ್ ನಿಮ್ಮಿಂದ ₹340 ಕೇಳಿದ್ದಾರೆ. ಆ್ಯಪ್ ತೆರೆದು ಪಾವತಿಸಿ ಅಥವಾ ನಿರಾಕರಿಸಿ.
+request~VM-SOCITY-S~N~ದಯವಿಟ್ಟು ₹3,200 ನಿರ್ವಹಣಾ ಶುಲ್ಕವನ್ನು ಸೊಸೈಟಿ ಖಾತೆ XX9012 ಗೆ ಜಮಾ ಮಾಡಿ.
+upcoming~VM-HDFCBK-S~N~ನೆಟ್‌ಫ್ಲಿಕ್ಸ್ ಆಟೋಪೇಗಾಗಿ ₹649 ನಿಮ್ಮ ಕಾರ್ಡ್ 1129 ಇಂದ 28/12/26 ರಂದು ಕಡಿತವಾಗಲಿದೆ. ಸಾಕಷ್ಟು ಬ್ಯಾಲೆನ್ಸ್ ಇಡಿ.
+upcoming~VM-SBIUPI-S~N~ಹಾಟ್‌ಸ್ಟಾರ್‌ಗಾಗಿ ₹299 ಮ್ಯಾಂಡೇಟ್ ನಿಮ್ಮ ಖಾತೆ X7735 ಮೇಲೆ ನೋಂದಣಿಯಾಗಿದೆ. ಮೊದಲ ಕಡಿತ 02-01-27.
+bill~VM-BESCOM-S~N~ನಿಮ್ಮ ವಿದ್ಯುತ್ ಬಿಲ್ ₹1,420 ಸಿದ್ಧವಾಗಿದೆ. 05-01-27 ರೊಳಗೆ ಪಾವತಿಸಿ.
+bill~VM-HDFCBK-S~N~ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ 9921 ಒಟ್ಟು ಬಾಕಿ ₹18,240, ಕನಿಷ್ಠ ₹912. ಕೊನೆಯ ದಿನಾಂಕ 08 ಜನವರಿ.
+balance~VM-CANBNK-S~N~ನಿಮ್ಮ ಖಾತೆ XX7735 ರಲ್ಲಿ 25/12/26 ರಂದು ₹14,320.55 ಬ್ಯಾಲೆನ್ಸ್ ಇದೆ.
+balance~VM-PAYTMB-S~N~ನಿಮ್ಮ ಪೇಟಿಎಂ ವಾಲೆಟ್‌ನಲ್ಲಿ ₹641 ಇದೆ. ಮುಂದಿನ ರೀಚಾರ್ಜ್‌ಗೆ ಬಳಸಿ.
+limit~JD-SBICRD-S~N~ಅಭಿನಂದನೆಗಳು! ನಿಮ್ಮ ಎಸ್‌ಬಿಐ ಕಾರ್ಡ್ 4410 ಕ್ರೆಡಿಟ್ ಮಿತಿಯನ್ನು ₹1,20,000 ಕ್ಕೆ ಹೆಚ್ಚಿಸಲಾಗಿದೆ.
+offer~VK-PAYTMB-P~N~ವಿದ್ಯುತ್ ಬಿಲ್ ಪಾವತಿಸಿ ₹100 ವರೆಗೆ ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಪಡೆಯಿರಿ. ಇಂದೇ ಬಳಸಿ.
+## ml
+upi~VM-FEDBNK-S~D 220~നിങ്ങളുടെ അക്കൗണ്ട് XX7735 ൽ നിന്ന് ₹220.00 യുപിഐ വഴി രാജു ധാബയ്ക്ക് അയച്ചു. റഫറൻസ് 636044120987. -ഫെഡറൽ ബാങ്ക്
+upi~VM-SBIUPI-S~D 5000~അക്കൗണ്ട് X5510 ൽ നിന്ന് രൂപ 5,000 ഡെബിറ്റ് ചെയ്തു, മഹേഷിന് കൈമാറ്റം. തീയതി 25-12-26. ബാലൻസ് ₹13,220 -SBI
+upiin~VM-HDFCBK-S~C 700~നിങ്ങളുടെ അക്കൗണ്ട് XX4821 ൽ ₹700.00 ക്രെഡിറ്റ് ചെയ്തു, പൂജയിൽ നിന്ന്, യുപിഐ 636010982211.
+upiin~AX-PAYTMB-S~C 1200~ഇർഫാൻ ഖാൻ നിങ്ങൾക്ക് ₹1,200 അയച്ചു. തുക നിങ്ങളുടെ ബാങ്ക് അക്കൗണ്ട് XX4821 ൽ എത്തി. Paytm
+card~JD-SBICRD-S~D 2100~നിങ്ങളുടെ എസ്ബിഐ കാർഡ് 4410 ഉപയോഗിച്ച് ബിഗ് ബസാറിൽ ₹2,100 ചെലവഴിച്ചു. ബാക്കി പരിധി ₹77,900.
+atm~VM-FEDBNK-S~D 4000~നിങ്ങളുടെ അക്കൗണ്ട് XX7735 ൽ നിന്ന് എടിഎം വഴി ₹4,000 പിൻവലിച്ചു. ബാലൻസ് ₹10,320.55.
+neft~VM-FEDBNK-S~C 45250~അക്കൗണ്ട് XX7735 ൽ എൻഇഎഫ്ടി വഴി ₹45,250 ക്രെഡിറ്റ്, ഓർബിറ്റ് ട്രേഡേഴ്സ്. ബാലൻസ് ₹50,830.
+salary~VM-HDFCBK-S~C 28500~നിങ്ങളുടെ ഡിസംബർ ശമ്പളം ₹28,500 അക്കൗണ്ട് XX4821 ൽ ക്രെഡിറ്റ് ചെയ്തിട്ടുണ്ട്.
+emi~VM-HDFCBK-S~D 9200~ബൈക്ക് വായ്പയുടെ ₹9,200 തവണ നിങ്ങളുടെ അക്കൗണ്ട് XX4821 ൽ നിന്ന് 05-12-26 ന് പിടിച്ചു.
+fastag~AX-ICICIT-S~D 85~വാശി ടോളിൽ നിങ്ങളുടെ ഫാസ്റ്റാഗിൽ നിന്ന് ₹85 കുറച്ചു. വാഹനം KL10KK7712. ബാലൻസ് ₹215.
+refund~VM-MEESHO-S~C 312~ഓർഡർ 88120091 ന്റെ ₹312 റീഫണ്ട് നിങ്ങളുടെ ബാങ്ക് അക്കൗണ്ടിൽ ക്രെഡിറ്റ് ചെയ്തു. മീഷോ
+reversal~VM-SBIUPI-S~C 220~പരാജയപ്പെട്ട യുപിഐ പേയ്‌മെന്റിന്റെ ₹220 നിങ്ങളുടെ അക്കൗണ്ട് X7735 ൽ തിരികെ ക്രെഡിറ്റ് ചെയ്തു. -SBI
+wallet~VM-PAYTMB-S~C 300~നിങ്ങളുടെ പേടിഎം വാലറ്റിൽ ₹300 ചേർത്തു. ഇപ്പോൾ ആകെ ബാലൻസ് ₹641.
+cash~VM-FEDBNK-S~C 15000~ശാഖയിൽ ₹15,000 പണമായി നിക്ഷേപിച്ചു, അക്കൗണ്ട് XX7735. പുതിയ ബാലൻസ് ₹25,320.
+interest~VM-FEDBNK-S~C 212~നിങ്ങളുടെ സേവിംഗ്സ് അക്കൗണ്ട് XX7735 ൽ പലിശ ₹212 ക്രെഡിറ്റ് ചെയ്തു.
+charge~VM-FEDBNK-S~D 118~മിനിമം ബാലൻസ് ഇല്ലാത്തതിനാൽ ₹118 ചാർജ് അക്കൗണ്ട് XX7735 ൽ നിന്ന് ഈടാക്കി.
+failed~VM-SBIUPI-S~N~നിങ്ങളുടെ ₹220 യുപിഐ പേയ്‌മെന്റ് പരാജയപ്പെട്ടു. അക്കൗണ്ടിൽ നിന്ന് പണം പോയിട്ടില്ല. -SBI
+failed~VM-FEDBNK-S~N~എടിഎമ്മിൽ നിന്ന് ₹4,000 കിട്ടിയില്ല. നിങ്ങളുടെ അക്കൗണ്ട് XX7735 ൽ നിന്ന് തുക കുറച്ചിട്ടില്ല.
+pending~VM-MEESHO-S~N~നിങ്ങളുടെ ₹312 റീഫണ്ട് തുടങ്ങി, 5 ദിവസത്തിനുള്ളിൽ അക്കൗണ്ടിൽ എത്തും. മീഷോ
+pending~VM-PAYTMB-S~N~₹900 പേയ്‌മെന്റ് ഇപ്പോഴും പ്രോസസ്സിലാണ്. ബാങ്കിന്റെ മറുപടിക്കായി കാത്തിരിക്കുന്നു, വീണ്ടും അടയ്ക്കരുത്.
+request~VM-PHONPE-S~N~കിരാന കോർണർ നിങ്ങളോട് ₹340 ആവശ്യപ്പെട്ടു. ആപ്പ് തുറന്ന് പണമടയ്ക്കുക അല്ലെങ്കിൽ നിരസിക്കുക.
+request~VM-SOCITY-S~N~ദയവായി ₹3,200 മെയിന്റനൻസ് തുക സൊസൈറ്റിയുടെ അക്കൗണ്ട് XX9012 ൽ അടയ്ക്കുക.
+upcoming~VM-HDFCBK-S~N~നെറ്റ്ഫ്ലിക്സ് ഓട്ടോപേയ്ക്കായി ₹649 നിങ്ങളുടെ കാർഡ് 1129 ൽ നിന്ന് 28/12/26 ന് ഈടാക്കും. മതിയായ ബാലൻസ് സൂക്ഷിക്കുക.
+upcoming~VM-SBIUPI-S~N~ഹോട്ട്സ്റ്റാറിനായി ₹299 മാൻഡേറ്റ് നിങ്ങളുടെ അക്കൗണ്ട് X7735 ൽ രജിസ്റ്റർ ചെയ്തു. ആദ്യ ഡെബിറ്റ് 02-01-27.
+bill~VM-KSEBLT-S~N~നിങ്ങളുടെ വൈദ്യുതി ബിൽ ₹1,420 തയ്യാറായി. 05-01-27 നകം അടയ്ക്കുക.
+bill~VM-HDFCBK-S~N~ക്രെഡിറ്റ് കാർഡ് 9921 ആകെ കുടിശ്ശിക ₹18,240, കുറഞ്ഞത് ₹912. അവസാന തീയതി 08 ജനുവരി.
+balance~VM-FEDBNK-S~N~നിങ്ങളുടെ അക്കൗണ്ട് XX7735 ൽ 25/12/26 ന് ബാലൻസ് ₹14,320.55 ഉണ്ട്.
+balance~VM-PAYTMB-S~N~നിങ്ങളുടെ പേടിഎം വാലറ്റിൽ ₹641 ഉണ്ട്. അടുത്ത റീചാർജിന് ഉപയോഗിക്കൂ.
+limit~JD-SBICRD-S~N~അഭിനന്ദനങ്ങൾ! നിങ്ങളുടെ എസ്ബിഐ കാർഡ് 4410 ന്റെ ക്രെഡിറ്റ് പരിധി ₹1,20,000 ആയി ഉയർത്തി.
+offer~VK-PAYTMB-P~N~വൈദ്യുതി ബിൽ അടച്ച് ₹100 വരെ ക്യാഷ്ബാക്ക് നേടൂ. ഇന്ന് തന്നെ ഉപയോഗിക്കൂ.
+# hard
+## en
+amount~VM-HDFCBK-S~D 1090.4~You've spent USD 12.99 (Rs.1,090.40) at OPENTOOLS INC on HDFC Bank Card xx9921 on 25-12-26. Avl Lmt Rs.1,41,200.
+amount~AX-ICICIT-S~D 450~Bill amount Rs 500, discount Rs 50. You paid Rs 450.00 at CAFE NOVA from ICICI Bank Acct XX318 on 25-Dec-26. UPI Ref 636098127733.
+amount~JD-SBIINB-S~D 5000~Avl Bal in A/C X7735 is Rs 9,320.55 after debit of Rs 5,000.00 on 25/12/26 by transfer to KIRAN RAO. -SBI
+amount~BP-AXISBK-S~D 3000~A/c XX2290: opening bal INR 12,000.00, debit INR 3,000.00 on 25-12-26 for RENT/IMPS/6360, closing bal INR 9,000.00. Axis Bank
+amount~VM-PAYTMB-S~C 25~You paid Rs.500 to Green Grocers earlier today. Cashback of Rs.25 has been credited to your Paytm Wallet.
+amount~VM-HDFCBK-S~D 2180~EMI 3 of 6 for Rs.2,180.00 billed to HDFC Bank Credit Card 9921 has been debited from A/c XX4821 on 25-12-26. Outstanding principal Rs.6,310.
+amount~VM-CAMSMF-S~D 4999.75~Your purchase in Parag Flexi Cap for Rs.4,999.75 (stamp duty Rs.0.25) at NAV Rs.71.2210 is processed. Units 70.201. Amount paid from A/c XX4821.
+amount~VM-SWIGGY-S~C 180~Rs 180 of your Rs 640 order was refunded to your Swiggy Money wallet for a missing item. 
+amount~AX-CANBNK-S~D 1005.9~Your A/c XX3345 is debited for Rs.1005.90 on 25-12-26 (IMPS Rs.1000.00 + charges Rs.5.90) to beneficiary Dev Nair. Bal Rs.6,404.10
+amount~VM-HDFCBK-S~C 95000~Loan of Rs.1,00,000 disbursed: Rs.95,000.00 credited to your A/c XX4821 on 25-12-26 after deducting fee of Rs.5,000.00. HDFC Bank
+amount~VK-BOBTXN-S~D 250~Rs.250.00 debited from A/C XX5510 for POS at MORE SUPERMART. Available limit for today Rs.49,750. Bal Rs.8,970.47 -BOB
+amount~VM-IRCTCI-S~C 940~Ticket cancelled, PNR 4412098812. Fare Rs 1140, cancellation charge Rs 200. Rs 940 has been refunded to your account on 25-12-26. -IRCTC
+lender~JD-SBICRD-S~C 18240~Payment of Rs.18,240.00 towards your SBI Credit Card ending 4410 has been received on 25/12/26. Your available limit is now Rs.80,000.
+amount~VM-INDUSB-S~D 349~INR 349.00 debited from A/C XX6611 on 25-12-26 towards JIO PREPAID. You saved INR 50.00 with the offer. Bal INR 7,120.10 IndusInd Bank
+amount~AX-YESBNK-S~D 10000~Your Fixed Deposit of INR 10,000.00 is opened from A/c XX5512 on 25-12-26. Maturity value INR 10,720.00 on 25-12-27. YES BANK
+lender~VM-TORPOW-S~D 1420~Thank you! Your payment of Rs 1,420.00 for service no 90012288 is received on 25-12-26. Bill due was Rs 1,420.00.
+amount~VM-HDFCBK-S~D 75000~NEFT of Rs.75,000.00 to Lakshmi Motors is successful, A/c XX4821. Limit left for today is Rs.4,25,000.00. Ref N359262211
+amount~BP-AXISBK-S~C 15200~Your A/c XX2290 has been credited with INR 15,200.00 on 25-12-26. Salary advance, to be recovered in 4 parts of INR 3,800.00. Axis Bank
+amount~VM-PNBSMS-S~D 354~A/c XX8812 debited INR 354.00 Dt 25-12-26. Info: CHQ RTN CHG for cheque of INR 12,000.00. Bal INR 5,148.40. PNB
+amount~VM-HDFCBK-S~D 2000~Alert: Rs 2000 debited A/c XX4821 at 14:22. If limit of Rs 40000 needs a change visit NetBanking.
+amount~JD-SBIUPI-S~D 1850~Dear Customer, Your a/c no. XX7735 debited for Rs1850.00 on 25-12-26, a/c XX1290 credited (UPI Ref no 636071120981) -SBI
+amount~AD-KOTAKB-S~C 600~Rs.600.00 credited in your Kotak Bank a/c X6109 by a/c linked to mobile XX4410 on 25-12-26 (IMPS Ref 636099120077). Bal Rs.10,010.20
+nocur~VM-NDCCBK-S~D 1200~A/c XX2207 debited 1,200.00 on 25/12/26 by TRF. Bal 1,660.00. Nashik DCC Bank
+nocur~VM-SVCBNK-S~C 3450.5~Acct 0091 credited by 3450.50 on 25-12-26 NEFT RAHUL N. Avl bal 11,200.75 SVC Bank
+nocur~JD-SBIUPI-S~D 40~Dear UPI user A/C X7735 debited by 40 on date 25Dec26 trf to CHAI POINT Refno 636011120987. -SBI
+fx~VM-HDFCBK-S~D 48~EUR 48.00 spent on HDFC Bank Forex Card xx2210 at METRO PARIS on 25-12-26. Avl bal EUR 212.00.
+way~AX-ICICIT-S~C 5000~Rs 5,000.00 sent by MOHAN LAL is now in your ICICI Bank Acct XX318. 25-Dec-26, IMPS 636012009911.
+way~VM-HDFCBK-S~D 900~You've sent Rs.900.00 to Asha Pillai's account XX5521 from HDFC Bank A/c XX4821 on 25-12-26. She will see it as credited.
+way~BP-AXISBK-S~D 1600~Beneficiary account XX9031 is credited with INR 1,600.00 for your IMPS from A/c XX2290 on 25-12-26. Axis Bank
+way~VM-PHONPE-S~D 350~Paid Rs.350 to Tarun Electricals. Money received in their bank account. UTR 636012778812
+way~VM-PHONPE-S~C 275~Received Rs.275 from Leena D. in your bank account XX4821 on 25 Dec, 6:10 PM. UTR 636012778999
+way~VM-BHARPE-S~C 60~Rs 60 received from Google Pay customer. Aaj ka total Rs 1,240. BharatPe
+way~VM-BHARPE-S~C 4210~BharatPe settlement of Rs 4,210.00 for 24 Dec is deposited in your bank a/c XX5510. UTR HDFCN2612250012
+way~VM-UBERIN-S~D 312~Your trip is complete. Rs 312 was charged to your card ending 7005. Receipt in the app. -Uber
+way~VM-LICIND-S~C 210000~Maturity amount of Rs 2,10,000 for policy 991200812 is paid to your bank account XX4821 on 24-12-26. LIC
+way~VM-ITDEPT-G~C 14320~Income Tax refund of Rs 14,320 for AY 2026-27 has been credited to your bank account ending 4821.
+way~VM-NIPPON-S~C 6500~SWP of Rs.6,500.00 from folio 7712 processed; the amount is credited to your bank a/c XX4821.
+not~VM-HDFCBK-S~N~Rs.2,000.00 on hold in A/c XX4821 for IPO of ZENITH LTD. It will be released or debited on allotment, 30-12-26. HDFC Bank
+not~VM-HDFCBK-S~N~Rs.500.00 debited earlier from A/c XX4821 is under dispute no 81200912. We will reply by 02-01-27. HDFC Bank
+not~AX-ICICIT-S~N~Your Credit Card XX7005 has Rs 12,400 unbilled and Rs 1,34,300 available for spending. ICICI Bank
+not~VM-HDFCBK-S~N~Amount of Rs.7,500.00 not credited to the beneficiary x9031. NEFT will be retried on the next working day. HDFC Bank
+not~VM-BAJAJF-S~N~Your loan outstanding is Rs.88,210 as on 25-12-26, 14 EMIs of Rs.4,310 left. Bajaj Finance
+not~VM-LICIND-S~N~Bonus of Rs 9,200 is added to your policy 991200812 and will be paid on maturity. LIC
+not~JD-SBIINB-S~N~You are eligible to withdraw up to Rs 10,000 as instant advance in A/C X7735. Visit YONO. -SBI
+not~VM-CREDIN-S~N~HDFC Card 9921: Rs 18,240 due in 3 days. Paid already? We'll update once the bank confirms. CRED
+not~VM-PAYTMB-S~N~If Rs.1,000 was debited for your failed FASTag recharge it will be back in your account by 27 Dec. Paytm
+not~VM-AMAZON-S~N~Amazon Pay Later: Rs 2,499 will be added to your January bill. Nothing to pay now.
+not~BP-AXISBK-S~N~Cheque book request accepted for A/c XX2290. Charges INR 120 plus GST will apply next month. Axis Bank
+not~VM-HDFCBK-S~N~Reward: you have 4,210 points worth Rs.842 on Card 9921, expiring 31-12-26. HDFC Bank
+not~VM-FLPKRT-S~N~Your order of Rs 1,299 is confirmed, cash on delivery. Keep the exact amount ready.
+not~VM-PFRDAA-G~N~To keep PRAN active a minimum contribution of Rs 1,000 must be deposited before 31 Mar.
+not~AX-ICICIT-S~N~Your cheque 000331 for Rs 9,000.00 is stopped as you asked. ICICI Bank Acct XX318
+not~AD-KOTAKB-S~N~Safe banking: we never call you to say Rs 25,000 was debited. Do not share your PIN. Kotak Bank
+## hinglish
+amount~VM-SBIUPI-S~D 1000~Khate X7735 mein ab Rs 4,320 bache hain, Rs 1000 ATM se nikale gaye 25Dec26 ko. -SBI
+amount~VM-PAYTMB-S~C 20~Rs 400 ke payment par Rs 20 cashback aapke Paytm wallet mein aa gaya hai.
+amount~VM-HDFCBK-S~D 450~Bill Rs 500 tha, Rs 50 ki chhoot mili. Rs 450 aapke card 9921 se kate, Cafe Nova. 
+amount~VM-MEESHO-S~C 280~Rs 312 ke order mein se Rs 32 delivery charge kaat kar Rs 280 aapke khate mein wapas bhej diye gaye hain.
+way~VM-PHONPE-S~D 500~Aapke Rs 500 Farhan ke bank khate mein pahunch gaye. UTR 636012778812
+way~VM-PHONPE-S~C 900~Tarun ne Rs 900 bheje, paise aapke khate XX4821 mein aa gaye hain.
+way~VM-BHARPE-S~C 60~Rs 60 Google Pay se prapt hue. Aaj ki kul kamai Rs 1,240. BharatPe
+not~VM-HDFCBK-S~N~Agar Rs 2000 aapne nahi nikale to turant 18002586161 par call karein.
+not~VM-SBIUPI-S~N~Rs 1500 receiver ke khate mein jama nahi hue. 24 ghante mein wapas aa jayenge. -SBI
+## hi
+amount~JD-SBIINB-S~D 1000~खाता X7735 से ₹1,000 निकालने के बाद शेष ₹4,320.55 है। 25/12/26 -SBI
+amount~VM-PAYTMB-S~C 20~₹400 के भुगतान पर ₹20 का कैशबैक आपके पेटीएम वॉलेट में जमा हुआ।
+way~VM-PHONPE-S~D 500~आपके ₹500 फरहान के बैंक खाते में पहुंच गए। यूटीआर 636012778812
+not~VM-SBIUPI-S~N~₹1,500 प्राप्तकर्ता के खाते में जमा नहीं हुए। 24 घंटे में वापस आ जाएंगे। -SBI
+not~VM-HDFCBK-S~N~आपके लोन का बकाया ₹88,210 है, ₹4,310 की 14 किस्तें बाकी हैं।
+## mr
+amount~VM-MAHABK-S~D 1000~खाते XX7735 मधून ₹1,000 काढल्यानंतर शिल्लक ₹4,320.55 आहे. 25/12/26 -महाबँक
+amount~VM-PAYTMB-S~C 20~₹400 च्या पेमेंटवर ₹20 कॅशबॅक तुमच्या पेटीएम वॉलेटमध्ये जमा झाला.
+way~VM-PHONPE-S~D 500~तुमचे ₹500 फरहान यांच्या बँक खात्यात पोहोचले. यूटीआर 636012778812
+not~VM-SBIUPI-S~N~₹1,500 समोरच्या खात्यात जमा झाले नाहीत. 24 तासांत परत येतील. -SBI
+## gu
+amount~VM-BOBTXN-S~D 1000~ખાતા XX7735 માંથી ₹1,000 ઉપાડ્યા પછી બેલેન્સ ₹4,320.55 છે. 25/12/26 -BOB
+way~VM-PHONPE-S~D 500~તમારા ₹500 ફરહાનના બેંક ખાતામાં પહોંચી ગયા. યુટીઆર 636012778812
+not~VM-SBIUPI-S~N~₹1,500 સામેના ખાતામાં જમા થયા નથી. 24 કલાકમાં પાછા આવશે. -SBI
+## pa
+amount~VM-PNBSMS-S~D 1000~ਖਾਤੇ XX7735 ਵਿੱਚੋਂ ₹1,000 ਕਢਵਾਉਣ ਤੋਂ ਬਾਅਦ ਬਕਾਇਆ ₹4,320.55 ਹੈ। 25/12/26 -PNB
+not~VM-SBIUPI-S~N~₹1,500 ਅਗਲੇ ਖਾਤੇ ਵਿੱਚ ਜਮ੍ਹਾਂ ਨਹੀਂ ਹੋਏ। 24 ਘੰਟਿਆਂ ਵਿੱਚ ਵਾਪਸ ਆ ਜਾਣਗੇ। -SBI
+## ta
+amount~VM-INDBNK-S~D 1000~கணக்கு XX7735 இலிருந்து ₹1,000 எடுத்த பிறகு இருப்பு ₹4,320.55. 25/12/26
+way~VM-PHONPE-S~D 500~உங்கள் ₹500 ஃபர்ஹானின் வங்கிக் கணக்கில் சேர்ந்தது. யுடிஆர் 636012778812
+not~VM-SBIUPI-S~N~₹1,500 பெறுநரின் கணக்கில் வரவு வைக்கப்படவில்லை. 24 மணி நேரத்தில் திரும்ப வரும். -SBI
+## te
+amount~VM-UNIONB-S~D 1000~ఖాతా XX7735 నుండి ₹1,000 తీసిన తర్వాత బ్యాలెన్స్ ₹4,320.55. 25/12/26
+way~VM-PHONPE-S~D 500~మీ ₹500 ఫర్హాన్ బ్యాంక్ ఖాతాకు చేరాయి. యూటీఆర్ 636012778812
+not~VM-SBIUPI-S~N~₹1,500 గ్రహీత ఖాతాలో జమ కాలేదు. 24 గంటల్లో తిరిగి వస్తాయి. -SBI
+## bn
+amount~VM-UCOBNK-S~D 1000~অ্যাকাউন্ট XX7735 থেকে ₹1,000 তোলার পর ব্যালেন্স ₹4,320.55। 25/12/26
+way~VM-PHONPE-S~D 500~আপনার ₹500 ফারহানের ব্যাঙ্ক অ্যাকাউন্টে পৌঁছে গেছে। ইউটিআর 636012778812
+not~VM-SBIUPI-S~N~₹1,500 প্রাপকের অ্যাকাউন্টে জমা হয়নি। 24 ঘণ্টার মধ্যে ফেরত আসবে। -SBI
+## kn
+amount~VM-CANBNK-S~D 1000~ಖಾತೆ XX7735 ಇಂದ ₹1,000 ತೆಗೆದ ನಂತರ ಬ್ಯಾಲೆನ್ಸ್ ₹4,320.55. 25/12/26
+not~VM-SBIUPI-S~N~₹1,500 ಸ್ವೀಕರಿಸುವವರ ಖಾತೆಗೆ ಜಮಾ ಆಗಿಲ್ಲ. 24 ಗಂಟೆಗಳಲ್ಲಿ ಮರಳಿ ಬರುತ್ತದೆ. -SBI
+## ml
+amount~VM-FEDBNK-S~D 1000~അക്കൗണ്ട് XX7735 ൽ നിന്ന് ₹1,000 പിൻവലിച്ച ശേഷം ബാലൻസ് ₹4,320.55. 25/12/26
+not~VM-SBIUPI-S~N~₹1,500 സ്വീകർത്താവിന്റെ അക്കൗണ്ടിൽ ക്രെഡിറ്റ് ആയിട്ടില്ല. 24 മണിക്കൂറിനുള്ളിൽ തിരികെ വരും. -SBI
+# two
+## en
+upi~AD-KOTAKB-S~D 260~Sent Rs.260.00 from Kotak Bank AC X4410 to example16@okaxis on 25-12-26. UPI Ref 636044120098. Not you? kotak.com/fraud
+upi~AD-KOTAKB-S~C 1800~Received Rs.1800.00 in your Kotak Bank AC X4410 from example17@okhdfcbank on 25-12-26. UPI Ref:636077120011.
+upi~AX-HDFCBK-S~D 75~Sent Rs.75.00\nFrom HDFC Bank A/C *4821\nTo RAJU TEA STALL\nOn 25/12/26\nRef 636019220087\nNot You?\nCall 18002586161/SMS BLOCK UPI to 9000041055
+upi~AX-HDFCBK-S~C 5000~Credit Alert!\nRs.5000.00 credited to HDFC Bank A/c XX4821 on 25-12-26 from VPA example18@oksbi (UPI 636019220099)
+upi~JD-SBIUPI-S~D 340~Dear UPI user A/C X7735 debited by 340.00 on date 25Dec26 trf to MOHAN KIRANA Refno 636088120014 If not u? call-1800111109 for other services-18001234-SBI
+upi~JD-SBIUPI-S~C 340~Dear SBI User, your A/c X7735-credited by Rs.340 on 25Dec26 transfer from ASHA MORE Ref No 636088120019 -SBI
+upi~VK-CANBNK-S~D 1250~Rs.1250.00 paid thru A/C XX8801 on 25-12-26 14:22:10 to SRI GANESH STORES, UPI Ref 636055120077. If not done, SMS BLOCKUPI to 9000041059. -Canara Bank
+upi~VK-IDFCFB-S~D 899~Your A/C XXXXXXX9012 is debited by INR 899.00 on 25/12/26 17:40. New Bal :INR 12,004.55. IDFC FIRST Bank
+upi~VM-UNIONB-S~D 610~A/c *7735 Debited for Rs:610.00 on 25-12-2026 11:20:02 by Mob Bk ref no 636012213344 Avl Bal Rs:5021.10. If not you, Call 1800222243 -Union Bank of India
+upi~VM-CENTBK-S~C 7000~A/c XX2207 is credited by Rs 7000.00 through NEFT from PAWAR AGENCIES on 25-12-26. Total Bal Rs. 9110.40 CR. -CBoI
+card~AX-ICICIT-S~D 1499~INR 1,499.00 spent using ICICI Bank Card XX7005 on 25-Dec-26 on LIFESTYLE. Avl Limit: INR 1,12,500.00. If not you, call 1800 2662/SMS BLOCK 7005 to 9000041056.
+card~VM-SBICRD-S~D 780~Rs.780.00 spent on your SBI Credit Card ending 4410 at BIGBASKET on 25/12/26. Trxn. not done by you? Report at https://sbicard.com/Dispute
+card~BP-AXISBK-S~D 2310~Spent INR 2310\nAxis Bank Card no. XX6120\n25-12-26 13:05:44 IST\nCROMA\nAvl Limit: INR 88120.5\nNot you? SMS BLOCK 6120 to 919000041057
+card~VM-HDFCBK-S~D 640~Rs.640 spent on HDFC Bank Card x9921 at ZEPTO on 2026-12-25:18:22:10.Not U? To Block & Reissue Call 18002586161/SMS BLOCK CC 9921 to 9000041055
+atm~JD-SBIINB-S~D 5000~Dear Customer, transaction number 5521 for Rs.5000.00 by SBI Debit Card X8812 done at S1NG0002 on 25Dec26 at 10:22:01. Your updated available balance is Rs.11,220.40.
+atm~VM-PNBSMS-S~D 3000~Ac XX8812 Debited INR 3000.00 on 25-12-26 for ATM WDL at MG ROAD. Bal INR 8211.00 CR. Not you? Fwd to 9000041066
+fastag~VM-ICICIT-S~D 95~Rs 95.00 has been deducted from your FASTag for vehicle MH12QX4410 at Khed Shivapur Toll Plaza on 25-12-26 08:14. Available balance: Rs 405.00
+fastag~VM-HDFCBK-S~C 500~HDFC Bank FASTag: Recharge of Rs 500.00 credited to your FASTag wallet for MH12QX4410 on 25-12-26. Wallet Bal Rs 905.00
+emi~VM-HDFCBK-S~D 12850~Alert! EMI of Rs 12,850.00 for Loan A/c XX0098 debited from A/c XX4821 on 05/12/26. Avl Bal Rs 6,220.00
+emi~VM-IDFCFB-S~D 3300~Your A/c XX9012 has been debited by INR 3,300.00 towards NACH mandate for BAJAJ FINANCE on 05-12-26.
+salary~VM-AXISBK-S~C 64200~INR 64200.00 credited\nA/c no. XX6612\n30-11-26, 18:02:11 IST\nSALARY NOV26\nSMS BALANCE to 56161600 for balance
+interest~VM-SBIINB-S~C 212~Your A/c X7735 has credit of Rs 212.00 for interest on 25/12/26. Bal Rs 14,532.55 -SBI
+cheque~VM-CANBNK-S~D 15000~An amount of INR 15,000.00 has been DEBITED to your account XXX801 on 25/12/2026 towards Cheque Clearing, Chq no 000112. Total Avail.bal INR 22,140.00. - Canara Bank
+cheque~VM-HDFCBK-S~C 21000~Your cheque no 441020 for Rs 21,000.00 is cleared and credited to A/c XX4821 on 25-12-26. -HDFC Bank
+refund~VM-HDFCBK-S~C 1299~Refund of Rs.1299.00 from MYNTRA has been credited to your HDFC Bank Credit Card ending 9921 on 25-12-26.
+refund~VM-AMAZON-S~C 749~Refund of Rs 749.00 for your return of Bedsheet has been credited to your Amazon Pay balance.
+reversal~JD-SBIUPI-S~C 450~Your A/c X7735 is credited by Rs 450.00 on 25Dec26 towards reversal of failed UPI txn Ref 636088120999 -SBI
+reversal~VM-PNBSMS-S~C 2000~Your failed ATM txn of Rs 2000.00 dated 24-12-26 is reversed and credited in A/c XX8812 on 25-12-26. PNB
+wallet~VM-PAYTMB-S~D 60~Paid Rs.60 to Metro Card Recharge from Paytm Wallet. Updated balance Rs.581.20. Txn ID 88120912
+wallet~VK-MOBIKW-S~C 1000~Rs.1000 added to your MobiKwik wallet using HDFC Debit Card. Balance: Rs.1,122.
+charge~AX-ICICIT-S~D 590~Dear Customer, Rs 590.00 debited from Acct XX318 on 25-Dec-26 towards non maintenance of minimum average balance. ICICI Bank
+charge~VM-KOTAKB-S~D 236~Rs.236.00 is charged to your AC X4410 towards ECS return charges on 25-12-26. Kotak Bank
+sip~VM-HDFCMF-S~D 5000~Your SIP purchase of Rs.5,000.00 in HDFC Mid Cap Fund, folio 1220098/11 is processed at NAV 182.334 for 27.42 units. HDFC MF
+amount~VM-ICICIT-S~D 118.4~USD 1.39 (INR 118.40) spent on ICICI Bank Card XX7005 at CLOUDHOST on 25-Dec-26. Avl Lmt: INR 1,11,900.00
+amount~VM-HDFCBK-S~D 1180~Rs 1180.00 (incl. GST Rs 180.00) debited from A/c XX4821 for demat annual charges on 25-12-26. HDFC Bank
+amount~VM-PHONPE-S~D 380~Order value Rs 400, coupon Rs 20 applied. Paid Rs 380 to Cafe Nova via PhonePe. Txn ID T261225110
+amount~VM-HDFCBK-S~D 5000~Rs 5,000.00 debited from A/c XX4821 at ATM on 25-12-26. Daily limit left Rs 20,000. Avl bal Rs 31,020.00
+mixed~VM-HDFCBK-S~D 2100~Rs 2,100.00 paid to TATA POWER from A/c XX4821. Next bill is due on 20-01-27.
+mixed~VM-ICICIT-S~D 999~Rs 999.00 debited from Acct XX318 for Netflix AutoPay. Next debit of Rs 999.00 will be on 25-Jan-27.
+failed~AX-HDFCBK-S~N~Your UPI txn of Rs 850.00 to CITY PHARMA has failed due to a bank server issue. Any amount debited will be returned in 3 days.
+failed~AX-ICICIT-S~N~Transaction of INR 2,499.00 at FLIPKART on Card XX7005 was declined as the card is not enabled for online use.
+failed~VM-HDFCBK-S~N~Rs.900 debit from A/c XX4821 to VPA example19@ybl did not go through. No money has left your account.
+failed~JD-SBIINB-S~N~Dear Customer, cash of Rs 3000 was not dispensed by ATM S1NG0002. Your A/c X7735 has not been debited. -SBI
+failed~VM-KOTAKB-S~N~NACH debit of Rs 3,300.00 for BAJAJ FIN presented on 05-12-26 returned unpaid due to insufficient funds in AC X4410. Kotak Bank
+failed~BP-AXISBK-S~N~Cheque no 118820 for INR 7,000.00 deposited in A/c XX6612 is returned: signature differs. Axis Bank
+failed~VM-PHONPE-S~N~Payment of Rs 199 to Jio Prepaid could not be completed. You have not been charged.
+failed~VM-PAYTMB-S~N~Adding Rs.500 to your wallet was unsuccessful. Money, if deducted, comes back within 5 days.
+failed~VM-IDFCFB-S~N~Your IMPS transfer of INR 4,000.00 to XX8820 was rejected by the receiving bank. IDFC FIRST Bank
+failed~VM-CANBNK-S~N~RTGS for Rs.2,50,000.00 not processed as the IFSC is incorrect. A/C XX8801 not debited. -Canara Bank
+pending~VM-PHONPE-S~N~Your payment of Rs 640 to Sunrise Bakery is pending with your bank. We will update you in 2 hours.
+pending~VM-HDFCBK-S~N~Refund of Rs.1,299.00 from MYNTRA is initiated and will reflect in your card x9921 in 5-7 working days.
+pending~VM-AMAZON-S~N~We've started your refund of Rs 749.00. It should reach your bank account by 30 Dec.
+pending~VM-SBIINB-S~N~Cheque 552211 for Rs 18,000 deposited in A/c X7735 has been sent for clearing. Credit is subject to realisation. -SBI
+pending~VM-HDFCBK-S~N~Rs 15,000 has been blocked in A/c XX4821 under ASBA for IPO application no 5510098.
+pending~VM-ICICIT-S~N~Your request to transfer INR 80,000.00 to Dinesh is scheduled for approval. Funds remain in Acct XX318 until then.
+upcoming~VM-HDFCBK-S~N~Rs.649.00 will be debited from HDFC Bank Card x9921 on 28-12-26 for Netflix e-mandate. To cancel visit hdfcbank.com
+upcoming~VM-ICICIT-S~N~Your NACH of INR 3,300.00 for BAJAJ is due on 05-Jan-27. Keep Acct XX318 funded.
+upcoming~VM-AXISBK-S~N~AutoPay of INR 199.00 for SPOTIFY is scheduled on 27-12-26 from A/c XX6612. Axis Bank
+mandate~JD-SBIUPI-S~N~Dear customer, UPI Mandate for Rs 5000.00 is successfully created towards GROWW from A/c X7735. UMN example20@sbi -SBI
+mandate~VM-HDFCBK-S~N~You have revoked the UPI mandate of Rs.299.00 for HOTSTAR on A/c XX4821.
+request~VM-PHONPE-S~N~Sunita Rao has requested Rs 450 on PhonePe. Pay before 26 Dec to complete it.
+request~AX-HDFCBK-S~N~UPI collect request of Rs.1,200.00 from example21@ybl. Approve only if you know the sender. HDFC Bank
+request~VM-SOCITY-S~N~Kindly transfer Rs 3,200 to the society account XX9012 before the 5th and share the receipt.
+bill~VM-SBICRD-S~N~Your SBI Card ending 4410 statement: Total Amt Due Rs 8,320.00, Min Amt Due Rs 416.00, Due Date 12-01-27.
+bill~VM-MAHDIS-S~N~MSEDCL bill for consumer 170012288 is Rs 1,840. Due 08-01-27. Pay early for a discount of Rs 15.
+bill~VM-HDFCBK-S~N~Your HDFC Bank Credit Card XX9921 has an outstanding of Rs.18,240.00. Ignore if already paid.
+balance~VM-HDFCBK-S~N~Your HDFC Bank A/c XX4821 balance as of 24-12-26 is Rs.31,020.00.
+balance~VM-CANBNK-S~N~Dear customer, A/C XX8801 has a clear balance of INR 6,120.00 as on 25-12-26 09:00. -Canara Bank
+balance~VM-ICICIT-S~N~FASTag balance for MH12QX4410 is down to Rs 60. Recharge to avoid double toll.
+balance~VM-AXISBK-S~N~A/c XX6612: INR 14,020.90 available as on 25-12-26. Axis Bank
+balance~VM-MOBIKW-S~N~There is Rs 122 left in your MobiKwik wallet.
+balance~VM-ZERODH-S~N~Funds statement: closing balance Rs 2,410.55, securities value Rs 88,200 as on 24-12-26. Zerodha
+balance~VM-EPFOHO-S~N~EPFO: passbook balance against UAN 1001xxxx2210 is Rs 1,84,220. Contribution due month 11/26.
+limit~VM-SBICRD-S~N~Good news! Limit on your SBI Card 4410 now stands at Rs 1,50,000.
+limit~VM-HDFCBK-S~N~ATM withdrawal limit for Debit Card x8812 changed to Rs 40,000 per day as requested.
+limit~VM-KOTAKB-S~N~Credit limit of Rs 90,000 on your Kotak Card X5511 is enhanced to Rs 1,40,000 w.e.f. 25-12-26.
+offer~VM-HDFCBK-S~N~Pre-approved personal loan of Rs 4,00,000 can be credited to A/c XX4821 in 10 seconds. Apply on the app.
+offer~VM-ICICIT-S~N~Spend Rs 5,000 on your Card XX7005 this week and get Rs 500 cashback.
+offer~AX-AXISBK-S~N~Your purchase of INR 9,000.00 at VIJAY SALES can be split into 6 instalments. Visit the app.
+info~VM-HDFCBK-S~N~Never pay to receive money. Entering UPI PIN for Rs 1 can empty your account. HDFC Bank
+info~VM-SBIINB-S~N~TDS certificate for interest of Rs 4,410 on your deposits is ready on YONO. -SBI
+info~VM-ICICIT-S~N~Loan application 88120 for Rs 6,00,000 is approved in principle. Submit documents at the branch.
+## hinglish
+upi~VM-PAYTMB-S~D 220~Aapne Rs 220 Sharma Dairy ko bheje, Paytm UPI se. Ref 636011227788
+upi~JD-SBIUPI-S~C 1500~Aapke A/c X7735 mein Rs 1500 aaye hain Asha More se, 25Dec26. Ref 636011227799 -SBI
+card~VM-HDFCBK-S~D 899~HDFC card 9921 se Rs 899 kharch hue, Zudio Pune, 25-12-26. Aapne nahi kiya to call karein 18002586161
+atm~VM-PNBSMS-S~D 2000~Khata XX8812 se ATM dwara Rs 2000 nikale gaye 25-12-26. Shesh Rs 6211.
+refund~VM-MEESHO-S~C 312~Aapka refund Rs 312 bank khate mein aa gaya hai, order 5512098.
+salary~VM-BOBTXN-S~C 28400~Aapki salary Rs 28,400 khate XX5510 mein jama ho gayi hai. -BOB
+failed~VM-PAYTMB-S~N~Rs 220 ka payment Sharma Dairy ko nahi pahuncha. Paise nahi kate.
+failed~JD-SBIINB-S~N~Aapka Rs 1200 ka transfer fail ho gaya, galat IFSC. -SBI
+pending~VM-PHONPE-S~N~Rs 640 ka payment abhi atka hua hai, bank ke jawab ka intezaar hai.
+request~VM-PHONPE-S~N~Sunita ne aapse Rs 450 maange hain. PhonePe par approve karein.
+upcoming~VM-HDFCBK-S~N~28-12-26 ko A/c XX4821 se Rs 649 Netflix ke liye katenge.
+balance~VM-NDCCBK-S~N~Aapke khate XX2207 mein abhi Rs 3,410 hain. Nashik DCC Bank
+limit~VM-SBICRD-S~N~Aapke card 4410 ki limit ab Rs 1,50,000 ho gayi hai.
+bill~VM-MAHDIS-S~N~Bijli bill Rs 1,840, aakhri tareekh 08-01-27. Samay par bharein.
+## hi
+upi~VM-PNBSMS-S~D 540~खाता XX8812 से ₹540 यूपीआई द्वारा मोहन किराना को भेजे गए, 25-12-26। पीएनबी
+upi~JD-SBIUPI-S~C 1500~आपके खाते X7735 में आशा मोरे से ₹1,500 प्राप्त हुए। संदर्भ 636011227799 -SBI
+failed~JD-SBIINB-S~N~₹3,000 का एटीएम लेनदेन पूरा नहीं हुआ। खाते X7735 से राशि नहीं कटी है। -SBI
+balance~VM-PNBSMS-S~N~खाता XX8812 में उपलब्ध राशि ₹6,211 है।
+request~VM-SOCITY-S~N~कृपया ₹3,200 सोसायटी के खाते XX9012 में जमा कराएं।
+## mr
+upi~VM-MAHABK-S~D 540~खाते XX7735 मधून ₹540 मोहन किराणा यांना पाठवले, 25-12-26. -महाबँक
+upi~VM-MAHABK-S~C 1500~आशा मोरे यांच्याकडून तुमच्या खाते XX7735 मध्ये ₹1,500 जमा झाले. -महाबँक
+failed~VM-MAHABK-S~N~₹540 चे पेमेंट झाले नाही. तुमच्या खात्यातून रक्कम कापलेली नाही. -महाबँक
+balance~VM-MAHABK-S~N~खाते XX7735 मध्ये सध्या ₹6,211 उपलब्ध आहेत. -महाबँक
+request~VM-SOCITY-S~N~कृपया ₹3,200 देखभाल शुल्क सोसायटीच्या खाते XX9012 मध्ये भरावे.
+## gu
+upi~VM-BOBTXN-S~D 540~ખાતા XX7735 માંથી ₹540 મોહન કિરાણાને મોકલ્યા, 25-12-26. -BOB
+failed~VM-BOBTXN-S~N~₹540 નું પેમેન્ટ થયું નથી. તમારા ખાતામાંથી રકમ કપાઈ નથી. -BOB
+balance~VM-BOBTXN-S~N~ખાતા XX7735 માં હાલ ₹6,211 ઉપલબ્ધ છે. -BOB
+limit~JD-SBICRD-S~N~તમારા કાર્ડ 4410 ની લિમિટ હવે ₹1,50,000 છે.
+## pa
+upi~VM-PNBSMS-S~D 540~ਖਾਤੇ XX7735 ਵਿੱਚੋਂ ₹540 ਮੋਹਨ ਕਰਿਆਨਾ ਨੂੰ ਭੇਜੇ ਗਏ, 25-12-26। -PNB
+failed~VM-PNBSMS-S~N~₹540 ਦੀ ਅਦਾਇਗੀ ਨਹੀਂ ਹੋਈ। ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚੋਂ ਰਕਮ ਨਹੀਂ ਕੱਟੀ ਗਈ। -PNB
+balance~VM-PNBSMS-S~N~ਖਾਤੇ XX7735 ਵਿੱਚ ਇਸ ਵੇਲੇ ₹6,211 ਉਪਲਬਧ ਹਨ। -PNB
+## ta
+upi~VM-INDBNK-S~D 540~கணக்கு XX7735 இலிருந்து ₹540 மோகன் ஸ்டோர்ஸுக்கு அனுப்பப்பட்டது, 25-12-26. -Indian Bank
+failed~VM-INDBNK-S~N~₹540 பணப்பரிமாற்றம் நடக்கவில்லை. உங்கள் கணக்கில் இருந்து தொகை கழிக்கப்படவில்லை.
+balance~VM-INDBNK-S~N~கணக்கு XX7735 இல் தற்போது ₹6,211 உள்ளது.
+request~VM-SOCITY-S~N~தயவுசெய்து ₹3,200 பராமரிப்புத் தொகையை சங்கத்தின் கணக்கு XX9012 இல் செலுத்தவும்.
+## te
+upi~VM-UNIONB-S~D 540~ఖాతా XX7735 నుండి ₹540 మోహన్ కిరాణాకు పంపబడింది, 25-12-26.
+failed~VM-UNIONB-S~N~₹540 చెల్లింపు జరగలేదు. మీ ఖాతా నుండి డబ్బు కట్ కాలేదు.
+balance~VM-UNIONB-S~N~ఖాతా XX7735 లో ప్రస్తుతం ₹6,211 ఉన్నాయి.
+## bn
+upi~VM-UCOBNK-S~D 540~অ্যাকাউন্ট XX7735 থেকে ₹540 মোহন স্টোর্সকে পাঠানো হয়েছে, 25-12-26।
+failed~VM-UCOBNK-S~N~₹540 পেমেন্ট হয়নি। আপনার অ্যাকাউন্ট থেকে টাকা কাটা হয়নি।
+balance~VM-UCOBNK-S~N~অ্যাকাউন্ট XX7735-এ এখন ₹6,211 রয়েছে।
+request~VM-SOCITY-S~N~অনুগ্রহ করে ₹3,200 সোসাইটির অ্যাকাউন্ট XX9012-এ জমা দিন।
+## kn
+upi~VM-CANBNK-S~D 540~ಖಾತೆ XX7735 ಇಂದ ₹540 ಮೋಹನ್ ಸ್ಟೋರ್ಸ್‌ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ, 25-12-26.
+failed~VM-CANBNK-S~N~₹540 ಪಾವತಿ ಆಗಿಲ್ಲ. ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಹಣ ಕಡಿತವಾಗಿಲ್ಲ.
+balance~VM-CANBNK-S~N~ಖಾತೆ XX7735 ರಲ್ಲಿ ಈಗ ₹6,211 ಇದೆ.
+request~VM-SOCITY-S~N~ದಯವಿಟ್ಟು ₹3,200 ಅನ್ನು ಸೊಸೈಟಿ ಖಾತೆ XX9012 ಗೆ ಜಮಾ ಮಾಡಿ.
+## ml
+upi~VM-FEDBNK-S~D 540~അക്കൗണ്ട് XX7735 ൽ നിന്ന് ₹540 മോഹൻ സ്റ്റോഴ്സിന് അയച്ചു, 25-12-26.
+failed~VM-FEDBNK-S~N~₹540 പേയ്‌മെന്റ് നടന്നില്ല. നിങ്ങളുടെ അക്കൗണ്ടിൽ നിന്ന് പണം പോയിട്ടില്ല.
+balance~VM-FEDBNK-S~N~അക്കൗണ്ട് XX7735 ൽ ഇപ്പോൾ ₹6,211 ഉണ്ട്.
+request~VM-SOCITY-S~N~ദയവായി ₹3,200 സൊസൈറ്റിയുടെ അക്കൗണ്ട് XX9012 ൽ അടയ്ക്കുക.
+# check
+## en
+pay~TM-IDBIBK-S~D 730~IDBI Bank A/c NN88121 debited for Rs. 730.00; UPI/636099001122/Nandini Stores on 25-12-26. Bal Rs. 3,310.05. Not done by you? Call 18002094324
+pay~VM-CENTBK-S~D 2400~Rs 2400.00 debited from CBI A/c XX5061 on 25.12.26 for transfer to Prakash G. Clear Bal Rs 18,300.00
+pay~VM-IOBCHN-S~D 95~Your a/c XX7710 debited for payee LOTUS BAKERY for Rs. 95.00 on 2026-12-25, ref 636022110099. If you did not do this SMS BLOCK to 9000041067 -IOB
+pay~AD-AUBANK-S~C 1850~Hi, INR 1,850.00 has come into your AU Bank A/c X4400 from Pritam S on 25-DEC-26. UPI Ref 636055001188. Bal INR 9,200.75
+pay~VM-UJJIVN-S~C 12500~Your Ujjivan SFB a/c XX3309 got a credit of Rs 12,500.00 on 25/12/26 via RTGS from AGRO FRESH. Avl bal Rs 13,010.20
+pay~VM-AMEXIN-S~D 4599~Alert: You've spent INR 4,599.00 on your AMEX card ** 21007 at TITAN EYE on 25 December 2026 at 01:14 PM IST. Call 18004190691 if this was not made by you.
+pay~VM-SCBANK-S~D 1875~Thank you for using StanChart Credit Card No XX8802 on 25/12/26 for INR 1875.00 at LANDMARK STORES. Available Credit Limit INR 98125.00
+pay~VM-HSBCIN-S~D 660~HSBC: Your Debit Card ending 5519 was used for INR 660.00 at INOX MOVIES on 25DEC26. Not you? Call +911204808080
+pay~VM-IDBIBK-S~D 6000~Cash of Rs 6000.00 withdrawn at IDBI ATM KOTHRUD using card XX2290 on 25-12-26 20:14. A/c Bal Rs 2,310.05
+pay~VM-CENTBK-S~C 9800~A/c XX5061 credited Rs 9800.00 on 25.12.26 by cash at BO DADAR. Clear Bal Rs 28,100.00 CBI
+pay~VM-SOUTHB-S~C 74500~Salary credit: Rs.74,500.00 from HELIX LABS LLP is in your South Indian Bank A/c XX1177. 24-12-26. Bal Rs.80,220.10
+pay~VM-IDBIBK-S~D 3890~NACH debit of Rs. 3890.00 towards TVS CREDIT EMI honoured in A/c NN88121 on 05-12-26. IDBI Bank
+pay~VM-AXISMF-S~D 1500~We have processed your SIP of Rs.1500.00 in Axis Bluechip, folio 88120. The money was collected from your bank XX2290 on 25-12-26.
+pay~AD-FREECH-S~D 299~Rs 299 recharge for 9000041068 is done using your Freecharge balance. Order 7712FC. Balance Rs 12.
+pay~VM-FASTAG-S~D 145~INR 145.00 toll paid at Kini Plaza, tag 34161FA82, vehicle MH09CD1212, 25-12-26 06:55. Tag balance INR 510.00
+pay~VM-NYKAAA-S~C 899~We've refunded Rs 899 for order NY7781 to your card ending 7702. It shows on your statement as a credit.
+pay~VM-IDBIBK-S~C 730~Reversal: Rs. 730.00 returned to your A/c NN88121 on 25-12-26 against UPI 636099001122. IDBI Bank
+pay~VM-CENTBK-S~C 148~Rs 148.00 interest for the quarter added to your savings A/c XX5061 on 25.12.26. CBI
+pay~VM-AUBANK-S~D 29.5~INR 29.50 recovered from A/c X4400 on 25-DEC-26 for debit card PIN regeneration. AU Bank
+pay~VM-DBSBNK-S~D 22000~Dear Customer, your transfer of INR 22,000.00 to Omkar Travels from DBS A/c XX7781 went through on 25-Dec-26. Balance INR 51,200.40.
+pay~VM-MAHAGR-S~C 640~MGNREGA wages Rs 640 for 2 days sent to your account ending 3312, UTR PFMS261225. 
+pay~VM-UJJIVN-S~D 5000~Rs 5,000.00 moved from your a/c XX3309 to RD 77120. Next date 25-01-27. Ujjivan SFB
+pay~VM-SCBANK-S~D 890~Bill Rs 990, coupon Rs 100. INR 890.00 charged to StanChart card XX8802 at DOSA PLACE on 25/12/26. Limit left INR 97,235.00
+pay~VM-IDBIBK-S~C 40000~A/c NN88121 credited Rs. 40,000.00 (cheque 001288 of Rs. 40,000.00 cleared) 25-12-26. Bal Rs. 43,310.05 IDBI Bank
+not~VM-IDBIBK-S~N~UPI txn of Rs. 730.00 to Nandini Stores on 25-12-26 did not go through. Your A/c NN88121 is unaffected. IDBI Bank
+not~VM-CENTBK-S~N~Cheque 110022 for Rs 4,000.00 could not be paid from A/c XX5061: signature differs. CBI
+not~VM-AMEXIN-S~N~A charge of INR 4,599.00 at TITAN EYE was not approved on your AMEX card ** 21007. Reply 1 if it was you.
+not~VM-HSBCIN-S~N~We've blocked an attempt to spend INR 23,400.00 online with your Debit Card ending 5519. Not you? No action needed.
+not~VM-NYKAAA-S~N~Your return is picked up. Rs 899 will be sent back to your card in 5 to 7 working days.
+not~AD-AUBANK-S~N~Your FD booking request for INR 50,000 is received and is being checked. AU Bank
+not~VM-DBSBNK-S~N~Transfer of INR 22,000.00 is scheduled for 01-Jan-27 to Omkar Travels from DBS A/c XX7781.
+not~VM-GPAYIN-S~N~Dilip Rane sent you a request for Rs 640 on Google Pay. Pay only if you know this person.
+not~VM-HOSTEL-S~N~Mess advance of Rs 4,500 to be paid at the office or to a/c XX7001 before 31 Dec.
+not~VM-IDBIBK-S~N~NACH of Rs. 3890.00 from TVS CREDIT is due on 05-01-27. Fund your A/c NN88121 one day before. IDBI Bank
+not~VM-SCBANK-S~N~StanChart card XX8802 bill: INR 9,430.00 by 11/01/27, minimum INR 472.00.
+not~VM-IOBCHN-S~N~IOB: Balance in a/c XX7710 on 25-12-26 21:00 is Rs. 1,205.60
+not~VM-CENTBK-S~N~Your A/c XX5061 has Rs 28,100.00 (clear) and Rs 4,000.00 (unclear). CBI
+not~VM-FASTAG-S~N~Tag 34161FA82 has INR 30.00 left. Top up now to pass Kini Plaza.
+not~VM-AMEXIN-S~N~Your new spending limit on AMEX card ** 21007 is INR 3,00,000.
+not~VK-SCBANK-P~N~Spend INR 10,000 on your StanChart card by 31 Dec and receive a voucher worth INR 1,000.
+not~VM-DBSBNK-S~N~Your debit card XX7781 can now be used for up to INR 1,00,000 a day.
+not~VM-UJJIVN-S~N~Loan instalment Rs 2,150 was not received this month. Pay today to avoid a penalty. Ujjivan SFB
+## hinglish
+pay~VM-CENTBK-S~D 640~Aapke khate XX5061 se Rs 640 Nandini Kirana ko UPI se gaye, 25.12.26. Bacha Rs 17,660 -CBI
+pay~VM-IDBIBK-S~C 5200~Khate NN88121 mein Prakash G ne Rs 5,200 dale. Ab kul Rs 8,510 hain. IDBI Bank
+pay~VM-FASTAG-S~D 145~Kini Plaza par Rs 145 toll kata, gaadi MH09CD1212. Tag mein Rs 510 bache.
+pay~VM-NYKAAA-S~C 899~Order NY7781 ke Rs 899 aapke card 7702 par lauta diye gaye hain.
+pay~VM-CENTBK-S~D 2000~Rs 2000 ATM DADAR se nikale, card XX2290, 25.12.26. Bacha Rs 15,660 -CBI
+not~VM-CENTBK-S~N~Nandini Kirana ko Rs 640 nahi gaye, server band tha. Aapka paisa surakshit hai. -CBI
+not~VM-NYKAAA-S~N~Rs 899 ka refund manzoor hua. 7 din ke andar card par dikhega.
+not~VM-IDBIBK-S~N~Khate NN88121 mein kam se kam Rs 5,000 rakhein, warna charge lagega. IDBI Bank
+not~VM-TVSCRD-S~N~5 tareekh ko Rs 3,890 ki kist jayegi. Khate mein paisa rakhein. TVS Credit
+not~VM-GPAYIN-S~N~Dilip ne Rs 640 ki request bheji hai. Pay karne se pehle naam dekhein.
+## hi
+pay~VM-CENTBK-S~D 640~खाता XX5061 से नंदिनी किराना को ₹640 का यूपीआई भुगतान किया गया। 25.12.26। शेष ₹17,660
+pay~VM-IDBIBK-S~C 5200~प्रकाश जी से ₹5,200 आपके खाते XX8121 में आए हैं। 25-12-26
+pay~VM-CENTBK-S~D 354~चेक वापसी शुल्क ₹354 आपके खाते XX5061 से वसूला गया।
+not~VM-CENTBK-S~N~₹640 का भुगतान नहीं हो सका। आपका पैसा खाते में सुरक्षित है।
+not~VM-IDBIBK-S~N~₹3,890 की किस्त 05-01-27 को आपके खाते से जाएगी। शेष राशि बनाए रखें।
+not~VM-CENTBK-S~N~खाता XX5061 का शेष: ₹28,100.00, 25.12.26
+## mr
+pay~VM-CENTBK-S~D 640~खाते XX5061 मधून नंदिनी किराणा यांना ₹640 यूपीआयने दिले. 25.12.26. शिल्लक ₹17,660
+pay~VM-IDBIBK-S~C 5200~प्रकाश यांच्याकडून ₹5,200 तुमच्या खात्यात XX8121 आले आहेत. 25-12-26
+pay~VM-CENTBK-S~D 354~चेक परत शुल्क ₹354 तुमच्या खात्यातून XX5061 वसूल केले.
+not~VM-CENTBK-S~N~₹640 चे पेमेंट होऊ शकले नाही. तुमचे पैसे खात्यात सुरक्षित आहेत.
+not~VM-IDBIBK-S~N~₹3,890 चा हप्ता 05-01-27 रोजी तुमच्या खात्यातून जाईल. शिल्लक ठेवा.
+not~VM-CENTBK-S~N~खाते XX5061 ची शिल्लक: ₹28,100.00, 25.12.26
+## gu
+pay~VM-CENTBK-S~D 640~ખાતા XX5061 માંથી નંદિની કિરાણાને ₹640 યુપીઆઈથી ચૂકવ્યા. 25.12.26. બેલેન્સ ₹17,660
+pay~VM-IDBIBK-S~C 5200~પ્રકાશ તરફથી ₹5,200 તમારા ખાતા XX8121 માં આવ્યા છે. 25-12-26
+not~VM-CENTBK-S~N~₹640 ની ચુકવણી થઈ શકી નથી. તમારા પૈસા ખાતામાં સલામત છે.
+not~VM-IDBIBK-S~N~₹3,890 નો હપ્તો 05-01-27 ના રોજ તમારા ખાતામાંથી જશે. બેલેન્સ રાખો.
+## pa
+pay~VM-CENTBK-S~D 640~ਖਾਤੇ XX5061 ਵਿੱਚੋਂ ਨੰਦਿਨੀ ਸਟੋਰ ਨੂੰ ₹640 ਯੂਪੀਆਈ ਨਾਲ ਦਿੱਤੇ ਗਏ। 25.12.26। ਬਕਾਇਆ ₹17,660
+pay~VM-IDBIBK-S~C 5200~ਪ੍ਰਕਾਸ਼ ਵੱਲੋਂ ₹5,200 ਤੁਹਾਡੇ ਖਾਤੇ XX8121 ਵਿੱਚ ਆਏ ਹਨ। 25-12-26
+not~VM-CENTBK-S~N~₹640 ਦਾ ਭੁਗਤਾਨ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਤੁਹਾਡੇ ਪੈਸੇ ਖਾਤੇ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਹਨ।
+not~VM-IDBIBK-S~N~₹3,890 ਦੀ ਕਿਸ਼ਤ 05-01-27 ਨੂੰ ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚੋਂ ਜਾਵੇਗੀ। ਬਕਾਇਆ ਰੱਖੋ।
+## ta
+pay~VM-CENTBK-S~D 640~கணக்கு XX5061 இலிருந்து நந்தினி ஸ்டோர்ஸுக்கு ₹640 யுபிஐ மூலம் செலுத்தப்பட்டது. 25.12.26. இருப்பு ₹17,660
+pay~VM-IDBIBK-S~C 5200~பிரகாஷிடமிருந்து ₹5,200 உங்கள் கணக்கு XX8121 இல் வந்துள்ளது. 25-12-26
+not~VM-CENTBK-S~N~₹640 கட்டணம் நிறைவேறவில்லை. உங்கள் பணம் கணக்கில் பாதுகாப்பாக உள்ளது.
+not~VM-IDBIBK-S~N~₹3,890 தவணை 05-01-27 அன்று உங்கள் கணக்கிலிருந்து எடுக்கப்படும். இருப்பு வைக்கவும்.
+## te
+pay~VM-CENTBK-S~D 640~ఖాతా XX5061 నుండి నందిని స్టోర్స్‌కు ₹640 యూపీఐ ద్వారా చెల్లించారు. 25.12.26. బ్యాలెన్స్ ₹17,660
+pay~VM-IDBIBK-S~C 5200~ప్రకాష్ నుండి ₹5,200 మీ ఖాతా XX8121 లోకి వచ్చాయి. 25-12-26
+not~VM-CENTBK-S~N~₹640 చెల్లింపు పూర్తి కాలేదు. మీ డబ్బు ఖాతాలో భద్రంగా ఉంది.
+not~VM-IDBIBK-S~N~₹3,890 వాయిదా 05-01-27 న మీ ఖాతా నుండి వెళ్తుంది. బ్యాలెన్స్ ఉంచండి.
+## bn
+pay~VM-CENTBK-S~D 640~অ্যাকাউন্ট XX5061 থেকে নন্দিনী স্টোর্সকে ₹640 ইউপিআই-তে দেওয়া হয়েছে। 25.12.26। ব্যালেন্স ₹17,660
+pay~VM-IDBIBK-S~C 5200~প্রকাশের কাছ থেকে ₹5,200 আপনার অ্যাকাউন্ট XX8121-এ এসেছে। 25-12-26
+not~VM-CENTBK-S~N~₹640 পেমেন্ট করা যায়নি। আপনার টাকা অ্যাকাউন্টে নিরাপদে আছে।
+not~VM-IDBIBK-S~N~₹3,890 কিস্তি 05-01-27 তারিখে আপনার অ্যাকাউন্ট থেকে যাবে। ব্যালেন্স রাখুন।
+## kn
+pay~VM-CENTBK-S~D 640~ಖಾತೆ XX5061 ಇಂದ ನಂದಿನಿ ಸ್ಟೋರ್ಸ್‌ಗೆ ₹640 ಯುಪಿಐ ಮೂಲಕ ಪಾವತಿಸಲಾಗಿದೆ. 25.12.26. ಬ್ಯಾಲೆನ್ಸ್ ₹17,660
+pay~VM-IDBIBK-S~C 5200~ಪ್ರಕಾಶ್ ಅವರಿಂದ ₹5,200 ನಿಮ್ಮ ಖಾತೆ XX8121 ಗೆ ಬಂದಿದೆ. 25-12-26
+not~VM-CENTBK-S~N~₹640 ಪಾವತಿ ಪೂರ್ಣಗೊಂಡಿಲ್ಲ. ನಿಮ್ಮ ಹಣ ಖಾತೆಯಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿದೆ.
+not~VM-IDBIBK-S~N~₹3,890 ಕಂತು 05-01-27 ರಂದು ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಹೋಗುತ್ತದೆ. ಬ್ಯಾಲೆನ್ಸ್ ಇಡಿ.
+## ml
+pay~VM-CENTBK-S~D 640~അക്കൗണ്ട് XX5061 ൽ നിന്ന് നന്ദിനി സ്റ്റോഴ്സിന് ₹640 യുപിഐ വഴി നൽകി. 25.12.26. ബാലൻസ് ₹17,660
+pay~VM-IDBIBK-S~C 5200~പ്രകാശിൽ നിന്ന് ₹5,200 നിങ്ങളുടെ അക്കൗണ്ട് XX8121 ൽ വന്നു. 25-12-26
+not~VM-CENTBK-S~N~₹640 പേയ്‌മെന്റ് പൂർത്തിയായില്ല. നിങ്ങളുടെ പണം അക്കൗണ്ടിൽ സുരക്ഷിതമാണ്.
+not~VM-IDBIBK-S~N~₹3,890 തവണ 05-01-27 ന് നിങ്ങളുടെ അക്കൗണ്ടിൽ നിന്ന് പോകും. ബാലൻസ് സൂക്ഷിക്കുക.
+# last
+## en
+p~VM-YESBNK-S~D 1320~INR 1,320.00 debited from your YES BANK A/c X6610 on 26-12-26 for UPI to example22@ybl. RRN 636110020012. Bal INR 8,004.10
+p~VM-YESBNK-S~C 2600~Your YES BANK A/c X6610 is credited with INR 2,600.00 on 26-12-26 by UPI from Nisha T. RRN 636110020013
+p~AD-FEDBNK-S~D 455~Rs 455.00 sent via UPI on 26-12-2026 09:12:44 to Aravind Fuels. Ref:636110020100. Not you? SMS BLOCKUPI to 90000 41069 -Federal Bank
+p~AD-INDUSB-S~D 2740~IndusInd Bank Card ending 3307 was used for INR 2,740.00 at DECATHLON on 26/12/26. Avl Lmt INR 61,200.00
+p~VM-AUBANK-S~C 12000~Dear Customer, a deposit of INR 12,000.00 in cash was made to your AU Bank A/c X9931 on 26-12-26.
+p~VM-BOISTR-S~D 10000~BOI: Rs.10,000.00 withdrawn from ATM at Nashik Rd using card X4418 on 26-12-26. Bal Rs.3,110.00
+p~VM-LICIND-S~N~LIC: premium of Rs 6,240 under policy 8812XXXX4 falls due on 12-01-27. Please pay in the grace period.
+p~VM-IOBCHN-S~D 354~A/c X2214 debited Rs.354.00 on 26-12-26: SMS & locker charges incl GST. IOB
+p~VM-JIOPAY-S~D 239~Recharge of Rs.239 for 9000041068 is successful. Paid from JioMoney wallet. Txn BR0011220
+p~VM-RBLCRD-S~C 3000~Payment of Rs 3,000.00 towards your RBL Credit Card XX5520 was reversed and credited to your savings account X6610 on 26-12-26.
+p~VM-GROWWW-S~C 8420~Rs 8,420 from your sale of units is credited to your bank account ending 2290. Groww
+p~VM-UPSTOX-S~D 4000~Rs 4,000.00 was added to your Upstox trading account from your bank account X2290 on 26-12-26.
+p~AD-OLACAB-S~C 164~We've refunded Rs 164 to your source account for the cancelled ride CRN 77120012.
+n~VM-YESBNK-S~N~Txn of INR 2,600.00 on YES BANK Card X3307 at MYGLAMM declined: wrong CVV entered.
+n~VM-YESBNK-S~N~We could not honour the standing instruction of INR 499.00 for ADOBE on Card X3307 on 26-12-26.
+n~VM-FEDBNK-S~N~Your fund transfer of Rs 9,000.00 to Lijo is under process. Status will be sent in 30 minutes. -Federal Bank
+n~VM-INDUSB-S~N~IndusInd Bank: INR 2,740.00 at DECATHLON is an open dispute; a temporary block is placed on card 3307.
+n~VM-AUBANK-S~N~Approve INR 1,150.00 to FRESHCART in your AU 0101 app within 5 minutes. Ignore if not started by you.
+n~VM-BOISTR-S~N~BOI: average balance in X4418 last month was Rs.1,820.00 against the required Rs.2,000.00.
+n~VM-IOBCHN-S~N~A sum of Rs.5,000.00 stands on lien in A/c X2214 by order of the tax office. IOB
+n~VM-RBLCRD-S~N~RBL Card XX5520: Rs 12,980 is your current spend for this cycle. Bill comes on 03-01-27.
+n~VM-GROWWW-S~N~Your order to buy units worth Rs 5,000 is placed. Keep money ready in X2290 by 10 AM. Groww
+n~VM-BAJAJF-S~N~Bajaj Finserv: EMI Rs 3,120 bounced on 05-12-26. Pay with Rs 590 charge to avoid a visit.
+n~VM-HDFCBK-S~N~You are eligible for a limit upgrade: Rs 1,41,000 to Rs 2,10,000 on card x9921. Reply YES.
+n~VM-PHONPE-S~N~Rs 1,000 gold savings plan starts 1 Jan with AutoPay. Cancel any time before 31 Dec.
+n~VM-PAYTMB-S~N~KYC reminder: a wallet without full KYC can hold up to Rs 10,000 only.
+n~VM-SBIINB-S~N~An amount of Rs 7,000.00 will reach the account of Geeta after the cooling period of 4 hours. -SBI
+n~VM-ICICIT-S~N~iMobile: beneficiary Suresh added with a daily cap of Rs 50,000. Transfers open after 24 hours.
+n~VM-KOTAKB-S~N~Kotak: gift voucher of Rs 250 waits for you after 3 card spends in January.
+n~VM-AMAZON-S~N~Your refund of Rs 1,150 was approved. Your bank may take up to 7 days to show it.
+n~VM-AIRTEL-S~N~Airtel postpaid bill for 98200XXXXX: Rs 589.82. AutoPay runs on 02-01-27.
+n~VM-UPSTOX-S~N~Your withdrawal request for Rs 3,300.00 is received and goes to the bank tomorrow. Upstox
+## hinglish
+p~VM-YESBNK-S~D 700~A/c X6610 se Rs 700 kat gaye, UPI se Nisha T ko diye. Bal Rs 7,304.10
+p~VM-BOISTR-S~C 9500~Khata X4418 mein Rs 9,500 jama hue, Ramesh Patil ne bheje. Kul Rs 12,610. BOI
+p~VM-IDBIBK-S~C 730~UPI fail hua tha, uske Rs 730 aapke khate NN88121 mein wapas jama ho gaye. IDBI
+n~VM-BOISTR-S~N~Card X4418 par Rs 6,000 ka len-den roka gaya, PIN galat tha. BOI
+n~VM-PAYTMB-S~N~Rs 700 ka payment bank mein latka hai. 1 ghante mein bata denge.
+n~VM-IDBIBK-S~N~Khate NN88121 mein kul Rs 8,510 hain, 26-12-26 subah tak.
+n~VM-BAJAJF-S~N~Aapki Rs 3,120 ki kisht 05-01-27 ko kategi. Khate mein paise rakhein.
+n~VM-PHONPE-S~N~Mahesh aapse Rs 300 maang raha hai. App kholkar pay ya decline karein.
+## hi
+p~VM-BOISTR-S~D 850~बीओआई: खाता X4418 से ₹850 निकासी, एटीएम नासिक रोड, 26-12-26। शेष ₹2,260।
+p~VM-UCOBNK-S~C 4100~खाता X7735 में रमेश पाटिल ने ₹4,100 भेजे, 26-12-26। यूको बैंक
+n~VM-UCOBNK-S~N~₹850 का भुगतान दुकानदार तक नहीं पहुंचा। पैसा आपके खाते में सुरक्षित है।
+n~VM-UCOBNK-S~N~आपके खाते X7735 का औसत शेष ₹1,820 रहा। यूको बैंक
+n~VM-BAJAJF-S~N~₹3,120 की किस्त बाउंस हो गई है। आज ही भुगतान करें।
+## mr
+p~VM-MAHABK-S~D 850~खाते X7735 मधून ₹850 नीशा यांना गेले, 26-12-26. शिल्लक ₹2,260. -महाबँक
+n~VM-MAHABK-S~N~₹850 चा व्यवहार अडकला आहे. बँक तपासत आहे. -महाबँक
+n~VM-MAHABK-S~N~तुमच्या कार्डची दैनिक मर्यादा ₹40,000 करण्यात आली आहे. -महाबँक
+## gu
+p~VM-BOBTXN-S~C 4100~રમેશ પટેલે તમારા ખાતા X5510 માં ₹4,100 નાખ્યા, 26-12-26. -BOB
+n~VM-BOBTXN-S~N~₹850 નો વ્યવહાર બેંકે રોક્યો છે. ખાતામાંથી કંઈ કપાયું નથી. -BOB
+n~VM-BAJAJF-S~N~₹3,120 નો હપ્તો 05-01-27 ના રોજ ખાતામાંથી કપાશે.
+## pa
+p~VM-PNBSMS-S~C 4100~ਤੁਹਾਡੇ ਖਾਤੇ X8812 ਵਿੱਚ ₹4,100 ਆਏ, ਰਮੇਸ਼ ਵੱਲੋਂ, 26-12-26। -PNB
+n~VM-PNBSMS-S~N~₹850 ਦਾ ਲੈਣ-ਦੇਣ ਰੁਕ ਗਿਆ ਹੈ, ਬੈਂਕ ਜਾਂਚ ਕਰ ਰਿਹਾ ਹੈ। -PNB
+n~VM-BAJAJF-S~N~₹3,120 ਦੀ ਕਿਸ਼ਤ 5 ਜਨਵਰੀ ਨੂੰ ਖਾਤੇ ਵਿੱਚੋਂ ਕੱਟੀ ਜਾਵੇਗੀ।
+## ta
+p~VM-INDBNK-S~C 4100~உங்கள் கணக்கு X7735 இல் ₹4,100 வரவு வைக்கப்பட்டது, ரமேஷ், 26-12-26.
+n~VM-INDBNK-S~N~₹850 பரிவர்த்தனை நிறுத்தப்பட்டது. பணம் கழிக்கப்படவில்லை.
+n~VM-BAJAJF-S~N~₹3,120 தவணை ஜனவரி 5 அன்று கணக்கில் இருந்து எடுக்கப்படும்.
+## te
+p~VM-UNIONB-S~C 4100~మీ ఖాతా X7735 లో రమేష్ నుండి ₹4,100 జమ అయ్యాయి, 26-12-26.
+n~VM-UNIONB-S~N~₹850 లావాదేవీ నిలిచిపోయింది. ఖాతా నుండి డబ్బు పోలేదు.
+n~VM-BAJAJF-S~N~₹3,120 వాయిదా జనవరి 5న ఖాతా నుండి కట్ అవుతుంది.
+## bn
+p~VM-UCOBNK-S~C 4100~আপনার অ্যাকাউন্ট X7735-এ রমেশের কাছ থেকে ₹4,100 এসেছে, 26-12-26।
+n~VM-UCOBNK-S~N~₹850 লেনদেন আটকে আছে। ব্যাঙ্ক দেখছে।
+n~VM-BAJAJF-S~N~₹3,120 কিস্তি 5 জানুয়ারি অ্যাকাউন্ট থেকে কাটা হবে।
+## kn
+p~VM-CANBNK-S~C 4100~ನಿಮ್ಮ ಖಾತೆ X8801 ಗೆ ರಮೇಶ್ ಅವರಿಂದ ₹4,100 ಜಮಾ ಆಗಿದೆ, 26-12-26.
+n~VM-CANBNK-S~N~₹850 ವಹಿವಾಟು ನಿಂತಿದೆ. ಖಾತೆಯಿಂದ ಹಣ ಹೋಗಿಲ್ಲ.
+n~VM-BAJAJF-S~N~₹3,120 ಕಂತು ಜನವರಿ 5 ರಂದು ಖಾತೆಯಿಂದ ಕಡಿತವಾಗಲಿದೆ.
+## ml
+p~VM-FEDBNK-S~C 4100~നിങ്ങളുടെ അക്കൗണ്ട് X7735 ലേക്ക് രമേശ് അയച്ച ₹4,100 എത്തി, 26-12-26.
+n~VM-FEDBNK-S~N~₹850 ഇടപാട് തടസ്സപ്പെട്ടു. അക്കൗണ്ടിൽ നിന്ന് പണം പോയില്ല.
+n~VM-BAJAJF-S~N~₹3,120 തവണ ജനുവരി 5 ന് അക്കൗണ്ടിൽ നിന്ന് ഈടാക്കും.
+# fresh
+## en
+p~VM-HDFCBK-S~D 1899~HDFC Bank: You've spent Rs.1,899.00 on Card xx4821 at CROMA RETAIL on 2026-12-26:18:22:10. Not you? Block at 1800 2600.
+p~VM-ICICIB-S~D 645.5~ICICI Bank Acct XX902 debited for Rs 645.50 on 26-Dec-26; METRO CASH credited. UPI:636120011223. Call 18002662 for dispute.
+p~VM-SBIUPI-S~D 80~Dear UPI user A/C X3321 debited by 80.0 on date 26Dec26 trf to RAJU TEA STALL Refno 636120011224. If not u? call 1800111109. -SBI
+p~VM-SBIUPI-S~C 1500~Dear SBI UPI User, your A/cX3321-credited by Rs.1500 on 26Dec26 transfer from KAVITA S Ref No 636120011225 -SBI
+p~AX-AXISBK-S~D 2349~Spent INR 2349 Axis Bank Card no. XX7718 26-12-26 19:02:11 IST MYNTRA Avl Limit: INR 87651 Not you? SMS BLOCK 7718
+p~AX-AXISBK-S~C 32500~INR 32,500.00 credited to A/c no. XX0091 on 26-12-26 at 10:15:33 IST. Info - NEFT/N3621/ORBIT DESIGN LLP. Avl Bal INR 41,006.75
+p~VM-KOTAKB-S~D 210~Sent Rs.210.00 from Kotak Bank AC X4470 to swiggy@icici on 26-12-26. UPI Ref 636120011226. Not you, kotak.com/fraud
+p~VM-CANBNK-S~D 5000~An amount of INR 5,000.00 has been DEBITED to your account XXX118 on 26/12/2026 towards ATM cash withdrawal. Total Avail.bal INR 9,221.00 - Canara Bank
+p~VM-PNBSMS-S~C 18250~A/c XX5521 credited for Rs 18250.00 on 26-12-26 DBT PMKISAN. Aval Bal 20112.00 CR. -PNB
+p~VM-UNIONB-S~D 236~Your SB A/c *7711 Debited for Rs:236.00 on 26-12-2026 09:00:10 by Transfer Avl Bal Rs:1764.20 -Union Bank of India
+p~VM-IDFCFB-S~D 15000~Your A/C XXXXXX2210 has been debited by INR 15,000.00 on 26/12/26 for RENT-DEC via IMPS. New Bal :INR 33,870.10. IDFC FIRST Bank
+p~VM-IDFCFB-S~C 212~Monthly interest of INR 212.00 for December has been credited to your IDFC FIRST Bank savings A/C XX2210.
+p~VM-HDFCBK-S~D 3499~Update! INR 3,499.00 debited from HDFC Bank XX4821 on 26-DEC-26. Info: ACH D- TP ACH LICHFL-88120. Avl bal:INR 12,004.55
+p~VM-SBICRD-S~D 1276.4~Rs.1,276.40 spent on your SBI Credit Card ending 6612 at BIGBASKET on 26/12/26. Trxn. not done by you? Report at sbicard.com/dispute
+p~VM-SBICRD-S~C 899~Your SBI Credit Card ending 6612 has received a refund of Rs.899.00 from AJIO on 26/12/26.
+p~VM-AMZPAY-S~D 349~Paid Rs 349 for Airtel Fibernet using Amazon Pay balance. Remaining balance Rs 151.
+p~VM-PHONPE-S~C 500~Received Rs. 500 from Sameer Khan in your bank account XX4470. Txn ID T2612261011.
+p~VM-PAYTMB-S~D 60~Rs.60.00 paid to Delhi Metro from Paytm Wallet. Wallet balance: Rs.440.00. Order 2612269001
+p~VM-FASTAG-S~D 115~Rs 115 deducted from FASTag of MH12AB1234 at Khed Shivapur toll plaza on 26-12-26 17:40. Bal: Rs 385
+p~VM-ZERODH-S~C 25000~Rs 25,000.00 withdrawn from your Zerodha account is now credited to your bank account ending 0091.
+p~VM-HDFCBK-S~C 750~Cheque no 000214 for Rs 750.00 cleared and credited to A/c XX4821 on 26-12-26. HDFC Bank
+lender~VM-LICIND-S~D 6240~Dear policyholder, we have received your premium payment of Rs 6,240.00 for policy 8812XXXX4 on 26-12-26. Thank you. LIC
+lender~VM-BESCOM-S~D 1185~Payment of Rs 1185/- received for BESCOM a/c 881120034 on 26-12-26, receipt BB2211. Thank you.
+p~VM-IRCTCI-S~C 1140~Refund of Rs 1140.00 for PNR 2214556677 has been credited to your source account on 26-12-26. IRCTC
+p~AD-NAVIBN-S~D 499~Rs 499 was charged to your card XX7718 for Netflix today. Next charge on 26 Jan.
+n~VM-HDFCBK-S~N~Alert: Your transaction of Rs.1,899.00 at CROMA RETAIL on Card xx4821 was unsuccessful as the OTP entered was incorrect.
+n~VM-ICICIB-S~N~Dear Customer, UPI payment of Rs 645.50 to METRO CASH could not be completed. If debited, amount will be returned in 3 working days.
+n~VM-SBIUPI-S~N~Your UPI txn of Rs 80 has failed due to technical decline at beneficiary bank. Ref 636120011300 -SBI
+n~AX-AXISBK-S~N~Axis Bank: Insufficient funds. NACH debit of INR 4,150.00 for HOME CREDIT returned on 26-12-26. Charges may apply.
+n~VM-KOTAKB-S~N~Kotak Bank: Rs.999.00 will be debited from AC X4470 on 28-12-26 towards SPOTIFY autopay. To stop, open the app.
+n~VM-CANBNK-S~N~Available balance in your account XXX118 as on 26/12/2026 is INR 9,221.00 - Canara Bank
+n~VM-PNBSMS-S~N~Clear Bal in A/c XX5521 is Rs 20112.00 CR, Lien Rs 0.00. For more SMS BAL. -PNB
+n~VM-SBICRD-S~N~E-statement of SBI Credit Card ending 6612 dated 20/12/26 has been mailed. Total Amt Due Rs 8,420.00; Min Amt Due Rs 421.00; payable by 09/01/27.
+n~VM-SBICRD-S~N~Good news! The credit limit on your SBI Card ending 6612 has been increased to Rs 1,20,000 from Rs 80,000.
+n~VM-PHONPE-S~N~Sameer Khan has requested Rs. 500 from you on PhonePe. Pay now or decline in the app.
+n~VM-GPAYIN-S~N~Approve the autopay of Rs 299 for Hotstar in Google Pay before 27 Dec to keep your plan.
+n~VM-BAJAJF-S~N~Your EMI of Rs 3,120 for loan 4XX881 is due on 05-01-27. Keep your account funded to avoid charges.
+n~VM-HDFCBK-S~N~Pre-approved personal loan of Rs 4,50,000 can be credited to your A/c XX4821 in 10 seconds. Apply on NetBanking.
+n~VM-FASTAG-S~N~Low balance: your FASTag wallet for MH12AB1234 has Rs 85. Recharge with Rs 500 to avoid double toll.
+n~VM-HDFCBK-S~N~Your fixed deposit of Rs 1,00,000 matures on 02-01-27. Maturity amount Rs 1,07,120. Visit NetBanking to renew.
+n~VM-ICICIB-S~N~Your cheque 000214 for Rs 12,000 has been deposited and is subject to clearance.
+n~VM-ICICIB-S~N~Cheque 000215 for Rs 7,500 issued by you was returned unpaid on 26-12-26: funds insufficient.
+n~VM-SBIINB-S~N~Dear Customer, transaction of Rs 20,000 to new payee ANIL is on hold for your safety. Confirm on YONO.
+n~VM-AMAZON-S~N~Your refund of Rs 1,299 for order 402-11 has been initiated and will reflect in 3-5 business days.
+n~VM-HDFCBK-S~N~Rs 5,000 is the maximum you can send by UPI in the first 24 hours after changing your phone.
+n~VM-MYNTRA-P~N~Flat Rs 500 off on orders above Rs 1,999. Use code YAY500 before midnight!
+n~VM-EPFOHO-S~N~Your passbook balance against PUXXX881 is Rs. 2,14,560. Contribution of Rs. 3,600 for due month Nov-26 has been received. -EPFO
+n~VM-AXISBK-S~N~Card XX7718: transactions of INR 12,300 have been converted to 6 EMIs of INR 2,140.
+n~VM-KOTAKB-S~N~Kotak: your UPI mandate for Rs 1,500 to GROWW was created. The first debit is on 05-01-27.
+## hinglish
+p~VM-SBIUPI-S~D 350~Aapke khate X3321 se Rs 350 UPI dwara Sharma Medical ko bheje gaye. Ref 636120011400 -SBI
+p~VM-PNBSMS-S~C 2200~Aapke khate XX5521 mein Rs 2200 aaye hain, bhejne wale Imran A. Bal Rs 22312. -PNB
+p~VM-PAYTMB-S~D 199~Rs 199 ka recharge ho gaya, paisa Paytm wallet se kata. Bacha balance Rs 241.
+p~VM-HDFCBK-S~D 2000~ATM se Rs 2,000 nikale gaye, card xx4821, 26-12-26. Bacha: Rs 10,004.
+n~VM-SBIUPI-S~N~Rs 350 ka UPI payment fail ho gaya. Khate se paisa nahi kata. -SBI
+n~VM-PNBSMS-S~N~Aapke khate XX5521 mein abhi Rs 22312 bache hain. -PNB
+n~VM-BAJAJF-S~N~Kal Rs 3,120 ki EMI katni hai, khate mein balance rakhein.
+n~VM-MSEDCL-S~N~Aapka bijli bill Rs 1,430 aa gaya hai, 8 Jan tak bhar dein.
+## hi
+p~VM-SBIUPI-S~D 350~आपके खाते X3321 से ₹350 शर्मा मेडिकल को UPI द्वारा भेजे गए। Ref 636120011401 -SBI
+p~VM-PNBSMS-S~C 2200~खाता XX5521 में दिनांक 26-12-26 को ₹2,200.00 इमरान द्वारा जमा किए गए। शेष ₹22,312.00 -PNB
+n~VM-SBIUPI-S~N~तकनीकी कारण से ₹350 का भुगतान विफल रहा। कृपया दोबारा प्रयास करें। -SBI
+n~VM-PNBSMS-S~N~आपके खाते XX5521 में उपलब्ध शेष ₹22,312.00 है। -PNB
+n~VM-BAJAJF-S~N~आपकी ₹3,120 की ईएमआई 5 जनवरी को खाते से काटी जाएगी।
+## mr
+p~VM-MAHABK-S~C 2200~आपल्या खात्यात X7735 इम्रान यांच्याकडून ₹2,200 जमा झाले. शिल्लक ₹4,460. -महाबँक
+lender~VM-MSEDCL-S~D 1430~तुमचे वीज बिल ₹1,430 भरल्याबद्दल धन्यवाद. पावती क्र. 88120. महावितरण
+n~VM-MAHABK-S~N~अपुऱ्या शिल्लकीमुळे ₹1,430 चे पेमेंट अयशस्वी झाले. -महाबँक
+n~VM-MSEDCL-S~N~वीज बिल ₹1,430 भरण्याची शेवटची तारीख 8 जानेवारी आहे. महावितरण
+## gu
+p~VM-BOBTXN-S~D 350~તમારા ખાતા X5510 માંથી UPI દ્વારા ₹350 શર્મા મેડિકલને ચૂકવાયા. બેલેન્સ ₹3,750. -BOB
+n~VM-BOBTXN-S~N~અપૂરતા બેલેન્સને કારણે ₹350 નું પેમેન્ટ નિષ્ફળ ગયું. -BOB
+n~VM-BOBTXN-S~N~તમારા ખાતા X5510 માં ઉપલબ્ધ બેલેન્સ ₹3,750 છે. -BOB
+## pa
+p~VM-PNBSMS-S~D 350~ਤੁਹਾਡੇ ਖਾਤੇ X8812 ਵਿੱਚੋਂ ₹350 UPI ਰਾਹੀਂ ਸ਼ਰਮਾ ਮੈਡੀਕਲ ਨੂੰ ਭੇਜੇ ਗਏ। -PNB
+n~VM-PNBSMS-S~N~₹350 ਦਾ ਭੁਗਤਾਨ ਅਸਫਲ ਰਿਹਾ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ। -PNB
+## ta
+p~VM-INDBNK-S~D 350~உங்கள் கணக்கு X7735 இலிருந்து ₹350 யுபிஐ மூலம் சர்மா மெடிக்கலுக்கு அனுப்பப்பட்டது. இருப்பு ₹2,260.
+n~VM-INDBNK-S~N~போதிய இருப்பு இல்லாததால் ₹350 பரிவர்த்தனை தோல்வியடைந்தது.
+n~VM-INDBNK-S~N~உங்கள் கணக்கு X7735 இல் இருப்பு ₹2,260 உள்ளது.
+## te
+p~VM-UNIONB-S~D 350~మీ ఖాతా X7735 నుండి ₹350 యూపీఐ ద్వారా శర్మ మెడికల్‌కు పంపబడింది. బ్యాలెన్స్ ₹2,260.
+n~VM-UNIONB-S~N~సరిపడా బ్యాలెన్స్ లేనందున ₹350 చెల్లింపు విఫలమైంది.
+n~VM-UNIONB-S~N~మీ ఖాతా X7735 లో అందుబాటులో ఉన్న బ్యాలెన్స్ ₹2,260.
+## bn
+p~VM-UCOBNK-S~D 350~আপনার অ্যাকাউন্ট X7735 থেকে UPI-এর মাধ্যমে ₹350 শর্মা মেডিকেলকে পাঠানো হয়েছে। ব্যালেন্স ₹2,260।
+n~VM-UCOBNK-S~N~পর্যাপ্ত ব্যালেন্স না থাকায় ₹350 পেমেন্ট ব্যর্থ হয়েছে।
+n~VM-UCOBNK-S~N~অ্যাকাউন্ট X7735-এ বর্তমান ব্যালেন্স ₹2,260।
+## kn
+p~VM-CANBNK-S~D 350~ನಿಮ್ಮ ಖಾತೆ X8801 ನಿಂದ ₹350 ಯುಪಿಐ ಮೂಲಕ ಶರ್ಮಾ ಮೆಡಿಕಲ್‌ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ. ಬ್ಯಾಲೆನ್ಸ್ ₹2,260.
+n~VM-CANBNK-S~N~ಸಾಕಷ್ಟು ಬ್ಯಾಲೆನ್ಸ್ ಇಲ್ಲದ ಕಾರಣ ₹350 ಪಾವತಿ ವಿಫಲವಾಗಿದೆ.
+n~VM-CANBNK-S~N~ನಿಮ್ಮ ಖಾತೆ X8801 ರಲ್ಲಿ ಲಭ್ಯವಿರುವ ಬ್ಯಾಲೆನ್ಸ್ ₹2,260.
+## ml
+p~VM-FEDBNK-S~D 350~നിങ്ങളുടെ അക്കൗണ്ട് X7735 ൽ നിന്ന് യുപിഐ വഴി ₹350 ശർമ്മ മെഡിക്കൽസിന് അയച്ചു. ബാലൻസ് ₹2,260.
+n~VM-FEDBNK-S~N~മതിയായ ബാലൻസ് ഇല്ലാത്തതിനാൽ ₹350 പേയ്‌മെന്റ് പരാജയപ്പെട്ടു.
+n~VM-FEDBNK-S~N~നിങ്ങളുടെ അക്കൗണ്ട് X7735 ലെ ലഭ്യമായ ബാലൻസ് ₹2,260 ആണ്.

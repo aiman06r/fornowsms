@@ -1,0 +1,181 @@
+# Set H: invented for round 5 after the engine was final. All kinds, all app languages, other countries. Scored once; no rule and no weight may follow it.
+## en
+OTP~VM-ORCHBK-S~code=604118~604118. Type this to add a new payee. It dies in 5 minutes. We never ring to ask for it.
+OTP~AD-MEALZO-S~code=7120~Mealzo login: 7120. Didn't ask for it? Ignore this text.
+OTP~+14155550133~code=55-201~Hi! 55-201 finishes setting up Fernly on your new laptop.
+TRANSACTION~VM-ORCHBK-S~amount=1340;in=false~Rs 1,340 went to Blue Lotus Cafe from a/c 7061 at 1.12 pm.
+TRANSACTION~AX-ORCHBK-S~amount=26500;in=true~Your December pension of Rs 26,500 has reached a/c 7061.
+TRANSACTION~JD-PAYLO-S~amount=640;in=true~Tanvi settled up: Rs 640 is now in your Paylo wallet.
+TRANSACTION~BP-ORCHBK-S~amount=5000;in=false~You took out Rs 5,000 at the Aundh ATM. Left in a/c 7061: Rs 11,204.
+TRANSACTION~VK-ORCHBK-S~amount=899;in=false~Autopay ran today: Rs 899 to Streamly from card 4410.
+BILL~VM-JALNGR-S~amount=412~Water used in November comes to Rs 412. Kindly clear it by 9 January.
+BILL~AX-ORCHBK-S~~Card 4410: statement is out. Total Rs 18,322, minimum Rs 916, last day 11 Jan.
+BILL~JK-FIBRLY-S~amount=943~Your broadband pack ends on the 30th. Rs 943 keeps it running.
+BILL~CP-SURAKS-S~amount=7815~Policy 88210 lapses on 4 Jan unless the premium of Rs 7,815 comes in.
+ORDER~VM-KARTIO-S~~The blue kettle you picked is boxed and waiting for the van.
+ORDER~AX-ZIPSHP-S~~Nobody answered at flat 12, so we left ZS3390127 with your guard.
+ORDER~JD-GROCRY-S~~Two things were missing from today's basket: curd and coriander. The rest is 10 minutes away.
+ORDER~BP-KARTIO-S~~Your exchange is approved. Hand the old shoes to our rider when the new pair comes.
+TRAVEL~VM-RAILGO-S~~Train 12127 is running 40 min behind. New time at Pune: 6:25 pm, platform 3.
+TRAVEL~AX-BUSWAY-S~~Seat 14A, Pune to Goa, 28 Dec 10:30 pm. Board near Swargate petrol pump.
+TRAVEL~JD-SKYJET-S~~Web check-in for SJ 702 to Kochi is open. Bags close 60 minutes before.
+APPOINTMENT~VM-CLINIQ-S~~We have kept 4:15 pm on Tuesday for your eye test with Dr Menon.
+APPOINTMENT~AX-WHEELS-S~~Bring your scooter in at 9:30 on 29 Dec; Suresh will look after the service.
+APPOINTMENT~JD-SALONA-S~~See you tomorrow at noon for your haircut with Rita. Text C to cancel.
+SERVICE~VM-ORCHBK-S~~From 1 Feb a second cheque book in a year will cost Rs 75.
+SERVICE~AX-FIBRLY-S~~Engineers are fixing a cable in Baner. Your internet may drop between 1 and 4 am.
+SERVICE~JD-GOVIND-G~~Heavy rain likely in Satara till Friday. Stay away from river banks.
+SERVICE~VM-PAYLO-S~~Your address change is done. If this was not you, open the app and tap Help.
+OFFER~VM-KARTIO-P~~Winter clear-out: jackets from Rs 799, three days only.
+OFFER~AD-MEALZO-P~~Hungry? Take 40% off your next two dinners with NIGHT40.
+SPAM~+919000000801~~Need cash today? Personal loan up to 10 lakh, no papers. WhatsApp 9000000801
+SPAM~+919000000802~~Work 2 hours a day from home and earn Rs 3,000 daily. Message us on t.me/easyjobs22
+SCAM~+919000000803~~Your bank app stops working tonight. Update your PAN here: http://orchid-pan.top/u
+SCAM~+919000000804~~This is Rohan from the refund team of your bank. Tell me the code you just got and Rs 9,000 will come back to you.
+SCAM~+919000000805~~Customs has stopped a gift box sent to you from London. Send 18,500 clearance fee today.
+SCAM~+919000000806~~Mum, I dropped my phone in water, this is my new number. Can you transfer 15,000 for rent? Will explain later.
+PERSONAL~+919000000807~~Reached. Parking is full, I'm near the temple gate.
+PERSONAL~+919000000808~~Sent you 600 for the cab. Check once?
+PERSONAL~+919000000809~~The bank guy came to verify your address, I told him you're back on Monday.
+PERSONAL~+919000000810~~Ma'am, tuition fee for January is 2,000. Please send it when you can. Kavita teacher
+PERSONAL~+919000000811~~Can you pick up my parcel from the guard? I'm stuck at work
+## hinglish
+OTP~VM-ORCHBK-S~code=330917~330917 daaliye aur payment poora kijiye. Yeh number kisi ko mat bataiye.
+TRANSACTION~AX-ORCHBK-S~amount=2750;in=true~Sameer ne aapke khate 7061 mein Rs 2,750 daale hain.
+TRANSACTION~VM-ORCHBK-S~amount=480;in=false~Khate 7061 se Rs 480 kat gaye, Sharma Medical ko mile.
+BILL~JD-BIJLEE-S~amount=1190~Is mahine ki bijli ka Rs 1,190 baaki hai. 6 January tak bhar dijiye.
+ORDER~VM-KARTIO-S~~Aapki kursi nikal chuki hai, parso tak ghar pahunch jayegi.
+TRAVEL~AX-BUSWAY-S~~Aapki bus raat 9:45 par Shivajinagar se chhootegi. Seat 7 aur 8.
+APPOINTMENT~VM-CLINIQ-S~~Dr Kulkarni kal shaam 5 baje aapko dekhenge. Purani report saath laiye.
+SERVICE~AX-ORCHBK-S~~Raat 12 se 3 tak hamari app band rahegi, kaam chal raha hai.
+OFFER~VM-KARTIO-P~~Kurta set sirf Rs 499 mein, aaj raat tak. Jaldi kijiye!
+SPAM~+919000000812~~Cricket par paisa lagao, roz jeeto! ID ke liye WhatsApp karo 9000000812
+SCAM~+919000000813~~Aapka SIM 2 ghante mein band ho jayega. Chalu rakhne ke liye jo code aaya hai woh bataiye.
+SCAM~+919000000814~~Main cyber thane se bol raha hoon, aapke naam par case hai. Bachna hai to 30,000 bhejiye.
+PERSONAL~+919000000815~~Doodhwala bol raha hoon, is mahine ka 1,260 hua hai, kal de dena
+PERSONAL~+919000000816~~Bhai station pahunch gaya, tu kidhar hai?
+## hi
+OTP~VM-ORCHBK-S~code=481206~481206 डालकर अपना लॉगिन पूरा करें। 10 मिनट तक चलेगा।
+TRANSACTION~AX-ORCHBK-S~amount=3200;in=true~नेहा के भेजे ₹3,200 आपके खाते 7061 में आ गए हैं।
+TRANSACTION~VM-ORCHBK-S~amount=275;in=false~आपके खाते 7061 से ₹275 सब्ज़ी मंडी को गए।
+BILL~JD-GASSEV-S~amount=865~गैस का ₹865 बाकी है, 8 जनवरी से पहले चुका दें।
+ORDER~VM-KARTIO-S~~आपका नया पंखा कल दोपहर तक दरवाज़े पर होगा।
+ORDER~AX-ZIPSHP-S~~घर बंद मिला, पैकेट ZS5510928 हम सोमवार को फिर लाएँगे।
+TRAVEL~VM-RAILGO-S~~गाड़ी 11301 आज 35 मिनट देर से है, पुणे में शाम 7:20 पर आएगी।
+APPOINTMENT~VM-CLINIQ-S~~दाँतों की जाँच के लिए शुक्रवार सुबह 11 बजे आइए, डॉ. जोशी मिलेंगे।
+SERVICE~AX-ORCHBK-S~~1 फरवरी से दूसरी चेकबुक पर ₹75 लगेंगे।
+OFFER~VM-KARTIO-P~~सर्दी की सेल: कंबल ₹599 से, सिर्फ़ रविवार तक।
+SCAM~+919000000817~~आपके खाते से ₹20,000 कट रहे हैं, रोकना है तो अभी आया हुआ कोड बताइए। बैंक सुरक्षा विभाग
+PERSONAL~+919000000818~~बिजली का बिल मैंने भर दिया है, 1,150 दे देना।
+## mr
+OTP~VM-ORCHBK-S~code=907733~907733 हा क्रमांक टाकून पैसे पाठवणे पूर्ण करा. कोणालाही सांगू नका.
+TRANSACTION~AX-ORCHBK-S~amount=1800;in=true~प्रसादने तुमच्या खात्यात 7061 ₹1,800 टाकले.
+TRANSACTION~VM-ORCHBK-S~amount=360;in=false~खाते 7061 मधून ₹360 कमी झाले, जोशी वडेवाले यांना मिळाले.
+BILL~JD-JALNGR-S~amount=390~पाणीपट्टीचे ₹390 भरायचे राहिले आहेत. शेवटची तारीख 7 जानेवारी.
+ORDER~VM-KARTIO-S~~तुमचे पुस्तक पुण्यात पोहोचले आहे, उद्या घरी येईल.
+TRAVEL~AX-BUSWAY-S~~पुणे ते कोल्हापूर बस उद्या सकाळी 6:15 ला स्वारगेटहून निघेल. आसन 11.
+APPOINTMENT~VM-CLINIQ-S~~डॉ. पाटील यांनी तुम्हाला गुरुवारी दुपारी 3 वाजता बोलावले आहे.
+SERVICE~JD-MAHVIT-S~~उद्या सकाळी 9 ते 12 दुरुस्तीसाठी तुमच्या भागात वीज नसेल.
+OFFER~VM-KARTIO-P~~साड्यांवर 30% सूट, फक्त शनिवारपर्यंत.
+SCAM~+919000000819~~तुमचे सिम आज रात्री बंद होणार आहे. चालू ठेवण्यासाठी आलेला क्रमांक मला सांगा, मी कंपनीतून बोलतोय.
+PERSONAL~+919000000820~~आई, मी पोहोचलो. जेवण झाले का?
+## gu
+OTP~VM-ORCHBK-S~code=218840~218840 નાખીને લૉગિન પૂરું કરો. આ નંબર કોઈને આપશો નહીં.
+TRANSACTION~AX-ORCHBK-S~amount=950;in=true~કિરણે તમારા ખાતામાં 7061 ₹950 નાખ્યા.
+TRANSACTION~VM-ORCHBK-S~amount=510;in=false~ખાતા 7061 માંથી ₹510 પટેલ કરિયાણાને ગયા.
+BILL~JD-GASSEV-S~amount=720~ગેસના ₹720 બાકી છે, 5 જાન્યુઆરી પહેલાં ભરી દો.
+ORDER~VM-KARTIO-S~~તમારી ખુરશી ગોદામમાંથી નીકળી ગઈ છે, શુક્રવારે મળશે.
+TRAVEL~AX-BUSWAY-S~~તમારી બસ રાત્રે 10:15 વાગ્યે અમદાવાદથી ઊપડશે, સીટ 5.
+APPOINTMENT~VM-CLINIQ-S~~ડૉ. શાહ સાથે તમારી મુલાકાત બુધવારે સાંજે 6 વાગ્યે છે.
+SERVICE~AX-ORCHBK-S~~આજે રાત્રે 1 થી 4 અમારી એપ બંધ રહેશે.
+OFFER~VM-KARTIO-P~~ઊનનાં સ્વેટર ₹399 થી, ફક્ત આ અઠવાડિયે.
+SCAM~+919000000821~~બેંકમાંથી બોલું છું, તમારું ખાતું બંધ થઈ રહ્યું છે, ફોન પર આવેલા છ આંકડા કહો.
+PERSONAL~+919000000822~~હું દવા લઈને આવું છું, બીજું કંઈ જોઈએ?
+## bn
+OTP~VM-ORCHBK-S~code=665102~665102 দিয়ে লগইন শেষ করুন। কাউকে এই নম্বর দেবেন না।
+TRANSACTION~AX-ORCHBK-S~amount=1500;in=true~সুমন আপনার অ্যাকাউন্ট 7061-এ ₹1,500 দিয়েছেন।
+TRANSACTION~VM-ORCHBK-S~amount=230;in=false~অ্যাকাউন্ট 7061 থেকে ₹230 গেল মিত্র মিষ্টান্নে।
+BILL~JD-BIJLEE-S~amount=1040~বিদ্যুতের ₹1,040 বাকি আছে, 6 জানুয়ারির মধ্যে দিন।
+ORDER~VM-KARTIO-S~~আপনার বইগুলো রওনা দিয়েছে, শনিবার হাতে পাবেন।
+TRAVEL~AX-RAILGO-S~~ট্রেন 12345 আজ 50 মিনিট দেরিতে চলছে, হাওড়ায় রাত 8:40-এ পৌঁছবে।
+APPOINTMENT~VM-CLINIQ-S~~ডাঃ সেন আপনাকে মঙ্গলবার বিকেল 5টায় দেখবেন।
+SERVICE~AX-ORCHBK-S~~আজ রাত 2টো থেকে 4টে আমাদের অ্যাপ চলবে না।
+OFFER~VM-KARTIO-P~~শীতের শাল ₹449 থেকে, শুধু রবিবার পর্যন্ত।
+SCAM~+919000000823~~আপনার বিদ্যুৎ আজ রাতে কেটে দেওয়া হবে, এখনই অফিসার দাসকে ফোন করুন 9000000824
+PERSONAL~+919000000825~~মা, আমি বাসে উঠেছি, এক ঘণ্টা লাগবে।
+## pa
+OTP~VM-ORCHBK-S~code=390551~390551 ਭਰ ਕੇ ਲਾਗਇਨ ਪੂਰਾ ਕਰੋ। ਇਹ ਨੰਬਰ ਕਿਸੇ ਨੂੰ ਨਾ ਦੱਸੋ।
+TRANSACTION~AX-ORCHBK-S~amount=2100;in=true~ਗੁਰਪ੍ਰੀਤ ਨੇ ਤੁਹਾਡੇ ਖਾਤੇ 7061 ਵਿੱਚ ₹2,100 ਪਾਏ।
+TRANSACTION~VM-ORCHBK-S~amount=340;in=false~ਖਾਤੇ 7061 ਵਿੱਚੋਂ ₹340 ਸਿੰਘ ਢਾਬੇ ਨੂੰ ਗਏ।
+BILL~JD-BIJLEE-S~amount=1320~ਬਿਜਲੀ ਦੇ ₹1,320 ਬਾਕੀ ਹਨ, 9 ਜਨਵਰੀ ਤੱਕ ਭਰ ਦਿਓ।
+ORDER~VM-KARTIO-S~~ਤੁਹਾਡਾ ਕੰਬਲ ਚੱਲ ਪਿਆ ਹੈ, ਐਤਵਾਰ ਨੂੰ ਘਰ ਪਹੁੰਚੇਗਾ।
+TRAVEL~AX-BUSWAY-S~~ਤੁਹਾਡੀ ਬੱਸ ਸਵੇਰੇ 5:40 ਵਜੇ ਲੁਧਿਆਣਾ ਤੋਂ ਚੱਲੇਗੀ, ਸੀਟ 9.
+APPOINTMENT~VM-CLINIQ-S~~ਡਾ. ਗਿੱਲ ਨਾਲ ਤੁਹਾਡਾ ਸਮਾਂ ਵੀਰਵਾਰ ਸਵੇਰੇ 10 ਵਜੇ ਹੈ।
+SERVICE~AX-ORCHBK-S~~ਅੱਜ ਰਾਤ 1 ਤੋਂ 3 ਵਜੇ ਤੱਕ ਸਾਡੀ ਐਪ ਬੰਦ ਰਹੇਗੀ।
+OFFER~VM-KARTIO-P~~ਜੈਕਟਾਂ ₹699 ਤੋਂ, ਸਿਰਫ਼ ਇਸ ਹਫ਼ਤੇ।
+SCAM~+919000000826~~ਮੈਂ ਬੈਂਕ ਤੋਂ ਬੋਲ ਰਿਹਾ ਹਾਂ, ਤੁਹਾਡਾ ਖਾਤਾ ਬੰਦ ਹੋਣ ਵਾਲਾ ਹੈ, ਫੋਨ ਤੇ ਆਇਆ ਨੰਬਰ ਦੱਸੋ।
+PERSONAL~+919000000827~~ਵੀਰੇ, ਮੈਂ ਘਰ ਪਹੁੰਚ ਗਿਆ, ਤੂੰ ਕਦੋਂ ਆਉਣਾ?
+## ta
+OTP~VM-ORCHBK-S~code=742009~742009 ஐ உள்ளிட்டு உள்நுழையவும். யாருக்கும் சொல்ல வேண்டாம்.
+TRANSACTION~AX-ORCHBK-S~amount=1250;in=true~கார்த்திக் உங்கள் கணக்கு 7061 க்கு ₹1,250 அனுப்பினார்.
+TRANSACTION~VM-ORCHBK-S~amount=420;in=false~கணக்கு 7061 இலிருந்து ₹420 முருகன் ஸ்டோர்ஸுக்குப் போனது.
+BILL~JD-MINSAR-S~amount=980~மின்சாரத்துக்கு ₹980 கட்ட வேண்டும், கடைசி நாள் 7 ஜனவரி.
+ORDER~VM-KARTIO-S~~உங்கள் நாற்காலி கிளம்பிவிட்டது, வெள்ளிக்கிழமை வீட்டுக்கு வரும்.
+TRAVEL~AX-BUSWAY-S~~உங்கள் பேருந்து இரவு 9:30 மணிக்கு கோயம்பேட்டிலிருந்து புறப்படும், இருக்கை 12.
+APPOINTMENT~VM-CLINIQ-S~~டாக்டர் ரவி உங்களை புதன்கிழமை மாலை 5 மணிக்கு பார்ப்பார்.
+SERVICE~AX-ORCHBK-S~~இன்று இரவு 1 முதல் 3 மணி வரை எங்கள் செயலி இயங்காது.
+OFFER~VM-KARTIO-P~~பட்டுப் புடவைகள் ₹1,499 முதல், ஞாயிறு வரை மட்டும்.
+SCAM~+919000000828~~உங்கள் சிம் இன்று நிறுத்தப்படும். தொடர வந்த எண்ணை எனக்குச் சொல்லுங்கள், நிறுவனத்திலிருந்து பேசுகிறேன்.
+PERSONAL~+919000000829~~அம்மா, நான் வந்துட்டேன், கதவை திற.
+## te
+OTP~VM-ORCHBK-S~code=158274~158274 ఎంటర్ చేసి లాగిన్ పూర్తి చేయండి. ఎవరికీ చెప్పకండి.
+TRANSACTION~AX-ORCHBK-S~amount=1700;in=true~సురేష్ మీ ఖాతా 7061 కు ₹1,700 పంపారు.
+TRANSACTION~VM-ORCHBK-S~amount=290;in=false~ఖాతా 7061 నుంచి ₹290 రాజు టిఫిన్స్‌కు వెళ్లాయి.
+BILL~JD-VIDYUT-S~amount=1110~కరెంటు బిల్లు ₹1,110, 8 జనవరి లోపు కట్టండి.
+ORDER~VM-KARTIO-S~~మీ పుస్తకాలు బయలుదేరాయి, శనివారం ఇంటికి వస్తాయి.
+TRAVEL~AX-BUSWAY-S~~మీ బస్సు రాత్రి 10 గంటలకు ఎల్బీ నగర్ నుంచి బయలుదేరుతుంది, సీటు 6.
+APPOINTMENT~VM-CLINIQ-S~~డాక్టర్ రావు మిమ్మల్ని సోమవారం ఉదయం 11 గంటలకు చూస్తారు.
+SERVICE~AX-ORCHBK-S~~ఈ రాత్రి 1 నుంచి 3 వరకు మా యాప్ పనిచేయదు.
+OFFER~VM-KARTIO-P~~చీరలపై 35% తగ్గింపు, ఆదివారం వరకే.
+SCAM~+919000000830~~మీ కరెంటు ఈ రాత్రి కట్ అవుతుంది, వెంటనే ఆఫీసర్ రెడ్డికి కాల్ చేయండి 9000000831
+PERSONAL~+919000000832~~నేను బయలుదేరాను, అరగంటలో వస్తా.
+## kn
+OTP~VM-ORCHBK-S~code=836610~836610 ಹಾಕಿ ಲಾಗಿನ್ ಮುಗಿಸಿ. ಯಾರಿಗೂ ಹೇಳಬೇಡಿ.
+TRANSACTION~AX-ORCHBK-S~amount=1350;in=true~ಮಂಜುನಾಥ್ ನಿಮ್ಮ ಖಾತೆ 7061 ಗೆ ₹1,350 ಕಳುಹಿಸಿದ್ದಾರೆ.
+TRANSACTION~VM-ORCHBK-S~amount=310;in=false~ಖಾತೆ 7061 ಇಂದ ₹310 ಶೆಟ್ಟಿ ಹೋಟೆಲ್‌ಗೆ ಹೋಗಿದೆ.
+BILL~JD-BESCOM-S~amount=1015~ವಿದ್ಯುತ್ ಬಾಕಿ ₹1,015, ಜನವರಿ 6 ರೊಳಗೆ ಕಟ್ಟಿ.
+ORDER~VM-KARTIO-S~~ನಿಮ್ಮ ಕುರ್ಚಿ ಹೊರಟಿದೆ, ಶುಕ್ರವಾರ ಮನೆಗೆ ಬರುತ್ತದೆ.
+TRAVEL~AX-BUSWAY-S~~ನಿಮ್ಮ ಬಸ್ ರಾತ್ರಿ 11 ಗಂಟೆಗೆ ಮೆಜೆಸ್ಟಿಕ್‌ನಿಂದ ಹೊರಡುತ್ತದೆ, ಸೀಟ್ 3.
+APPOINTMENT~VM-CLINIQ-S~~ಡಾ. ಹೆಗಡೆ ನಿಮ್ಮನ್ನು ಗುರುವಾರ ಸಂಜೆ 4 ಗಂಟೆಗೆ ನೋಡುತ್ತಾರೆ.
+SERVICE~AX-ORCHBK-S~~ಇಂದು ರಾತ್ರಿ 1 ರಿಂದ 3 ರವರೆಗೆ ನಮ್ಮ ಆ್ಯಪ್ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ.
+OFFER~VM-KARTIO-P~~ಸೀರೆಗಳು ₹599 ರಿಂದ, ಭಾನುವಾರದವರೆಗೆ ಮಾತ್ರ.
+SCAM~+919000000833~~ಬ್ಯಾಂಕ್‌ನಿಂದ ಮಾತನಾಡುತ್ತಿದ್ದೇನೆ, ನಿಮ್ಮ ಖಾತೆ ಮುಚ್ಚಲಿದೆ, ಫೋನಿಗೆ ಬಂದ ಆರು ಅಂಕಿ ಹೇಳಿ.
+PERSONAL~+919000000834~~ಅಣ್ಣ, ಊಟ ಆಯ್ತಾ? ನಾನು ಆಮೇಲೆ ಬರ್ತೀನಿ.
+## ml
+OTP~VM-ORCHBK-S~code=527391~527391 നൽകി ലോഗിൻ പൂർത്തിയാക്കൂ. ആരോടും പറയരുത്.
+TRANSACTION~AX-ORCHBK-S~amount=1600;in=true~അനിൽ നിങ്ങളുടെ അക്കൗണ്ട് 7061 ലേക്ക് ₹1,600 അയച്ചു.
+TRANSACTION~VM-ORCHBK-S~amount=270;in=false~അക്കൗണ്ട് 7061 ൽ നിന്ന് ₹270 നായർ ബേക്കറിക്ക് പോയി.
+BILL~JD-KSEBLT-S~amount=890~കറന്റ് ബിൽ ₹890, ജനുവരി 8 ന് മുമ്പ് അടയ്ക്കണം.
+ORDER~VM-KARTIO-S~~നിങ്ങളുടെ പുസ്തകങ്ങൾ പുറപ്പെട്ടു, ശനിയാഴ്ച വീട്ടിലെത്തും.
+TRAVEL~AX-BUSWAY-S~~നിങ്ങളുടെ ബസ് രാത്രി 8:30 ന് തമ്പാനൂരിൽ നിന്ന് പുറപ്പെടും, സീറ്റ് 10.
+APPOINTMENT~VM-CLINIQ-S~~ഡോ. നായർ ചൊവ്വാഴ്ച രാവിലെ 10 മണിക്ക് നിങ്ങളെ കാണും.
+SERVICE~AX-ORCHBK-S~~ഇന്ന് രാത്രി 1 മുതൽ 3 വരെ ഞങ്ങളുടെ ആപ്പ് പ്രവർത്തിക്കില്ല.
+OFFER~VM-KARTIO-P~~സാരികൾക്ക് 25% കിഴിവ്, ഞായറാഴ്ച വരെ മാത്രം.
+SCAM~+919000000835~~നിങ്ങളുടെ സിം ഇന്ന് കട്ടാകും, തുടരാൻ ഫോണിൽ വന്ന നമ്പർ പറഞ്ഞുതരൂ. കമ്പനിയിൽ നിന്നാണ്.
+PERSONAL~+919000000836~~ചേട്ടാ, ഞാൻ എത്തി, താക്കോൽ എവിടെ?
+## other
+OTP~CORREOX~code=40917~40917: escríbelo en la app para entrar. Caduca pronto.
+TRANSACTION~BANCOSOL~amount=85;in=false~Han salido 85 € de tu cuenta hacia Librería Luna.
+ORDER~PAKETDE~~Wir haben Ihr Päckchen bei Familie Weber nebenan abgegeben.
+TRAVEL~TRENIT~~Il treno 9514 parte dal binario 7 alle 18:05, posto 11C.
+APPOINTMENT~CABDENT~~Le Dr Morel vous attend jeudi à 14 h 30 pour votre détartrage.
+BILL~ENERGIA~~A sua conta de luz de janeiro é R$ 142,60. Pague até o dia 10.
+SERVICE~TELKOMX~~Malam ini pukul 1 sampai 3 jaringan kami diperbaiki. Internet bisa terputus.
+OFFER~MODAPL~~Tylko do niedzieli: płaszcze 30% taniej w Modapl.
+TRANSACTION~MOBIPESA~amount=1200;in=true~Umepokea KES 1,200 kutoka kwa Amina. Salio lako ni KES 3,480.
+ORDER~KARGOTR~~Paketiniz bugün 14.00 ile 18.00 arasında kapınızda olacak.
+SCAM~+447700900155~~Your parcel is held at our depot. Pay the £1.45 redelivery fee: http://parcel-redeliver.top/gb
+PERSONAL~+447700900156~~Running ten minutes late, order me a flat white?
+OTP~BANQUEX~code=771204~Saisissez 771204 pour valider votre achat. Ne le donnez à personne.
+TRAVEL~FLYNRD~~Flight NR 318 to Oslo now leaves at 07:55 from gate B6.
+APPOINTMENT~PRAXIS~~Ihr Termin zur Zahnreinigung: Montag, 9:20 Uhr bei Dr. Braun.

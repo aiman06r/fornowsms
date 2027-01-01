@@ -1,0 +1,293 @@
+{
+ "version": "10-s6g6-step5200-q8",
+ "model": "model.tflite",
+ "lengths": [
+  64,
+  128,
+  256
+ ],
+ "input": "ids",
+ "pad": 0,
+ "bos": 2,
+ "kinds": [
+  "PERSONAL",
+  "TRANSACTION",
+  "OTP",
+  "BILL",
+  "TRAVEL",
+  "ORDER",
+  "APPOINTMENT",
+  "OFFER",
+  "SERVICE",
+  "SPAM",
+  "SCAM"
+ ],
+ "money": [
+  "done",
+  "failed",
+  "pending",
+  "request",
+  "upcoming",
+  "due",
+  "balance",
+  "offer",
+  "none"
+ ],
+ "direction": [
+  "in",
+  "out",
+  "-"
+ ],
+ "roles": [
+  "amount",
+  "balance",
+  "limit",
+  "min_due",
+  "fee",
+  "other_amount",
+  "account",
+  "party",
+  "ref",
+  "code",
+  "date",
+  "time",
+  "other_date",
+  "from",
+  "to",
+  "place",
+  "number",
+  "pnr",
+  "seat",
+  "tracking",
+  "coupon",
+  "phone",
+  "link",
+  "person"
+ ],
+ "token_classes": 49,
+ "temperature": {
+  "kind": 1.5,
+  "money": 0.95,
+  "direction": 1.0,
+  "roles": 1.45
+ },
+ "trust": {
+  "kind": {
+   "PERSONAL": {
+    "alone": 0.6,
+    "over_rules": 1.01
+   },
+   "TRANSACTION": {
+    "alone": 0.5,
+    "over_rules": 0.6
+   },
+   "OTP": {
+    "alone": 0.6,
+    "over_rules": 1.01
+   },
+   "BILL": {
+    "alone": 0.5,
+    "over_rules": 0.5
+   },
+   "TRAVEL": {
+    "alone": 0.5,
+    "over_rules": 1.01
+   },
+   "ORDER": {
+    "alone": 0.5,
+    "over_rules": 0.5
+   },
+   "APPOINTMENT": {
+    "alone": 0.5,
+    "over_rules": 1.01
+   },
+   "OFFER": {
+    "alone": 0.5,
+    "over_rules": 0.5
+   },
+   "SERVICE": {
+    "alone": 0.6,
+    "over_rules": 1.01
+   },
+   "SPAM": {
+    "alone": 0.85,
+    "over_rules": 1.01
+   },
+   "SCAM": {
+    "alone": 0.8,
+    "over_rules": 1.01
+   }
+  },
+  "money": {
+   "done": {
+    "alone": 0.5,
+    "over_rules": 0.96,
+    "veto": 0.9
+   },
+   "failed": {
+    "alone": 0.5,
+    "over_rules": 0.7,
+    "veto": 1.01
+   },
+   "pending": {
+    "alone": 0.5,
+    "over_rules": 1.01,
+    "veto": 0.93
+   },
+   "request": {
+    "alone": 0.5,
+    "over_rules": 1.01,
+    "veto": 0.94
+   },
+   "upcoming": {
+    "alone": 0.5,
+    "over_rules": 0.5,
+    "veto": 1.01
+   },
+   "due": {
+    "alone": 1.01,
+    "over_rules": 1.01,
+    "veto": 1.01
+   },
+   "balance": {
+    "alone": 1.01,
+    "over_rules": 1.01,
+    "veto": 1.01
+   },
+   "offer": {
+    "alone": 1.01,
+    "over_rules": 1.01,
+    "veto": 1.01
+   },
+   "none": {
+    "alone": 1.01,
+    "over_rules": 1.01,
+    "veto": 1.01
+   }
+  },
+  "direction": {
+   "in": {
+    "alone": 0.6,
+    "over_rules": 0.96
+   },
+   "out": {
+    "alone": 0.6,
+    "over_rules": 0.95
+   },
+   "-": {
+    "alone": 1.01,
+    "over_rules": 1.01
+   }
+  },
+  "roles": {
+   "amount": {
+    "alone": 0.914,
+    "over_rules": 0.914
+   },
+   "balance": {
+    "alone": 0.775,
+    "over_rules": 0.85
+   },
+   "limit": {
+    "alone": 0.966,
+    "over_rules": 0.966
+   },
+   "min_due": {
+    "alone": 0.6,
+    "over_rules": 0.85
+   },
+   "fee": {
+    "alone": 0.98,
+    "over_rules": 0.98
+   },
+   "other_amount": {
+    "alone": 0.961,
+    "over_rules": 0.961
+   },
+   "account": {
+    "alone": 0.845,
+    "over_rules": 0.85
+   },
+   "party": {
+    "alone": 0.93,
+    "over_rules": 0.93
+   },
+   "ref": {
+    "alone": 0.765,
+    "over_rules": 0.85
+   },
+   "code": {
+    "alone": 0.628,
+    "over_rules": 0.85
+   },
+   "date": {
+    "alone": 0.875,
+    "over_rules": 0.875
+   },
+   "time": {
+    "alone": 0.825,
+    "over_rules": 0.85
+   },
+   "other_date": {
+    "alone": 0.94,
+    "over_rules": 0.94
+   },
+   "from": {
+    "alone": 0.974,
+    "over_rules": 0.974
+   },
+   "to": {
+    "alone": 0.935,
+    "over_rules": 0.935
+   },
+   "place": {
+    "alone": 0.965,
+    "over_rules": 0.965
+   },
+   "number": {
+    "alone": 0.6,
+    "over_rules": 0.85
+   },
+   "pnr": {
+    "alone": 0.721,
+    "over_rules": 0.85
+   },
+   "seat": {
+    "alone": 0.986,
+    "over_rules": 0.986
+   },
+   "tracking": {
+    "alone": 0.911,
+    "over_rules": 0.911
+   },
+   "coupon": {
+    "alone": 0.672,
+    "over_rules": 0.85
+   },
+   "phone": {
+    "alone": 0.629,
+    "over_rules": 0.85
+   },
+   "link": {
+    "alone": 0.6,
+    "over_rules": 0.85
+   },
+   "person": {
+    "alone": 0.966,
+    "over_rules": 0.966
+   }
+  },
+  "scam_alone": 0.985,
+  "pay_alone": 0.94,
+  "unscam": 0.8,
+  "pay_bare": 0.9,
+  "pay_doubt": 0.9,
+  "pay_way": 0.95,
+  "pay_proof": 0.95,
+  "scam_phone": 0.975,
+  "scam_new": 0.95,
+  "scam_known": 1.01,
+  "note": "Chosen on 33201 calibration messages (invented, from seed families that training never saw) by the joined answer of rules and model (Join.kt of core/intel, engine version 15): right kinds, payments in the sums, values. 1.01 means never; pay_doubt 0 means off."
+ },
+ "contract": 3
+}

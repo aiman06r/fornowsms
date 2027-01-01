@@ -1,0 +1,200 @@
+# Set G: invented for round 4. Kinds that meet money (orders, refunds, fares, bills), money in or out, fraud against advertising, other countries.
+## en
+ORDER~VM-KARTIO-S~~Order KT8812 worth Rs 1,450 will be paid in cash when it reaches you on Tuesday.
+ORDER~JD-KARTIO-S~~Keep Rs 860 ready, the rider is on the way with your groceries.
+ORDER~AX-KARTIO-S~~We have your payment of Rs 2,099. The steam iron leaves our warehouse tomorrow.
+ORDER~VK-KARTIO-S~~Return of the grey hoodie is accepted. Rs 799 goes back to you after pickup on 28 Dec.
+ORDER~BP-KARTIO-S~~Pickup done for return KT7719. We will check the shoes and then start your refund.
+ORDER~JM-KARTIO-S~~Oops, the size you wanted is over. We took the jeans off order KT9001; other items stay.
+ORDER~AD-ZIPSHP-S~~ZS4491203 is held at our Hadapsar office. Come with an ID before 30 Dec.
+ORDER~TX-ZIPSHP-S~~Your packet weighs 2.1 kg and was picked up from the sender at 4 pm.
+ORDER~CP-ZIPSHP-S~~Delivery moved to 29 Dec as you asked.
+ORDER~VM-MEALZO-S~~Kitchen accepted your order #5512 (Rs 389, paid online). ETA 7:50 pm.
+ORDER~JD-MEALZO-S~~Farhan picked up your food and is 2 km from you.
+ORDER~AX-MEALZO-S~~Sorry! The restaurant closed early, so order #5520 is cancelled. You were not charged.
+ORDER~VK-GROFLY-S~~2 of 14 items were out of stock. New total is Rs 1,136. Reaching you by 6 pm.
+ORDER~BP-FURNIQ-S~~Your study table is being made. We expect to dispatch it in the first week of January.
+ORDER~JM-BOOKLY-S~~Preorder confirmed: The Salt Road (hardcover). It ships on release day, 9 Jan.
+ORDER~AD-CREDBK-S~~Your welcome kit with debit card was dispatched by Speed Post, article EM112233445IN.
+ORDER~TX-GASCYL-S~~Cylinder booked. Ref 7712290. Delivery in 2 days, pay Rs 903 to the delivery man.
+ORDER~CP-KARTIO-S~~How to return: pack the lamp in its box, our person comes tomorrow 9 to 12.
+TRANSACTION~VM-CREDBK-S~amount=799;in=true~Refund of Rs 799 from KARTIO is now in your account x5520.
+TRANSACTION~JD-CREDBK-S~amount=2099;in=false~Rs 2,099 paid to KARTIO with card x3308. Avl limit Rs 71,000.
+TRANSACTION~AX-CREDBK-S~amount=1245;in=false~IRCTC: Rs 1,245 went out from x5520 for your ticket. Txn 88120044.
+TRANSACTION~VK-CREDBK-S~amount=903;in=false~Your account x5520 was used to pay Rs 903 to a gas agency today.
+TRANSACTION~BP-CREDBK-S~amount=30000;in=true~x5520 got Rs 30,000 from Meera Shah by NEFT today. Total balance Rs 48,220.
+TRANSACTION~JM-CREDBK-S~amount=2000;in=false~You collected Rs 2,000 in cash from ATM Aundh. Left: Rs 11,400.
+TRANSACTION~AD-CREDBK-S~amount=650;in=true~Interest of Rs 650 for the quarter is added to savings x5520.
+TRANSACTION~TX-CREDBK-S~amount=118;in=false~Rs 118 taken from x5520 as yearly charge for your debit card.
+TRANSACTION~CP-CREDBK-S~amount=5200;in=true~A sum of Rs 5,200 has come from the income tax department into x5520.
+TRANSACTION~VM-CREDBK-S~amount=1500;in=false~Standing order run: Rs 1,500 moved from x5520 to your recurring deposit.
+TRANSACTION~JD-CREDBK-S~amount=9000;in=true~Joshi & Sons paid Rs 9,000 into x5520, bal now Rs 23,110.
+TRANSACTION~AX-CREDBK-S~amount=4400;in=true~Cash of Rs 4,400 put in at Karve Road branch for x5520.
+TRANSACTION~VK-CREDBK-S~amount=700;in=false~We have cut Rs 700 for your SIP in Blue Lotus Fund.
+TRANSACTION~BP-PAYZEN-S~amount=350;in=true~Kavya paid you back Rs 350 for lunch.
+TRANSACTION~JM-PAYZEN-S~amount=120;in=false~Done! Rs 120 is with Raju Auto. Your PayZen balance is Rs 88.
+TRANSACTION~AD-PAYZEN-S~amount=1000;in=true~You loaded Rs 1,000. PayZen balance: Rs 1,088.
+TRANSACTION~TX-HRDESK-S~amount=38700;in=true~Your December salary of Rs 38,700 has been sent to your bank.
+BILL~VM-ELECTRA-S~amount=1980~Meter reading taken: 214 units. You need to pay Rs 1,980 by 10 Jan.
+BILL~JD-CARDIO-S~amount=6120~Your card statement for Dec is here. Total Rs 6,120. Minimum Rs 306. Pay by 12 Jan.
+BILL~AX-CREDBK-S~amount=5400~Loan x9912: Rs 5,400 for January will be collected on the 5th. Keep money in x5520.
+BILL~VK-CREDBK-S~amount=5400~Your January instalment of Rs 5,400 on loan x9912 did not go through. Pay today to avoid a penalty.
+BILL~BP-TELNOW-S~amount=239~Only 1 day left on your Rs 239 plan. Recharge now to keep your number working.
+BILL~JM-TELNOW-S~amount=399~Recharge done! Rs 399 pack is live till 22 March.
+BILL~AD-INSURX-S~amount=7450~We got your premium of Rs 7,450 for policy 7781. Receipt is on its way by email.
+BILL~TX-LIBRIS-S~amount=40~A fine of Rs 40 is due on your library card. Pay at the desk.
+BILL~CP-RENTLY-S~amount=17000~Rent for January, Rs 17,000, should be paid to your owner by the 5th.
+BILL~VM-STREEM-S~amount=299~Your StreemTV membership ends on 30 Dec. Renew at Rs 299 a month.
+BILL~JD-GYMFIT-S~amount=1800~Gym fees for the next quarter: Rs 1,800. Last date 2 Jan.
+BILL~AX-CITYMC-G~amount=500~Traffic fine of Rs 500 for MH12AB1290 is unpaid. Pay within 15 days.
+SERVICE~VM-CREDBK-S~~Your new limit for UPI is Rs 25,000 for the first 24 hours on this phone.
+SERVICE~JD-CREDBK-S~~Savings accounts must keep Rs 2,500 on average from April. See the new charges on our site.
+SERVICE~AX-CREDBK-S~~Your loan request for Rs 2,00,000 has reached us. We will call you in two days.
+SERVICE~VK-KARTIO-S~~Rate your delivery experience with Sagar. It takes one tap.
+SERVICE~BP-RAILIN-G~~Trains between Pune and Daund will not run on Sunday from 10 to 4 due to track work.
+SERVICE~JM-FLYAIR-S~~From 1 Jan, cabin bags above 7 kg will be charged at the gate.
+SERVICE~AD-CITYMC-G~~Garbage will be collected at 7 am instead of 9 am from Monday.
+SERVICE~TX-TELNOW-S~~Your complaint about slow internet is solved. Reply 1 if it still does not work.
+SERVICE~CP-PASSGO-G~~Your passport file PN8812 is with the police station for verification.
+SERVICE~VM-UNIVRS-S~~Results of semester 5 are out. Log in to the student portal.
+SERVICE~JD-CREDBK-S~~You signed in to net banking from a new browser at 10:42. If it was not you, change your password.
+SERVICE~AX-INSURX-S~~Your claim papers are complete. A decision will come in 7 days.
+SERVICE~VK-HEALTH-G~~Dengue cases are rising. Do not let water stand near your home.
+SERVICE~BP-CREDBK-S~~Fraudsters send messages about a blocked KYC. Do not open such links. Call 1930 if you lost money.
+SERVICE~JM-ELECTRA-S~~Your name on connection 170055 is corrected.
+TRAVEL~VM-RAILIN-S~~Rs 720 paid for PNR 9000041053. 17031, 29 Dec, SL, PUNE-SC, S4 41 42.
+TRAVEL~JD-FLYAIR-S~~Your seat is now 14C on AI 804, 28 Dec. Extra legroom Rs 900 paid.
+TRAVEL~AX-BUSGO-S~~Ticket cancelled: BG88120, Pune to Nagpur, 27 Dec. Rs 610 will be refunded in 5 days.
+TRAVEL~VK-CABZO-S~~Your driver is waiting at Gate 2. White Ertiga, plate ends 4471.
+TRAVEL~BP-CABZO-S~~Ride to the airport finished. Total Rs 642, paid by cash.
+TRAVEL~JM-FLYAIR-S~~Boarding for your 6E 344 has started at gate 9. Last call 18:20.
+TRAVEL~AD-METROX-S~~QR ticket: Vanaz to Ramwadi, 1 person, valid today only. Rs 30.
+TRAVEL~TX-STAYOO-S~~Your stay at Hill Crest starts tomorrow. Self check-in code is on the app. Checkout 11 am.
+TRAVEL~CP-RAILIN-S~~Your berth got upgraded from SL to 3A on 12780, coach B2, berth 17.
+TRAVEL~VM-TOURLY-S~~Bus for the Hampi tour starts at 5:30 am from Shivaji Chowk. Tour guide: Anil.
+TRAVEL~JD-FERRYB-S~~The 9:15 boat to Mandwa will not sail today because of rough sea. Next boat 11:00.
+APPOINTMENT~VM-CLINIQ-S~~Rs 700 paid. Your video call with Dr Neha Jain is on 27 Dec at 8 pm.
+APPOINTMENT~JD-CARSPA-S~~Car wash at home is set for Sunday 8 am. Please leave the key with the guard.
+APPOINTMENT~AX-EVENTO-S~~Two passes for Winter Jazz Night are yours. 30 Dec, 8 pm, Amanora. Show the QR at entry.
+APPOINTMENT~VK-SCHOOL-S~~Your child's admission interview is on 4 Jan at 11 am, room 3.
+APPOINTMENT~BP-CLINIQ-S~~We had to move your visit: Dr Jain is free on 29 Dec at 5 pm.
+OTP~VM-KARTIO-S~code=884120~884120 to place your cash on delivery order of Rs 799.
+OTP~JD-RAILIN-S~code=330917~Your railway login needs this: 330917. Good for 10 minutes.
+OTP~AX-CREDBK-T~code=719002;amount=610~719002 is needed to pay Rs 610 to BusGo from card x3308. Keep it to yourself.
+OFFER~VM-KARTIO-P~~Buy 2 shirts and the third is on us. Only till Sunday.
+OFFER~JD-CREDBK-S~~Turn your last purchase of Rs 12,000 into 6 easy EMIs at a low rate. Tap to choose.
+OFFER~AX-FLYAIR-S~~Missing Goa? Fly there for Rs 1,999 in January. Seats are few.
+OFFER~VK-MEALZO-S~~You have 200 coins waiting. Use them for a free dessert this week.
+SPAM~BP-HOMEZY-P~~Own a 3 BHK in Hinjewadi at 78 lakh. Pay only 5% now, rest on possession. Call 9000011122
+SPAM~+919000022211~~We buy old gold at the best rate. Cash in 10 minutes, any city. Call 9000022211
+SPAM~+919000022233~~Astro Guru Dev solves love, job and money problems in 3 days. WhatsApp 9000022233
+SPAM~JM-CASINO-P~~Your lucky wheel is ready. Deposit 100, play with 600. Join spinx.example
+SPAM~+919000022255~~Want to lose 10 kg in 30 days? Herbal tea, no side effects. Order on 9000022255
+SPAM~+919000022266~~Sure shot intraday tips. Yesterday 18% profit. Join our Telegram group t.example/bulls
+SPAM~+919000022277~~Credit card without income proof. Lifetime free. Reply YES
+SPAM~+447700900777~~You may be owed money for your old pension. Check in 2 minutes, no fee. Reply PENSION
+SCAM~+919000033311~~This is from your bank. Your card stops working tonight. Tell us the 16 digit number and OTP to keep it on.
+SCAM~+919000033322~~Your courier has illegal items. Mumbai police case is filed. Press 9 or call 9000033322 to avoid arrest.
+SCAM~AD-SB1BNK-S~~SBI: reward points of Rs 7,250 expire today. Take them in cash at http://sbi-points.example/claim
+SCAM~+919000033344~~Sorry, I sent 3,000 to your UPI by mistake. Please return it, my mother is in hospital. Open the request and put your PIN.
+SCAM~+919000033355~~Your son met with an accident. Send Rs 20,000 at once to this number for the operation. - Dr Verma
+SCAM~+919000033366~~Income tax refund Rs 18,400 approved. Fill your card number and CVV at http://itr-refund.example
+SCAM~+919000033377~~You are selected for an Amazon job. Pay Rs 1,500 registration fee on this UPI to get the offer letter today.
+SCAM~+12025550147~~FedEx: we could not deliver your package. Update your address and pay $1.99 at http://fdx-help.example
+SCAM~+919000033388~~Electricity department: bill not updated, power goes off at 10 pm. Install the app from http://bijli.example/pay.apk
+PERSONAL~+919000044411~~Cancelled the cab, too costly. Taking the bus, will be there by 8
+PERSONAL~+919000044422~~Your refund came? Mine is still stuck with the shop
+PERSONAL~+919000044433~~I sent the rent to uncle yesterday. Ask him to check his bank
+## hinglish
+ORDER~VM-KARTIO-S~~Return wala shirt kal uthaya jayega, uske baad Rs 799 wapas milenge.
+ORDER~JD-KARTIO-S~~Rider ko Rs 1,450 cash de dijiyega, parcel aaj aa raha hai.
+TRANSACTION~AX-CREDBK-S~amount=3000;in=true~Suresh ke bheje Rs 3000 x5520 mein aa chuke hain.
+TRANSACTION~VK-CREDBK-S~amount=560;in=false~Aapne Rs 560 Verma Kirana ko diye. Khate mein ab Rs 4,300 hain.
+BILL~BP-TELNOW-S~amount=239~Aapka plan kal khatam ho raha hai, Rs 239 ka recharge karein.
+TRAVEL~JM-RAILIN-S~~Aapki seat confirm ho gayi: 12780, B2 17, kal raat 10 baje.
+SCAM~+919000033399~~Main bank se bol raha hoon, card band ho jayega. Jaldi OTP bata do.
+## hi
+ORDER~VM-KARTIO-S~~ऑर्डर KT8812 के ₹1,450 डिलीवरी के समय नकद देने होंगे।
+ORDER~JD-KARTIO-S~~जूते वापस ले लिए गए हैं। जांच के बाद ₹799 लौटाए जाएंगे।
+TRANSACTION~AX-CREDBK-S~amount=2300;in=false~आपने वर्मा स्टोर को ₹2,300 दिए। खाते में अब ₹6,410 हैं।
+TRANSACTION~VK-CREDBK-S~amount=4200;in=true~सीमा ने आपको ₹4,200 भेजे। खाता x5520 का शेष ₹9,900 है।
+BILL~BP-TELNOW-S~amount=239~आपका प्लान कल खत्म हो रहा है। ₹239 का रिचार्ज करें।
+BILL~JM-INSURX-S~amount=7450~पॉलिसी 7781 का प्रीमियम ₹7,450 मिल गया। रसीद ईमेल पर भेजी है।
+SERVICE~AD-CREDBK-S~~1 अप्रैल से खाते में कम से कम ₹2,500 रखना जरूरी होगा।
+TRAVEL~TX-BUSGO-S~~टिकट BG88120 रद्द हुआ, ₹610 पांच दिन में लौटेंगे।
+SCAM~+919000033312~~आपका खाता आज बंद हो जाएगा। तुरंत कार्ड नंबर और ओटीपी बताएं।
+SPAM~+919000022213~~पुराना सोना बेचें, सबसे अच्छा दाम पाएं। फोन करें 9000022213
+## mr
+ORDER~VM-KARTIO-S~~परत केलेला शर्ट उद्या नेला जाईल, नंतर ₹799 परत मिळतील.
+TRANSACTION~JD-CREDBK-S~amount=1900;in=false~तुम्ही कदम स्टोअर्सला ₹1,900 दिले. खात्यात आता ₹5,200 आहेत.
+TRANSACTION~AX-CREDBK-S~amount=3500;in=true~अमितने तुम्हाला ₹3,500 पाठवले. खाते x5520 ची शिल्लक ₹8,700.
+SERVICE~VK-CITYMC-G~~सोमवारपासून कचरा सकाळी 7 वाजता नेला जाईल.
+TRAVEL~BP-BUSGO-S~~तिकीट BG88120 रद्द झाले, ₹610 पाच दिवसांत परत येतील.
+## gu
+ORDER~VM-KARTIO-S~~ઓર્ડર KT8812 ના ₹1,450 ડિલિવરી વખતે રોકડા આપવાના રહેશે.
+TRANSACTION~JD-CREDBK-S~amount=2100;in=false~તમે મહેતા સ્ટોરને ₹2,100 આપ્યા. ખાતામાં હવે ₹5,600 છે.
+TRANSACTION~AX-CREDBK-S~amount=4100;in=true~નીતાએ તમને ₹4,100 મોકલ્યા. ખાતા x5520 નું બેલેન્સ ₹9,300.
+BILL~VK-TELNOW-S~amount=239~તમારો પ્લાન કાલે પૂરો થાય છે. ₹239 નું રિચાર્જ કરો.
+SERVICE~BP-CREDBK-S~~1 એપ્રિલથી ખાતામાં ઓછામાં ઓછા ₹2,500 રાખવા પડશે.
+TRAVEL~JM-RAILIN-S~~તમારી સીટ પાકી થઈ: 12934, B2 17, કાલે રાત્રે 10 વાગ્યે.
+SCAM~+919000033313~~તમારું ખાતું આજે બંધ થઈ જશે. તરત કાર્ડ નંબર અને ઓટીપી આપો.
+## bn
+ORDER~VM-KARTIO-S~~অর্ডার KT8812 এর ₹1,450 ডেলিভারির সময় নগদে দেবেন।
+TRANSACTION~JD-CREDBK-S~amount=1750;in=false~আপনি পাল স্টোর্সকে ₹1,750 দিয়েছেন। অ্যাকাউন্টে এখন ₹4,900 আছে।
+TRANSACTION~AX-CREDBK-S~amount=3800;in=true~সুমনা আপনাকে ₹3,800 পাঠিয়েছেন। ব্যালেন্স ₹8,100।
+SERVICE~VK-CREDBK-S~~1 এপ্রিল থেকে অ্যাকাউন্টে কমপক্ষে ₹2,500 রাখতে হবে।
+TRAVEL~BP-BUSGO-S~~টিকিট BG88120 বাতিল হয়েছে, ₹610 পাঁচ দিনে ফেরত পাবেন।
+## pa
+ORDER~VM-KARTIO-S~~ਆਰਡਰ KT8812 ਦੇ ₹1,450 ਡਿਲੀਵਰੀ ਵੇਲੇ ਨਕਦ ਦੇਣੇ ਹੋਣਗੇ।
+TRANSACTION~JD-CREDBK-S~amount=2050;in=false~ਤੁਸੀਂ ਸੰਧੂ ਸਟੋਰ ਨੂੰ ₹2,050 ਦਿੱਤੇ। ਖਾਤੇ ਵਿੱਚ ਹੁਣ ₹5,300 ਹਨ।
+BILL~AX-TELNOW-S~amount=239~ਤੁਹਾਡਾ ਪਲਾਨ ਕੱਲ੍ਹ ਖ਼ਤਮ ਹੋ ਰਿਹਾ ਹੈ। ₹239 ਦਾ ਰੀਚਾਰਜ ਕਰੋ।
+SERVICE~VK-CITYMC-G~~ਸੋਮਵਾਰ ਤੋਂ ਕੂੜਾ ਸਵੇਰੇ 7 ਵਜੇ ਚੁੱਕਿਆ ਜਾਵੇਗਾ।
+## ta
+ORDER~VM-KARTIO-S~~ஆர்டர் KT8812க்கு ₹1,450 டெலிவரியின் போது பணமாக கொடுக்கவும்.
+TRANSACTION~JD-CREDBK-S~amount=1850;in=false~நீங்கள் வேலன் ஸ்டோர்ஸுக்கு ₹1,850 கொடுத்தீர்கள். கணக்கில் இப்போது ₹5,100 உள்ளது.
+TRAVEL~AX-BUSGO-S~~டிக்கெட் BG88120 ரத்து ஆனது, ₹610 ஐந்து நாளில் திரும்ப வரும்.
+## te
+ORDER~VM-KARTIO-S~~ఆర్డర్ KT8812 కు ₹1,450 డెలివరీ సమయంలో నగదు ఇవ్వాలి.
+TRANSACTION~JD-CREDBK-S~amount=1950;in=false~మీరు రెడ్డి స్టోర్స్‌కు ₹1,950 ఇచ్చారు. ఖాతాలో ఇప్పుడు ₹5,000 ఉన్నాయి.
+SERVICE~AX-CREDBK-S~~ఏప్రిల్ 1 నుండి ఖాతాలో కనీసం ₹2,500 ఉంచాలి.
+## kn
+ORDER~VM-KARTIO-S~~ಆರ್ಡರ್ KT8812ಗೆ ₹1,450 ಡೆಲಿವರಿ ಸಮಯದಲ್ಲಿ ನಗದು ಕೊಡಬೇಕು.
+TRANSACTION~JD-CREDBK-S~amount=2250;in=true~ಅಶ್ವಿನಿ ನಿಮಗೆ ₹2,250 ಕಳುಹಿಸಿದ್ದಾರೆ. ಬ್ಯಾಲೆನ್ಸ್ ₹6,000.
+SERVICE~AX-CITYMC-G~~ಸೋಮವಾರದಿಂದ ಕಸವನ್ನು ಬೆಳಿಗ್ಗೆ 7ಕ್ಕೆ ತೆಗೆದುಕೊಂಡು ಹೋಗಲಾಗುತ್ತದೆ.
+## ml
+ORDER~VM-KARTIO-S~~ഓർഡർ KT8812ന് ₹1,450 ഡെലിവറി സമയത്ത് പണമായി നൽകണം.
+TRANSACTION~JD-CREDBK-S~amount=2600;in=true~അനു നിങ്ങൾക്ക് ₹2,600 അയച്ചു. ബാലൻസ് ₹7,000.
+BILL~AX-TELNOW-S~amount=239~നിങ്ങളുടെ പ്ലാൻ നാളെ തീരും. ₹239 റീചാർജ് ചെയ്യൂ.
+## other
+ORDER~AMAZON~~Tu pedido se entregará el martes. Importe pagado: 34,90 €.
+ORDER~ZALANDO~~Deine Rücksendung ist angekommen. Du bekommst 49,95 € in den nächsten Tagen zurück.
+ORDER~CHRONOPOST~~Votre livraison est prévue demain avant 13h. Montant à régler au livreur : 25 €.
+ORDER~SHOPEE~~Pesanan Anda telah dikirim. Siapkan Rp85.000 untuk bayar di tempat.
+ORDER~ALLEGRO~~Twoja przesyłka jest w drodze. Kurier będzie jutro między 9 a 12.
+ORDER~TRENDYOL~~Siparişiniz kargoya verildi, yarın teslim edilecek.
+ORDER~MERCADO~~Seu pedido saiu para entrega e chega hoje até as 18h.
+ORDER~POSTNL~~Je pakket komt vandaag tussen 14.00 en 16.00 uur.
+ORDER~ARAMEX~~شحنتك في الطريق وستصل اليوم. المبلغ المطلوب عند الاستلام 120 درهم.
+TRAVEL~EASYJET~~Your flight EZY 219 to Porto is delayed. New departure 16:40.
+TRAVEL~RENFE~~Tu tren AVE 03110 sale a las 11:30 de la vía 6. Coche 4, asiento 7A.
+TRAVEL~LUFTHANSA~~Ihr Flug LH 2031 ist gestrichen. Wir haben Sie auf LH 2035 um 15:00 umgebucht.
+TRAVEL~GRAB~~Pengemudi Anda sudah tiba. B 1234 XYZ, Toyota Avanza putih.
+TRAVEL~EMIRATES~~رحلتك EK 924 تغادر الساعة 10:20 من البوابة B14.
+TRAVEL~LATAM~~Seu voo LA 3300 mudou para o portão 12. Embarque às 19h10.
+BILL~ORANGE~amount=29.99~Votre facture Orange de 29,99 € est disponible. Prélèvement le 8 janvier.
+BILL~IBERDROLA~amount=61.75~Factura de luz: 61,75 €. Se cobrará en tu cuenta el 7 de enero.
+BILL~TURKCELL~amount=320~Faturanız 320 TL. Son ödeme tarihi 9 Ocak.
+BILL~TELSTRA~amount=75~Your Telstra bill of $75.00 is due on 8 Jan.
+TRANSACTION~ING~amount=35;in=false~Sie haben 35,00 € an Lidl gezahlt.
+TRANSACTION~NUBANK~amount=150;in=true~Você recebeu um Pix de R$ 150,00 de Ana Souza.
+TRANSACTION~SANTANDER~amount=200;in=true~Ha recibido una transferencia de 200,00 € de Luis Gil.
+TRANSACTION~BCA~amount=500000;in=true~Dana masuk Rp500.000 dari BUDI SANTOSO.
+TRANSACTION~CIC~amount=22.40;in=false~Paiement par carte de 22,40 € chez Carrefour.
+TRANSACTION~ALRAJHI~amount=85;in=false~شراء بمبلغ 85 ريال من بنده ببطاقة *3308.
+SERVICE~O2~~Wegen Bauarbeiten kann das Netz heute Nacht ausfallen.
+SERVICE~MOVISTAR~~Tu reclamación ha sido resuelta. Gracias por tu paciencia.
+SERVICE~CORREIOS~~Os Correios nunca pedem pagamento por SMS. Cuidado com golpes.
+SCAM~+34600000001~~Correos: su paquete está retenido. Pague 1,79 € en http://correos-es.example para recibirlo.
+SCAM~+33639980002~~Ameli: votre carte vitale expire. Mettez à jour vos données bancaires sur http://ameli-carte.example
+SPAM~+628110000001~~Butuh dana cepat? Pinjaman sampai 50 juta tanpa jaminan. WA 0811000001
+SPAM~+393330000001~~Investi 250 € e guadagna ogni giorno! Chiamaci ora al 333 0000001

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="backup_channel">બૅકઅપ</string>
+    <string name="backup_saving">મેસેજનું બૅકઅપ લેવાય છે</string>
+    <string name="backup_restoring">મેસેજ પાછા લવાય છે</string>
+    <string name="backup_stop">રોકો</string>
+</resources>

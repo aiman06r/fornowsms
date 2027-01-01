@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The mark: a message bubble whose lines have sorted themselves, short to long. Own drawing. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M41,31h26a12,12 0 0 1 12,12v14a12,12 0 0 1 -12,12H50l-11,10a1.5,1.5 0 0 1 -2.5,-1.2V68.2A12,12 0 0 1 29,57V43a12,12 0 0 1 12,-12z" />
+    <path android:fillColor="#FFB020" android:pathData="M40.5,39.5h10.0a2.5,2.5 0 0 1 0,5.0h-10.0a2.5,2.5 0 0 1 0,-5.0z" />
+    <path android:fillColor="#FF5C8A" android:pathData="M40.5,47.5h19.0a2.5,2.5 0 0 1 0,5.0h-19.0a2.5,2.5 0 0 1 0,-5.0z" />
+    <path android:fillColor="#2BC4A8" android:pathData="M40.5,55.5h27.0a2.5,2.5 0 0 1 0,5.0h-27.0a2.5,2.5 0 0 1 0,-5.0z" />
+</vector>

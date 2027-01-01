@@ -1,0 +1,142 @@
+# Quick replies. "intent | language | reply ; reply ; reply". Missing pairs use the "default" line of that language.
+# Languages: en, hi, mr, gu, ta, te, bn, kn, ml, pa; hx = Hindi in Latin letters, mx = Marathi in Latin letters.
+default | en | OK ; Got it ; Will call you
+arrive | en | On my way ; Will call you ; Running a bit late
+where | en | On my way ; Almost there ; Will call you
+howareyou | en | I'm good, you? ; All well! ; Busy, will text later
+call | en | Calling now ; Will call you later ; What's up?
+thanks | en | You're welcome! ; Anytime ; No problem
+wish | en | Thank you! ; Same to you! ; Thanks a lot 🎉
+congrats | en | Thank you! ; Thanks a lot 🎉 ; Means a lot
+morning | en | Good morning! ; Good morning ☀️ ; Have a nice day
+night | en | Good night! ; Sleep well ; Talk tomorrow
+greet | en | Hi! ; Hello, how are you? ; Hey, what's up?
+sorry | en | No problem ; It's OK ; Don't worry
+bring | en | Sure, will do ; What else do you need? ; Can't today, sorry
+file | en | Will check ; Got it, thanks ; Looks good
+moneyask | en | Sending now ; Will send later ; How much?
+love | en | Love you too ❤️ ; Miss you too ; ❤️
+free | en | Yes, free ; Sorry, busy ; Let me check
+question | en | Yes ; No ; Let me check
+open | en | Let me check ; Will tell you soon ; Will call you
+ok | en | 👍 ; Great ; See you
+default | hx | Theek hai ; Samajh mein aa gaya ; Baad mein baat karte hain
+arrive | hx | Raaste mein hoon ; Thodi der hogi ; Theek hai
+where | hx | Raaste mein hoon ; Bas thodi der aur ; Abhi ghar par hoon
+howareyou | hx | Main theek, tum batao? ; Sab badhiya! ; Baad mein baat karte hain
+call | hx | Haan, abhi ; Thodi der mein ; Kya hua?
+thanks | hx | Koi baat nahi ; Welcome! ; Kabhi bhi
+wish | hx | Dhanyavaad! ; Aapko bhi! ; Thank you 🎉
+bring | hx | Haan, zaroor ; Aur kuch chahiye? ; Aaj nahi ho payega
+moneyask | hx | Haan, abhi ; Shaam tak ; Kitne?
+sorry | hx | Koi baat nahi ; Theek hai ; Chinta mat karo
+free | hx | Haan, free hoon ; Nahi, busy hoon ; Dekh ke batata hoon
+question | hx | Haan ; Nahi ; Abhi pata nahi
+open | hx | Abhi pata nahi ; Thodi der mein batate hain ; Baad mein baat karte hain
+default | mx | Thik ahe ; Samajla ; Nantar bolu
+arrive | mx | Vatet ahe ; Thoda ushir hoil ; Thik ahe
+where | mx | Vatet ahe ; Ajun thoda vel ; Ghari ahe
+howareyou | mx | Majet, tu? ; Sagla thik ; Nantar bolu
+call | mx | Ho, atta ; Thodya velane ; Kay zala?
+question | mx | Ho ; Nahi ; Ajun mahit nahi
+open | mx | Ajun mahit nahi ; Thodya velane sangu ; Nantar bolu
+bring | mx | Ho, nakki ; Ajun kahi? ; Aaj jamnar nahi
+default | hi | ठीक है ; समझ में आ गया ; बाद में बात करते हैं
+arrive | hi | रास्ते में हूँ ; थोड़ी देर होगी ; ठीक है
+where | hi | रास्ते में हूँ ; बस थोड़ी देर और ; अभी घर पर हूँ
+howareyou | hi | मैं ठीक, आप? ; सब बढ़िया! ; बाद में बात करते हैं
+call | hi | हाँ, अभी ; थोड़ी देर में ; क्या हुआ?
+thanks | hi | कोई बात नहीं ; स्वागत है ; 🙏
+wish | hi | धन्यवाद! ; आपको भी! ; बहुत धन्यवाद 🎉
+morning | hi | सुप्रभात! ; आपका दिन शुभ हो ; नमस्ते 🙏
+night | hi | शुभ रात्रि ; कल बात करते हैं ; 🌙
+greet | hi | नमस्ते! ; कैसे हैं आप? ; बोलिए
+bring | hi | हाँ, ले आऊँगा ; और कुछ चाहिए? ; आज नहीं हो पाएगा
+moneyask | hi | हाँ, अभी ; शाम तक ; कितने?
+sorry | hi | कोई बात नहीं ; ठीक है ; चिंता मत करो
+question | hi | हाँ ; नहीं ; अभी पता नहीं
+open | hi | अभी पता नहीं ; थोड़ी देर में बताते हैं ; बाद में बात करते हैं
+default | mr | ठीक आहे ; समजलं ; नंतर बोलू
+arrive | mr | वाटेत आहे ; थोडा उशीर होईल ; ठीक आहे
+where | mr | वाटेत आहे ; अजून थोडा वेळ ; घरी आहे
+howareyou | mr | मजेत, तू? ; सगळं ठीक ; नंतर बोलू
+call | mr | हो, आत्ता ; थोड्या वेळाने ; काय झालं?
+thanks | mr | काही हरकत नाही ; स्वागत आहे ; 🙏
+wish | mr | धन्यवाद! ; तुम्हालाही! ; खूप धन्यवाद 🎉
+morning | mr | शुभ सकाळ! ; दिवस छान जावो ; नमस्कार 🙏
+night | mr | शुभ रात्री ; उद्या बोलू ; 🌙
+greet | mr | नमस्कार! ; कसे आहात? ; बोला
+bring | mr | हो, नक्की ; अजून काही हवं? ; आज जमणार नाही
+moneyask | mr | हो, आत्ता ; संध्याकाळपर्यंत ; किती?
+question | mr | हो ; नाही ; अजून माहीत नाही
+open | mr | अजून माहीत नाही ; थोड्या वेळाने सांगू ; नंतर बोलू
+default | gu | બરાબર ; સમજાયું ; પછી ફોન કરું
+arrive | gu | આવું છું ; થોડું મોડું થશે ; ફોન કરું છું
+where | gu | રસ્તામાં છું ; બસ થોડી વાર ; ફોન કરું છું
+howareyou | gu | મજામાં, તમે? ; બધું સરસ ; પછી વાત કરીએ
+call | gu | હમણાં કરું ; થોડી વારમાં ; શું થયું?
+thanks | gu | કંઈ વાંધો નહીં ; સ્વાગત છે ; 🙏
+wish | gu | આભાર! ; તમને પણ! ; ખૂબ આભાર 🎉
+question | gu | હા ; ના ; જોઈને કહું
+open | gu | જોઈને કહું ; થોડી વારમાં કહું ; ફોન કરું છું
+bring | gu | હા, ચોક્કસ ; બીજું કંઈ? ; આજે નહીં થાય
+default | ta | சரி ; புரிந்தது ; பிறகு அழைக்கிறேன்
+arrive | ta | வருகிறேன் ; கொஞ்சம் தாமதமாகும் ; அழைக்கிறேன்
+where | ta | வழியில் இருக்கிறேன் ; வந்துவிட்டேன் ; அழைக்கிறேன்
+howareyou | ta | நலம், நீங்கள்? ; எல்லாம் நலம் ; பிறகு பேசலாம்
+call | ta | இப்போது அழைக்கிறேன் ; சிறிது நேரத்தில் ; என்ன ஆச்சு?
+thanks | ta | பரவாயில்லை ; மகிழ்ச்சி ; 🙏
+wish | ta | நன்றி! ; உங்களுக்கும்! ; மிக்க நன்றி 🎉
+question | ta | ஆம் ; இல்லை ; பார்த்து சொல்கிறேன்
+open | ta | பார்த்து சொல்கிறேன் ; பிறகு சொல்கிறேன் ; அழைக்கிறேன்
+bring | ta | சரி, வாங்கி வருகிறேன் ; வேறு ஏதாவது? ; இன்று முடியாது
+default | te | సరే ; అర్థమైంది ; తర్వాత కాల్ చేస్తా
+arrive | te | వస్తున్నా ; కొంచెం ఆలస్యం ; కాల్ చేస్తా
+where | te | దారిలో ఉన్నా ; దగ్గరికి వచ్చా ; కాల్ చేస్తా
+howareyou | te | బాగున్నా, మీరు? ; అంతా బాగుంది ; తర్వాత మాట్లాడదాం
+call | te | ఇప్పుడే చేస్తా ; కాసేపట్లో ; ఏమైంది?
+thanks | te | పర్వాలేదు ; సంతోషం ; 🙏
+wish | te | ధన్యవాదాలు! ; మీకు కూడా! ; చాలా థాంక్స్ 🎉
+question | te | అవును ; కాదు ; చూసి చెప్తా
+open | te | చూసి చెప్తా ; కాసేపట్లో చెప్తా ; కాల్ చేస్తా
+bring | te | సరే, తెస్తా ; ఇంకేమైనా? ; ఈరోజు కుదరదు
+default | bn | ঠিক আছে ; বুঝেছি ; পরে ফোন করছি
+arrive | bn | আসছি ; একটু দেরি হবে ; ফোন করছি
+where | bn | রাস্তায় আছি ; প্রায় পৌঁছে গেছি ; ফোন করছি
+howareyou | bn | ভালো আছি, তুমি? ; সব ভালো ; পরে কথা বলি
+call | bn | এখনই করছি ; একটু পরে ; কী হয়েছে?
+thanks | bn | কোনো ব্যাপার না ; স্বাগতম ; 🙏
+wish | bn | ধন্যবাদ! ; তোমাকেও! ; অনেক ধন্যবাদ 🎉
+question | bn | হ্যাঁ ; না ; দেখে বলছি
+open | bn | দেখে বলছি ; একটু পরে বলছি ; ফোন করছি
+bring | bn | হ্যাঁ, নিয়ে আসব ; আর কিছু? ; আজ হবে না
+default | kn | ಸರಿ ; ಅರ್ಥವಾಯಿತು ; ಆಮೇಲೆ ಕರೆ ಮಾಡುತ್ತೇನೆ
+arrive | kn | ಬರುತ್ತಿದ್ದೇನೆ ; ಸ್ವಲ್ಪ ತಡವಾಗುತ್ತದೆ ; ಕರೆ ಮಾಡುತ್ತೇನೆ
+where | kn | ದಾರಿಯಲ್ಲಿದ್ದೇನೆ ; ಹತ್ತಿರ ಬಂದೆ ; ಕರೆ ಮಾಡುತ್ತೇನೆ
+howareyou | kn | ಚೆನ್ನಾಗಿದ್ದೇನೆ, ನೀವು? ; ಎಲ್ಲಾ ಚೆನ್ನಾಗಿದೆ ; ಆಮೇಲೆ ಮಾತಾಡೋಣ
+call | kn | ಈಗಲೇ ಮಾಡುತ್ತೇನೆ ; ಸ್ವಲ್ಪ ಹೊತ್ತಲ್ಲಿ ; ಏನಾಯಿತು?
+thanks | kn | ಪರವಾಗಿಲ್ಲ ; ಸಂತೋಷ ; 🙏
+wish | kn | ಧನ್ಯವಾದ! ; ನಿಮಗೂ! ; ತುಂಬಾ ಧನ್ಯವಾದ 🎉
+question | kn | ಹೌದು ; ಇಲ್ಲ ; ನೋಡಿ ಹೇಳುತ್ತೇನೆ
+open | kn | ನೋಡಿ ಹೇಳುತ್ತೇನೆ ; ಆಮೇಲೆ ಹೇಳುತ್ತೇನೆ ; ಕರೆ ಮಾಡುತ್ತೇನೆ
+bring | kn | ಸರಿ, ತರುತ್ತೇನೆ ; ಬೇರೆ ಏನಾದರೂ? ; ಇವತ್ತು ಆಗಲ್ಲ
+default | ml | ശരി ; മനസ്സിലായി ; പിന്നെ വിളിക്കാം
+arrive | ml | വരുന്നു ; കുറച്ച് വൈകും ; വിളിക്കാം
+where | ml | വഴിയിലാണ് ; എത്താറായി ; വിളിക്കാം
+howareyou | ml | സുഖം, നിനക്കോ? ; എല്ലാം നന്നായി ; പിന്നെ സംസാരിക്കാം
+call | ml | ഇപ്പോൾ വിളിക്കാം ; കുറച്ച് കഴിഞ്ഞ് ; എന്തു പറ്റി?
+thanks | ml | സാരമില്ല ; സന്തോഷം ; 🙏
+wish | ml | നന്ദി! ; നിങ്ങൾക്കും! ; ഒരുപാട് നന്ദി 🎉
+question | ml | അതെ ; ഇല്ല ; നോക്കി പറയാം
+open | ml | നോക്കി പറയാം ; പിന്നെ പറയാം ; വിളിക്കാം
+bring | ml | ശരി, കൊണ്ടുവരാം ; വേറെ എന്തെങ്കിലും? ; ഇന്ന് പറ്റില്ല
+default | pa | ਠੀਕ ਹੈ ; ਸਮਝ ਆ ਗਈ ; ਬਾਅਦ ਵਿੱਚ ਗੱਲ ਕਰਦੇ ਹਾਂ
+arrive | pa | ਰਸਤੇ ਵਿੱਚ ਹਾਂ ; ਥੋੜ੍ਹੀ ਦੇਰ ਹੋਵੇਗੀ ; ਠੀਕ ਹੈ
+where | pa | ਰਸਤੇ ਵਿੱਚ ਹਾਂ ; ਬੱਸ ਥੋੜ੍ਹੀ ਦੇਰ ਹੋਰ ; ਘਰ ਹਾਂ
+howareyou | pa | ਵਧੀਆ, ਤੁਸੀਂ? ; ਸਭ ਠੀਕ ; ਬਾਅਦ ਵਿੱਚ ਗੱਲ ਕਰਦੇ ਹਾਂ
+call | pa | ਹਾਂ, ਹੁਣੇ ; ਥੋੜ੍ਹੀ ਦੇਰ ਵਿੱਚ ; ਕੀ ਹੋਇਆ?
+thanks | pa | ਕੋਈ ਗੱਲ ਨਹੀਂ ; ਜੀ ਆਇਆਂ ਨੂੰ ; 🙏
+wish | pa | ਧੰਨਵਾਦ! ; ਤੁਹਾਨੂੰ ਵੀ! ; ਬਹੁਤ ਧੰਨਵਾਦ 🎉
+question | pa | ਹਾਂ ; ਨਹੀਂ ; ਅਜੇ ਪਤਾ ਨਹੀਂ
+open | pa | ਅਜੇ ਪਤਾ ਨਹੀਂ ; ਥੋੜ੍ਹੀ ਦੇਰ ਵਿੱਚ ਦੱਸਦੇ ਹਾਂ ; ਬਾਅਦ ਵਿੱਚ ਗੱਲ ਕਰਦੇ ਹਾਂ
+bring | pa | ਹਾਂ, ਜ਼ਰੂਰ ; ਹੋਰ ਕੁਝ? ; ਅੱਜ ਨਹੀਂ ਹੋ ਸਕੇਗਾ

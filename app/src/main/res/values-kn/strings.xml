@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from the translation table of this language. -->
+<resources>
+    <string name="settings_not_stored">ಫೋನ್‌ನಲ್ಲಿ ಜಾಗ ತುಂಬಿದೆ. ನಿಮ್ಮ ಬದಲಾವಣೆಗಳು ಉಳಿಯಲು ಸ್ವಲ್ಪ ಜಾಗ ಖಾಲಿ ಮಾಡಿ.</string>
+    <string name="update_there">ಹೊಸ ಅಪ್‌ಡೇಟ್ ಲಭ್ಯವಿದೆ</string>
+    <string name="update_now">ಅಪ್‌ಡೇಟ್ ಮಾಡಿ</string>
+    <string name="update_later">ನಂತರ</string>
+    <string name="update_ready">ಅಪ್‌ಡೇಟ್ ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ</string>
+    <string name="update_restart">ಅಪ್‌ಡೇಟ್ ಮಾಡಲು ರೀಸ್ಟಾರ್ಟ್ ಮಾಡಿ</string>
+    <plurals name="undo_done">
+        <item quantity="one">ಮುಗಿದಿದೆ</item>
+        <item quantity="other">ಮುಗಿದಿದೆ</item>
+    </plurals>
+    <plurals name="undo_archive">
+        <item quantity="one">ಆರ್ಕೈವ್ ಆಗಿದೆ</item>
+        <item quantity="other">%1$d ಆರ್ಕೈವ್ ಆಗಿವೆ</item>
+    </plurals>
+    <plurals name="undo_delete">
+        <item quantity="one">ಅಳಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">%1$d ಅಳಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="undo_spam">
+        <item quantity="one">ಸ್ಪ್ಯಾಮ್‌ಗೆ ಸರಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">%1$d ಸ್ಪ್ಯಾಮ್‌ಗೆ ಸರಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="undo_block">
+        <item quantity="one">ಬ್ಲಾಕ್ ಆಗಿದೆ</item>
+        <item quantity="other">%1$d ಬ್ಲಾಕ್ ಆಗಿವೆ</item>
+    </plurals>
+    <plurals name="undo_move">
+        <item quantity="one">ಸರಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">%1$d ಸರಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="undo_read">
+        <item quantity="one">ಓದಿದೆ ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">%1$d ಓದಿದೆ ಎಂದು ಗುರುತಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="undo_ignored">
+        <item quantity="one">ನಿರ್ಲಕ್ಷಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">%1$d ನಿರ್ಲಕ್ಷಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="undo_pin">
+        <item quantity="one">ಪಿನ್ ಬದಲಾಗಿದೆ</item>
+        <item quantity="other">%1$d ಚಾಟ್‌ಗಳ ಪಿನ್ ಬದಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="undo_mute">
+        <item quantity="one">ಮ್ಯೂಟ್ ಬದಲಾಗಿದೆ</item>
+        <item quantity="other">%1$d ಚಾಟ್‌ಗಳ ಮ್ಯೂಟ್ ಬದಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="undo_reminder_done">
+        <item quantity="one">ರಿಮೈಂಡರ್ ಮುಗಿದಿದೆ</item>
+        <item quantity="other">%1$d ರಿಮೈಂಡರ್‌ಗಳು ಮುಗಿದಿವೆ</item>
+    </plurals>
+    <plurals name="undo_send">
+        <item quantity="one">ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ…</item>
+        <item quantity="other">%1$d ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ…</item>
+    </plurals>
+</resources>

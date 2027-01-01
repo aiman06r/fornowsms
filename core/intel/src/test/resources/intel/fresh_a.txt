@@ -1,0 +1,179 @@
+# Written before the rules were changed for round 3, in wording that no other test uses. The first score is in docs/build/INTEL.md.
+# Same form as the other tables: KIND~sender~checks~body. Names, numbers and codes are invented.
+## en
+TRANSACTION~VM-ICICIT-S~in=true~We have reversed Rs 349 taken twice for your order at QuickBasket. It will show in card XX2210 today.
+TRANSACTION~JD-NORVBK-S~in=true;amount=2500~Cash Rs 2,500 deposited at our Kothrud branch into your a/c X8841. Clear bal Rs 9,120.
+TRANSACTION~AX-NORVBK-T~~Cheque no 000412 for INR 12,000 was returned unpaid: funds insufficient. Charges apply.
+TRANSACTION~JM-FASTGO-S~in=false;amount=95~Toll of Rs 95 paid at Khalapur plaza for MH12XX0000 from your tag. Tag balance 410.
+TRANSACTION~VK-NORVBK-S~~Rohan has asked you for Rs 650 on UPI. Open the app to approve or decline before 8 PM.
+TRANSACTION~BP-NORVBK-S~~Rs 5,000 is on hold on card XX1190 for a hotel deposit. The hold is released after checkout.
+TRANSACTION~TX-NORVBK-S~in=false~USD 24.99 used on your card XX1190 at CLOUDNEST INC. INR value will be shown in the statement.
+TRANSACTION~AD-PAYTMB-S~in=true;amount=500~Your wallet is topped up with Rs 500. New wallet balance is Rs 612.
+TRANSACTION~VM-NORVBK-S~~Payment of Rs 1,120 did not go through. Any money taken will come back in 3 working days.
+TRANSACTION~VM-NORVBK-S~~Your SIP instalment of Rs 3,000 will be taken from a/c XX8841 on 28 Dec. Keep enough balance.
+TRANSACTION~QP-ZENPAY-T~in=true;amount=48200~Pay for December released: Rs 48,200 is in your a/c ending 8841.
+TRANSACTION~JX-NORVBK-S~in=true~Interest of Rs 212.40 added to savings a/c XX8841 for the quarter.
+ORDER~JD-ZIPKRT-S~~Good news, we have packed your kettle. It leaves our warehouse tonight.
+ORDER~VM-HOPSHP-S~~We came by today but nobody answered the door. We will try again tomorrow. AWB 55201934.
+ORDER~AD-BOXLCK-S~code=771204~Your packet is waiting in locker 14 at Baner Metro. Open it with code 771204 before Sunday.
+ORDER~VK-HOPSHP-S~~Our agent will collect the shoes you are returning between 2 and 5 PM. Keep the box ready.
+ORDER~JX-TIFNCO-S~~Your food is being prepared. Kiran will bring it to you in about 30 mins.
+ORDER~VM-HOPSHP-S~~Address not found for shipment 88123400. Please update your landmark so that we can deliver.
+ORDER~BZ-MEDIQK-S~~Your medicines have left the store and will be with you by 6 PM.
+TRAVEL~VM-RAILGO-S~~PNR 4410092213: your status moved from WL 12 to RAC 4. Chart not prepared.
+TRAVEL~JM-RAILGO-S~~12127 will now arrive on PF 5 instead of PF 2. Listen to station announcements.
+TRAVEL~AD-SKYBLU-S~~Gate for 6E 512 to Goa is now 22B. Boarding closes 25 minutes before departure.
+TRAVEL~VK-GOBUSS-S~~Your coach leaves Swargate at 22:15. Seats 7, 8. Bus no MH14XX1111. Crew: 9000001111.
+TRAVEL~BP-STAYIN-S~~Booking STN4412 confirmed: 2 nights at Hotel Seabreeze, Alibag. Check-in 27 Dec after 1 PM.
+TRAVEL~JD-CABBEE-S~~Suresh is 3 minutes away in a white Dzire MH12XX4321. Start code 4410.
+TRAVEL~TX-METROQ-S~~Metro ticket bought: Vanaz to Ramwadi, 1 passenger. Valid till end of service today.
+APPOINTMENT~VM-CAREPL-S~~Dr Kavita Joshi cannot see patients on 27 Dec. Your slot is moved to 28 Dec, 5:30 PM.
+APPOINTMENT~JD-LABONE-S~~Our phlebotomist will reach you tomorrow 7-8 AM for the fasting sugar sample. Do not eat after 10 PM.
+APPOINTMENT~AX-PSKSEV-G~~Your passport visit is on 29 Dec at 10:15 at PSK Pune. Carry originals. ARN 26-000112233.
+APPOINTMENT~VK-AUTOKR-S~~Your car is booked for its second service on 30 Dec, 9 AM. Pick-up from home is included.
+APPOINTMENT~VM-NORVBK-S~~Your meeting with the relationship manager at Aundh branch is fixed for Monday 11 AM.
+APPOINTMENT~JM-VAXCEN-S~~Second dose for Aarav is due on 2 Jan, 10 AM at Ward 9 health post. Bring the card.
+APPOINTMENT~BP-CAREPL-S~~As you asked, we have cancelled your eye check-up on 26 Dec. Call us to pick a new day.
+BILL~VM-JALSEV-S~amount=318~Water charges for Nov-Dec: Rs 318. Pay by 10 Jan to avoid a late fee.
+BILL~JD-GASGRD-S~amount=742~Piped gas usage 21 units, amount 742, last day 4 Jan.
+SERVICE~VM-NORVBK-S~~Your new debit card is on its way to your registered address. Activate it at any ATM.
+SERVICE~JD-JALSEV-G~~No water supply in Ward 12 on Friday 10 AM to 4 PM because of pipe repair.
+SERVICE~AD-TELEON-S~~You have used 90% of today's 2 GB data. Speed drops to 64 kbps after that.
+OFFER~VM-HOPSHP-P~~End of season sale starts tonight. Jackets from Rs 799. Shop on the app.
+PERSONAL~+919000005001~~Cab is late, start without me. I will reach by 9
+PERSONAL~+919000005002~~Sent you 500 for the cake, check once
+PERSONAL~+919000005003~~Doctor said it's only a viral. Picking up medicines on the way
+SCAM~+919000005004~~Your parcel is held at customs. Pay Rs 49 at http://parcel-clear.example.top or it will be destroyed today
+OTP~VM-NORVBK-T~code=610094~610094 to add Meera as payee. Valid 5 min. Bank staff never ask for this.
+## hinglish
+TRANSACTION~VM-NORVBK-S~in=false;amount=780~Aapke khate XX8841 se Rs 780 kat gaye, Sharma Kirana ko UPI se. Bacha balance Rs 3,410.
+TRANSACTION~JD-NORVBK-S~~Rs 1,200 ka payment atak gaya hai. Paisa kata ho to 3 din mein wapas aa jayega.
+TRANSACTION~AX-NORVBK-S~in=true~Rs 450 wapas aapke account mein daal diye gaye hain. Ref 5512XX.
+ORDER~VM-HOPSHP-S~~Aapka saaman pack ho gaya hai, kal tak nikal jayega.
+ORDER~JD-HOPSHP-S~~Delivery boy aaya tha par ghar band mila. Kal phir aayega.
+ORDER~AD-HOPSHP-S~~Wapsi ka saaman lene hamara aadmi aaj shaam aayega. Tag mat nikaliye.
+TRAVEL~VM-RAILGO-S~~Aapki gaadi 11008 aaj 40 minute der se chal rahi hai. Platform 3 par aayegi.
+TRAVEL~JD-GOBUSS-S~~Kal raat 9:30 ki bus mein aapki seat 14 pakki hai. Swargate se chadhna hai.
+APPOINTMENT~VM-CAREPL-S~~Dr Mehta se milne ka time kal subah 11 baje ka hai. Purani report saath laayein.
+APPOINTMENT~JD-AUTOKR-S~~Aapki gaadi ki servicing 28 Dec ko 10 baje tay hui hai.
+BILL~VM-BIJLEE-S~amount=1240~Bijli ka bill Rs 1,240 aa gaya hai, 5 Jan tak bhar dein.
+PERSONAL~+919000005005~~Yaar parcel aaye to le lena, main office mein hu
+SERVICE~JD-BIJLEE-S~~Kal subah 9 se 1 baje tak bijli nahi rahegi, line ka kaam chal raha hai.
+## hi
+TRANSACTION~VM-NORVBK-S~in=true;amount=3000~आपके खाते XX8841 में ₹3,000 नकद जमा किए गए। शेष ₹7,450।
+TRANSACTION~JD-NORVBK-S~~₹860 का लेन-देन पूरा नहीं हो सका। कटी हुई रकम 3 दिन में लौट आएगी।
+TRANSACTION~AX-NORVBK-S~~रवि ने यूपीआई पर आपसे ₹400 मांगे हैं। ऐप में स्वीकार या मना करें।
+TRANSACTION~VK-FASTGO-S~in=false;amount=110~खेड़ टोल पर आपके फास्टैग से ₹110 कटे। टैग में बचे ₹265।
+TRANSACTION~JD-NORVBK-S~in=true~आपकी पेंशन ₹18,500 खाते XX8841 में आ गई है।
+TRANSACTION~VM-NORVBK-S~~चेक 000871 राशि ₹15,000 बिना भुगतान लौटा दिया गया है।
+ORDER~VM-HOPSHP-S~~आपका सामान पैक हो चुका है और कल रवाना होगा।
+ORDER~JD-HOPSHP-S~~डिलीवरी वाला आया था, घर पर कोई नहीं मिला। कल दोबारा कोशिश होगी।
+ORDER~AD-HOPSHP-S~~वापसी वाला सामान लेने हमारा कर्मचारी आज 3 बजे तक आएगा।
+TRAVEL~VM-RAILGO-S~~गाड़ी 12137 अब प्लेटफॉर्म 4 की जगह 6 पर आएगी।
+TRAVEL~JD-RAILGO-S~~पीएनआर 4410092213: आपकी सीट अभी प्रतीक्षा सूची 8 पर है।
+TRAVEL~AD-GOBUSS-S~~नासिक जाने वाली बस आज रात 10 बजे ठक्कर बाजार से छूटेगी। सीट 12।
+APPOINTMENT~VM-CAREPL-S~~डॉ. जोशी आज छुट्टी पर हैं। आपका समय 28 दिसंबर शाम 5 बजे कर दिया है।
+APPOINTMENT~JD-LABONE-S~~खून की जांच के लिए हमारा कर्मचारी कल सुबह 7 बजे घर आएगा। खाली पेट रहें।
+APPOINTMENT~AX-VAXCEN-G~~बच्चे का दूसरा टीका 2 जनवरी को वार्ड 9 केंद्र पर लगेगा। कार्ड लाएं।
+BILL~VM-JALSEV-S~amount=318~पानी का बिल ₹318, 10 जनवरी तक भरें।
+SERVICE~JD-GRMPAN-G~~ग्राम सभा रविवार सुबह 11 बजे पंचायत भवन में होगी।
+PERSONAL~+919000005006~~मैं बस में बैठ गया हूँ, 8 बजे तक पहुँच जाऊँगा
+## mr
+TRANSACTION~VM-NORVBK-S~in=true;amount=4000~तुमच्या खात्यात XX8841 रोख ₹4,000 भरले गेले. शिल्लक ₹6,120.
+TRANSACTION~JD-NORVBK-S~~₹540 चा व्यवहार पूर्ण झाला नाही. कापलेले पैसे ३ दिवसांत परत येतील.
+TRANSACTION~AX-NORVBK-S~in=false~तुमच्या कार्ड XX1190 वरून साई मेडिकल येथे ₹265 खर्च झाले.
+ORDER~VM-HOPSHP-S~~तुमची वस्तू पॅक झाली आहे, उद्या निघेल.
+ORDER~JD-HOPSHP-S~~आम्ही आज आलो होतो पण घर बंद होते. उद्या पुन्हा येऊ. पार्सल क्र. 88123400
+TRAVEL~VM-RAILGO-S~~गाडी 11009 आज फलाट ३ ऐवजी ५ वर येईल.
+TRAVEL~JD-GOBUSS-S~~कोल्हापूरची बस रात्री ११ वाजता स्वारगेटहून सुटेल. आसन 9.
+APPOINTMENT~VM-CAREPL-S~~डॉ. कुलकर्णी यांची वेळ बदलली आहे: आता ३० डिसेंबर, सकाळी १०.
+APPOINTMENT~JD-LABONE-S~~रक्त तपासणीसाठी आमचा माणूस उद्या सकाळी ७ वाजता येईल. उपाशी राहा.
+BILL~VM-BIJLEE-S~amount=990~वीज देयक ₹990, शेवटची तारीख ८ जानेवारी.
+PERSONAL~+919000005007~~आई, मी स्टेशनवर पोहोचलो. गाडी उशिरा आहे
+## gu
+TRANSACTION~VM-NORVBK-S~in=true;amount=2200~તમારા ખાતા XX8841 માં ₹2,200 રોકડા જમા થયા. બાકી રકમ ₹5,310.
+TRANSACTION~JD-NORVBK-S~~₹720 ની ચુકવણી થઈ શકી નથી. કપાયેલા પૈસા 3 દિવસમાં પાછા મળશે.
+TRANSACTION~AX-NORVBK-S~~નિલેશે તમારી પાસે UPI પર ₹300 માંગ્યા છે. એપમાં મંજૂર કરો અથવા ના પાડો.
+TRANSACTION~VK-FASTGO-S~in=false;amount=85~વાસદ ટોલ પર તમારા ફાસ્ટેગમાંથી ₹85 કપાયા.
+ORDER~VM-HOPSHP-S~~તમારો સામાન પેક થઈ ગયો છે, કાલે નીકળશે.
+ORDER~JD-HOPSHP-S~~ડિલિવરી માટે આવ્યા હતા પણ ઘર બંધ હતું. કાલે ફરી આવીશું.
+ORDER~AD-HOPSHP-S~~પાછી આપવાની વસ્તુ લેવા અમારો માણસ આજે સાંજે આવશે.
+TRAVEL~VM-RAILGO-S~~ટ્રેન 12901 હવે પ્લેટફોર્મ 2 ને બદલે 5 પર આવશે.
+TRAVEL~JD-GOBUSS-S~~સુરતની બસ રાત્રે 10 વાગ્યે ગીતા મંદિરથી ઉપડશે. સીટ 11.
+APPOINTMENT~VM-CAREPL-S~~ડૉ. પટેલને મળવાનો સમય 28 ડિસેમ્બર, સાંજે 5 વાગ્યે છે.
+APPOINTMENT~JD-VAXCEN-G~~બાળકની બીજી રસી 2 જાન્યુઆરીએ વોર્ડ 9 કેન્દ્ર પર અપાશે.
+BILL~VM-BIJLEE-S~amount=1130~વીજળીનું બિલ ₹1,130 આવ્યું છે. 6 જાન્યુઆરી સુધીમાં ભરો.
+SERVICE~JD-SCHOOL-S~~આવતીકાલે વરસાદને કારણે શાળા બંધ રહેશે.
+PERSONAL~+919000005008~~હું રસ્તામાં છું, દસ મિનિટમાં આવું છું
+## bn
+TRANSACTION~VM-NORVBK-S~in=true;amount=1800~আপনার অ্যাকাউন্ট XX8841-এ ₹1,800 নগদ জমা হয়েছে। এখন আছে ₹4,900।
+TRANSACTION~JD-NORVBK-S~~₹650 টাকার লেনদেন সম্পূর্ণ হয়নি। কাটা টাকা 3 দিনের মধ্যে ফেরত আসবে।
+TRANSACTION~AX-NORVBK-S~~সুমন আপনার কাছে UPI-তে ₹250 চেয়েছেন। অ্যাপে অনুমোদন বা বাতিল করুন।
+TRANSACTION~VK-NORVBK-S~in=false~আপনার কার্ড XX1190 দিয়ে মা স্টোর্সে ₹430 খরচ হয়েছে।
+ORDER~VM-HOPSHP-S~~আপনার জিনিস প্যাক হয়ে গেছে, কাল রওনা দেবে।
+ORDER~JD-HOPSHP-S~~আমরা এসেছিলাম কিন্তু বাড়িতে কেউ ছিলেন না। কাল আবার আসব। পার্সেল 88123400
+ORDER~AD-HOPSHP-S~~ফেরতের জিনিস নিতে আমাদের লোক আজ বিকেলে যাবে।
+TRAVEL~VM-RAILGO-S~~ট্রেন 12023 এখন 9 নম্বরের বদলে 11 নম্বর প্ল্যাটফর্মে আসবে।
+TRAVEL~JD-GOBUSS-S~~দিঘার বাস সকাল 6টায় ধর্মতলা থেকে ছাড়বে। আসন 15।
+APPOINTMENT~VM-CAREPL-S~~ডাঃ সেন আপনাকে 28 ডিসেম্বর সন্ধ্যা 6টায় দেখবেন। আগের রিপোর্ট আনবেন।
+APPOINTMENT~JD-LABONE-S~~রক্তের নমুনা নিতে কাল সকাল 7টায় আমাদের কর্মী আপনার বাড়ি যাবেন।
+BILL~VM-BIJLEE-S~amount=1020~বিদ্যুতের বিল ₹1,020। 7 জানুয়ারির মধ্যে মেটান।
+SERVICE~JD-JALSEV-G~~শুক্রবার সকাল থেকে বিকেল পর্যন্ত জল আসবে না, পাইপ সারানো হবে।
+PERSONAL~+919000005009~~আমি বেরিয়ে পড়েছি, আধ ঘণ্টায় পৌঁছে যাব
+## pa
+TRANSACTION~VM-NORVBK-S~in=true;amount=2600~ਤੁਹਾਡੇ ਖਾਤੇ XX8841 ਵਿੱਚ ₹2,600 ਨਕਦ ਜਮ੍ਹਾਂ ਹੋਏ। ਬਾਕੀ ₹5,040।
+TRANSACTION~JD-NORVBK-S~~₹910 ਦਾ ਲੈਣ-ਦੇਣ ਪੂਰਾ ਨਹੀਂ ਹੋਇਆ। ਕੱਟੇ ਪੈਸੇ 3 ਦਿਨਾਂ ਵਿੱਚ ਵਾਪਸ ਆ ਜਾਣਗੇ।
+TRANSACTION~AX-NORVBK-S~~ਗੁਰਪ੍ਰੀਤ ਨੇ UPI ਤੇ ਤੁਹਾਡੇ ਤੋਂ ₹350 ਮੰਗੇ ਹਨ। ਐਪ ਵਿੱਚ ਮਨਜ਼ੂਰ ਜਾਂ ਰੱਦ ਕਰੋ।
+TRANSACTION~VK-FASTGO-S~in=false;amount=120~ਲਾਡੋਵਾਲ ਟੋਲ ਤੇ ਤੁਹਾਡੇ ਫਾਸਟੈਗ ਵਿੱਚੋਂ ₹120 ਕੱਟੇ ਗਏ।
+ORDER~VM-HOPSHP-S~~ਤੁਹਾਡਾ ਸਮਾਨ ਪੈਕ ਹੋ ਗਿਆ ਹੈ, ਕੱਲ੍ਹ ਨਿਕਲੇਗਾ।
+ORDER~JD-HOPSHP-S~~ਅਸੀਂ ਅੱਜ ਆਏ ਸੀ ਪਰ ਘਰ ਬੰਦ ਸੀ। ਕੱਲ੍ਹ ਫਿਰ ਆਵਾਂਗੇ। ਪਾਰਸਲ 88123400
+TRAVEL~VM-RAILGO-S~~ਰੇਲ ਗੱਡੀ 12029 ਹੁਣ ਪਲੇਟਫਾਰਮ 1 ਦੀ ਥਾਂ 3 ਤੇ ਆਵੇਗੀ।
+TRAVEL~JD-GOBUSS-S~~ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਬੱਸ ਸਵੇਰੇ 7 ਵਜੇ ਸੈਕਟਰ 43 ਤੋਂ ਚੱਲੇਗੀ। ਸੀਟ 18।
+APPOINTMENT~VM-CAREPL-S~~ਡਾ. ਸੰਧੂ ਨੂੰ ਮਿਲਣ ਦਾ ਸਮਾਂ 28 ਦਸੰਬਰ ਸ਼ਾਮ 5 ਵਜੇ ਹੈ।
+APPOINTMENT~JD-VAXCEN-G~~ਬੱਚੇ ਦਾ ਦੂਜਾ ਟੀਕਾ 2 ਜਨਵਰੀ ਨੂੰ ਵਾਰਡ 9 ਕੇਂਦਰ ਵਿੱਚ ਲੱਗੇਗਾ।
+BILL~VM-BIJLEE-S~amount=1560~ਬਿਜਲੀ ਦਾ ਬਿੱਲ ₹1,560 ਹੈ। 9 ਜਨਵਰੀ ਤੱਕ ਭਰੋ।
+PERSONAL~+919000005010~~ਮੈਂ ਘਰ ਪਹੁੰਚ ਗਿਆ, ਤੂੰ ਕਿੱਥੇ ਹੈਂ
+## ta
+TRANSACTION~VM-NORVBK-S~in=true;amount=2100~உங்கள் கணக்கு XX8841 இல் ₹2,100 ரொக்கம் செலுத்தப்பட்டது. இருப்பு ₹6,300.
+TRANSACTION~JD-NORVBK-S~~₹480 பணம் அனுப்ப முடியவில்லை. பிடித்த தொகை 3 நாளில் திரும்ப வரும்.
+ORDER~VM-HOPSHP-S~~உங்கள் பொருள் பேக் செய்யப்பட்டது, நாளை புறப்படும்.
+ORDER~JD-HOPSHP-S~~இன்று வந்தோம், வீடு பூட்டியிருந்தது. நாளை மீண்டும் வருவோம். பார்சல் 88123400
+TRAVEL~VM-RAILGO-S~~ரயில் 12638 இப்போது நடைமேடை 3க்கு பதில் 7இல் வரும்.
+APPOINTMENT~VM-CAREPL-S~~டாக்டர் ரவியை 28 டிசம்பர் மாலை 5 மணிக்கு சந்திக்கலாம். பழைய அறிக்கை கொண்டு வரவும்.
+BILL~VM-BIJLEE-S~amount=870~மின் கட்டணம் ₹870. 5 ஜனவரிக்குள் செலுத்தவும்.
+## te
+TRANSACTION~VM-NORVBK-S~in=true;amount=3300~మీ ఖాతా XX8841 లో ₹3,300 నగదు జమ చేశారు. నిల్వ ₹8,010.
+TRANSACTION~JD-NORVBK-S~~₹590 చెల్లింపు పూర్తి కాలేదు. కట్ అయిన డబ్బు 3 రోజుల్లో తిరిగి వస్తుంది.
+ORDER~VM-HOPSHP-S~~మీ వస్తువు ప్యాక్ అయింది, రేపు బయలుదేరుతుంది.
+ORDER~JD-HOPSHP-S~~ఈరోజు వచ్చాం కానీ ఇంట్లో ఎవరూ లేరు. రేపు మళ్లీ వస్తాం. పార్సిల్ 88123400
+TRAVEL~VM-RAILGO-S~~రైలు 12728 ఇప్పుడు ప్లాట్‌ఫారం 1 బదులు 4 పైకి వస్తుంది.
+APPOINTMENT~JD-LABONE-S~~రక్త నమూనా కోసం మా సిబ్బంది రేపు ఉదయం 7 గంటలకు మీ ఇంటికి వస్తారు.
+## kn
+TRANSACTION~VM-NORVBK-S~in=true;amount=1500~ನಿಮ್ಮ ಖಾತೆ XX8841 ಗೆ ₹1,500 ನಗದು ಜಮಾ ಆಗಿದೆ. ಉಳಿಕೆ ₹4,220.
+TRANSACTION~JD-NORVBK-S~~₹370 ಪಾವತಿ ಪೂರ್ಣಗೊಂಡಿಲ್ಲ. ಕಡಿತವಾದ ಹಣ 3 ದಿನಗಳಲ್ಲಿ ಮರಳಿ ಬರಲಿದೆ.
+ORDER~JD-HOPSHP-S~~ಇಂದು ಬಂದಿದ್ದೆವು, ಮನೆಯಲ್ಲಿ ಯಾರೂ ಇರಲಿಲ್ಲ. ನಾಳೆ ಮತ್ತೆ ಬರುತ್ತೇವೆ. ಪಾರ್ಸೆಲ್ 88123400
+TRAVEL~VM-GOBUSS-S~~ಮೈಸೂರು ಬಸ್ ಬೆಳಿಗ್ಗೆ 6 ಗಂಟೆಗೆ ಮೆಜೆಸ್ಟಿಕ್‌ನಿಂದ ಹೊರಡಲಿದೆ. ಆಸನ 21.
+APPOINTMENT~VM-CAREPL-S~~ಡಾ. ರಾವ್ ಅವರ ಭೇಟಿ ಸಮಯ 28 ಡಿಸೆಂಬರ್ ಸಂಜೆ 5 ಗಂಟೆಗೆ ಬದಲಾಗಿದೆ.
+BILL~VM-BIJLEE-S~amount=930~ವಿದ್ಯುತ್ ಬಿಲ್ ₹930. ಜನವರಿ 6 ರೊಳಗೆ ಕಟ್ಟಿ.
+## ml
+TRANSACTION~VM-NORVBK-S~in=true;amount=2400~നിങ്ങളുടെ അക്കൗണ്ട് XX8841 ൽ ₹2,400 പണമായി നിക്ഷേപിച്ചു. ബാക്കി ₹7,700.
+TRANSACTION~JD-NORVBK-S~~₹310 ഇടപാട് പൂർത്തിയായില്ല. പിടിച്ച തുക 3 ദിവസത്തിനകം തിരികെ ലഭിക്കും.
+ORDER~JD-HOPSHP-S~~ഇന്ന് വന്നിരുന്നു, വീട്ടിൽ ആരും ഇല്ലായിരുന്നു. നാളെ വീണ്ടും വരും. പാഴ്സൽ 88123400
+TRAVEL~VM-RAILGO-S~~ട്രെയിൻ 12617 ഇപ്പോൾ പ്ലാറ്റ്ഫോം 2 ന് പകരം 4 ൽ എത്തും.
+APPOINTMENT~VM-CAREPL-S~~ഡോ. നായരെ കാണാനുള്ള സമയം 28 ഡിസംബർ വൈകിട്ട് 5 മണി.
+BILL~VM-BIJLEE-S~amount=810~വൈദ്യുതി ബിൽ ₹810. ജനുവരി 4 ന് മുമ്പ് അടയ്ക്കുക.
+## other
+TRANSACTION~VM-NORVBK-S~in=true;amount=1900~ଆପଣଙ୍କ ଖାତା XX8841 ରେ ₹1,900 ଜମା ହୋଇଛି। ବାକି ₹5,600।
+TRANSACTION~JD-NORVBK-S~in=false;amount=300~আপোনাৰ একাউণ্ট XX8841ৰ পৰা ₹300 কৰ্তন কৰা হৈছে।
+TRANSACTION~AX-NORVBK-S~in=true;amount=2700~آپ کے اکاؤنٹ XX8841 میں 2,700 روپے جمع ہو گئے ہیں۔
+TRANSACTION~JX-NORVBK-S~in=false;amount=640~آپ کے کارڈ XX1190 سے 640 روپے کی ادائیگی ہوئی۔
+OTP~VM-NORVBK-T~code=338120~ଆପଣଙ୍କ OTP 338120 ଅଟେ। କାହାକୁ କୁହନ୍ତୁ ନାହିଁ।
+OTP~AX-NORVBK-T~code=905512~آپ کا او ٹی پی 905512 ہے۔ کسی کو نہ بتائیں۔
+ORDER~VM-HOPSHP-S~~ଆପଣଙ୍କ ପାର୍ସଲ ଆଜି ପହଞ୍ଚିବ।
+ORDER~JD-HOPSHP-S~~আপোনাৰ পাৰ্চেল আজি ডেলিভাৰী হ'ব।
+ORDER~AD-HOPSHP-S~~آپ کا پارسل روانہ ہو گیا ہے، کل پہنچے گا۔
+TRAVEL~VM-RAILGO-S~~ଟ୍ରେନ 18401 ଆଜି 30 ମିନିଟ ବିଳମ୍ବରେ ଚାଲୁଛି।
+TRAVEL~JD-RAILGO-S~~ٹرین 12951 آج ایک گھنٹہ تاخیر سے چل رہی ہے۔
+BILL~VM-BIJLEE-S~amount=760~ବିଜୁଳି ବିଲ୍ ₹760। 8 ଜାନୁଆରୀ ସୁଦ୍ଧା ଦିଅନ୍ତୁ।
+BILL~JD-BIJLEE-S~amount=880~بجلی کا بل 880 روپے ہے۔ 8 جنوری تک ادا کریں۔
+APPOINTMENT~VM-CAREPL-S~~ڈاکٹر خان سے ملاقات 28 دسمبر شام 5 بجے طے ہے۔

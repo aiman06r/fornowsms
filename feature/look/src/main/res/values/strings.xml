@@ -1,0 +1,365 @@
+<resources>
+    <!-- Pages -->
+    <!-- %1$s: name of a chat, "Look of Aai" -->
+    <string name="look_chat_of">Look of %1$s</string>
+    <string name="look_new_category">New category</string>
+
+    <!-- Everywhere -->
+    <string name="look_reset_done">Reset done</string>
+    <!-- %1$s: name of a tab or section, "Show Bills" -->
+    <string name="look_show_one">Show %1$s</string>
+    <!-- %1$s: name of a tab or section, "Hide Bills" -->
+    <string name="look_hide_one">Hide %1$s</string>
+    <string name="look_opened">Open</string>
+    <string name="look_closed">Closed</string>
+    <string name="look_less">Less</string>
+    <string name="look_more">More</string>
+
+    <!-- Look -->
+    <string name="look_share">Share theme</string>
+    <string name="look_share_failed">Couldn\'t share the theme</string>
+    <string name="look_import">Import theme</string>
+    <string name="look_import_done">Theme imported</string>
+    <string name="look_import_failed">This is not a theme file</string>
+    <string name="look_app_icon">App icon</string>
+    <string name="look_my_themes">My themes</string>
+    <string name="look_save_theme">Save theme</string>
+    <string name="look_delete_theme">Delete theme</string>
+    <string name="look_theme_saved">Theme saved</string>
+    <string name="look_theme_deleted">Theme deleted</string>
+    <!-- %1$d: number, "My theme 2" -->
+    <string name="look_theme_n">My theme %1$d</string>
+    <string name="look_icon_sunset">Sunset</string>
+    <string name="look_icon_ocean">Ocean</string>
+    <string name="look_icon_forest">Forest</string>
+    <string name="look_icon_night">Night</string>
+    <string name="look_stage_inbox">Inbox</string>
+    <string name="look_stage_chat">Chat</string>
+    <string name="look_tab_presets">Presets</string>
+    <string name="look_tab_colour">Colour</string>
+    <string name="look_tab_text">Text</string>
+    <string name="look_tab_bubbles">Bubbles</string>
+    <string name="look_tab_layout">Layout</string>
+    <string name="look_tab_wallpaper">Wallpaper</string>
+    <string name="look_tab_ticket">Ticket</string>
+    <string name="look_surprise">Surprise me</string>
+    <string name="look_from_photo">From a photo</string>
+    <string name="look_home_photo">Behind Home</string>
+    <string name="look_weight">Weight</string>
+    <!-- The name of an action for TalkBack: a slider goes back to its normal value. -->
+    <string name="look_normal">Set to normal</string>
+    <string name="look_shape">Picture shape</string>
+    <string name="look_preset_black">Pure black</string>
+    <string name="look_preset_large">Large and clear</string>
+    <string name="look_from_wallpaper">From your wallpaper</string>
+    <string name="look_any_colour">Any colour</string>
+    <string name="look_colour_hue">Colour</string>
+    <string name="look_colour_strength">Strength</string>
+    <string name="look_colour_light">Brightness</string>
+    <string name="look_colour_code">Colour code</string>
+    <string name="look_colour_black">Black</string>
+    <string name="look_colour_white">White</string>
+    <string name="look_colour_grey">Grey</string>
+    <string name="look_colour_red">Red</string>
+    <string name="look_colour_brown">Brown</string>
+    <string name="look_colour_orange">Orange</string>
+    <string name="look_colour_yellow">Yellow</string>
+    <string name="look_colour_pink">Pink</string>
+    <string name="look_hard_to_read">Hard to read</string>
+    <string name="look_fix">Fix it</string>
+    <string name="look_black_at_night">Black at night</string>
+    <string name="look_dark_hours">Dark hours</string>
+    <string name="look_dark_from">From</string>
+    <string name="look_dark_to">To</string>
+    <string name="look_dark_accent">Colour in the dark</string>
+    <string name="look_money_colours">Money colours</string>
+    <string name="look_money_red_green">Red, green</string>
+    <string name="look_money_orange_blue">Orange, blue</string>
+    <string name="look_money_none">None</string>
+    <string name="look_high_contrast">High contrast</string>
+    <string name="look_surfaces">Page tone</string>
+    <string name="look_surface_neutral">Warm</string>
+    <string name="look_surface_tinted">Tinted</string>
+    <string name="look_surface_cool">Cool</string>
+    <string name="look_background">Background</string>
+    <string name="look_glow">Glow</string>
+    <string name="look_line_spacing">Line spacing</string>
+    <string name="look_weight_light">Light</string>
+    <string name="look_weight_normal">Normal</string>
+    <string name="look_weight_bold">Bold</string>
+    <string name="look_font_sora" translatable="false">Sora</string>
+    <string name="look_font_inter" translatable="false">Inter</string>
+    <string name="look_font_phone">Phone</string>
+    <string name="look_font_serif">Serif</string>
+    <string name="look_font_rounded">Rounded</string>
+    <string name="look_font_mono">Mono</string>
+    <string name="look_bubble_round">Round</string>
+    <string name="look_bubble_soft">Soft</string>
+    <string name="look_bubble_square">Square</string>
+    <string name="look_bubble_tail">Tail</string>
+    <string name="look_bubble_cloud">Cloud</string>
+    <string name="look_bubble_pill">Pill</string>
+    <string name="look_fill_solid">Filled</string>
+    <string name="look_fill_tint">Tinted</string>
+    <string name="look_fill_outline">Outline</string>
+    <string name="look_bubble_sent">Sent colour</string>
+    <string name="look_bubble_received">Received colour</string>
+    <string name="look_wall_none">None</string>
+    <string name="look_wall_dots">Dots</string>
+    <string name="look_wall_kolam">Kolam</string>
+    <string name="look_wall_lines">Lines</string>
+    <string name="look_wall_dusk">Dusk</string>
+    <string name="look_wall_hills">Hills</string>
+    <string name="look_wall_colour">Colour</string>
+    <string name="look_wall_strength">Strength</string>
+    <string name="look_wall_dim">Dim</string>
+    <string name="look_photo_failed">Couldn\'t open this photo</string>
+    <string name="look_density">List</string>
+    <string name="look_density_line">One line</string>
+    <string name="look_density_compact">Compact</string>
+    <string name="look_density_normal">Normal</string>
+    <string name="look_density_roomy">Roomy</string>
+    <string name="look_lines">Message lines</string>
+    <string name="look_rows">Rows</string>
+    <string name="look_rows_one">One card</string>
+    <string name="look_rows_own">Cards</string>
+    <string name="look_rows_plain">Plain</string>
+    <string name="look_icons">Icons</string>
+    <string name="look_icons_colour">Colour</string>
+    <string name="look_icons_one">One colour</string>
+    <string name="look_icons_line">Lines</string>
+    <string name="look_dividers">Lines between rows</string>
+    <string name="look_motion">Motion</string>
+    <string name="look_motion_full">Full</string>
+    <string name="look_motion_less">Less</string>
+    <string name="look_pictures">Pictures in the list</string>
+
+    <!-- Look of one chat -->
+    <string name="look_same_done">Same as app now</string>
+    <string name="look_use_elsewhere">Use this look in other chats</string>
+    <string name="look_use">Use</string>
+    <string name="look_used">Look used in other chats</string>
+
+    <!-- Tabs and categories -->
+    <string name="look_add_tab">Add a tab</string>
+    <string name="look_open_on">Open on</string>
+    <string name="look_open_last">Last used tab</string>
+    <string name="look_tab_counts">Unread count on tabs</string>
+    <string name="look_tab_style">Tab style</string>
+    <string name="look_tab_style_text">Name</string>
+    <string name="look_tab_style_icon">Icon</string>
+    <string name="look_tab_style_both">Both</string>
+    <string name="look_bottom_bar">Bottom bar</string>
+    <string name="look_name_taken">This name is already used</string>
+    <string name="look_colour">Colour</string>
+    <string name="look_icon">Icon</string>
+    <string name="look_all_icons">All icons</string>
+    <string name="look_fewer">Fewer</string>
+    <string name="look_rules">Rules</string>
+    <string name="look_rule_words">Words</string>
+    <string name="look_rule_sender_hint">Name or sender ID</string>
+    <string name="look_rule_words_hint">Words in the message</string>
+    <string name="look_whole_words">Whole words only</string>
+    <string name="look_add_rule">Add a rule</string>
+    <string name="look_rule_on">Use this rule</string>
+    <string name="look_remove_rule">Remove rule</string>
+    <string name="look_no_match">No messages match</string>
+    <string name="look_delete_category">Delete category</string>
+    <string name="look_category_gone">This category was deleted</string>
+    <string name="look_discard_title">Leave without saving?</string>
+    <string name="look_discard">Leave</string>
+    <string name="look_keep_editing">Keep editing</string>
+
+    <!-- Dual SIM -->
+    <string name="look_no_sim">No SIM card</string>
+    <string name="look_sim_number">Number</string>
+    <string name="look_sim_letter">Letter</string>
+    <string name="look_reply_with">Reply with</string>
+    <string name="look_new_with">New messages with</string>
+    <string name="look_sim_ask">Ask</string>
+    <string name="look_sim_mark">SIM on every message</string>
+
+    <!-- Home layout -->
+    <string name="look_home_preview">Preview of Home</string>
+    <string name="look_plan_preview">Preview of Reminders</string>
+    <string name="look_chat_preview">Preview of a chat</string>
+    <string name="look_home_pinned">Pinned chats</string>
+    <string name="look_home_count">Show at most</string>
+    <string name="look_home_messages">Messages on Home</string>
+    <string name="look_home_one_row">Sections side by side</string>
+    <string name="look_home_columns">Two columns</string>
+    <string name="look_day_headings">Date headings</string>
+    <string name="look_size_small">Small</string>
+    <string name="look_size_medium">Medium</string>
+    <string name="look_size_large">Large</string>
+
+    <!-- Developer Options -->
+    <string name="look_dev_ticket_on">Code ticket on Home</string>
+    <string name="look_dev_digits">Digits</string>
+    <string name="look_dev_ticket_stays">Ticket stays</string>
+    <string name="look_ticket_classic">Classic</string>
+    <string name="look_ticket_paper">Paper</string>
+    <string name="look_ticket_night">Night</string>
+    <string name="look_ticket_sunset">Sunset</string>
+    <string name="look_dev_cards">Cards</string>
+    <string name="look_card_soft">Soft</string>
+    <string name="look_card_flat">Flat</string>
+    <string name="look_card_outline">Outline</string>
+    <string name="look_card_tinted">Tinted</string>
+    <string name="look_card_glass">Glass</string>
+    <string name="look_corners">Corners</string>
+    <string name="look_dev_rows">Message rows</string>
+    <string name="look_shape_mixed">Mixed</string>
+    <string name="look_shape_circle">Circle</string>
+    <string name="look_shape_rounded">Rounded</string>
+    <string name="look_shape_square">Square</string>
+    <string name="look_shape_drop">Drop</string>
+    <string name="look_clock">Clock</string>
+    <string name="look_clock_12">12 h</string>
+    <string name="look_clock_24">24 h</string>
+    <string name="look_dev_facts">Amounts and codes</string>
+    <string name="look_dev_time">Time</string>
+    <string name="look_dev_relative">Time as “5 min”</string>
+    <string name="look_dev_sender">Sender ID</string>
+    <string name="look_dev_inbox">Inbox</string>
+    <string name="look_dev_new_button">New message button</string>
+    <string name="look_dev_bold_seen">Company names bold until seen</string>
+    <string name="look_dev_tabs_bottom">Tabs at the bottom</string>
+    <string name="look_dev_search">Search at the top</string>
+    <string name="look_dev_button_side">Button side</string>
+    <string name="look_side_left">Left</string>
+    <string name="look_side_right">Right</string>
+    <string name="look_bar_height">Height</string>
+    <string name="look_bar_glass">Glass</string>
+    <string name="look_dev_bar_labels">Names</string>
+    <string name="look_dev_bar_hide">Hide while scrolling</string>
+    <string name="look_dev_bar_badge">Unread count</string>
+    <string name="look_dev_chat">Chat</string>
+    <string name="look_dev_ready">Ready replies</string>
+    <string name="look_dev_remind">Remind me chips</string>
+    <string name="look_dev_sim_bubble">SIM on bubbles</string>
+    <string name="look_dev_time_bubble">Time on every bubble</string>
+    <string name="look_dev_group_pictures">Pictures as one group</string>
+    <string name="look_dev_bubble_width">Bubble width</string>
+    <string name="look_dev_bubble_gap">Bubble space</string>
+    <string name="look_dev_pinch">Pinch to change text size</string>
+    <string name="look_dev_dates">Date strip</string>
+    <string name="look_speed">Speed</string>
+    <string name="look_speed_slow">Slow</string>
+    <string name="look_speed_normal">Normal</string>
+    <string name="look_speed_fast">Fast</string>
+    <string name="look_play">Playfulness</string>
+    <string name="look_play_calm">Calm</string>
+    <string name="look_play_normal">Normal</string>
+    <string name="look_play_playful">Playful</string>
+    <string name="look_play_it">Play it</string>
+    <string name="look_part_tabs">Tabs slide</string>
+    <string name="look_part_opening">Messages grow open</string>
+    <string name="look_part_ticket">Tickets tear</string>
+    <string name="look_part_celebration">Celebrations</string>
+    <string name="look_haptics">Vibration</string>
+    <string name="look_haptics_light">Light</string>
+    <string name="look_haptics_full">Full</string>
+    <string name="look_dev_testing">Testing</string>
+    <string name="look_dev_confidence">Show how sure sorting was</string>
+    <string name="look_dev_overlay">Screen names and frame times</string>
+    <string name="look_all_title">All settings</string>
+    <string name="look_all_export">Export settings</string>
+    <string name="look_all_import">Import settings</string>
+    <string name="look_all_reset">Reset everything</string>
+    <string name="look_all_reset_title">Reset every setting?</string>
+    <string name="look_all_saved">Settings saved</string>
+    <string name="look_all_not_saved">Couldn\'t save the file</string>
+    <string name="look_all_wrong">This is not a settings file</string>
+
+    <!-- Invented messages for the previews -->
+    <string name="look_back_to_list">Back to the list</string>
+    <string name="look_s_bank" translatable="false">HDFC Bank</string>
+    <string name="look_s_code_for" translatable="false">HDFC Bank login</string>
+    <string name="look_s_code_meta" translatable="false">HDFC Bank · 4 min left</string>
+    <string name="look_s_code_text" translatable="false">Your login code</string>
+    <string name="look_s_aai">Aai</string>
+    <string name="look_s_aai_text">Did you eat? Take the early train tomorrow, and call me at 12:15</string>
+    <string name="look_s_shop" translatable="false">DMart</string>
+    <string name="look_s_shop_text" translatable="false">Paid from HDFC Bank card 4021</string>
+    <string name="look_s_shop_sum" translatable="false">₹1,856</string>
+    <string name="look_s_power" translatable="false">Tata Power</string>
+    <string name="look_s_power_text" translatable="false">Bill due on 28 Dec</string>
+    <string name="look_s_power_sum" translatable="false">₹2,340</string>
+    <string name="look_s_rohan">Rohan Kulkarni</string>
+    <string name="look_s_rohan_text">Reached. See you at six near the gate</string>
+    <string name="look_s_parcel" translatable="false">Amazon</string>
+    <string name="look_s_parcel_text" translatable="false">Your parcel is out for delivery today</string>
+    <string name="look_s_train" translatable="false">IRCTC</string>
+    <string name="look_s_train_text" translatable="false">Train 12127, coach B2, berth 34. Leaves 6:40 AM on 27 Dec</string>
+    <string name="look_s_trip">Mumbai to Pune</string>
+    <string name="look_s_school">Green Valley School</string>
+    <string name="look_s_school_text">Parents\' meeting on Saturday at 10 AM</string>
+    <string name="look_s_salary_text" translatable="false">Credited to HDFC Bank account 7788</string>
+    <string name="look_s_salary_sum" translatable="false">+₹64,000</string>
+    <string name="look_s_phone_bill" translatable="false">Airtel</string>
+    <string name="look_s_phone_sum" translatable="false">₹599</string>
+    <string name="look_s_call">Call Aai</string>
+    <string name="look_s_balance" translatable="false">₹48,210</string>
+    <!-- %1$s: a time, "27 Dec, 6:40 AM" -->
+    <string name="look_s_trip_when">27 Dec, %1$s</string>
+    <!-- %1$s: a time, "26 Dec, 10:00 AM" -->
+    <string name="look_s_meeting_when">26 Dec, %1$s</string>
+    <string name="look_s_seat" translatable="false">B2 34</string>
+    <string name="look_s_power_due">₹2,340, 3 days left</string>
+    <string name="look_s_phone_due">₹599, 5 days left</string>
+    <string name="look_s_power_more">Due 28 Dec, 3 days left</string>
+    <string name="look_s_phone_more">Due 30 Dec, 5 days left</string>
+    <string name="look_s_bank_2" translatable="false">SBI 2210</string>
+    <string name="look_s_balance_2" translatable="false">₹12,750</string>
+    <string name="look_send_effect">Send effect</string>
+    <string name="look_send_bubble">Bubble</string>
+    <string name="look_send_outline">Draw</string>
+    <string name="look_send_instant">Instant</string>
+    <string name="look_highlights">Highlight changes</string>
+    <string name="look_highlights_editing">While editing</string>
+    <string name="look_highlights_none">None</string>
+    <string name="look_event">Preview event</string>
+    <string name="look_event_code">New code</string>
+    <string name="look_event_split">Split SMS</string>
+    <string name="look_event_delay">Parcel delay</string>
+    <string name="look_event_sim">Other SIM</string>
+    <string name="look_kind_appointments">Appointments</string>
+    <string name="look_kind_scams">Scams</string>
+    <!-- A sample text that is a little too long for one SMS once look_s_longer stands behind it. -->
+    <string name="look_s_long">This train leaves at 6:40 tomorrow from platform 5. I have both tickets, and my cousin will wait for us at the gate with a car. Please keep the bags ready</string>
+    <string name="look_s_longer">this evening</string>
+    <!-- Characters left in the SMS, and the number of SMS. -->
+    <string name="look_s_cost_one">6 left</string>
+    <string name="look_s_cost_two">139 left, 2 SMS</string>
+    <string name="look_s_chat_1">Beta, did you eat?</string>
+    <string name="look_s_chat_2">The train is at 6:40 tomorrow</string>
+    <string name="look_s_chat_3">Yes! I will bring the sweets</string>
+    <string name="look_s_chat_4">Good. Call me at 12:15</string>
+
+    <plurals name="look_matches">
+        <item quantity="one">%1$d message matches</item>
+        <item quantity="other">%1$d messages match</item>
+    </plurals>
+    <!-- %1$s: size of a section, %2$d: how many items it shows, "Medium, 2 items" -->
+    <plurals name="look_size_items">
+        <item quantity="one">%1$s, %2$d item</item>
+        <item quantity="other">%1$s, %2$d items</item>
+    </plurals>
+    <!-- %1$d: number of chosen chats -->
+    <plurals name="look_use_in">
+        <item quantity="one">Use in %1$d chat</item>
+        <item quantity="other">Use in %1$d chats</item>
+    </plurals>
+    <plurals name="look_items">
+        <item quantity="one">At most %1$d item</item>
+        <item quantity="other">At most %1$d items</item>
+    </plurals>
+    <!-- %1$d: number of sections that are switched on, "5 on" -->
+    <plurals name="look_n_on">
+        <item quantity="one">%1$d on</item>
+        <item quantity="other">%1$d on</item>
+    </plurals>
+    <string name="look_expand">Expand preview</string>
+    <string name="look_collapse">Shrink preview</string>
+</resources>

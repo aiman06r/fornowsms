@@ -1,0 +1,1183 @@
+# Invented wordings, names and numbers. They were written apart from the rules, so they show FitWeights how other people write.
+# The third field is the family: the same idea in all languages. A family is left out as a whole when a fit is scored.
+## en
+PERSONAL~+919000061611~families.PERSONAL.0~Are you home yet?
+PERSONAL~+919000021771~families.PERSONAL.1~hey can you call me back
+PERSONAL~+919000045976~families.PERSONAL.2~I'll be there by 10:30 AM, wait for me
+PERSONAL~+919000061803~families.PERSONAL.3~ok thanks ❤️
+PERSONAL~+919000055186~families.PERSONAL.4~bring milk on the way home pls
+PERSONAL~+919000067400~families.PERSONAL.5~where are you now?
+PERSONAL~+919000035345~families.PERSONAL.6~Happy birthday! Have a great day
+PERSONAL~+919000069604~families.PERSONAL.7~Can we meet for lunch tomorrow?
+PERSONAL~+919000011629~families.PERSONAL.8~Did you get my message?
+PERSONAL~+919000087526~families.PERSONAL.9~Sorry missed your call
+PERSONAL~+919000034163~families.PERSONAL.10~see you at the gate
+PERSONAL~+919000069290~families.PERSONAL.11~on my way, running late
+PERSONAL~+919000041777~families.PERSONAL.12~Dad sent the photos, check the group
+PERSONAL~+919000085609~families.PERSONAL.13~Let me know when you reach
+PERSONAL~+919000047546~families.PERSONAL.14~haha that's great
+PERSONAL~+919000074591~families.PERSONAL.15~good morning how are you
+PERSONAL~+919000081300~families.PERSONAL.16~will call later, in a meeting
+PERSONAL~+919000077477~families.PERSONAL.17~I paid the bill, don't worry
+PERSONAL~+919000048748~families.PERSONAL.18~pick me up from the station?
+PERSONAL~+919000033394~families.PERSONAL.19~can u send the address
+PERSONAL~+919000010406~families.PERSONAL.20~I am outside
+PERSONAL~+919000072783~families.PERSONAL.21~thanks for dinner yesterday
+PERSONAL~+919000019169~families.PERSONAL.22~please call when you're free
+PERSONAL~+919000017010~families.PERSONAL.23~yes sure
+PERSONAL~+919000053298~families.PERSONAL.24~ok
+PERSONAL~+919000084978~families.PERSONAL.25~yep
+PERSONAL~+919000050696~families.PERSONAL.26~hi
+PERSONAL~+919000040589~families.PERSONAL.27~Hello there
+PERSONAL~+919000079029~families.PERSONAL.28~love you
+PERSONAL~+919000025252~families.PERSONAL.29~no problem
+PERSONAL~+919000054909~families.PERSONAL.30~thanks
+PERSONAL~+919000049112~families.PERSONAL.31~hey did you book the tickets?
+PERSONAL~+919000027041~families.PERSONAL.32~I'll send the money tonight
+PERSONAL~+919000055212~families.PERSONAL.33~Can you bring my keys when you come home?
+PERSONAL~+919000083809~families.PERSONAL.34~Lunch at 10:30 AM works for me, see you then
+TRANSACTION~VM-CIVIC-S~families.TRANSACTION.0~KES 93297 debited from A/c XX9610 via UPI to foo@upi. Avl bal KES 451034
+TRANSACTION~AX-ZYBOX-S~families.TRANSACTION.1~IMPS credit of USD 17088.00 in your account ending 2956
+TRANSACTION~AX-CIVIC-S~families.TRANSACTION.2~Canara Bank card **7711 used for $42813.00 at Vulo Mart
+TRANSACTION~JD-ZYBOX-S~families.TRANSACTION.3~Received Rs.96682 from foo@upi via NEFT
+TRANSACTION~AX-LOCAL-S~families.TRANSACTION.4~UPI: paid ₹41976 to Qivi Tech ref 923500695736
+TRANSACTION~AX-CIVIC-S~families.TRANSACTION.5~Rs.99158.00 spent on your credit card at foo@upi
+TRANSACTION~AX-PORTAL-S~families.TRANSACTION.6~Cash withdrawal KES 53304.50 at ATM on Jan 9
+TRANSACTION~BP-ZYBOX-S~families.TRANSACTION.7~$82774 transferred to Pavo Grocers UTR 775281306894
+TRANSACTION~VM-PORTAL-S~families.TRANSACTION.8~Salary credited ₹52813. Balance ₹609528
+TRANSACTION~AX-LOCAL-S~families.TRANSACTION.9~Reversal processed. Refund INR 57931 credited to your wallet
+TRANSACTION~BP-DIALIN-S~families.TRANSACTION.10~Txn of SGD 43879.50 at Pavo Grocers was declined
+TRANSACTION~VM-MYAPPS-S~families.TRANSACTION.11~A/c x1718 Dr SGD 15935 POS/Blue Fig Avl SGD 629916
+TRANSACTION~VM-MYAPPS-S~families.TRANSACTION.12~Sent Rs 83025.50 to Pavo Grocers by mobile money
+TRANSACTION~AX-INFORM-S~families.TRANSACTION.13~You received a deposit of ₹403
+TRANSACTION~AX-INFORM-S~families.TRANSACTION.14~Debit alert: Vulo Mart GBP 78382 card ending 8266
+TRANSACTION~BP-MYAPPS-S~families.TRANSACTION.15~Riverbank: your payment of ₹1023 failed
+TRANSACTION~JD-MYAPPS-S~families.TRANSACTION.16~UPI/368412569634/Zilo Cafe – account 5588 debited by USD 70598.00 today
+TRANSACTION~VM-DIALIN-S~families.TRANSACTION.17~Card purchase at Zilo Cafe for GBP 6228 approved
+OTP~JD-ZYBOX-S~families.OTP.0~242367 is your OTP. Do not share with anyone
+OTP~BP-PORTAL-S~families.OTP.1~Login verification code: 493658. Valid for 5 minutes
+OTP~BP-INFORM-S~families.OTP.2~Use 4853 to verify your phone number
+OTP~JD-INFORM-S~families.OTP.3~Your one time password for ICICI is 8478
+OTP~VM-PORTAL-S~families.OTP.4~348978 is the security code to sign in
+OTP~VM-INFORM-S~families.OTP.5~Enter 6343 to reset password
+OTP~VM-ZYBOX-S~families.OTP.6~Riverbank OTP for payment of ₹7738 is 737576. Never disclose it
+OTP~VM-PORTAL-S~families.OTP.7~<#> 194263 is your app code
+OTP~BP-CIVIC-S~families.OTP.8~Auth PIN 731193. Expires in 10 minutes
+OTP~VM-ZYBOX-S~families.OTP.9~Your one-time passcode 126294
+OTP~VM-PORTAL-S~families.OTP.10~594679 verification code
+OTP~BP-LOCAL-S~families.OTP.11~OTP 336158
+OTP~BP-DIALIN-S~families.OTP.12~Use code 8760 to confirm your account
+OTP~AX-ZYBOX-S~families.OTP.13~Signing in? Your temporary login code is 151244
+OTP~BP-MYAPPS-S~families.OTP.14~Never share this OTP for Kotak: 299895
+BILL~VM-CIVIC-S~families.BILL.0~mobile bill of ₹74861 due on 28-11-2027
+BILL~BP-PORTAL-S~families.BILL.1~Reminder: pay outstanding ₹22334.50 for phone by 12 Jun
+BILL~JD-MYAPPS-S~families.BILL.2~Your postpaid invoice is ready. Total amount payable SGD 36573.00
+BILL~VM-CIVIC-S~families.BILL.3~Minimum due $28572.00 on credit card xx9254 before 21/08/27
+BILL~BP-MYAPPS-S~families.BILL.4~EMI of AED 4138 falls due tomorrow
+BILL~AX-NEWSMS-S~families.BILL.5~Renew your plan before 21/08/27 to avoid interruption
+BILL~VM-LOCAL-S~families.BILL.6~Electricity bill generated for consumer 6182. Pay Rs 16486
+BILL~VM-CIVIC-S~families.BILL.7~Last date for school fee payment 28-11-2027. Fees AED 69135.00
+BILL~AX-CIVIC-S~families.BILL.8~Your broadband subscription expires tomorrow. Recharge now
+BILL~AX-NEWSMS-S~families.BILL.9~Your statement is ready. Total dues SGD 59418
+BILL~VM-INFORM-S~families.BILL.10~Insurance premium Rs.28520.50 due soon
+BILL~VM-DIALIN-S~families.BILL.11~Rent reminder KES 1011 payable before Jan 9
+BILL~JD-PORTAL-S~families.BILL.12~12 Jun is the due date for your USD 55567 water bill
+BILL~BP-CIVIC-S~families.BILL.13~Please clear your unpaid credit card invoice of Rs.75203
+TRAVEL~BP-INFORM-S~families.TRAVEL.0~PNR 665611209081 train 44490 Nairobi-Mombasa coach B2 berth 16 CNF
+TRAVEL~VM-INFORM-S~families.TRAVEL.1~Flight 6E 718 departs at 08:45 gate 4
+TRAVEL~JD-ZYBOX-S~families.TRAVEL.2~Your bus ticket 5790339605 confirmed. Boarding 15:10 seat A4
+TRAVEL~VM-INFORM-S~families.TRAVEL.3~Railway reservation PNR 215260403759 WL/4
+TRAVEL~JD-NEWSMS-S~families.TRAVEL.4~Cab booked. Driver arrives in 5 min. Ride PIN 5253
+TRAVEL~AX-DIALIN-S~families.TRAVEL.5~Check in online for your flight BOM-DEL
+TRAVEL~AX-DIALIN-S~families.TRAVEL.6~Platform change: train 67738 now arrives on PF 6
+TRAVEL~AX-LOCAL-S~families.TRAVEL.7~Metro trip ticket 382053765964 valid until 08:45
+TRAVEL~JD-INFORM-S~families.TRAVEL.8~Your taxi is waiting at pickup point
+TRAVEL~BP-INFORM-S~families.TRAVEL.9~Boarding pass for ZX404 seat 9F
+TRAVEL~VM-LOCAL-S~families.TRAVEL.10~Bus 99244 cancelled. Journey on 28-11-2027
+TRAVEL~AX-PORTAL-S~families.TRAVEL.11~Train no 67506 delayed by 40 min
+TRAVEL~AX-MYAPPS-S~families.TRAVEL.12~Revised departure for ZX404 at 08:45. Boarding gate closes early
+TRAVEL~AX-INFORM-S~families.TRAVEL.13~Ticket PNR 689976239767: MAS to SBC, seat 12 on train 13731
+ORDER~BP-INFORM-S~families.ORDER.0~Order #135838380399 confirmed. Thank you for shopping
+ORDER~JD-DIALIN-S~families.ORDER.1~Your parcel is out for delivery today
+ORDER~VM-CIVIC-S~families.ORDER.2~Package dispatched via FlashBox, AWB 344688020232
+ORDER~BP-NEWSMS-S~families.ORDER.3~Shipment 644049903705 delivered to reception
+ORDER~JD-CIVIC-S~families.ORDER.4~Delivery PIN 858151. Share only with rider on arrival
+ORDER~AX-ZYBOX-S~families.ORDER.5~Courier pickup scheduled for return 580343732449
+ORDER~VM-CIVIC-S~families.ORDER.6~We missed you. Reschedule delivery of parcel 405703657885
+ORDER~AX-ZYBOX-S~families.ORDER.7~Track your order 38754402442 at https://app.invalid/a
+ORDER~VM-INFORM-S~families.ORDER.8~Your food order is on the way
+ORDER~VM-CIVIC-S~families.ORDER.9~Consignment 946943357543 booked at post office
+ORDER~VM-CIVIC-S~families.ORDER.10~Package shipped. Expected delivery Jan 9
+ORDER~JD-DIALIN-S~families.ORDER.11~Your order has been cancelled
+ORDER~BP-CIVIC-S~families.ORDER.12~Expect parcel 714897445185 tomorrow, courier will call before delivery
+ORDER~BP-CIVIC-S~families.ORDER.13~Order shipped from warehouse. Tracking ID 481239520539
+APPOINTMENT~VM-NEWSMS-S~families.APPOINTMENT.0~Doctor appointment confirmed at 10:30 AM on Jan 9
+APPOINTMENT~BP-LOCAL-S~families.APPOINTMENT.1~Your dental visit is booked for 12 Jun
+APPOINTMENT~BP-PORTAL-S~families.APPOINTMENT.2~Movie tickets confirmed at Nova Cinema seats D1 D2 show 08:45
+APPOINTMENT~JD-INFORM-S~families.APPOINTMENT.3~Reminder: consultation with Dr Zilo at 15:10
+APPOINTMENT~JD-LOCAL-S~families.APPOINTMENT.4~Salon appointment tomorrow at 10:30 AM
+APPOINTMENT~AX-INFORM-S~families.APPOINTMENT.5~Table reservation for two confirmed Jan 9
+APPOINTMENT~JD-MYAPPS-S~families.APPOINTMENT.6~Service technician visit scheduled 21/08/27
+APPOINTMENT~AX-DIALIN-S~families.APPOINTMENT.7~Concert booking confirmed, entry at 6 pm
+APPOINTMENT~VM-LOCAL-S~families.APPOINTMENT.8~Your clinic slot is booked. Token 20475
+APPOINTMENT~AX-MYAPPS-S~families.APPOINTMENT.9~Meeting scheduled at 08:45 on Jan 9
+APPOINTMENT~AX-PORTAL-S~families.APPOINTMENT.10~Hospital appointment rescheduled for 12 Jun
+APPOINTMENT~AX-MYAPPS-S~families.APPOINTMENT.11~Please arrive 15 minutes before your appointment at the clinic
+APPOINTMENT~BP-MYAPPS-S~families.APPOINTMENT.12~Cinema booking 883868619790 for the evening show. Seats C4 C5
+OFFER~VM-INFORM-P~families.OFFER.0~Get 15% off your next purchase. Use coupon SAVE10
+OFFER~AX-ZYBOX-P~families.OFFER.1~Sale ends tonight. Save 50% on shoes
+OFFER~BP-DIALIN-S~families.OFFER.2~Exclusive offer for members. Flat GBP 41582 discount
+OFFER~AX-NEWSMS-P~families.OFFER.3~Enjoy cashback up to ₹72254.00 on UPI payments
+OFFER~VM-MYAPPS-S~families.OFFER.4~Buy one get one free today only
+OFFER~VM-CIVIC-S~families.OFFER.5~Redeem your reward points for a voucher
+OFFER~JD-NEWSMS-P~families.OFFER.6~Use promo code SAVE10 for free delivery
+OFFER~AX-INFORM-P~families.OFFER.7~Limited time deal: shop now at https://box.example/in
+OFFER~JD-INFORM-P~families.OFFER.8~Special price on your next recharge, save USD 535
+OFFER~JD-PORTAL-P~families.OFFER.9~Festive sale: extra 50% off all orders
+OFFER~BP-ZYBOX-P~families.OFFER.10~Upgrade to premium with our special offer
+OFFER~VM-DIALIN-P~families.OFFER.11~Your discount coupon MONSOON expires Jan 9, shop today
+OFFER~VM-ZYBOX-P~families.OFFER.12~This weekend only, get 50% off at foo@upi
+SERVICE~JD-ZYBOX-S~families.SERVICE.0~Your KYC has been updated successfully
+SERVICE~JD-LOCAL-S~families.SERVICE.1~New device logged into your account. If not you contact support
+SERVICE~AX-NEWSMS-S~families.SERVICE.2~Your password was changed successfully
+SERVICE~VM-PORTAL-S~families.SERVICE.3~Dear parents, school will remain closed tomorrow
+SERVICE~JD-DIALIN-G~families.SERVICE.4~Government notice: voter registration application 975370163484 accepted
+SERVICE~VM-ZYBOX-S~families.SERVICE.5~Aadhaar address update request received
+SERVICE~AX-NEWSMS-S~families.SERVICE.6~Service request 332995147806 resolved
+SERVICE~JD-LOCAL-S~families.SERVICE.7~Your data pack is active. 2 GB remaining
+SERVICE~BP-LOCAL-S~families.SERVICE.8~Maintenance scheduled for 12 Jun. Services unavailable
+SERVICE~BP-DIALIN-S~families.SERVICE.9~Your bank balance is Rs.937646
+SERVICE~BP-PORTAL-S~families.SERVICE.10~Your SIM is now active
+SERVICE~JD-CIVIC-S~families.SERVICE.11~Application status: approved. Download certificate from portal
+SERVICE~VM-INFORM-S~families.SERVICE.12~Never share OTP, PIN or CVV with anyone. Bank will never ask
+SERVICE~BP-DIALIN-S~families.SERVICE.13~Beware of fraud calls. Do not click suspicious links
+SERVICE~JD-INFORM-S~families.SERVICE.14~Class timetable published on school portal
+SERVICE~JD-PORTAL-S~families.SERVICE.15~Ticket 938717084393 closed by support team
+SERVICE~VM-DIALIN-S~families.SERVICE.16~Your recharge was successful. Plan validity 28 days
+SERVICE~AX-INFORM-S~families.SERVICE.17~Missed call alert at 10:30 AM
+SERVICE~BP-LOCAL-G~families.SERVICE.18~Your PAN application has been processed
+SERVICE~VM-CIVIC-S~families.SERVICE.19~Power supply interruption tomorrow between 9 and 12
+SERVICE~VM-INFORM-S~families.SERVICE.20~School notice for parents: classes resume on 12 Jun
+SERVICE~JD-CIVIC-S~families.SERVICE.21~We have received your request to change your registered address
+SPAM~+919000036550~families.SPAM.0~Instant personal loan approved without documents call now
+SPAM~+919000030546~families.SPAM.1~Play casino games and win cash daily
+SPAM~+919000034114~families.SPAM.2~Earn from home, part time job. Join group now
+SPAM~+919000029163~families.SPAM.3~Pre approved loan KES 77705 no paperwork apply now
+SPAM~+919000024666~families.SPAM.4~Buy property plots cheap rates call today
+SPAM~BP-INFORM-P~families.SPAM.5~Need funds? Quick cash loan no CIBIL
+SPAM~+919000071449~families.SPAM.6~Online betting bonus join now
+SPAM~+919000052016~families.SPAM.7~Get free stock tips. Join our trading group
+SPAM~+919000034108~families.SPAM.8~Bulk SMS marketing leads available
+SPAM~+919000010877~families.SPAM.9~Work from home daily income WhatsApp now
+SPAM~VM-MYAPPS-S~families.SPAM.10~Hot singles near you chat now
+SPAM~+919000057038~families.SPAM.11~Guaranteed approval credit card call us
+SPAM~+919000077693~families.SPAM.12~Double bonus on rummy signup
+SPAM~+919000067421~families.SPAM.13~Real estate flats for sale call now
+SPAM~JD-LOCAL-P~families.SPAM.14~Join our casino for a free betting bonus
+SPAM~+919000099986~families.SPAM.15~Low interest personal loans, instant approval. Apply today
+SCAM~+919000064098~families.SCAM.0~KYC expired. Account will be blocked today. Update immediately https://app.invalid/a
+SCAM~+919000024972~families.SCAM.1~Your electricity will be disconnected tonight! Contact officer urgently
+SCAM~+919000072474~families.SCAM.2~You won a lottery prize ₹75880. Pay processing fee to claim
+SCAM~+919000082769~families.SCAM.3~Digital arrest warrant. Transfer money to safe account immediately
+SCAM~+919000030354~families.SCAM.4~Parcel held by customs, pay small fee now https://box.example/in
+SCAM~+919000015168~families.SCAM.5~PAN suspended. Verify now or bank account blocked https://app.invalid/a
+SCAM~+919000095963~families.SCAM.6~Install this APK to claim your refund https://box.example/in
+SCAM~+919000047408~families.SCAM.7~Share your OTP with our agent to unblock card
+SCAM~+919000035726~families.SCAM.8~Your SIM will be deactivated in 2 hours. Verify KYC here https://app.invalid/a
+SCAM~+919000068250~families.SCAM.9~Traffic challan pending. Download eChallan.apk immediately
+SCAM~+919000047365~families.SCAM.10~Police case against you. Call officer now to avoid arrest
+SCAM~+919000045634~families.SCAM.11~Scan QR and enter UPI PIN to receive prize
+SCAM~+919000037448~families.SCAM.12~Address incomplete. Pay redelivery fee at https://box.example/in
+SCAM~+919000030379~families.SCAM.13~Urgent! bank account frozen click here to reactivate https://box.example/in
+SCAM~+919000035490~families.SCAM.14~Congratulations you won Rs 23217.50, claim prize now https://box.example/in
+SCAM~+919000020324~families.SCAM.15~Earn by rating videos, deposit ₹25501 to unlock tasks
+SCAM~+919000020315~families.SCAM.16~Tax refund waiting! confirm card details urgently https://go.example/x
+SCAM~+919000058499~families.SCAM.17~Hi mum lost my phone, send money urgently to new number
+SCAM~+919000014155~families.SCAM.18~Mandate: approve collect request to receive cashback
+SCAM~+919000085519~families.SCAM.19~Guaranteed returns double your money in days. Transfer now
+SCAM~+919000024963~families.SCAM.20~Final warning, update KYC at t.example/xy or your account will be blocked
+SCAM~+919000079683~families.SCAM.21~Lottery winner! Send fee urgently to release prize of $38880
+## hi
+PERSONAL~+919000028189~families.PERSONAL.0~घर आ गए क्या?
+PERSONAL~+919000081293~families.PERSONAL.1~मुझे फोन करना
+PERSONAL~+919000075779~families.PERSONAL.2~कल साथ चलेंगे
+PERSONAL~+919000035230~families.PERSONAL.3~खाना खाया?
+PERSONAL~+919000033033~families.PERSONAL.4~कब घर आ रहे हो फोन करना
+TRANSACTION~VM-ZYBOX-S~families.TRANSACTION.0~खाते से ₹52218.00 काटे गए
+TRANSACTION~VM-MYAPPS-S~families.TRANSACTION.1~आपके खाते में ₹34243.00 जमा हुए
+TRANSACTION~AX-CIVIC-S~families.TRANSACTION.2~UPI से Rs.13607 का भुगतान सफल
+TRANSACTION~BP-PORTAL-S~families.TRANSACTION.3~HDFC Bank खाते से ₹2878 निकाले गए
+OTP~JD-INFORM-S~families.OTP.0~आपका ओटीपी 1714 है
+OTP~AX-INFORM-S~families.OTP.1~सत्यापन कोड 495160 किसी को न बताएं
+OTP~BP-INFORM-S~families.OTP.2~लॉगिन OTP 960491
+OTP~AX-MYAPPS-S~families.OTP.3~प्रवेश के लिए ओटीपी कोड 8173 डालें
+BILL~JD-ZYBOX-S~families.BILL.0~बिजली बिल ₹67785 अंतिम तिथि 28-11-2027
+BILL~AX-NEWSMS-S~families.BILL.1~बकाया राशि Rs.38766.00 का भुगतान करें
+BILL~JD-ZYBOX-S~families.BILL.2~फोन बिल भरने की तारीख 12 Jun
+BILL~JD-LOCAL-S~families.BILL.3~पानी का बिल बकाया है ₹15994
+TRAVEL~BP-NEWSMS-S~families.TRAVEL.0~ट्रेन 49739 की सीट पक्की
+TRAVEL~AX-NEWSMS-S~families.TRAVEL.1~उड़ान का समय 15:10
+TRAVEL~BP-INFORM-S~families.TRAVEL.2~रेल टिकट PNR 381051970705
+TRAVEL~BP-ZYBOX-S~families.TRAVEL.3~ट्रेन का टिकट बुक हुआ PNR 84052823305
+ORDER~BP-DIALIN-S~families.ORDER.0~आपका पार्सल भेज दिया गया
+ORDER~BP-ZYBOX-S~families.ORDER.1~ऑर्डर डिलीवरी के लिए निकला
+ORDER~VM-DIALIN-S~families.ORDER.2~कूरियर आज पहुंचेगा
+ORDER~VM-INFORM-S~families.ORDER.3~आपके पार्सल की डिलीवरी कल होगी
+APPOINTMENT~AX-PORTAL-S~families.APPOINTMENT.0~डॉक्टर की अपॉइंटमेंट 15:10 बजे
+APPOINTMENT~JD-DIALIN-S~families.APPOINTMENT.1~अस्पताल में जांच का समय 15:10
+APPOINTMENT~BP-DIALIN-S~families.APPOINTMENT.2~क्लिनिक में मुलाकात तय
+APPOINTMENT~VM-LOCAL-S~families.APPOINTMENT.3~डॉक्टर से मुलाकात कल क्लिनिक में
+OFFER~VM-DIALIN-S~families.OFFER.0~आज 50% की छूट
+OFFER~VM-DIALIN-P~families.OFFER.1~खास ऑफर कूपन SAVE10
+OFFER~JD-DIALIN-P~families.OFFER.2~खरीदारी पर छूट पाएं
+OFFER~VM-ZYBOX-P~families.OFFER.3~बड़ा ऑफर सभी सामान पर छूट
+SERVICE~JD-MYAPPS-S~families.SERVICE.0~कल स्कूल बंद रहेगा
+SERVICE~BP-INFORM-S~families.SERVICE.1~आपका आवेदन स्वीकार हुआ
+SERVICE~AX-INFORM-S~families.SERVICE.2~सेवा अनुरोध पूरा हुआ
+SERVICE~BP-LOCAL-S~families.SERVICE.3~स्कूल में कल छुट्टी रहेगी
+SPAM~VM-CIVIC-P~families.SPAM.0~तुरंत लोन बिना कागजात
+SPAM~+919000020429~families.SPAM.1~घर बैठे पैसे कमाएं अभी जुड़ें
+SPAM~+919000021935~families.SPAM.2~सस्ता लोन अभी कॉल करें
+SPAM~BP-INFORM-S~families.SPAM.3~बिना गारंटी तुरंत लोन पाएं
+SCAM~+919000062212~families.SCAM.0~खाता बंद हो जाएगा तुरंत KYC करें t.example/xy
+SCAM~+919000018682~families.SCAM.1~लॉटरी इनाम जीत गए शुल्क भेजें
+SCAM~+919000071077~families.SCAM.2~बिजली कट जाएगी तुरंत इस लिंक पर जाएं https://app.invalid/a
+SCAM~+919000071642~families.SCAM.3~तुरंत KYC अपडेट करें नहीं तो खाता बंद t.example/xy
+## mr
+PERSONAL~+919000044039~families.PERSONAL.0~घरी पोचलास का?
+PERSONAL~+919000011605~families.PERSONAL.1~मला फोन कर
+PERSONAL~+919000066000~families.PERSONAL.2~जेवण झालं का
+PERSONAL~+919000065831~families.PERSONAL.3~घरी आल्यावर फोन कर
+TRANSACTION~VM-INFORM-S~families.TRANSACTION.0~खात्यात ₹76317 जमा झाले
+TRANSACTION~JD-NEWSMS-S~families.TRANSACTION.1~खात्यातून ₹87127 वजा झाले
+TRANSACTION~BP-INFORM-S~families.TRANSACTION.2~UPI व्यवहार यशस्वी ₹10877
+TRANSACTION~AX-CIVIC-S~families.TRANSACTION.3~तुमच्या खात्यातून Rs.944.00 वजा केले
+OTP~JD-ZYBOX-S~families.OTP.0~तुमचा ओटीपी 243917
+OTP~JD-CIVIC-S~families.OTP.1~पडताळणी कोड 3401 कुणाला सांगू नका
+OTP~JD-CIVIC-S~families.OTP.2~लॉगिन OTP 548047
+OTP~JD-INFORM-S~families.OTP.3~ओटीपी कोड 321804 वापरा
+BILL~AX-INFORM-S~families.BILL.0~वीज बिल Rs.66422.50 भरा
+BILL~AX-INFORM-S~families.BILL.1~देय तारीख Jan 9 बाकी Rs.91579.50
+BILL~AX-DIALIN-S~families.BILL.2~पाणी बिल थकीत आहे
+BILL~VM-DIALIN-S~families.BILL.3~बिल भरण्याची देय तारीख Jan 9
+TRAVEL~JD-CIVIC-S~families.TRAVEL.0~रेल्वे तिकीट निश्चित PNR 791200954244
+TRAVEL~JD-PORTAL-S~families.TRAVEL.1~विमान सुटण्याची वेळ 6 pm
+TRAVEL~BP-ZYBOX-S~families.TRAVEL.2~गाडी क्रमांक 28370 फलाट २
+TRAVEL~JD-PORTAL-S~families.TRAVEL.3~रेल्वे गाडी उशिरा धावत आहे PNR 685385509789
+ORDER~JD-ZYBOX-S~families.ORDER.0~पार्सल पाठवले आहे
+ORDER~VM-NEWSMS-S~families.ORDER.1~ऑर्डर वितरणासाठी निघाली
+ORDER~JD-INFORM-S~families.ORDER.2~कुरिअर आज येईल
+ORDER~AX-PORTAL-S~families.ORDER.3~उद्या पार्सल वितरणासाठी येईल
+APPOINTMENT~VM-PORTAL-S~families.APPOINTMENT.0~डॉक्टरांची भेट 6 pm
+APPOINTMENT~JD-ZYBOX-S~families.APPOINTMENT.1~दवाखान्यात तपासणी ठरली
+APPOINTMENT~VM-LOCAL-S~families.APPOINTMENT.2~अपॉइंटमेंट निश्चित झाली
+APPOINTMENT~JD-DIALIN-S~families.APPOINTMENT.3~दवाखान्यात डॉक्टरांची अपॉइंटमेंट 12 Jun
+OFFER~VM-DIALIN-P~families.OFFER.0~आज 20% सूट
+OFFER~BP-DIALIN-P~families.OFFER.1~खास ऑफर कूपन MONSOON
+OFFER~AX-ZYBOX-S~families.OFFER.2~खरेदीवर सवलत मिळवा
+OFFER~BP-CIVIC-S~families.OFFER.3~नवीन ऑफर खरेदीवर सूट
+SERVICE~JD-LOCAL-S~families.SERVICE.0~शाळा उद्या बंद राहील
+SERVICE~JD-PORTAL-S~families.SERVICE.1~अर्ज मंजूर झाला
+SERVICE~BP-INFORM-G~families.SERVICE.2~सेवा सुरू झाली आहे
+SERVICE~BP-NEWSMS-S~families.SERVICE.3~शाळा बंद असल्याची सूचना
+SPAM~+919000076916~families.SPAM.0~झटपट कर्ज मिळवा
+SPAM~+919000095786~families.SPAM.1~घरबसल्या पैसे कमवा
+SPAM~+919000075877~families.SPAM.2~कर्जासाठी लगेच फोन करा
+SPAM~+919000030982~families.SPAM.3~कागदपत्रांशिवाय झटपट कर्ज
+SCAM~+919000068895~families.SCAM.0~खाते बंद होईल लगेच KYC करा https://app.invalid/a
+SCAM~+919000050500~families.SCAM.1~लॉटरी बक्षीस जिंकले शुल्क पाठवा
+SCAM~+919000014718~families.SCAM.2~वीज तोडली जाईल त्वरित लिंक उघडा t.example/xy
+SCAM~JD-PORTAL-S~families.SCAM.3~KYC लगेच करा अन्यथा खाते बंद https://box.example/in
+## gu
+PERSONAL~+919000039421~families.PERSONAL.0~ઘરે પહોંચી ગયા?
+PERSONAL~+919000041714~families.PERSONAL.1~મને ફોન કરજે
+PERSONAL~+919000011172~families.PERSONAL.2~જમવાનું થયું?
+PERSONAL~+919000094906~families.PERSONAL.3~ઘરે આવીને ફોન કરજે
+TRANSACTION~AX-CIVIC-S~families.TRANSACTION.0~ખાતામાં INR 81325.50 જમા થયા
+TRANSACTION~VM-NEWSMS-S~families.TRANSACTION.1~ખાતામાંથી INR 14241 કપાયા
+TRANSACTION~JD-PORTAL-S~families.TRANSACTION.2~UPI ચુકવણી સફળ ₹90320.00
+TRANSACTION~JD-DIALIN-S~families.TRANSACTION.3~તમારા ખાતામાં ₹55956.50 જમા કરવામાં આવ્યા
+OTP~BP-MYAPPS-S~families.OTP.0~તમારો ઓટીપી 6027
+OTP~BP-NEWSMS-S~families.OTP.1~ચકાસણી કોડ 298661 કોઈને આપશો નહીં
+OTP~BP-NEWSMS-S~families.OTP.2~લોગિન OTP 696260
+OTP~VM-INFORM-S~families.OTP.3~પ્રવેશ માટે ઓટીપી કોડ 641716 વાપરો
+BILL~JD-ZYBOX-S~families.BILL.0~વીજ બિલ ₹61346.00 ભરો
+BILL~AX-LOCAL-S~families.BILL.1~બાકી રકમ Rs.27315.50 છેલ્લી તારીખ Jan 9
+BILL~AX-NEWSMS-S~families.BILL.2~પાણીનું બિલ આવ્યું છે
+BILL~BP-CIVIC-S~families.BILL.3~બિલ ભરવાની છેલ્લી તારીખ 12 Jun
+TRAVEL~JD-INFORM-S~families.TRAVEL.0~ટ્રેન ટિકિટ PNR 464668216296
+TRAVEL~BP-ZYBOX-S~families.TRAVEL.1~બસ ઉપડવાનો સમય 08:45
+TRAVEL~BP-PORTAL-S~families.TRAVEL.2~ફ્લાઇટ બેઠક ૪
+TRAVEL~AX-MYAPPS-S~families.TRAVEL.3~ટ્રેન ઉપડવાનો સમય બદલાયો PNR 261970482992
+ORDER~AX-ZYBOX-S~families.ORDER.0~પાર્સલ મોકલ્યું છે
+ORDER~BP-INFORM-S~families.ORDER.1~ઓર્ડર ડિલિવરી માટે નીકળ્યો
+ORDER~AX-INFORM-S~families.ORDER.2~કુરિયર આજે આવશે
+ORDER~JD-ZYBOX-S~families.ORDER.3~પાર્સલની ડિલિવરી કાલે થશે
+APPOINTMENT~VM-CIVIC-S~families.APPOINTMENT.0~ડૉક્ટરની મુલાકાત 15:10
+APPOINTMENT~BP-MYAPPS-S~families.APPOINTMENT.1~ક્લિનિકમાં તપાસ નક્કી
+APPOINTMENT~BP-PORTAL-S~families.APPOINTMENT.2~એપોઇન્ટમેન્ટ મળી ગઈ
+APPOINTMENT~VM-NEWSMS-S~families.APPOINTMENT.3~ક્લિનિકમાં ડૉક્ટરની એપોઇન્ટમેન્ટ 21/08/27
+OFFER~AX-PORTAL-S~families.OFFER.0~આજે 20% છૂટ
+OFFER~BP-NEWSMS-P~families.OFFER.1~ખાસ ઓફર કૂપન MONSOON
+OFFER~JD-LOCAL-S~families.OFFER.2~ખરીદી પર ડિસ્કાઉન્ટ
+OFFER~BP-NEWSMS-P~families.OFFER.3~નવી ઓફર દરેક ખરીદી પર છૂટ
+SERVICE~VM-ZYBOX-S~families.SERVICE.0~શાળા કાલે બંધ રહેશે
+SERVICE~VM-MYAPPS-S~families.SERVICE.1~અરજી મંજૂર થઈ
+SERVICE~JD-ZYBOX-G~families.SERVICE.2~સેવા શરૂ થઈ
+SERVICE~BP-CIVIC-G~families.SERVICE.3~શાળા બંધ હોવાની સૂચના
+SPAM~+919000029007~families.SPAM.0~તરત લોન મેળવો
+SPAM~+919000048141~families.SPAM.1~ઘરે બેઠા પૈસા કમાઓ
+SPAM~+919000095013~families.SPAM.2~લોન માટે હમણાં ફોન કરો
+SPAM~AX-LOCAL-S~families.SPAM.3~કાગળ વગર તરત લોન
+SCAM~+919000074895~families.SCAM.0~ખાતું બંધ થશે તાત્કાલિક KYC કરો https://go.example/x
+SCAM~+919000048288~families.SCAM.1~લોટરી ઇનામ જીત્યા ફી મોકલો
+SCAM~+919000062048~families.SCAM.2~વીજળી કપાશે તરત લિંક ખોલો https://go.example/x
+SCAM~+919000052800~families.SCAM.3~તાત્કાલિક KYC અપડેટ કરો નહિતર ખાતું બંધ https://box.example/in
+## ta
+PERSONAL~+919000051069~families.PERSONAL.0~வீட்டுக்கு வந்தாயா?
+PERSONAL~+919000041883~families.PERSONAL.1~எனக்கு போன் பண்ணு
+PERSONAL~+919000053066~families.PERSONAL.2~சாப்பிட்டாயா?
+PERSONAL~+919000016394~families.PERSONAL.3~வீட்டுக்கு வந்ததும் போன் செய்
+TRANSACTION~BP-CIVIC-S~families.TRANSACTION.0~கணக்கில் INR 5749 வரவு
+TRANSACTION~JD-INFORM-S~families.TRANSACTION.1~கணக்கிலிருந்து ₹50389 கழிக்கப்பட்டது
+TRANSACTION~BP-MYAPPS-S~families.TRANSACTION.2~UPI பரிவர்த்தனை வெற்றி ₹1089
+TRANSACTION~VM-NEWSMS-S~families.TRANSACTION.3~உங்கள் கணக்கில் ₹13596 வரவு வைக்கப்பட்டது
+OTP~JD-LOCAL-S~families.OTP.0~உங்கள் ஓடிபி 431196
+OTP~BP-INFORM-S~families.OTP.1~சரிபார்ப்பு குறியீடு 6128 பகிர வேண்டாம்
+OTP~VM-ZYBOX-S~families.OTP.2~உள்நுழைய OTP 8668
+OTP~VM-DIALIN-S~families.OTP.3~ஓடிபி குறியீடு 898698 ஐ உள்ளிடவும்
+BILL~AX-LOCAL-S~families.BILL.0~மின் கட்டணம் INR 80235 செலுத்தவும்
+BILL~AX-INFORM-S~families.BILL.1~நிலுவை தொகை ₹62375.50 கடைசி நாள் 12 Jun
+BILL~AX-LOCAL-S~families.BILL.2~தண்ணீர் கட்டணம் Rs.67887
+BILL~AX-PORTAL-S~families.BILL.3~கட்டணம் செலுத்த கடைசி நாள் 03.02.27
+TRAVEL~JD-LOCAL-S~families.TRAVEL.0~ரயில் டிக்கெட் PNR 802932128335
+TRAVEL~JD-NEWSMS-S~families.TRAVEL.1~விமானம் புறப்படும் நேரம் 08:45
+TRAVEL~VM-ZYBOX-S~families.TRAVEL.2~பேருந்து இருக்கை 12
+TRAVEL~VM-PORTAL-S~families.TRAVEL.3~ரயில் புறப்படும் நேரம் மாற்றம் PNR 505162501329
+ORDER~BP-LOCAL-S~families.ORDER.0~பார்சல் அனுப்பப்பட்டது
+ORDER~BP-PORTAL-S~families.ORDER.1~ஆர்டர் டெலிவரிக்கு தயார்
+ORDER~JD-INFORM-S~families.ORDER.2~கூரியர் இன்று வரும்
+ORDER~JD-LOCAL-S~families.ORDER.3~நாளை பார்சல் டெலிவரி செய்யப்படும்
+APPOINTMENT~JD-DIALIN-S~families.APPOINTMENT.0~மருத்துவர் சந்திப்பு 15:10
+APPOINTMENT~AX-NEWSMS-S~families.APPOINTMENT.1~மருத்துவமனையில் பரிசோதனை உறுதி
+APPOINTMENT~VM-NEWSMS-S~families.APPOINTMENT.2~சந்திப்பு முன்பதிவு 12 Jun
+APPOINTMENT~JD-CIVIC-S~families.APPOINTMENT.3~மருத்துவருடன் சந்திப்பு நாளை காலை
+OFFER~BP-PORTAL-P~families.OFFER.0~இன்று 50% தள்ளுபடி
+OFFER~JD-INFORM-P~families.OFFER.1~சிறப்பு சலுகை கூப்பன் MONSOON
+OFFER~VM-CIVIC-S~families.OFFER.2~வாங்கினால் தள்ளுபடி
+OFFER~BP-PORTAL-P~families.OFFER.3~புதிய சலுகை எல்லா பொருட்களுக்கும் தள்ளுபடி
+SERVICE~JD-ZYBOX-S~families.SERVICE.0~பள்ளிக்கு நாளை விடுமுறை
+SERVICE~VM-MYAPPS-S~families.SERVICE.1~விண்ணப்பம் ஏற்கப்பட்டது
+SERVICE~BP-ZYBOX-S~families.SERVICE.2~சேவை தொடங்கியது
+SERVICE~JD-ZYBOX-S~families.SERVICE.3~விடுமுறை முடிந்து பள்ளி திறக்கும்
+SPAM~+919000099693~families.SPAM.0~உடனடி கடன் பெறுங்கள்
+SPAM~+919000022360~families.SPAM.1~வீட்டிலிருந்து பணம் சம்பாதிக்கலாம்
+SPAM~VM-LOCAL-P~families.SPAM.2~கடனுக்கு அழைக்கவும்
+SPAM~+919000013818~families.SPAM.3~ஆவணம் இல்லாமல் உடனடி கடன்
+SCAM~+919000068603~families.SCAM.0~கணக்கு முடக்கப்படும் உடனே KYC செய்யவும் t.example/xy
+SCAM~+919000086772~families.SCAM.1~லாட்டரி பரிசு வென்றீர்கள் பணம் அனுப்பவும்
+SCAM~+919000079253~families.SCAM.2~மின்சாரம் துண்டிக்கப்படும் உடனே இணைப்பை திறக்கவும் https://app.invalid/a
+SCAM~+919000051249~families.SCAM.3~உடனே KYC புதுப்பிக்கவும் இல்லையேல் கணக்கு முடக்கப்படும் https://app.invalid/a
+## te
+PERSONAL~+919000022110~families.PERSONAL.0~ఇంటికి వచ్చావా?
+PERSONAL~+919000083739~families.PERSONAL.1~నాకు ఫోన్ చేయి
+PERSONAL~+919000075235~families.PERSONAL.2~భోజనం చేశావా?
+PERSONAL~+919000016425~families.PERSONAL.3~ఇంటికి వచ్చాక ఫోన్ చెయ్యి
+TRANSACTION~BP-LOCAL-S~families.TRANSACTION.0~ఖాతాలో INR 45588.00 జమ అయింది
+TRANSACTION~AX-LOCAL-S~families.TRANSACTION.1~ఖాతా నుంచి ₹98159 తీసివేశారు
+TRANSACTION~AX-LOCAL-S~families.TRANSACTION.2~UPI చెల్లింపు విజయవంతం ₹72985
+TRANSACTION~JD-MYAPPS-S~families.TRANSACTION.3~మీ ఖాతాలో నగదు జమ ₹14453
+OTP~JD-DIALIN-S~families.OTP.0~మీ ఓటీపీ 849402
+OTP~AX-DIALIN-S~families.OTP.1~ధృవీకరణ కోడ్ 797359 ఎవరికీ చెప్పకండి
+OTP~BP-DIALIN-S~families.OTP.2~లాగిన్ OTP 2273
+OTP~AX-PORTAL-S~families.OTP.3~ఓటీపీ కోడ్ 331163 నమోదు చేయండి
+BILL~BP-CIVIC-S~families.BILL.0~విద్యుత్ బిల్లు ₹4909.50 చెల్లించండి
+BILL~AX-PORTAL-S~families.BILL.1~బకాయి మొత్తం ₹61446.00 చివరి తేదీ 03.02.27
+BILL~BP-NEWSMS-S~families.BILL.2~నీటి బిల్లు INR 85923
+BILL~BP-INFORM-S~families.BILL.3~బిల్లు చెల్లించే చివరి తేదీ 12 Jun
+TRAVEL~BP-PORTAL-S~families.TRAVEL.0~రైలు టికెట్ PNR 902914693490
+TRAVEL~JD-MYAPPS-S~families.TRAVEL.1~విమానం బయలుదేరు సమయం 15:10
+TRAVEL~AX-DIALIN-S~families.TRAVEL.2~బస్సు సీటు 12
+TRAVEL~AX-LOCAL-S~families.TRAVEL.3~రైలు బయలుదేరు సమయం మారింది PNR 819982357310
+ORDER~VM-PORTAL-S~families.ORDER.0~పార్సిల్ పంపబడింది
+ORDER~BP-NEWSMS-S~families.ORDER.1~ఆర్డర్ డెలివరీకి బయలుదేరింది
+ORDER~VM-INFORM-S~families.ORDER.2~కొరియర్ ఈరోజు వస్తుంది
+ORDER~BP-DIALIN-S~families.ORDER.3~రేపు పార్సిల్ డెలివరీ అవుతుంది
+APPOINTMENT~BP-LOCAL-S~families.APPOINTMENT.0~డాక్టర్ అపాయింట్మెంట్ 6 pm
+APPOINTMENT~JD-MYAPPS-S~families.APPOINTMENT.1~ఆసుపత్రిలో పరీక్ష ఖరారు
+APPOINTMENT~VM-LOCAL-S~families.APPOINTMENT.2~క్లినిక్ సందర్శన 21/08/27
+APPOINTMENT~JD-NEWSMS-S~families.APPOINTMENT.3~క్లినిక్ లో డాక్టర్ అపాయింట్మెంట్ రేపు
+OFFER~VM-NEWSMS-P~families.OFFER.0~ఈరోజు 50% తగ్గింపు
+OFFER~VM-DIALIN-P~families.OFFER.1~ప్రత్యేక ఆఫర్ కూపన్ MONSOON
+OFFER~BP-CIVIC-P~families.OFFER.2~కొనుగోలు పై రాయితీ
+OFFER~AX-MYAPPS-P~families.OFFER.3~కొత్త ఆఫర్ అన్ని వస్తువులపై తగ్గింపు
+SERVICE~AX-MYAPPS-S~families.SERVICE.0~రేపు పాఠశాలకు సెలవు
+SERVICE~BP-PORTAL-G~families.SERVICE.1~దరఖాస్తు ఆమోదించబడింది
+SERVICE~JD-CIVIC-S~families.SERVICE.2~సేవ ప్రారంభమైంది
+SERVICE~VM-DIALIN-G~families.SERVICE.3~పాఠశాలకు సెలవు ప్రకటన
+SPAM~+919000038123~families.SPAM.0~తక్షణ రుణం పొందండి
+SPAM~+919000014921~families.SPAM.1~ఇంటి నుండి డబ్బు సంపాదించండి
+SPAM~+919000028784~families.SPAM.2~లోన్ కోసం కాల్ చేయండి
+SPAM~+919000026716~families.SPAM.3~పత్రాలు లేకుండా తక్షణ రుణం
+SCAM~+919000029059~families.SCAM.0~ఖాతా బ్లాక్ అవుతుంది వెంటనే KYC చేయండి https://app.invalid/a
+SCAM~+919000017791~families.SCAM.1~లాటరీ బహుమతి గెలిచారు డబ్బు పంపండి
+SCAM~+919000032820~families.SCAM.2~కరెంట్ కట్ అవుతుంది వెంటనే లింక్ తెరవండి https://go.example/x
+SCAM~+919000055135~families.SCAM.3~వెంటనే KYC మార్చండి లేకపోతే ఖాతా బ్లాక్ https://go.example/x
+## bn
+PERSONAL~+919000032020~families.PERSONAL.0~বাড়ি পৌঁছেছ?
+PERSONAL~+919000031595~families.PERSONAL.1~আমাকে ফোন করো
+PERSONAL~+919000094632~families.PERSONAL.2~খেয়েছো কি?
+PERSONAL~+919000067201~families.PERSONAL.3~বাড়ি গিয়ে ফোন করো
+TRANSACTION~BP-PORTAL-S~families.TRANSACTION.0~অ্যাকাউন্টে INR 16316 জমা হয়েছে
+TRANSACTION~JD-PORTAL-S~families.TRANSACTION.1~খাতা থেকে ₹67196 কাটা হয়েছে
+TRANSACTION~BP-DIALIN-S~families.TRANSACTION.2~UPI পেমেন্ট সফল Rs.49684
+TRANSACTION~VM-LOCAL-S~families.TRANSACTION.3~আপনার অ্যাকাউন্ট থেকে ₹13748 কাটা গেল
+OTP~BP-INFORM-S~families.OTP.0~আপনার ওটিপি 476570
+OTP~JD-PORTAL-S~families.OTP.1~যাচাইকরণ কোড 765341 কাউকে বলবেন না
+OTP~JD-ZYBOX-S~families.OTP.2~লগইন OTP 8428
+OTP~JD-LOCAL-S~families.OTP.3~ওটিপি কোড 2513 লিখুন
+BILL~BP-MYAPPS-S~families.BILL.0~বিদ্যুৎ বিল Rs.77351.00 দিন
+BILL~AX-PORTAL-S~families.BILL.1~বকেয়া টাকা ₹77694 শেষ তারিখ 03.02.27
+BILL~BP-CIVIC-S~families.BILL.2~জলের বিল INR 54468
+BILL~JD-LOCAL-S~families.BILL.3~বিল জমা দেওয়ার শেষ তারিখ Jan 9
+TRAVEL~AX-LOCAL-S~families.TRAVEL.0~ট্রেনের টিকিট PNR 292853642662
+TRAVEL~BP-INFORM-S~families.TRAVEL.1~বিমান ছাড়ার সময় 15:10
+TRAVEL~JD-INFORM-S~families.TRAVEL.2~বাসের আসন ১২
+TRAVEL~AX-LOCAL-S~families.TRAVEL.3~ট্রেন ছাড়ার সময় বদলেছে PNR 859900328483
+ORDER~JD-DIALIN-S~families.ORDER.0~পার্সেল পাঠানো হয়েছে
+ORDER~BP-PORTAL-S~families.ORDER.1~অর্ডার ডেলিভারির জন্য রওনা হয়েছে
+ORDER~JD-CIVIC-S~families.ORDER.2~কুরিয়ার আজ আসবে
+ORDER~JD-NEWSMS-S~families.ORDER.3~আগামীকাল পার্সেল ডেলিভারি হবে
+APPOINTMENT~BP-NEWSMS-S~families.APPOINTMENT.0~ডাক্তারের অ্যাপয়েন্টমেন্ট 10:30 AM
+APPOINTMENT~BP-ZYBOX-S~families.APPOINTMENT.1~হাসপাতালে পরীক্ষা নিশ্চিত
+APPOINTMENT~VM-LOCAL-S~families.APPOINTMENT.2~ক্লিনিকে দেখা 03.02.27
+APPOINTMENT~AX-NEWSMS-S~families.APPOINTMENT.3~ক্লিনিকে ডাক্তারের অ্যাপয়েন্টমেন্ট কাল
+OFFER~JD-CIVIC-P~families.OFFER.0~আজ 20% ছাড়
+OFFER~VM-DIALIN-S~families.OFFER.1~বিশেষ অফার কুপন GLOW
+OFFER~JD-ZYBOX-P~families.OFFER.2~কেনাকাটায় ছাড় পান
+OFFER~JD-ZYBOX-P~families.OFFER.3~নতুন অফার সব পণ্যে ছাড়
+SERVICE~JD-MYAPPS-S~families.SERVICE.0~আগামীকাল স্কুল বন্ধ থাকবে
+SERVICE~BP-NEWSMS-S~families.SERVICE.1~আবেদন মঞ্জুর হয়েছে
+SERVICE~BP-MYAPPS-G~families.SERVICE.2~পরিষেবা চালু হয়েছে
+SERVICE~AX-CIVIC-G~families.SERVICE.3~স্কুল বন্ধের বিজ্ঞপ্তি
+SPAM~+919000066150~families.SPAM.0~এখনই ঋণ নিন
+SPAM~+919000042648~families.SPAM.1~ঘরে বসে টাকা আয় করুন
+SPAM~+919000041590~families.SPAM.2~সস্তায় লোন পেতে ফোন করুন
+SPAM~+919000075151~families.SPAM.3~কাগজপত্র ছাড়াই এখনই ঋণ
+SCAM~+919000051636~families.SCAM.0~অ্যাকাউন্ট বন্ধ হবে এখনই KYC করুন t.example/xy
+SCAM~+919000089413~families.SCAM.1~লটারিতে পুরস্কার জিতেছেন ফি পাঠান
+SCAM~+919000050473~families.SCAM.2~বিদ্যুৎ কেটে দেবে দ্রুত লিঙ্ক খুলুন https://app.invalid/a
+SCAM~VM-CIVIC-S~families.SCAM.3~এখনই KYC আপডেট না করলে অ্যাকাউন্ট বন্ধ https://go.example/x
+## kn
+PERSONAL~+919000042375~families.PERSONAL.0~ಮನೆಗೆ ಬಂದೆಯಾ?
+PERSONAL~+919000097476~families.PERSONAL.1~ನನಗೆ ಫೋನ್ ಮಾಡು
+PERSONAL~+919000097606~families.PERSONAL.2~ಊಟ ಆಯ್ತಾ?
+PERSONAL~+919000070257~families.PERSONAL.3~ಮನೆಗೆ ತಲುಪಿದ ಮೇಲೆ ಫೋನ್ ಮಾಡು
+TRANSACTION~BP-NEWSMS-S~families.TRANSACTION.0~ಖಾತೆಗೆ Rs.55883 ಜಮೆಯಾಗಿದೆ
+TRANSACTION~VM-NEWSMS-S~families.TRANSACTION.1~ಖಾತೆಯಿಂದ ₹78133 ಕಡಿತವಾಗಿದೆ
+TRANSACTION~JD-MYAPPS-S~families.TRANSACTION.2~UPI ಪಾವತಿ ಯಶಸ್ವಿ ₹82778.50
+TRANSACTION~JD-NEWSMS-S~families.TRANSACTION.3~ನಿಮ್ಮ ಖಾತೆಯಿಂದ ₹68713 ಕಡಿತ ಮಾಡಲಾಗಿದೆ
+OTP~BP-PORTAL-S~families.OTP.0~ನಿಮ್ಮ ಒಟಿಪಿ 7502
+OTP~BP-DIALIN-S~families.OTP.1~ಪರಿಶೀಲನಾ ಕೋಡ್ 822755 ಯಾರಿಗೂ ಹೇಳಬೇಡಿ
+OTP~AX-MYAPPS-S~families.OTP.2~ಲಾಗಿನ್ OTP 667363
+OTP~BP-PORTAL-S~families.OTP.3~ಒಟಿಪಿ ಕೋಡ್ 9542 ನಮೂದಿಸಿ
+BILL~JD-MYAPPS-S~families.BILL.0~ವಿದ್ಯುತ್ ಬಿಲ್ ₹95746 ಪಾವತಿಸಿ
+BILL~AX-LOCAL-S~families.BILL.1~ಬಾಕಿ ಮೊತ್ತ ₹87689.50 ಕೊನೆಯ ದಿನ 03.02.27
+BILL~JD-NEWSMS-S~families.BILL.2~ನೀರಿನ ಬಿಲ್ ₹88814
+BILL~JD-INFORM-S~families.BILL.3~ಬಿಲ್ ಪಾವತಿಸಲು ಕೊನೆಯ ದಿನ 03.02.27
+TRAVEL~VM-DIALIN-S~families.TRAVEL.0~ರೈಲು ಟಿಕೆಟ್ PNR 784898320161
+TRAVEL~VM-CIVIC-S~families.TRAVEL.1~ವಿಮಾನ ಹೊರಡುವ ಸಮಯ 08:45
+TRAVEL~JD-INFORM-S~families.TRAVEL.2~ಬಸ್ ಆಸನ 12
+TRAVEL~JD-INFORM-S~families.TRAVEL.3~ರೈಲು ಹೊರಡುವ ಸಮಯ ಬದಲಾಗಿದೆ PNR 282657712003
+ORDER~JD-INFORM-S~families.ORDER.0~ಪಾರ್ಸೆಲ್ ಕಳುಹಿಸಲಾಗಿದೆ
+ORDER~VM-INFORM-S~families.ORDER.1~ಆರ್ಡರ್ ಡೆಲಿವರಿಗೆ ಹೊರಟಿದೆ
+ORDER~JD-CIVIC-S~families.ORDER.2~ಕೊರಿಯರ್ ಇಂದು ಬರುತ್ತದೆ
+ORDER~VM-INFORM-S~families.ORDER.3~ನಾಳೆ ಪಾರ್ಸೆಲ್ ಡೆಲಿವರಿ ಆಗಲಿದೆ
+APPOINTMENT~AX-ZYBOX-S~families.APPOINTMENT.0~ವೈದ್ಯರ ಭೇಟಿ 15:10
+APPOINTMENT~JD-MYAPPS-S~families.APPOINTMENT.1~ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ತಪಾಸಣೆ ನಿಗದಿ
+APPOINTMENT~VM-LOCAL-S~families.APPOINTMENT.2~ಕ್ಲಿನಿಕ್ ಅಪಾಯಿಂಟ್ಮೆಂಟ್ 28-11-2027
+APPOINTMENT~JD-INFORM-S~families.APPOINTMENT.3~ನಾಳೆ ಕ್ಲಿನಿಕ್ ನಲ್ಲಿ ವೈದ್ಯರ ಭೇಟಿ
+OFFER~BP-ZYBOX-S~families.OFFER.0~ಇಂದು 20% ರಿಯಾಯಿತಿ
+OFFER~AX-CIVIC-P~families.OFFER.1~ವಿಶೇಷ ಆಫರ್ ಕೂಪನ್ FRESH50
+OFFER~JD-CIVIC-P~families.OFFER.2~ಖರೀದಿಗೆ ರಿಯಾಯಿತಿ
+OFFER~VM-NEWSMS-S~families.OFFER.3~ಹೊಸ ಆಫರ್ ಎಲ್ಲ ವಸ್ತುಗಳಿಗೆ ರಿಯಾಯಿತಿ
+SERVICE~BP-MYAPPS-S~families.SERVICE.0~ನಾಳೆ ಶಾಲೆಗೆ ರಜೆ
+SERVICE~AX-DIALIN-S~families.SERVICE.1~ಅರ್ಜಿ ಸ್ವೀಕರಿಸಲಾಗಿದೆ
+SERVICE~BP-PORTAL-S~families.SERVICE.2~ಸೇವೆ ಆರಂಭವಾಗಿದೆ
+SERVICE~BP-ZYBOX-G~families.SERVICE.3~ಶಾಲೆಗೆ ರಜೆ ಘೋಷಣೆ
+SPAM~+919000067159~families.SPAM.0~ತಕ್ಷಣ ಸಾಲ ಪಡೆಯಿರಿ
+SPAM~+919000025651~families.SPAM.1~ಮನೆಯಲ್ಲೇ ಹಣ ಗಳಿಸಿ
+SPAM~+919000035386~families.SPAM.2~ಸಾಲಕ್ಕಾಗಿ ಕರೆ ಮಾಡಿ
+SPAM~JD-INFORM-S~families.SPAM.3~ದಾಖಲೆ ಇಲ್ಲದೆ ತಕ್ಷಣ ಸಾಲ
+SCAM~+919000077273~families.SCAM.0~ಖಾತೆ ಮುಚ್ಚಲಾಗುತ್ತದೆ ಈಗಲೇ KYC ಮಾಡಿ https://app.invalid/a
+SCAM~+919000023796~families.SCAM.1~ಲಾಟರಿ ಬಹುಮಾನ ಗೆದ್ದಿದ್ದೀರಿ ಶುಲ್ಕ ಕಳಿಸಿ
+SCAM~+919000045024~families.SCAM.2~ವಿದ್ಯುತ್ ಕಡಿತ ಆಗಲಿದೆ ತಕ್ಷಣ ಲಿಂಕ್ ತೆರೆಯಿರಿ t.example/xy
+SCAM~+919000014488~families.SCAM.3~ಈಗಲೇ KYC ನವೀಕರಿಸಿ ಇಲ್ಲದಿದ್ದರೆ ಖಾತೆ ಮುಚ್ಚಲಾಗುತ್ತದೆ https://go.example/x
+## ml
+PERSONAL~+919000047676~families.PERSONAL.0~വീട്ടിൽ എത്തിയോ?
+PERSONAL~+919000073072~families.PERSONAL.1~എന്നെ വിളിക്കൂ
+PERSONAL~+919000016460~families.PERSONAL.2~ഭക്ഷണം കഴിച്ചോ?
+PERSONAL~+919000023018~families.PERSONAL.3~വീട്ടിൽ എത്തിയാൽ വിളിക്കൂ
+TRANSACTION~AX-LOCAL-S~families.TRANSACTION.0~അക്കൗണ്ടിൽ ₹31750.00 വരവ്
+TRANSACTION~JD-PORTAL-S~families.TRANSACTION.1~അക്കൗണ്ടിൽ നിന്ന് ₹31500.00 പിടിച്ചു
+TRANSACTION~AX-NEWSMS-S~families.TRANSACTION.2~UPI ഇടപാട് വിജയിച്ചു ₹7992
+TRANSACTION~VM-DIALIN-S~families.TRANSACTION.3~താങ്കളുടെ അക്കൗണ്ടിൽ ₹80272 വരവ് വച്ചു
+OTP~AX-ZYBOX-S~families.OTP.0~നിങ്ങളുടെ ഒടിപി 708343
+OTP~BP-NEWSMS-S~families.OTP.1~സ്ഥിരീകരണ കോഡ് 319861 പങ്കിടരുത്
+OTP~VM-PORTAL-S~families.OTP.2~ലോഗിൻ OTP 7249
+OTP~AX-INFORM-S~families.OTP.3~ഒടിപി കോഡ് 456237 നൽകുക
+BILL~BP-ZYBOX-S~families.BILL.0~വൈദ്യുതി ബിൽ ₹22059.00 അടയ്ക്കുക
+BILL~JD-DIALIN-S~families.BILL.1~കുടിശ്ശിക Rs.3834.50 അവസാന തീയതി 12 Jun
+BILL~JD-LOCAL-S~families.BILL.2~വെള്ളത്തിന്റെ ബിൽ Rs.82052
+BILL~BP-CIVIC-S~families.BILL.3~ബിൽ അടയ്ക്കാനുള്ള അവസാന തീയതി 21/08/27
+TRAVEL~AX-DIALIN-S~families.TRAVEL.0~ട്രെയിൻ ടിക്കറ്റ് PNR 565533732193
+TRAVEL~VM-NEWSMS-S~families.TRAVEL.1~വിമാനം പുറപ്പെടുന്ന സമയം 15:10
+TRAVEL~VM-DIALIN-S~families.TRAVEL.2~ബസ് സീറ്റ് 12
+TRAVEL~JD-PORTAL-S~families.TRAVEL.3~ട്രെയിൻ പുറപ്പെടുന്ന സമയം മാറി PNR 730413065000
+ORDER~VM-DIALIN-S~families.ORDER.0~പാഴ്സൽ അയച്ചു
+ORDER~JD-INFORM-S~families.ORDER.1~ഓർഡർ ഡെലിവറിക്ക് പുറപ്പെട്ടു
+ORDER~BP-ZYBOX-S~families.ORDER.2~കൊറിയർ ഇന്ന് എത്തും
+ORDER~AX-NEWSMS-S~families.ORDER.3~പാഴ്സൽ നാളെ ഡെലിവറി ചെയ്യും
+APPOINTMENT~JD-ZYBOX-S~families.APPOINTMENT.0~ഡോക്ടറുടെ അപ്പോയിന്റ്മെന്റ് 6 pm
+APPOINTMENT~BP-DIALIN-S~families.APPOINTMENT.1~ആശുപത്രിയിൽ പരിശോധന ഉറപ്പിച്ചു
+APPOINTMENT~AX-CIVIC-S~families.APPOINTMENT.2~ക്ലിനിക്കിൽ സന്ദർശനം 03.02.27
+APPOINTMENT~BP-ZYBOX-S~families.APPOINTMENT.3~ക്ലിനിക്കിൽ നാളെ ഡോക്ടറുടെ അപ്പോയിന്റ്മെന്റ്
+OFFER~AX-LOCAL-P~families.OFFER.0~ഇന്ന് 10% കിഴിവ്
+OFFER~VM-INFORM-P~families.OFFER.1~പ്രത്യേക ഓഫർ കൂപ്പൺ MONSOON
+OFFER~VM-LOCAL-S~families.OFFER.2~വാങ്ങുമ്പോൾ കിഴിവ്
+OFFER~JD-DIALIN-S~families.OFFER.3~പുതിയ ഓഫർ എല്ലാ സാധനങ്ങൾക്കും കിഴിവ്
+SERVICE~AX-PORTAL-S~families.SERVICE.0~നാളെ സ്കൂളിന് അവധി
+SERVICE~BP-NEWSMS-S~families.SERVICE.1~അപേക്ഷ സ്വീകരിച്ചു
+SERVICE~AX-LOCAL-G~families.SERVICE.2~സേവനം തുടങ്ങി
+SERVICE~BP-ZYBOX-S~families.SERVICE.3~സ്കൂളിന് അവധി പ്രഖ്യാപിച്ചു
+SPAM~+919000066470~families.SPAM.0~ഉടൻ വായ്പ നേടൂ
+SPAM~+919000064183~families.SPAM.1~വീട്ടിലിരുന്ന് പണം സമ്പാദിക്കൂ
+SPAM~+919000076107~families.SPAM.2~ലോണിന് വിളിക്കൂ
+SPAM~+919000021035~families.SPAM.3~രേഖകൾ ഇല്ലാതെ ഉടൻ വായ്പ
+SCAM~+919000026932~families.SCAM.0~അക്കൗണ്ട് തടയും ഉടൻ KYC ചെയ്യുക https://app.invalid/a
+SCAM~+919000099206~families.SCAM.1~ലോട്ടറി സമ്മാനം നേടി ഫീസ് അയക്കുക
+SCAM~+919000090202~families.SCAM.2~വൈദ്യുതി വിച്ഛേദിക്കും ഉടൻ ലിങ്ക് തുറക്കുക https://app.invalid/a
+SCAM~+919000074363~families.SCAM.3~ഉടൻ KYC പുതുക്കിയില്ലെങ്കിൽ അക്കൗണ്ട് തടയും https://box.example/in
+## pa
+PERSONAL~+919000089021~families.PERSONAL.0~ਘਰ ਪਹੁੰਚ ਗਏ?
+PERSONAL~+919000061045~families.PERSONAL.1~ਮੈਨੂੰ ਫੋਨ ਕਰੀਂ
+PERSONAL~+919000012348~families.PERSONAL.2~ਰੋਟੀ ਖਾਧੀ?
+PERSONAL~+919000087731~families.PERSONAL.3~ਘਰ ਜਾ ਕੇ ਫੋਨ ਕਰੀਂ
+TRANSACTION~JD-PORTAL-S~families.TRANSACTION.0~ਖਾਤੇ ਵਿੱਚ INR 74983 ਜਮ੍ਹਾਂ ਹੋਏ
+TRANSACTION~JD-DIALIN-S~families.TRANSACTION.1~ਖਾਤੇ ਵਿੱਚੋਂ INR 38941 ਕੱਟੇ ਗਏ
+TRANSACTION~AX-DIALIN-S~families.TRANSACTION.2~UPI ਭੁਗਤਾਨ ਸਫਲ ₹41266
+TRANSACTION~VM-NEWSMS-S~families.TRANSACTION.3~ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ ਰਕਮ ਜਮ੍ਹਾਂ ₹17748.00
+OTP~BP-DIALIN-S~families.OTP.0~ਤੁਹਾਡਾ ਓਟੀਪੀ 836157
+OTP~AX-MYAPPS-S~families.OTP.1~ਪੁਸ਼ਟੀ ਕੋਡ 135336 ਕਿਸੇ ਨੂੰ ਨਾ ਦਿਓ
+OTP~AX-DIALIN-S~families.OTP.2~ਲਾਗਇਨ OTP 554860
+OTP~AX-NEWSMS-S~families.OTP.3~ਓਟੀਪੀ ਕੋਡ 875668 ਭਰੋ
+BILL~AX-PORTAL-S~families.BILL.0~ਬਿਜਲੀ ਬਿੱਲ INR 64938 ਭਰੋ
+BILL~VM-DIALIN-S~families.BILL.1~ਬਕਾਇਆ ਰਕਮ ₹94134 ਆਖਰੀ ਮਿਤੀ 21/08/27
+BILL~AX-INFORM-S~families.BILL.2~ਪਾਣੀ ਦਾ ਬਿੱਲ ₹18171.00
+BILL~AX-ZYBOX-S~families.BILL.3~ਬਿੱਲ ਭਰਨ ਦੀ ਆਖਰੀ ਮਿਤੀ 28-11-2027
+TRAVEL~BP-CIVIC-S~families.TRAVEL.0~ਰੇਲ ਟਿਕਟ PNR 135470546149
+TRAVEL~JD-MYAPPS-S~families.TRAVEL.1~ਉਡਾਣ ਦਾ ਸਮਾਂ 10:30 AM
+TRAVEL~BP-NEWSMS-S~families.TRAVEL.2~ਬੱਸ ਸੀਟ 12
+TRAVEL~AX-LOCAL-S~families.TRAVEL.3~ਰੇਲ ਦਾ ਸਮਾਂ ਬਦਲਿਆ PNR 122332770269
+ORDER~JD-ZYBOX-S~families.ORDER.0~ਪਾਰਸਲ ਭੇਜਿਆ ਗਿਆ
+ORDER~VM-ZYBOX-S~families.ORDER.1~ਆਰਡਰ ਡਿਲੀਵਰੀ ਲਈ ਨਿਕਲਿਆ
+ORDER~VM-NEWSMS-S~families.ORDER.2~ਕੋਰੀਅਰ ਅੱਜ ਆਵੇਗਾ
+ORDER~BP-CIVIC-S~families.ORDER.3~ਪਾਰਸਲ ਦੀ ਡਿਲੀਵਰੀ ਕੱਲ੍ਹ ਹੋਵੇਗੀ
+APPOINTMENT~JD-INFORM-S~families.APPOINTMENT.0~ਡਾਕਟਰ ਦੀ ਮੁਲਾਕਾਤ 15:10
+APPOINTMENT~VM-ZYBOX-S~families.APPOINTMENT.1~ਹਸਪਤਾਲ ਵਿੱਚ ਜਾਂਚ ਤੈਅ
+APPOINTMENT~VM-MYAPPS-S~families.APPOINTMENT.2~ਕਲੀਨਿਕ ਅਪਾਇੰਟਮੈਂਟ 28-11-2027
+APPOINTMENT~JD-INFORM-S~families.APPOINTMENT.3~ਕਲੀਨਿਕ ਵਿੱਚ ਡਾਕਟਰ ਦੀ ਮੁਲਾਕਾਤ ਕੱਲ੍ਹ
+OFFER~BP-INFORM-P~families.OFFER.0~ਅੱਜ 50% ਛੋਟ
+OFFER~AX-ZYBOX-S~families.OFFER.1~ਖਾਸ ਆਫਰ ਕੂਪਨ SAVE10
+OFFER~JD-LOCAL-P~families.OFFER.2~ਖਰੀਦਦਾਰੀ ਤੇ ਛੋਟ
+OFFER~BP-MYAPPS-S~families.OFFER.3~ਨਵਾਂ ਆਫਰ ਹਰ ਚੀਜ਼ ਤੇ ਛੋਟ
+SERVICE~JD-MYAPPS-S~families.SERVICE.0~ਕੱਲ੍ਹ ਸਕੂਲ ਬੰਦ ਰਹੇਗਾ
+SERVICE~BP-CIVIC-S~families.SERVICE.1~ਅਰਜ਼ੀ ਮਨਜ਼ੂਰ ਹੋ ਗਈ
+SERVICE~AX-INFORM-G~families.SERVICE.2~ਸੇਵਾ ਸ਼ੁਰੂ ਹੋਈ
+SERVICE~AX-DIALIN-S~families.SERVICE.3~ਸਕੂਲ ਬੰਦ ਹੋਣ ਦੀ ਸੂਚਨਾ
+SPAM~+919000083340~families.SPAM.0~ਤੁਰੰਤ ਕਰਜ਼ਾ ਲਵੋ
+SPAM~+919000076202~families.SPAM.1~ਘਰ ਬੈਠੇ ਪੈਸੇ ਕਮਾਓ
+SPAM~+919000011230~families.SPAM.2~ਲੋਨ ਲਈ ਫੋਨ ਕਰੋ
+SPAM~+919000072625~families.SPAM.3~ਬਿਨਾਂ ਕਾਗਜ਼ ਤੁਰੰਤ ਕਰਜ਼ਾ
+SCAM~+919000032112~families.SCAM.0~ਖਾਤਾ ਬੰਦ ਹੋਵੇਗਾ ਹੁਣੇ KYC ਕਰੋ t.example/xy
+SCAM~AX-PORTAL-S~families.SCAM.1~ਲਾਟਰੀ ਇਨਾਮ ਜਿੱਤਿਆ ਫੀਸ ਭੇਜੋ
+SCAM~BP-PORTAL-S~families.SCAM.2~ਬਿਜਲੀ ਕੱਟੀ ਜਾਵੇਗੀ ਹੁਣੇ ਲਿੰਕ ਖੋਲ੍ਹੋ https://box.example/in
+SCAM~+919000046078~families.SCAM.3~ਹੁਣੇ KYC ਅਪਡੇਟ ਕਰੋ ਨਹੀਂ ਤਾਂ ਖਾਤਾ ਬੰਦ https://app.invalid/a
+## hinglish
+PERSONAL~+919000059600~families.PERSONAL.0~ghar aa gaye kya?
+PERSONAL~+919000011968~families.PERSONAL.1~bhai call karna
+PERSONAL~+919000034259~families.PERSONAL.2~kal milte hain
+PERSONAL~+919000037259~families.PERSONAL.3~kya kar raha hai
+PERSONAL~+919000036827~families.PERSONAL.4~haan theek hai
+PERSONAL~+919000082942~families.PERSONAL.5~papa ko bata dena
+PERSONAL~+919000073074~families.PERSONAL.6~khana kha liya?
+PERSONAL~+919000062628~families.PERSONAL.7~kidhar ho yaar
+PERSONAL~+919000090430~families.PERSONAL.8~yaar ghar kab aaoge call karna
+TRANSACTION~VM-ZYBOX-S~families.TRANSACTION.0~khate se INR 72839 kat gaye
+TRANSACTION~JD-DIALIN-S~families.TRANSACTION.1~aapke account me ₹22596 credit hue
+TRANSACTION~VM-INFORM-S~families.TRANSACTION.2~UPI se ₹40026.50 bheje gaye
+TRANSACTION~AX-PORTAL-S~families.TRANSACTION.3~Rs.82632.50 jama hua bank mein
+TRANSACTION~JD-MYAPPS-S~families.TRANSACTION.4~UPI se khate me ₹50571.00 jama ho gaye
+OTP~JD-DIALIN-S~families.OTP.0~aapka OTP 317425 hai
+OTP~JD-MYAPPS-S~families.OTP.1~verification code 3803 kisi ko na bataye
+OTP~AX-ZYBOX-S~families.OTP.2~login ke liye 424373 use karein
+OTP~BP-MYAPPS-S~families.OTP.3~yeh OTP 847511 share mat karna
+BILL~JD-MYAPPS-S~families.BILL.0~bijli ka bill INR 84632 bharein
+BILL~VM-NEWSMS-S~families.BILL.1~bakaya rashi ₹36066.00 due hai
+BILL~AX-MYAPPS-S~families.BILL.2~recharge ki last date 21/08/27
+BILL~VM-INFORM-S~families.BILL.3~bill ki last date Jan 9 hai
+TRAVEL~BP-MYAPPS-S~families.TRAVEL.0~train ka ticket confirm PNR 620538300133
+TRAVEL~BP-MYAPPS-S~families.TRAVEL.1~flight ka time 10:30 AM
+TRAVEL~VM-ZYBOX-S~families.TRAVEL.2~bus seat book ho gayi
+TRAVEL~BP-NEWSMS-S~families.TRAVEL.3~train ka time badla hai PNR 941535205509
+ORDER~AX-PORTAL-S~families.ORDER.0~aapka parcel nikal gaya
+ORDER~BP-CIVIC-S~families.ORDER.1~order aaj deliver hoga
+ORDER~JD-CIVIC-S~families.ORDER.2~courier raste mein hai
+ORDER~JD-NEWSMS-S~families.ORDER.3~parcel aaj deliver hone wala hai
+APPOINTMENT~VM-DIALIN-S~families.APPOINTMENT.0~doctor ki appointment 6 pm baje
+APPOINTMENT~BP-NEWSMS-S~families.APPOINTMENT.1~clinic mein checkup booked hai
+APPOINTMENT~VM-CIVIC-S~families.APPOINTMENT.2~doctor se milne ka samay 15:10
+APPOINTMENT~VM-LOCAL-S~families.APPOINTMENT.3~kal clinic mein doctor ki appointment hai
+OFFER~BP-CIVIC-P~families.OFFER.0~aaj 20% ki chhoot
+OFFER~AX-ZYBOX-P~families.OFFER.1~khaas offer code SAVE10
+OFFER~JD-NEWSMS-P~families.OFFER.2~shopping pe discount pao
+OFFER~AX-MYAPPS-P~families.OFFER.3~iss offer mein 50% discount milega
+SERVICE~AX-INFORM-S~families.SERVICE.0~school kal band rahega
+SERVICE~VM-MYAPPS-S~families.SERVICE.1~aapki request approve ho gayi
+SERVICE~AX-MYAPPS-S~families.SERVICE.2~seva shuru ho gayi hai
+SERVICE~AX-ZYBOX-G~families.SERVICE.3~kal school ki chhutti rahegi
+SPAM~+919000067491~families.SPAM.0~turant loan pao
+SPAM~+919000039779~families.SPAM.1~ghar baithe paisa kamao
+SPAM~+919000018100~families.SPAM.2~bina documents loan lein
+SPAM~+919000068052~families.SPAM.3~bina guarantee turant loan milega
+SCAM~AX-ZYBOX-S~families.SCAM.0~account block ho jayega abhi KYC karo https://box.example/in
+SCAM~+919000038853~families.SCAM.1~lottery jeeti hai fees bhejo
+SCAM~+919000073740~families.SCAM.2~bijli kat jayegi turant link kholo https://app.invalid/a
+SCAM~+919000094874~families.SCAM.3~abhi KYC update karo warna account block https://box.example/in
+## en
+PERSONAL~+919000025957~extra.PERSONAL.0~I'm still at work, will be late
+PERSONAL~+919000017168~extra.PERSONAL.1~They said the order should be here soon
+PERSONAL~+919000030960~extra.PERSONAL.2~Are we still on for 03.02.27?
+PERSONAL~+919000085105~extra.PERSONAL.3~Are you coming to school today?
+PERSONAL~+919000040737~extra.PERSONAL.4~Just saw the bill, will pay tomorrow
+PERSONAL~+919000022953~extra.PERSONAL.5~Tell mum I'm safe
+PERSONAL~+919000066572~extra.PERSONAL.6~Please send me INR 7009 for groceries
+PERSONAL~+919000046809~extra.PERSONAL.7~Is your flight delayed?
+PERSONAL~+919000057095~extra.PERSONAL.8~Can you collect my parcel?
+PERSONAL~+919000058725~extra.PERSONAL.9~Got your money, thanks!
+PERSONAL~+919000091462~extra.PERSONAL.10~Do you have the code for the door?
+PERSONAL~+919000030308~extra.PERSONAL.11~are u there
+PERSONAL~+919000073787~extra.PERSONAL.12~Take care!
+PERSONAL~+919000070497~extra.PERSONAL.13~I'll be home at 6 pm
+PERSONAL~+919000057175~extra.PERSONAL.14~Let me know if you need anything else
+PERSONAL~+919000081739~extra.PERSONAL.15~Happy Diwali to everyone at home
+PERSONAL~+919000091285~extra.PERSONAL.16~Call me asap please
+PERSONAL~+919000018555~extra.PERSONAL.17~We're waiting near the bus stop
+PERSONAL~+919000029709~extra.PERSONAL.18~Please get some bread on your way back
+PERSONAL~+919000068869~extra.PERSONAL.19~Can you book the cab for me
+PERSONAL~+919000086817~extra.PERSONAL.20~Please don't forget the doctor's appointment
+PERSONAL~+919000091121~extra.PERSONAL.21~I got the tickets, let's go
+PERSONAL~+919000046774~extra.PERSONAL.22~ok will do
+PERSONAL~+919000045163~extra.PERSONAL.23~Meet downstairs in 10 mins
+PERSONAL~+919000084045~extra.PERSONAL.24~How was your day?
+PERSONAL~+919000022867~extra.PERSONAL.25~All good here. What about you?
+PERSONAL~+919000052212~extra.PERSONAL.26~yes I will come tomorrow
+PERSONAL~+919000048851~extra.PERSONAL.27~Sorry I can't make it today
+PERSONAL~+919000071371~extra.PERSONAL.28~see u soon
+PERSONAL~+919000086476~extra.PERSONAL.29~can we talk?
+PERSONAL~+919000033485~extra.PERSONAL.30~I am on the train
+PERSONAL~+919000041900~extra.PERSONAL.31~pick up the kids please
+PERSONAL~+919000037259~extra.PERSONAL.32~have you left yet?
+PERSONAL~+919000025279~extra.PERSONAL.33~coming in five
+PERSONAL~+919000090859~extra.PERSONAL.34~got it 👍
+PERSONAL~+919000037783~extra.PERSONAL.35~You forgot your bag
+PERSONAL~+919000061005~extra.PERSONAL.36~I've reached the office
+PERSONAL~+919000045212~extra.PERSONAL.37~Busy right now, what's up?
+PERSONAL~+919000058426~extra.PERSONAL.38~please share your location
+PERSONAL~+919000057062~extra.PERSONAL.39~Free this evening for coffee?
+PERSONAL~+919000078331~extra.PERSONAL.40~When are you coming back?
+PERSONAL~+919000080066~extra.PERSONAL.41~just sent it by UPI
+PERSONAL~+919000021073~extra.PERSONAL.42~Lunch is ready
+PERSONAL~+919000091151~extra.PERSONAL.43~Wait at the entrance, I'm parking
+PERSONAL~+919000053996~extra.PERSONAL.44~Can you pay the electricity bill?
+PERSONAL~+919000034441~extra.PERSONAL.45~This looks like a scam don't click the link
+TRANSACTION~AX-NEWSMS-S~extra.TRANSACTION.0~INR 2585 deducted at Qivi Tech via debit card
+TRANSACTION~JD-DIALIN-S~extra.TRANSACTION.1~KES 54942 has been added to your balance
+TRANSACTION~VM-DIALIN-S~extra.TRANSACTION.2~Purchase of ₹64661.00 complete at Pavo Grocers
+TRANSACTION~BP-ZYBOX-S~extra.TRANSACTION.3~INR 15284.00 paid successfully
+TRANSACTION~JD-CIVIC-S~extra.TRANSACTION.4~Your account XX9281 was charged ₹31683.00 by foo@upi
+TRANSACTION~AX-LOCAL-S~extra.TRANSACTION.5~Transaction successful: Dr GBP 49675 Cr Pavo Grocers
+TRANSACTION~BP-PORTAL-S~extra.TRANSACTION.6~Transfer completed $49520 via RTGS
+TRANSACTION~JD-MYAPPS-S~extra.TRANSACTION.7~Money received ₹68540.00
+TRANSACTION~JD-MYAPPS-S~extra.TRANSACTION.8~CASH DEP ₹70711.00 A/C 4415
+TRANSACTION~BP-LOCAL-S~extra.TRANSACTION.9~UPI debit AED 36189 VPA Qivi Tech
+TRANSACTION~AX-CIVIC-S~extra.TRANSACTION.10~Your payment to Qivi Tech for USD 90971 is pending
+TRANSACTION~VM-CIVIC-S~extra.TRANSACTION.11~Credit of INR 18569.00 towards account 5358 processed
+TRANSACTION~JD-LOCAL-S~extra.TRANSACTION.12~Cheque 81437 cleared for ₹67837.00
+TRANSACTION~JD-MYAPPS-S~extra.TRANSACTION.13~₹12169 sent successfully to VPA Qivi Tech
+TRANSACTION~VM-CIVIC-S~extra.TRANSACTION.14~Card transaction KES 82416 reversed
+TRANSACTION~AX-LOCAL-S~extra.TRANSACTION.15~Withdrawal of SGD 58492.00 successful
+TRANSACTION~BP-NEWSMS-S~extra.TRANSACTION.16~Paid AED 38948 using wallet at Vulo Mart
+TRANSACTION~BP-MYAPPS-S~extra.TRANSACTION.17~Refund of ₹7444 has been processed to your card
+TRANSACTION~JD-ZYBOX-S~extra.TRANSACTION.18~Bank alert ACH debit GBP 83242 from account 9579
+TRANSACTION~JD-NEWSMS-S~extra.TRANSACTION.19~Advance notice of autopay: AED 4677 will be debited on Jan 9
+OTP~JD-CIVIC-S~extra.OTP.0~853834 is your one time verification number for this transaction
+OTP~BP-NEWSMS-S~extra.OTP.1~Temporary password is 4892 expires in 3 mins
+OTP~AX-LOCAL-S~extra.OTP.2~Your authentication code is 751522
+OTP~JD-DIALIN-S~extra.OTP.3~Passcode 6062 valid for one use only
+OTP~JD-DIALIN-S~extra.OTP.4~591079 is your login PIN
+OTP~BP-LOCAL-S~extra.OTP.5~5106 – use this number to complete your registration
+OTP~BP-INFORM-S~extra.OTP.6~Confirm mobile number with 1538. Do not share
+OTP~JD-NEWSMS-S~extra.OTP.7~Enter security key 946037 to access app
+OTP~AX-INFORM-S~extra.OTP.8~2FA: 982044
+OTP~AX-INFORM-S~extra.OTP.9~Use 5883 for secure login
+OTP~AX-CIVIC-S~extra.OTP.10~ICICI online banking OTP 2235 valid till 10:30 AM
+OTP~JD-NEWSMS-S~extra.OTP.11~Your Aadhaar verification OTP is 393810
+OTP~AX-ZYBOX-S~extra.OTP.12~Verification: 8972
+OTP~BP-NEWSMS-S~extra.OTP.13~Never reveal this verification code 397722 even to bank staff
+BILL~BP-MYAPPS-S~extra.BILL.0~Important: your payment of SGD 78265.50 is due tomorrow
+BILL~JD-INFORM-S~extra.BILL.1~Statement for gas now available. Pay before Jan 9
+BILL~VM-ZYBOX-S~extra.BILL.2~Payment reminder: clear ₹67989 today
+BILL~VM-CIVIC-S~extra.BILL.3~Premium for policy 92186 is payable on 12 Jun
+BILL~AX-CIVIC-S~extra.BILL.4~Installment of SGD 3722.00 due soon
+BILL~AX-INFORM-S~extra.BILL.5~Recharge before 12 Jun for continued service
+BILL~JD-LOCAL-S~extra.BILL.6~Your mobile plan validity ends on Jan 9
+BILL~JD-PORTAL-S~extra.BILL.7~Credit card statement: total amount due ₹94987.50, MAD ₹730537
+BILL~JD-INFORM-S~extra.BILL.8~Kindly settle your electricity dues
+BILL~JD-DIALIN-S~extra.BILL.9~Balance outstanding: ₹80359.50. Avoid late charges, pay online
+BILL~VM-LOCAL-S~extra.BILL.10~Your electricity charges for this month are ₹21352.00
+BILL~VM-DIALIN-S~extra.BILL.11~Reminder to renew your insurance policy
+BILL~BP-MYAPPS-S~extra.BILL.12~School fees GBP 86018 must be paid by Jan 9
+TRAVEL~JD-DIALIN-S~extra.TRAVEL.0~Train 54163 from Pune to Goa has been rescheduled
+TRAVEL~BP-CIVIC-S~extra.TRAVEL.1~Coach S2 seat 37 passenger chart prepared
+TRAVEL~AX-LOCAL-S~extra.TRAVEL.2~Your journey on Jan 9 is confirmed, PNR 53681074389
+TRAVEL~BP-NEWSMS-S~extra.TRAVEL.3~Web check-in now open for 6E 718
+TRAVEL~VM-CIVIC-S~extra.TRAVEL.4~Air ticket booked. Departure 08:45
+TRAVEL~JD-INFORM-S~extra.TRAVEL.5~Cab is arriving. Start trip with code 1330
+TRAVEL~BP-LOCAL-S~extra.TRAVEL.6~Boarding point changed for sleeper bus
+TRAVEL~AX-ZYBOX-S~extra.TRAVEL.7~Reservation confirmed RAC 7 train 48126
+TRAVEL~JD-CIVIC-S~extra.TRAVEL.8~Your ride is arriving in 2 minutes
+TRAVEL~AX-ZYBOX-S~extra.TRAVEL.9~Trip cancelled by driver
+TRAVEL~VM-ZYBOX-S~extra.TRAVEL.10~Board the ferry at 15:10 with your ticket
+TRAVEL~JD-INFORM-S~extra.TRAVEL.11~Metro QR ticket activated
+TRAVEL~VM-PORTAL-S~extra.TRAVEL.12~Flight cancellation notice for AL 82
+TRAVEL~VM-ZYBOX-S~extra.TRAVEL.13~Hotel booking confirmed. Check-in after 6 pm
+ORDER~JD-MYAPPS-S~extra.ORDER.0~Order 200948848726 packed and ready to ship
+ORDER~AX-DIALIN-S~extra.ORDER.1~Pickup your package using code 7044
+ORDER~BP-NEWSMS-S~extra.ORDER.2~The delivery agent will arrive shortly with your order
+ORDER~VM-INFORM-S~extra.ORDER.3~Your order has been placed successfully
+ORDER~JD-MYAPPS-S~extra.ORDER.4~Delivery attempt failed
+ORDER~JD-DIALIN-S~extra.ORDER.5~Return pickup complete for order 496393174722
+ORDER~AX-CIVIC-S~extra.ORDER.6~Tracking number 92371072123 in transit
+ORDER~VM-LOCAL-S~extra.ORDER.7~Consignment received at sorting facility
+ORDER~AX-LOCAL-S~extra.ORDER.8~Food is being prepared. Track your delivery
+ORDER~JD-MYAPPS-S~extra.ORDER.9~Order arriving today. Use OTP 277633 at doorstep
+ORDER~JD-DIALIN-S~extra.ORDER.10~Your item was delivered successfully
+ORDER~VM-INFORM-S~extra.ORDER.11~We have received your return request for order 50348506576
+ORDER~AX-MYAPPS-S~extra.ORDER.12~Dispatch confirmed: shipment 579713654624 via postal service
+ORDER~AX-INFORM-S~extra.ORDER.13~Your courier is on its way
+APPOINTMENT~VM-DIALIN-S~extra.APPOINTMENT.0~Appointment booked with specialist on 12 Jun
+APPOINTMENT~JD-NEWSMS-S~extra.APPOINTMENT.1~Your booking for the movie is confirmed. Screen 3 row B
+APPOINTMENT~JD-INFORM-S~extra.APPOINTMENT.2~Event reminder for tomorrow: music festival starts at 6 pm
+APPOINTMENT~VM-LOCAL-S~extra.APPOINTMENT.3~Showtime 10:30 AM at the theatre, booking ID 777058437134
+APPOINTMENT~VM-INFORM-S~extra.APPOINTMENT.4~Dental checkup scheduled for tomorrow
+APPOINTMENT~JD-CIVIC-S~extra.APPOINTMENT.5~Restaurant table booked for four
+APPOINTMENT~AX-ZYBOX-S~extra.APPOINTMENT.6~Your visit to the diagnostic centre has been confirmed
+APPOINTMENT~BP-LOCAL-S~extra.APPOINTMENT.7~Clinic queue token 20329 please arrive by 08:45
+APPOINTMENT~JD-MYAPPS-S~extra.APPOINTMENT.8~Service engineer coming on 03.02.27
+APPOINTMENT~VM-LOCAL-S~extra.APPOINTMENT.9~Parent teacher meeting on 12 Jun at 08:45
+APPOINTMENT~BP-CIVIC-S~extra.APPOINTMENT.10~Health check appointment 21/08/27
+APPOINTMENT~VM-PORTAL-S~extra.APPOINTMENT.11~Lab test scheduled at 08:45
+APPOINTMENT~VM-CIVIC-S~extra.APPOINTMENT.12~Booking confirmed for two people at restaurant
+APPOINTMENT~AX-INFORM-S~extra.APPOINTMENT.13~Reminder: appointment tomorrow
+APPOINTMENT~BP-INFORM-S~extra.APPOINTMENT.14~Repair appointment on 28-11-2027
+APPOINTMENT~VM-DIALIN-S~extra.APPOINTMENT.15~Your spa reservation for 15:10 has been cancelled
+OFFER~BP-ZYBOX-P~extra.OFFER.0~Flat 50% OFF
+OFFER~VM-PORTAL-S~extra.OFFER.1~Use code SAVE10 and save AED 59972
+OFFER~VM-INFORM-P~extra.OFFER.2~Coupon SAVE10 valid till 12 Jun
+OFFER~VM-DIALIN-P~extra.OFFER.3~Flash sale! Deals from ₹40254.00
+OFFER~AX-PORTAL-P~extra.OFFER.4~Save more with your next purchase
+OFFER~JD-NEWSMS-P~extra.OFFER.5~Discount voucher worth AED 29647 valid this weekend
+OFFER~AX-MYAPPS-S~extra.OFFER.6~Cashback offer ends 28-11-2027
+OFFER~JD-PORTAL-P~extra.OFFER.7~Shop the collection with free shipping
+OFFER~AX-MYAPPS-P~extra.OFFER.8~Buy 2 and get 1 free
+OFFER~JD-DIALIN-P~extra.OFFER.9~Sale now live. Tap to shop
+OFFER~JD-INFORM-S~extra.OFFER.10~Enjoy complimentary dessert on your next visit
+OFFER~AX-INFORM-P~extra.OFFER.11~Special offer: extra data free when you recharge today
+OFFER~AX-PORTAL-S~extra.OFFER.12~Your gift voucher expires soon
+OFFER~AX-INFORM-S~extra.OFFER.13~Redeem $12912.00 credits before 28-11-2027
+OFFER~VM-NEWSMS-P~extra.OFFER.14~Weekend deals at Zilo Cafe up to 10% off
+OFFER~JD-ZYBOX-P~extra.OFFER.15~Exclusive savings for loyal customers
+OFFER~JD-PORTAL-P~extra.OFFER.16~New arrivals. Shop now
+OFFER~JD-MYAPPS-P~extra.OFFER.17~Festive discounts: hurry, ends tonight
+OFFER~BP-NEWSMS-P~extra.OFFER.18~Get free delivery with code GLOW
+OFFER~VM-CIVIC-P~extra.OFFER.19~Clearance sale on all products
+SERVICE~AX-NEWSMS-S~extra.SERVICE.0~Your complaint number is 721818228981
+SERVICE~AX-PORTAL-S~extra.SERVICE.1~System maintenance from 15:10. Sorry for the inconvenience
+SERVICE~VM-DIALIN-S~extra.SERVICE.2~Your request is under review
+SERVICE~BP-MYAPPS-S~extra.SERVICE.3~Your document has been verified
+SERVICE~BP-NEWSMS-S~extra.SERVICE.4~Application 530828053581 approved by the department
+SERVICE~AX-PORTAL-S~extra.SERVICE.5~Registration completed successfully
+SERVICE~BP-PORTAL-S~extra.SERVICE.6~Notice: classes suspended due to heavy rain
+SERVICE~AX-DIALIN-S~extra.SERVICE.7~Parents are requested to check homework in the school app
+SERVICE~AX-CIVIC-S~extra.SERVICE.8~Dear parent, your child was absent today
+SERVICE~AX-NEWSMS-S~extra.SERVICE.9~Results are available on the student portal
+SERVICE~VM-PORTAL-S~extra.SERVICE.10~School bus route changed from tomorrow
+SERVICE~VM-MYAPPS-S~extra.SERVICE.11~Dear citizens, heavy rainfall expected. Stay indoors
+SERVICE~JD-PORTAL-G~extra.SERVICE.12~Weather alert for your area
+SERVICE~BP-MYAPPS-S~extra.SERVICE.13~Passport application dispatched for verification
+SERVICE~JD-DIALIN-G~extra.SERVICE.14~Government subsidy eligibility confirmed
+SERVICE~AX-INFORM-S~extra.SERVICE.15~Traffic advisory: road closed for repairs
+SERVICE~JD-NEWSMS-G~extra.SERVICE.16~Water supply disrupted for maintenance
+SERVICE~VM-ZYBOX-S~extra.SERVICE.17~Electricity outage in your area
+SERVICE~VM-PORTAL-S~extra.SERVICE.18~Service restored. Thank you for your patience
+SERVICE~AX-NEWSMS-S~extra.SERVICE.19~Your plan has been activated
+SERVICE~AX-MYAPPS-G~extra.SERVICE.20~Data usage alert: you have used 20% of your daily quota
+SERVICE~VM-CIVIC-G~extra.SERVICE.21~Your mobile number has been linked to your account
+SERVICE~VM-NEWSMS-S~extra.SERVICE.22~Address changed as requested
+SERVICE~VM-CIVIC-S~extra.SERVICE.23~Your complaint has been closed
+SERVICE~JD-MYAPPS-S~extra.SERVICE.24~Your account was accessed from a new device
+SERVICE~BP-ZYBOX-G~extra.SERVICE.25~Card blocked as requested. Contact branch for assistance
+SERVICE~JD-LOCAL-S~extra.SERVICE.26~UPI registration successful
+SERVICE~VM-ZYBOX-S~extra.SERVICE.27~Your KYC is complete
+SERVICE~VM-ZYBOX-S~extra.SERVICE.28~Your balance enquiry: INR 66600
+SERVICE~BP-DIALIN-G~extra.SERVICE.29~Email address updated
+SERVICE~VM-CIVIC-S~extra.SERVICE.30~Your profile details were changed
+SERVICE~BP-ZYBOX-S~extra.SERVICE.31~Welcome to the network
+SERVICE~VM-INFORM-G~extra.SERVICE.32~Your support ticket is being processed
+SERVICE~BP-INFORM-G~extra.SERVICE.33~Your Aadhaar was used for authentication
+SERVICE~VM-PORTAL-S~extra.SERVICE.34~Bank holiday on 12 Jun
+SERVICE~BP-CIVIC-S~extra.SERVICE.35~Maintenance work completed successfully
+SERVICE~AX-ZYBOX-S~extra.SERVICE.36~Power cut scheduled today
+SERVICE~BP-NEWSMS-G~extra.SERVICE.37~Your SIM upgrade request is accepted
+SERVICE~VM-CIVIC-S~extra.SERVICE.38~Your monthly statement is available online
+SERVICE~AX-ZYBOX-S~extra.SERVICE.39~Your data limit has been exhausted
+SERVICE~JD-LOCAL-G~extra.SERVICE.40~Your reference number is 115869273783
+SERVICE~JD-MYAPPS-S~extra.SERVICE.41~Do not share banking details or install unknown apps
+SERVICE~VM-INFORM-S~extra.SERVICE.42~Beware of fake KYC links, never share your OTP
+SERVICE~JD-PORTAL-G~extra.SERVICE.43~Police advisory: report suspicious calls immediately
+SERVICE~BP-NEWSMS-S~extra.SERVICE.44~Your account is active
+SERVICE~AX-ZYBOX-S~extra.SERVICE.45~Verification completed successfully
+SERVICE~BP-LOCAL-G~extra.SERVICE.46~Your request for a new cheque book was received
+SERVICE~AX-INFORM-S~extra.SERVICE.47~Road safety reminder: wear a helmet
+SERVICE~AX-INFORM-S~extra.SERVICE.48~Municipal notice: public holiday declared
+SERVICE~BP-PORTAL-S~extra.SERVICE.49~Your complaint is assigned to our support team
+SERVICE~VM-CIVIC-G~extra.SERVICE.50~Service unavailable due to technical issues
+SERVICE~AX-DIALIN-S~extra.SERVICE.51~Your package validity has been extended by 28 days
+SPAM~+919000074241~extra.SPAM.0~Unsecured business loans available at low rates
+SPAM~+919000050792~extra.SPAM.1~Make extra cash online no experience required
+SPAM~+919000039422~extra.SPAM.2~Daily earnings ₹96648.00. Join Telegram group
+SPAM~+919000038754~extra.SPAM.3~Win big on cricket betting. Register now
+SPAM~+919000065793~extra.SPAM.4~Play online rummy with welcome bonus
+SPAM~+919000082891~extra.SPAM.5~Get paid to work part-time from mobile
+SPAM~+919000036825~extra.SPAM.6~Call for credit cards no income proof
+SPAM~+919000048667~extra.SPAM.7~Buy verified leads in bulk
+SPAM~+919000087432~extra.SPAM.8~Need personal finance? Instant approval in 10 min
+SPAM~+919000062138~extra.SPAM.9~Real estate investment plots available contact agent
+SPAM~AX-DIALIN-P~extra.SPAM.10~Earn daily with online jobs WhatsApp for details
+SPAM~+919000090950~extra.SPAM.11~Part time vacancies for freshers reply YES
+SPAM~+919000074863~extra.SPAM.12~Get rich with intraday trading tips
+SPAM~+919000036889~extra.SPAM.13~Join VIP stock market channel now
+SPAM~+919000098182~extra.SPAM.14~Match predictions available contact now
+SPAM~+919000080519~extra.SPAM.15~Earn money sitting at home
+SPAM~VM-LOCAL-P~extra.SPAM.16~Free horoscope consultation call today
+SPAM~+919000090447~extra.SPAM.17~Loan up to SGD 20295 with zero processing fee
+SPAM~+919000064902~extra.SPAM.18~Get followers and likes at low prices
+SPAM~+919000013646~extra.SPAM.19~Trade forex with our expert group
+SPAM~+919000048748~extra.SPAM.20~Admissions open call now for seats
+SPAM~+919000014110~extra.SPAM.21~Win cash rewards on poker games
+SPAM~+919000012880~extra.SPAM.22~Affordable flats near airport. Enquire now
+SPAM~+919000076362~extra.SPAM.23~Online income opportunity interested reply yes
+SPAM~+919000045214~extra.SPAM.24~Adult dating chat join now
+SCAM~+919000019690~extra.SCAM.0~Bank security update required: malicious lookalike app download https://box.example/in
+SCAM~JD-CIVIC-S~extra.SCAM.1~URGENT card will be blocked in 30 min verify details https://app.invalid/a
+SCAM~+919000090796~extra.SCAM.2~You have been selected to receive a gift. Send bank details to claim
+SCAM~+919000085599~extra.SCAM.3~Click link to receive your pending tax refund t.example/xy
+SCAM~VM-NEWSMS-S~extra.SCAM.4~Pay customs duty immediately to release shipment https://app.invalid/a
+SCAM~+919000021255~extra.SCAM.5~KYC verification failed. Activate account now t.example/xy
+SCAM~+919000095292~extra.SCAM.6~Update Aadhaar today to prevent suspension https://app.invalid/a
+SCAM~BP-INFORM-S~extra.SCAM.7~Your bank will block UPI. Download update.apk
+SCAM~+919000063969~extra.SCAM.8~SIM suspension warning confirm identity at https://box.example/in
+SCAM~+919000022451~extra.SCAM.9~Suspicious parcel in your name. Contact crime branch immediately
+SCAM~+919000025744~extra.SCAM.10~Your account has been locked! Restore access now https://app.invalid/a
+SCAM~+919000080150~extra.SCAM.11~Winner! Claim your reward by sharing PIN
+SCAM~+919000058552~extra.SCAM.12~Send OTP now to receive money in account
+SCAM~VM-NEWSMS-S~extra.SCAM.13~Download remote support app and share access code
+SCAM~+919000041780~extra.SCAM.14~Part time task earnings frozen, pay deposit to withdraw
+SCAM~+919000051133~extra.SCAM.15~Police warrant issued. Pay penalty immediately
+SCAM~+919000083139~extra.SCAM.16~Redelivery failed. Update address and pay ₹26024.50 now https://box.example/in
+SCAM~+919000045028~extra.SCAM.17~Electric meter disconnection at 10:30 AM tonight call helpline immediately
+SCAM~+919000025555~extra.SCAM.18~Approve UPI collect to get refund
+SCAM~+919000056369~extra.SCAM.19~Your child is in custody, transfer ransom urgently
+SCAM~+919000044104~extra.SCAM.20~Investment guaranteed 500% profit wire money now
+SCAM~+919000095871~extra.SCAM.21~Urgent toll fine unpaid install APK https://app.invalid/a
+SCAM~+919000074556~extra.SCAM.22~KYC update pending. Click link now or services suspended https://app.invalid/a
+SCAM~VM-LOCAL-S~extra.SCAM.23~Final notice: your number will be disconnected within 24 hours
+SCAM~+919000046158~extra.SCAM.24~Forward verification SMS to activate your refund
+SCAM~+919000062574~extra.SCAM.25~Verify your PAN through this link to avoid debit freeze t.example/xy
+SCAM~+919000035564~extra.SCAM.26~Lottery jackpot! Pay tax to receive winnings
+SCAM~+919000092593~extra.SCAM.27~Scan this QR code to receive your refund
+SCAM~+919000097572~extra.SCAM.28~Share CVV and OTP to cancel unauthorized debit
+## hinglish
+PERSONAL~+919000042776~extra.PERSONAL.0~kahan hai tu
+PERSONAL~+919000068025~extra.PERSONAL.1~ghar pahunch ke message kar
+PERSONAL~+919000062844~extra.PERSONAL.2~aaj chai pe milte hai
+PERSONAL~+919000059476~extra.PERSONAL.3~kya hua sab theek hai na
+PERSONAL~+919000038249~extra.PERSONAL.4~theek hai mai aa raha hu
+PERSONAL~+919000057023~extra.PERSONAL.5~raat ko baat karte hain
+PERSONAL~+919000015090~extra.PERSONAL.6~kal subah milte hai
+PERSONAL~+919000046373~extra.PERSONAL.7~jaldi aana please
+PERSONAL~+919000088330~extra.PERSONAL.8~mummy ko bol dena
+PERSONAL~+919000074437~extra.PERSONAL.9~aaj nahi aa paunga
+PERSONAL~+919000066036~extra.PERSONAL.10~mujhe call karo please
+TRANSACTION~JD-PORTAL-S~extra.TRANSACTION.0~card se ₹58317.50 kharch hue
+TRANSACTION~BP-ZYBOX-S~extra.TRANSACTION.1~bank khate mein Rs.3770.50 prapt hue
+TRANSACTION~VM-LOCAL-S~extra.TRANSACTION.2~aapne Qivi Tech ko ₹14032 pay kiye
+OTP~JD-PORTAL-S~extra.OTP.0~ye code 553548 sirf login ke liye hai
+OTP~AX-ZYBOX-S~extra.OTP.1~OTP kisi ke saath share na kare 970741
+BILL~JD-NEWSMS-S~extra.BILL.0~apna mobile bill ₹65678 jama karein
+BILL~VM-ZYBOX-S~extra.BILL.1~payment ki aakhri tareekh Jan 9
+TRAVEL~VM-MYAPPS-S~extra.TRAVEL.0~bus yatra ka ticket book ho gaya
+TRAVEL~JD-DIALIN-S~extra.TRAVEL.1~gaadi ka platform badal gaya PNR 669173983485
+ORDER~JD-PORTAL-S~extra.ORDER.0~aapka order ship ho gaya hai
+ORDER~VM-NEWSMS-S~extra.ORDER.1~delivery boy aaj aayega
+ORDER~BP-CIVIC-S~extra.ORDER.2~saman courier se bheja gaya hai
+APPOINTMENT~VM-LOCAL-S~extra.APPOINTMENT.0~hospital me appointment pakka hai
+APPOINTMENT~BP-NEWSMS-S~extra.APPOINTMENT.1~aapke doctor ka slot 08:45
+OFFER~JD-DIALIN-S~extra.OFFER.0~sale mein cashback milega
+OFFER~JD-LOCAL-P~extra.OFFER.1~discount ke liye coupon MONSOON lagao
+SERVICE~JD-LOCAL-S~extra.SERVICE.0~kal se classes shuru honge
+SERVICE~BP-ZYBOX-S~extra.SERVICE.1~school se suchna: chhutti hai
+SERVICE~VM-LOCAL-S~extra.SERVICE.2~aapki seva chalu ho gayi
+SERVICE~BP-ZYBOX-S~extra.SERVICE.3~mobile number badal gaya hai
+SPAM~+919000048286~extra.SPAM.0~online kaam se roz kamai karo
+SPAM~+919000028995~extra.SPAM.1~job chahiye whatsapp pe sampark kare
+SPAM~+919000043255~extra.SPAM.2~loan le lo abhi
+SCAM~+919000055018~extra.SCAM.0~KYC nahi kiya to sim band ho jayega https://box.example/in
+SCAM~+919000078509~extra.SCAM.1~inaam lene ke liye OTP batao
+SCAM~+919000016296~extra.SCAM.2~turant paisa transfer karo warna arrest ho jaoge
+## hi
+PERSONAL~+919000012090~extra.PERSONAL.0~आज शाम को मिलते हैं
+PERSONAL~+919000070312~extra.PERSONAL.1~तुम कहाँ हो?
+PERSONAL~+919000093987~extra.PERSONAL.2~पापा को बता देना मैं आ रहा हूँ
+TRANSACTION~JD-NEWSMS-S~extra.TRANSACTION.0~कार्ड से ₹15218 खर्च किए
+TRANSACTION~JD-DIALIN-S~extra.TRANSACTION.1~राशि INR 81103.00 प्राप्त हुई
+TRANSACTION~AX-ZYBOX-S~extra.TRANSACTION.2~आपके बैंक में INR 87424 क्रेडिट
+OTP~VM-DIALIN-S~extra.OTP.0~गुप्त पासवर्ड 1487 मान्य है
+OTP~BP-CIVIC-S~extra.OTP.1~प्रमाणीकरण संख्या 100884 है
+BILL~VM-NEWSMS-S~extra.BILL.0~गैस बिल का भुगतान 28-11-2027 तक करें
+BILL~BP-MYAPPS-S~extra.BILL.1~किस्त ₹68377 देय है
+TRAVEL~AX-MYAPPS-S~extra.TRAVEL.0~बस बुकिंग सीट २
+TRAVEL~BP-MYAPPS-S~extra.TRAVEL.1~रेल यात्रा के लिए आरक्षण हुआ
+TRAVEL~JD-DIALIN-S~extra.TRAVEL.2~टैक्सी रास्ते में है
+ORDER~JD-CIVIC-S~extra.ORDER.0~सामान भेजा गया
+ORDER~BP-NEWSMS-S~extra.ORDER.1~आपका ऑर्डर पहुंच गया
+ORDER~BP-DIALIN-S~extra.ORDER.2~वितरण के समय कोड 3689 बताएं
+APPOINTMENT~VM-PORTAL-S~extra.APPOINTMENT.0~अस्पताल में डॉक्टर का समय मिला
+APPOINTMENT~BP-ZYBOX-S~extra.APPOINTMENT.1~फिल्म की बुकिंग पक्की सीट ९
+OFFER~BP-MYAPPS-P~extra.OFFER.0~एक खरीदें एक मुफ्त
+OFFER~AX-MYAPPS-S~extra.OFFER.1~सेल में 20% बचत
+OFFER~BP-NEWSMS-P~extra.OFFER.2~विशेष छूट का लाभ उठाएं
+SERVICE~BP-LOCAL-S~extra.SERVICE.0~सरकारी सूचना: बारिश की चेतावनी
+SERVICE~BP-CIVIC-S~extra.SERVICE.1~नगरपालिका की ओर से जल आपूर्ति का समय बदला
+SERVICE~JD-LOCAL-G~extra.SERVICE.2~विद्यालय की छुट्टी घोषित
+SERVICE~BP-ZYBOX-S~extra.SERVICE.3~आधार अपडेट सफल
+SERVICE~AX-LOCAL-S~extra.SERVICE.4~आपकी शिकायत दर्ज की गई
+SPAM~+919000090447~extra.SPAM.0~प्लॉट बिक्री के लिए संपर्क करें
+SPAM~VM-INFORM-P~extra.SPAM.1~बिना ब्याज कर्ज
+SPAM~+919000067871~extra.SPAM.2~रोज कमाई करें
+SCAM~+919000066696~extra.SCAM.0~अभी ऐप डाउनलोड करें वरना खाता ब्लॉक
+SCAM~+919000021327~extra.SCAM.1~आपकी सिम बंद होगी लिंक खोलें https://go.example/x
+SCAM~+919000027254~extra.SCAM.2~गिरफ्तारी का वारंट तुरंत जुर्माना भरें
+## mr
+PERSONAL~+919000056731~extra.PERSONAL.0~कुठे आहेस?
+PERSONAL~+919000078205~extra.PERSONAL.1~आज भेटूया
+PERSONAL~+919000025370~extra.PERSONAL.2~मी येतोय थांब
+TRANSACTION~VM-LOCAL-S~extra.TRANSACTION.0~कार्डवरून INR 64686.00 खर्च
+TRANSACTION~AX-NEWSMS-S~extra.TRANSACTION.1~रक्कम INR 24805.50 मिळाली
+OTP~JD-PORTAL-S~extra.OTP.0~गुप्त पासवर्ड 798286 फक्त एकदा वापरा
+BILL~VM-MYAPPS-S~extra.BILL.0~मोबाईल बिल बाकी INR 84944.00
+BILL~JD-LOCAL-S~extra.BILL.1~हप्ता 21/08/27 पर्यंत भरा
+TRAVEL~BP-ZYBOX-S~extra.TRAVEL.0~बस तिकीट बुक झाले
+TRAVEL~AX-MYAPPS-S~extra.TRAVEL.1~प्रवासाची वेळ बदलली
+ORDER~BP-NEWSMS-S~extra.ORDER.0~तुमची ऑर्डर पाठवली आहे
+ORDER~BP-DIALIN-S~extra.ORDER.1~वितरण करताना कोड 299148 द्या
+APPOINTMENT~JD-PORTAL-S~extra.APPOINTMENT.0~रुग्णालयात भेट ठरली
+APPOINTMENT~JD-NEWSMS-S~extra.APPOINTMENT.1~चित्रपट बुकिंग यशस्वी
+OFFER~BP-NEWSMS-S~extra.OFFER.0~एकावर एक मोफत मिळवा
+OFFER~AX-PORTAL-S~extra.OFFER.1~खास सवलत 20%
+SERVICE~BP-LOCAL-S~extra.SERVICE.0~सरकारी सूचना उद्या सुट्टी
+SERVICE~AX-NEWSMS-G~extra.SERVICE.1~पाणीपुरवठा बंद राहणार
+SERVICE~BP-ZYBOX-S~extra.SERVICE.2~तक्रार नोंदवली आहे
+SPAM~+919000048855~extra.SPAM.0~जमीन विक्रीसाठी संपर्क साधा
+SPAM~+919000043144~extra.SPAM.1~ऑनलाइन कमाईची संधी
+SCAM~+919000022655~extra.SCAM.0~मोबाईल सेवा बंद होईल त्वरित लिंक उघडा https://go.example/x
+SCAM~+919000080524~extra.SCAM.1~अटक होईल दंड भरा
+## gu
+PERSONAL~+919000037387~extra.PERSONAL.0~ક્યાં છો?
+PERSONAL~+919000098902~extra.PERSONAL.1~સાંજે મળીશું
+PERSONAL~+919000076530~extra.PERSONAL.2~હું આવી રહ્યો છું
+TRANSACTION~VM-MYAPPS-S~extra.TRANSACTION.0~કાર્ડથી Rs.60915.50 ખર્ચ કર્યો
+TRANSACTION~VM-LOCAL-S~extra.TRANSACTION.1~રકમ Rs.57732 મળી
+OTP~AX-DIALIN-S~extra.OTP.0~ગુપ્ત પાસવર્ડ 940706 વાપરવો
+BILL~VM-DIALIN-S~extra.BILL.0~મોબાઇલ બિલ ચૂકવો ₹88048
+BILL~VM-MYAPPS-S~extra.BILL.1~હપ્તો 21/08/27 સુધીમાં ભરો
+TRAVEL~VM-PORTAL-S~extra.TRAVEL.0~બસ ટિકિટ બુક થઈ
+TRAVEL~BP-NEWSMS-S~extra.TRAVEL.1~મુસાફરી સમય બદલાયો
+ORDER~BP-INFORM-S~extra.ORDER.0~સામાન મોકલી આપ્યો
+ORDER~VM-PORTAL-S~extra.ORDER.1~ઓર્ડર પહોંચ્યો છે
+APPOINTMENT~JD-LOCAL-S~extra.APPOINTMENT.0~હોસ્પિટલ મુલાકાત નક્કી થઈ
+APPOINTMENT~JD-DIALIN-S~extra.APPOINTMENT.1~ફિલ્મ બુકિંગ સફળ
+OFFER~BP-CIVIC-P~extra.OFFER.0~એક સાથે એક મફત
+OFFER~BP-CIVIC-P~extra.OFFER.1~વેચાણ પર ખાસ બચત
+SERVICE~AX-INFORM-G~extra.SERVICE.0~સરકારી સૂચના કાલે રજા
+SERVICE~BP-MYAPPS-S~extra.SERVICE.1~પાણીનો પુરવઠો ખોરવાશે
+SERVICE~JD-MYAPPS-S~extra.SERVICE.2~ફરિયાદ નોંધાઈ
+SPAM~+919000026251~extra.SPAM.0~જમીન વેચાણ માટે સંપર્ક કરો
+SPAM~JD-ZYBOX-S~extra.SPAM.1~રોજ કમાણી કરો
+SCAM~+919000043285~extra.SCAM.0~સિમ બંધ થશે લિંક ખોલો t.example/xy
+SCAM~BP-LOCAL-S~extra.SCAM.1~ધરપકડ થશે તાત્કાલિક દંડ ભરો
+## ta
+PERSONAL~+919000049097~extra.PERSONAL.0~எங்கே இருக்கிறாய்?
+PERSONAL~+919000043939~extra.PERSONAL.1~மாலை சந்திக்கலாம்
+PERSONAL~+919000043357~extra.PERSONAL.2~நான் வருகிறேன்
+TRANSACTION~BP-MYAPPS-S~extra.TRANSACTION.0~கார்டில் ₹68028 செலவு
+TRANSACTION~BP-DIALIN-S~extra.TRANSACTION.1~தொகை Rs.14459 பெறப்பட்டது
+OTP~AX-INFORM-S~extra.OTP.0~ரகசிய கடவுச்சொல் 790326 யாரிடமும் சொல்லாதீர்
+BILL~VM-DIALIN-S~extra.BILL.0~தொலைபேசி கட்டண பாக்கி INR 90090
+BILL~AX-NEWSMS-S~extra.BILL.1~தவணை தொகை ₹44821 செலுத்தவும்
+TRAVEL~VM-LOCAL-S~extra.TRAVEL.0~பேருந்து டிக்கெட் பதிவு
+TRAVEL~BP-INFORM-S~extra.TRAVEL.1~பயண நேரம் மாற்றப்பட்டது
+ORDER~JD-LOCAL-S~extra.ORDER.0~பொருள் அனுப்பப்பட்டது
+ORDER~AX-CIVIC-S~extra.ORDER.1~விநியோகத்திற்கு தயாராக உள்ளது
+APPOINTMENT~AX-NEWSMS-S~extra.APPOINTMENT.0~மருத்துவர் பரிசோதனை நாளை
+APPOINTMENT~AX-ZYBOX-S~extra.APPOINTMENT.1~திரைப்பட முன்பதிவு
+OFFER~JD-ZYBOX-P~extra.OFFER.0~ஒன்று வாங்கினால் ஒன்று இலவசம்
+OFFER~JD-ZYBOX-P~extra.OFFER.1~விற்பனையில் சிறப்பு சேமிப்பு
+SERVICE~AX-DIALIN-S~extra.SERVICE.0~அரசு அறிவிப்பு இன்று விடுமுறை
+SERVICE~AX-LOCAL-S~extra.SERVICE.1~நீர் விநியோகம் தடை
+SERVICE~AX-PORTAL-S~extra.SERVICE.2~புகார் பதிவு செய்யப்பட்டது
+SPAM~+919000016615~extra.SPAM.0~நிலம் விற்பனை தொடர்பு கொள்ளவும்
+SPAM~+919000035097~extra.SPAM.1~தினமும் சம்பாதிக்கலாம்
+SCAM~+919000090601~extra.SCAM.0~சிம் முடக்கப்படும் உடனே அழைக்கவும்
+SCAM~+919000062086~extra.SCAM.1~கைது நடவடிக்கை உடனே அபராதம் செலுத்தவும் https://app.invalid/a
+## te
+PERSONAL~+919000084564~extra.PERSONAL.0~ఎక్కడ ఉన్నావు?
+PERSONAL~+919000078895~extra.PERSONAL.1~సాయంత్రం కలుద్దాం
+PERSONAL~+919000015377~extra.PERSONAL.2~నేను వస్తున్నా
+TRANSACTION~BP-PORTAL-S~extra.TRANSACTION.0~కార్డుతో INR 2641.00 ఖర్చు చేశారు
+TRANSACTION~BP-ZYBOX-S~extra.TRANSACTION.1~మొత్తం INR 46604.00 అందింది
+OTP~JD-CIVIC-S~extra.OTP.0~రహస్య పాస్వర్డ్ 163140 ఉపయోగించండి
+BILL~AX-DIALIN-S~extra.BILL.0~ఫోన్ బిల్లు INR 69463 చెల్లించాలి
+BILL~BP-DIALIN-S~extra.BILL.1~వాయిదా బకాయి Rs.11160
+TRAVEL~AX-MYAPPS-S~extra.TRAVEL.0~బస్సు టికెట్ బుక్ అయింది
+TRAVEL~AX-NEWSMS-S~extra.TRAVEL.1~ప్రయాణ సమయం మారింది
+ORDER~BP-PORTAL-S~extra.ORDER.0~సరుకు పంపించారు
+ORDER~VM-ZYBOX-S~extra.ORDER.1~పంపిణీకి సిద్ధంగా ఉంది
+APPOINTMENT~JD-DIALIN-S~extra.APPOINTMENT.0~రేపు వైద్య పరీక్ష
+APPOINTMENT~BP-LOCAL-S~extra.APPOINTMENT.1~సినిమా బుకింగ్ విజయవంతం
+OFFER~JD-INFORM-S~extra.OFFER.0~ఒకటి కొంటే మరొకటి ఉచితం
+OFFER~BP-MYAPPS-P~extra.OFFER.1~ప్రత్యేక తగ్గింపు పొందండి
+SERVICE~VM-PORTAL-S~extra.SERVICE.0~ప్రభుత్వ ప్రకటన సెలవు
+SERVICE~JD-INFORM-S~extra.SERVICE.1~నీటి సరఫరా ఉండదు
+SERVICE~VM-ZYBOX-S~extra.SERVICE.2~ఫిర్యాదు నమోదైంది
+SPAM~+919000092531~extra.SPAM.0~స్థలాలు అమ్మకానికి సంప్రదించండి
+SPAM~+919000066970~extra.SPAM.1~రోజూ సంపాదించండి
+SCAM~+919000015474~extra.SCAM.0~సిమ్ బ్లాక్ అవుతుంది లింక్ తెరవండి https://app.invalid/a
+SCAM~+919000060872~extra.SCAM.1~అరెస్ట్ చేస్తారు వెంటనే జరిమానా కట్టండి
+## bn
+PERSONAL~+919000011926~extra.PERSONAL.0~কোথায় আছো?
+PERSONAL~+919000030013~extra.PERSONAL.1~বিকেলে দেখা হবে
+PERSONAL~+919000075726~extra.PERSONAL.2~আমি আসছি
+TRANSACTION~BP-DIALIN-S~extra.TRANSACTION.0~কার্ড থেকে Rs.72418.50 খরচ
+TRANSACTION~AX-NEWSMS-S~extra.TRANSACTION.1~টাকা পেলেন ₹50421.00
+OTP~BP-INFORM-S~extra.OTP.0~গোপন পাসওয়ার্ড 4650 ব্যবহার করুন
+BILL~JD-DIALIN-S~extra.BILL.0~ফোন বিল বকেয়া ₹31125
+BILL~JD-ZYBOX-S~extra.BILL.1~কিস্তি দেওয়ার সময় 12 Jun
+TRAVEL~VM-INFORM-S~extra.TRAVEL.0~বাসের টিকিট বুক হল
+TRAVEL~BP-ZYBOX-S~extra.TRAVEL.1~যাত্রার সময় পরিবর্তন
+ORDER~JD-CIVIC-S~extra.ORDER.0~পণ্য পাঠানো হয়েছে
+ORDER~VM-DIALIN-S~extra.ORDER.1~বিতরণের জন্য প্রস্তুত
+APPOINTMENT~BP-NEWSMS-S~extra.APPOINTMENT.0~ডাক্তারের পরীক্ষা আগামীকাল
+APPOINTMENT~BP-MYAPPS-S~extra.APPOINTMENT.1~সিনেমার বুকিং হয়েছে
+OFFER~JD-ZYBOX-P~extra.OFFER.0~একটি কিনলে একটি ফ্রি
+OFFER~JD-ZYBOX-P~extra.OFFER.1~বিক্রিতে বিশেষ সাশ্রয়
+SERVICE~BP-LOCAL-S~extra.SERVICE.0~সরকারি বিজ্ঞপ্তি কাল ছুটি
+SERVICE~JD-MYAPPS-S~extra.SERVICE.1~জল সরবরাহ ব্যাহত হবে
+SERVICE~AX-LOCAL-G~extra.SERVICE.2~অভিযোগ নথিভুক্ত হয়েছে
+SPAM~+919000073578~extra.SPAM.0~জমি বিক্রির জন্য যোগাযোগ করুন
+SPAM~+919000015172~extra.SPAM.1~রোজ আয়ের সুযোগ
+SCAM~+919000065304~extra.SCAM.0~সিম বন্ধ হবে লিঙ্ক খুলুন t.example/xy
+SCAM~VM-CIVIC-S~extra.SCAM.1~গ্রেফতার হতে পারেন এখনই জরিমানা দিন
+## kn
+PERSONAL~+919000080608~extra.PERSONAL.0~ಎಲ್ಲಿದ್ದೀಯಾ?
+PERSONAL~+919000084958~extra.PERSONAL.1~ಸಂಜೆ ಸಿಗೋಣ
+PERSONAL~+919000088874~extra.PERSONAL.2~ನಾನು ಬರುತ್ತಿದ್ದೇನೆ
+TRANSACTION~AX-CIVIC-S~extra.TRANSACTION.0~ಕಾರ್ಡ್ ಬಳಸಿ INR 82042.00 ವೆಚ್ಚ
+TRANSACTION~JD-NEWSMS-S~extra.TRANSACTION.1~ಮೊತ್ತ Rs.16649.00 ಸ್ವೀಕರಿಸಲಾಗಿದೆ
+OTP~VM-CIVIC-S~extra.OTP.0~ರಹಸ್ಯ ಪಾಸ್ವರ್ಡ್ 281973 ಬಳಸಿ
+BILL~VM-INFORM-S~extra.BILL.0~ಫೋನ್ ಬಿಲ್ ₹26262 ಪಾವತಿಸಿ
+BILL~AX-NEWSMS-S~extra.BILL.1~ಕಂತು ಬಾಕಿ ₹98053.00
+TRAVEL~AX-MYAPPS-S~extra.TRAVEL.0~ಬಸ್ ಟಿಕೆಟ್ ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ
+TRAVEL~VM-LOCAL-S~extra.TRAVEL.1~ಪ್ರಯಾಣ ಸಮಯ ಬದಲಾವಣೆ
+ORDER~JD-DIALIN-S~extra.ORDER.0~ಸಾಮಾನು ಕಳಿಸಿದ್ದೇವೆ
+ORDER~VM-LOCAL-S~extra.ORDER.1~ವಿತರಣೆಗೆ ಸಿದ್ಧವಾಗಿದೆ
+APPOINTMENT~VM-DIALIN-S~extra.APPOINTMENT.0~ವೈದ್ಯಕೀಯ ತಪಾಸಣೆ ನಾಳೆ
+APPOINTMENT~BP-MYAPPS-S~extra.APPOINTMENT.1~ಸಿನಿಮಾ ಬುಕಿಂಗ್ ಆಗಿದೆ
+OFFER~VM-LOCAL-S~extra.OFFER.0~ಒಂದಕ್ಕೆ ಇನ್ನೊಂದು ಉಚಿತ
+OFFER~VM-CIVIC-P~extra.OFFER.1~ವಿಶೇಷ ರಿಯಾಯಿತಿ ಪಡೆಯಿರಿ
+SERVICE~AX-INFORM-S~extra.SERVICE.0~ಸರ್ಕಾರಿ ಪ್ರಕಟಣೆ ರಜೆ
+SERVICE~AX-ZYBOX-S~extra.SERVICE.1~ನೀರಿನ ಪೂರೈಕೆ ವ್ಯತ್ಯಯ
+SERVICE~VM-MYAPPS-S~extra.SERVICE.2~ದೂರು ದಾಖಲಾಗಿದೆ
+SPAM~VM-NEWSMS-P~extra.SPAM.0~ಜಮೀನು ಮಾರಾಟಕ್ಕೆ ಸಂಪರ್ಕಿಸಿ
+SPAM~+919000071193~extra.SPAM.1~ದಿನವೂ ಹಣ ಗಳಿಸಿ
+SCAM~+919000082617~extra.SCAM.0~ಸಿಮ್ ಮುಚ್ಚಲಾಗುತ್ತದೆ ಲಿಂಕ್ ತೆರೆಯಿರಿ t.example/xy
+SCAM~+919000074219~extra.SCAM.1~ಬಂಧನವಾಗಲಿದೆ ಈಗಲೇ ದಂಡ ಪಾವತಿಸಿ
+## ml
+PERSONAL~+919000095457~extra.PERSONAL.0~എവിടെയാണ്?
+PERSONAL~+919000055263~extra.PERSONAL.1~വൈകുന്നേരം കാണാം
+PERSONAL~+919000069519~extra.PERSONAL.2~ഞാൻ വരുന്നു
+TRANSACTION~VM-LOCAL-S~extra.TRANSACTION.0~കാർഡ് ഉപയോഗിച്ച് ₹56245.50 ചെലവഴിച്ചു
+TRANSACTION~AX-INFORM-S~extra.TRANSACTION.1~തുക Rs.13206.50 ലഭിച്ചു
+OTP~AX-MYAPPS-S~extra.OTP.0~രഹസ്യ പാസ്‌വേഡ് 209927 ഉപയോഗിക്കുക
+BILL~BP-PORTAL-S~extra.BILL.0~ഫോൺ ബിൽ ₹53133 അടയ്ക്കണം
+BILL~JD-ZYBOX-S~extra.BILL.1~തവണ കുടിശ്ശിക INR 90247.50
+TRAVEL~AX-ZYBOX-S~extra.TRAVEL.0~ബസ് ടിക്കറ്റ് ബുക്ക് ചെയ്തു
+TRAVEL~JD-CIVIC-S~extra.TRAVEL.1~യാത്രാ സമയം മാറ്റി
+ORDER~VM-INFORM-S~extra.ORDER.0~സാധനം അയച്ചിട്ടുണ്ട്
+ORDER~VM-DIALIN-S~extra.ORDER.1~വിതരണത്തിന് തയ്യാറായി
+APPOINTMENT~BP-ZYBOX-S~extra.APPOINTMENT.0~ഡോക്ടറുടെ പരിശോധന നാളെ
+APPOINTMENT~AX-LOCAL-S~extra.APPOINTMENT.1~സിനിമ ബുക്കിങ് ഉറപ്പായി
+OFFER~BP-MYAPPS-S~extra.OFFER.0~ഒന്നിന് ഒന്ന് സൗജന്യം
+OFFER~BP-INFORM-P~extra.OFFER.1~പ്രത്യേക വിലക്കുറവ്
+SERVICE~VM-DIALIN-S~extra.SERVICE.0~സർക്കാർ അറിയിപ്പ് നാളെ അവധി
+SERVICE~VM-MYAPPS-S~extra.SERVICE.1~വെള്ളം വിതരണം തടസ്സപ്പെടും
+SERVICE~BP-MYAPPS-S~extra.SERVICE.2~പരാതി രജിസ്റ്റർ ചെയ്തു
+SPAM~+919000077748~extra.SPAM.0~ഭൂമി വിൽപ്പന ബന്ധപ്പെടുക
+SPAM~+919000071496~extra.SPAM.1~ദിവസവും പണം നേടൂ
+SCAM~+919000037108~extra.SCAM.0~സിം തടയും ലിങ്ക് തുറക്കൂ https://box.example/in
+SCAM~+919000021379~extra.SCAM.1~അറസ്റ്റുണ്ടാകും ഉടൻ പിഴ അടയ്ക്കുക
+## pa
+PERSONAL~+919000044266~extra.PERSONAL.0~ਕਿੱਥੇ ਹੋ?
+PERSONAL~+919000089352~extra.PERSONAL.1~ਸ਼ਾਮ ਨੂੰ ਮਿਲਦੇ ਹਾਂ
+PERSONAL~+919000031497~extra.PERSONAL.2~ਮੈਂ ਆ ਰਿਹਾ ਹਾਂ
+TRANSACTION~BP-MYAPPS-S~extra.TRANSACTION.0~ਕਾਰਡ ਨਾਲ INR 92261 ਖਰਚ ਕੀਤੇ
+TRANSACTION~VM-PORTAL-S~extra.TRANSACTION.1~ਰਕਮ Rs.41145 ਮਿਲੀ
+OTP~VM-PORTAL-S~extra.OTP.0~ਗੁਪਤ ਪਾਸਵਰਡ 528951 ਵਰਤੋ
+BILL~BP-NEWSMS-S~extra.BILL.0~ਫੋਨ ਦਾ ਬਿੱਲ INR 54961.00 ਭਰੋ
+BILL~JD-LOCAL-S~extra.BILL.1~ਕਿਸ਼ਤ ਬਾਕੀ ₹37741
+TRAVEL~VM-INFORM-S~extra.TRAVEL.0~ਬੱਸ ਟਿਕਟ ਬੁੱਕ ਹੋਈ
+TRAVEL~VM-INFORM-S~extra.TRAVEL.1~ਸਫ਼ਰ ਦਾ ਸਮਾਂ ਬਦਲਿਆ
+ORDER~VM-INFORM-S~extra.ORDER.0~ਸਾਮਾਨ ਭੇਜ ਦਿੱਤਾ
+ORDER~AX-INFORM-S~extra.ORDER.1~ਵੰਡ ਲਈ ਤਿਆਰ
+APPOINTMENT~JD-PORTAL-S~extra.APPOINTMENT.0~ਡਾਕਟਰ ਦੀ ਜਾਂਚ ਕੱਲ੍ਹ
+APPOINTMENT~AX-LOCAL-S~extra.APPOINTMENT.1~ਫਿਲਮ ਦੀ ਬੁਕਿੰਗ ਹੋਈ
+OFFER~BP-ZYBOX-P~extra.OFFER.0~ਇੱਕ ਨਾਲ ਇੱਕ ਮੁਫ਼ਤ
+OFFER~VM-NEWSMS-S~extra.OFFER.1~ਖਾਸ ਬੱਚਤ
+SERVICE~VM-INFORM-S~extra.SERVICE.0~ਸਰਕਾਰੀ ਸੂਚਨਾ ਕੱਲ੍ਹ ਛੁੱਟੀ
+SERVICE~AX-LOCAL-S~extra.SERVICE.1~ਪਾਣੀ ਦੀ ਸਪਲਾਈ ਪ੍ਰਭਾਵਿਤ
+SERVICE~VM-MYAPPS-S~extra.SERVICE.2~ਸ਼ਿਕਾਇਤ ਦਰਜ ਹੋਈ
+SPAM~+919000086021~extra.SPAM.0~ਜ਼ਮੀਨ ਵਿਕਾਊ ਹੈ ਸੰਪਰਕ ਕਰੋ
+SPAM~+919000061714~extra.SPAM.1~ਰੋਜ਼ ਕਮਾਈ ਕਰੋ
+SCAM~JD-CIVIC-S~extra.SCAM.0~ਸਿਮ ਬੰਦ ਹੋਵੇਗਾ ਲਿੰਕ ਖੋਲ੍ਹੋ https://box.example/in
+SCAM~+919000047915~extra.SCAM.1~ਗ੍ਰਿਫਤਾਰੀ ਹੋਵੇਗੀ ਹੁਣੇ ਜੁਰਮਾਨਾ ਭਰੋ

@@ -1,0 +1,432 @@
+# Brand directory. Public knowledge only.
+# Name | sector | sender headers (without "VM-" and "-S") | official web domains | other names used in message text
+# The name is shown only when the header matches exactly. ".bank.in", ".gov.in" and ".nic.in" are trusted for every sender.
+
+# --- Banks
+HDFC Bank | bank | HDFCBK, HDFCBN, HDFCBANK | hdfcbank.com, hdfcbank.net, hdfcbk.io | hdfc
+ICICI Bank | bank | ICICIB, ICICIT, ICICIO, ICIBNK, ICICIBANK | icicibank.com, icici.co | icici
+State Bank of India | bank | SBIINB, SBIUPI, SBIPSG, ATMSBI, CBSSBI, SBYONO, SBIBNK, SBIOTP, SBIBANK, SBMSMS | onlinesbi.sbi, sbi.co.in, bank.sbi, onlinesbi.com, sbiyono.sbi | sbi, state bank, sbi yono, yono sbi, yono
+SBI Card | card | SBICRD, SBICARD, SBICDT | sbicard.com | sbi credit card
+Axis Bank | bank | AXISBK, AXISBANK, AXISMR | axisbank.com, axisbank.co.in, axbk.in | axis
+Kotak Mahindra Bank | bank | KOTAKB, KOTAKBANK, KTKBNK, KOTAKM | kotak.com, kotak811.com | kotak, kotak bank
+Punjab National Bank | bank | PNBSMS, PNBBNK, PNBOTP, PNBBANK | pnbindia.in, netpnb.com | pnb
+Bank of Baroda | bank | BOBTXN, BOBSMS, BOBONE, BOBOTP, BOBBNK | bankofbaroda.in, bankofbaroda.com, bobibanking.com | bob world
+Canara Bank | bank | CANBNK, CNRBNK, CANBKN, CANARA | canarabank.com, canarabank.in | canara
+Union Bank of India | bank | UNIONB, UBOIIN, UNIONBANK | unionbankofindia.co.in, unionbankonline.co.in | union bank
+Bank of India | bank | BOIIND, BOIBNK, BOISMS | bankofindia.co.in | boi
+Indian Bank | bank | INDBNK, INDIANB, INDBMK | indianbank.in, indianbank.co.in |
+Central Bank of India | bank | CENTBK, CBOIBK, CBINBK | centralbankofindia.co.in | central bank
+Indian Overseas Bank | bank | IOBCHN, IOBBNK, IOBANK | iob.in, iobnet.co.in | iob
+UCO Bank | bank | UCOBNK, UCOBKN | ucobank.com, ucobank.in | uco
+Bank of Maharashtra | bank | MAHABK, BOMBNK, MAHABANK | bankofmaharashtra.in, mahaconnect.in | mahabank
+Punjab & Sind Bank | bank | PSBANK, PSBIND | punjabandsindbank.co.in | punjab and sind bank
+IndusInd Bank | bank | INDUSB, INDUSIND, INDUSL | indusind.com | indusind
+IDFC FIRST Bank | bank | IDFCFB, IDFCBK, IDFCFIRST | idfcfirstbank.com, idfcfirst.com, idfcfirst.bank.in | idfc first, idfc
+Yes Bank | bank | YESBNK, YESBANK, YESBKN | yesbank.in |
+IDBI Bank | bank | IDBIBK, IDBIBANK | idbibank.in, idbi.com | idbi
+RBL Bank | bank | RBLBNK, RBLCRD, RBLBANK | rblbank.com | rbl
+Federal Bank | bank | FEDBNK, FEDBANK, FEDSMS | federalbank.co.in, fedmobile.in |
+South Indian Bank | bank | SIBSMS, SIBBNK | southindianbank.com |
+Karur Vysya Bank | bank | KVBANK, KVBSMS | kvb.co.in | kvb
+City Union Bank | bank | CUBANK, CUBLTD | cityunionbank.com |
+Karnataka Bank | bank | KBLBNK, KARBNK | karnatakabank.com | ktk bank
+Tamilnad Mercantile Bank | bank | TMBANK, TMBLTD | tmb.in, tmbnet.in | tmb
+DCB Bank | bank | DCBBNK, DCBANK | dcbbank.com |
+J&K Bank | bank | JKBANK, JKBSMS | jkbank.com, jkbankonline.com |
+CSB Bank | bank | CSBBNK, CSBANK | csb.co.in |
+Dhanlaxmi Bank | bank | DHANBK, DLXBNK | dhanbank.com |
+Bandhan Bank | bank | BANDHN, BDNSMS, BANDHAN | bandhanbank.com | bandhan
+AU Small Finance Bank | bank | AUBANK, AUBSMS, AUSFBL | aubank.in | au bank
+Ujjivan Small Finance Bank | bank | UJJIVN, UJJSFB | ujjivansfb.in | ujjivan
+Equitas Small Finance Bank | bank | EQUTAS, EQUITS, EQTSFB | equitasbank.com, equitas.bank.in | equitas
+Jana Small Finance Bank | bank | JANABK, JANASF | janabank.com | jana bank
+ESAF Small Finance Bank | bank | ESAFBK, ESAFSF | esafbank.com | esaf bank
+Suryoday Small Finance Bank | bank | SRYDAY, SURYOB | suryodaybank.com |
+Utkarsh Small Finance Bank | bank | UTKBNK, UTKSFB | utkarsh.bank |
+HSBC | bank | HSBCIN, HSBCBK, HSBCIM | hsbc.co.in |
+Standard Chartered | bank | SCBANK, SCISMS, STANCH | sc.com | stanchart
+Citibank | bank | CITIBK, CITIBANK, CITIBA | citibank.co.in, online.citibank.co.in | citi bank, citi
+DBS Bank | bank | DBSBNK, DBSBANK, DIGIBK | dbs.com, dbs.bank.in | digibank
+American Express | card | AMEXIN, AMXIND, AMEXCO | americanexpress.com, amex.com, aexp.com | amex
+Deutsche Bank | bank | DBANKI, DEUTBK | deutschebank.co.in |
+Saraswat Bank | bank | SARASW, SARBNK, SRSWTB | saraswatbank.com |
+SVC Bank | bank | SVCBNK, SVCBANK | svcbank.com |
+Cosmos Bank | bank | COSMOS, COSBNK | cosmosbank.com |
+Abhyudaya Bank | bank | ABHYBK, ABHYUD | abhyudayabank.co.in |
+TJSB Bank | bank | TJSBBK, TJSBNK | tjsbbank.co.in |
+Janata Sahakari Bank | bank | JSBPUN, JSBANK | janatabankpune.com |
+Kerala Gramin Bank | bank | KLGBNK, KGBANK | keralagbank.com |
+Airtel Payments Bank | bank | AIRBNK, AIRTPB, APBANK | airtelbank.com | airtel payments bank
+India Post Payments Bank | bank | IPBMSG, IPPBNK, IPBOTP | ippbonline.com, ippbonline.bank.in | ippb
+Fino Payments Bank | bank | FINOBK, FINOPB | finobank.com |
+Jio Payments Bank | bank | JIOPBL, JIOPBK | jiobank.in, jiopaymentsbank.com |
+OneCard | card | ONECRD, ONECARD | getonecard.app |
+Slice | card | SLICEP, SLICEIT, SLCEIT | sliceit.com, slicebank.com |
+Scapia | card | SCAPIA | scapia.cards |
+Uni Cards | card | UNICRD, UNICARDS | uni.cards |
+BOBCARD | card | BOBCRD, BOBFIN, BOBCARD | bobcard.in, bobcard.co.in | bob card
+
+# --- UPI, wallets, credit
+PhonePe | wallet | PHONPE, PHONEPE, PHNEPE | phonepe.com, phon.pe | phone pe
+Google Pay | wallet | GPAYIN, GOOGPY, GGLPAY, GPAYTX | pay.google.com, g.co | gpay, g pay, googlepay
+Paytm | wallet | PAYTMB, IPAYTM, PAYTMM, PAYTMS, PAYTM, PYTMPB | paytm.com, paytm.me, paytmbank.com, p.paytm.me | pay tm
+BHIM | wallet | BHIMUP, BHIMNP, NPCIBM | bhimupi.org.in, npci.org.in | npci, bhim upi
+CRED | wallet | CREDIN, CREDCL, CREDAP, CRDCLB | cred.club |
+MobiKwik | wallet | MOBIKW, MBKWIK | mobikwik.com, mbkwik.com |
+Freecharge | wallet | FCHRGE, FRECHG, FREECHR | freecharge.in |
+Amazon Pay | wallet | AMZPAY, AMZNPY, APAYIN | amazonpay.in |
+Jupiter | bank | JUPITR, JPTRMN | jupiter.money |
+Fi Money | bank | FIMONY, FIBNKG | fi.money |
+Navi | loan | NAVIIN, NAVIAP, NAVIFN | navi.com |
+super.money | wallet | SUPMNY, SPRMNY | super.money | supermoney
+Razorpay | wallet | RAZORP, RZRPAY, RZPAYX | razorpay.com, rzp.io |
+PayU | wallet | PAYUIN, PAYUMN | payu.in |
+Cashfree | wallet | CSHFRE, CASHFR | cashfree.com |
+BillDesk | wallet | BLDESK, BILDSK | billdesk.com |
+LazyPay | loan | LZYPAY, LAZYPY | lazypay.in |
+Simpl | loan | SMPLPY, GTSMPL, SIMPLP | getsimpl.com |
+Pluxee | wallet | PLUXEE, SODEXO | pluxee.in | sodexo
+Zeta | wallet | ZETAAP | zeta.in |
+
+# --- Loans and investment
+Bajaj Finance | loan | BAJAJF, BJFNSV, BFLIND, BAJFIN | bajajfinserv.in, bajajfinance.in, bflcomm.in | bajaj finserv
+HDB Financial Services | loan | HDBFSL, HDBFIN | hdbfs.com | hdbfs
+Tata Capital | loan | TATACP, TATCAP, TCAPTL | tatacapital.com |
+Muthoot Finance | loan | MUTHOT, MUTHFN, MUTHOOT | muthootfinance.com | muthoot
+Manappuram Finance | loan | MANAPP, MNPRAM | manappuram.com | manappuram
+Mahindra Finance | loan | MMFSLT, MAHFIN, MMFINS | mahindrafinance.com |
+L&T Finance | loan | LTFINS, LNTFIN | ltfs.com, ltfinance.com |
+Shriram Finance | loan | SHRIRM, SHRFIN | shriramfinance.in | shriram
+KreditBee | loan | KRTBEE, KREDTB | kreditbee.in |
+MoneyView | loan | MONYVW, MNYVEW | moneyview.in | money view
+Home Credit | loan | HOMECR, HMCRDT | homecredit.co.in |
+LIC Housing Finance | loan | LICHFL | lichousing.com |
+Zerodha | invest | ZERODH, ZRODHA | zerodha.com, kite.trade | kite
+Groww | invest | GROWWW, GROWAP, GROWWZ | groww.in |
+Upstox | invest | UPSTOX, UPSTXX | upstox.com |
+Angel One | invest | ANGELB, ANGLNE, ANGELO | angelone.in, angelbroking.com |
+ICICI Direct | invest | ICICID, ICIDIR, ISECLD | icicidirect.com |
+HDFC Securities | invest | HDFCSE, HSLSEC | hdfcsec.com, hdfcsky.com |
+5paisa | invest | FIVEPA, FVPAIS | 5paisa.com |
+Dhan | invest | DHANHQ, DHANIN | dhan.co |
+INDmoney | invest | INDMNY, INDMON | indmoney.com |
+Motilal Oswal | invest | MOFSLT, MOSLBR | motilaloswal.com |
+NSE | invest | NSETRA, NSEIPO, NSEIND | nseindia.com |
+BSE | invest | BSELTD, BSEIND | bseindia.com |
+CDSL | invest | CDSLTX, CDSLIN | cdslindia.com |
+NSDL | invest | NSDLTX, NSDLDP, NSDLIN | nsdl.co.in, nsdl.com |
+CAMS | invest | CAMSMF, CAMSRT | camsonline.com |
+KFintech | invest | KFINTC, KFINMF, KFNTEC | kfintech.com |
+SBI Mutual Fund | invest | SBIMFD, SBIMFS | sbimf.com | sbi mf
+HDFC Mutual Fund | invest | HDFCMF | hdfcfund.com | hdfc mf
+ICICI Prudential Mutual Fund | invest | ICIMFS, IPRUMF | icicipruamc.com |
+Nippon India Mutual Fund | invest | NIMFMF, NIPIMF | nipponindiaim.com, nipponindiamf.com |
+CIBIL | service | CIBILT, TUCBIL, CIBILL | cibil.com |
+Paisabazaar | loan | PAISAB, PBAZAR | paisabazaar.com |
+
+# --- Telecom, internet, TV
+Airtel | telecom | AIRTEL, ARTLTV, AIRINF, AIRTLB, AIRTIN, AIRMCA, ARWGOV, AIRXTM, AIRTRF | airtel.in, airtel.com, i.airtel.in | bharti airtel
+Jio | telecom | JIONET, JIOINF, JIOPAY, JIOSVC, RELJIO, JIOFBR, JIOTRU, JIOHAP, JIOCIN | jio.com, jio.in | reliance jio, jiofiber
+Vi | telecom | VICARE, VFCARE, VODAFN, IDEACL, VIINFO, VIPOST, VODAFONE | myvi.in, vodafoneidea.com, vi.app | vodafone idea, vodafone
+BSNL | telecom | BSNLSD, BSNLCA, BSNLIN, BSNLPR, BSNLSV, BSNLFT | bsnl.co.in, bsnl.in |
+MTNL | telecom | MTNLIN, MTNLMU, MTNLDL | mtnl.in, mtnl.net.in |
+ACT Fibernet | broadband | ACTFBR, ACTGRP, ACTBRB, ACTCRP | actcorp.in | act broadband
+Hathway | broadband | HATHWY, HTHWAY | hathway.com, hathway.net |
+Tata Play | dth | TATPLY, TPPLAY, TATASK, TTSKYY, TATAPL | tataplay.com, tatasky.com | tata sky
+DishTV | dth | DISHTV, DSHTVI | dishtv.in, d2h.com | dish tv
+d2h | dth | DTWOHH, VDCNDH | d2h.com |
+Sun Direct | dth | SUNDTH, SUNDRT | sundirect.in |
+Excitel | broadband | EXCITL, EXCTEL | excitel.com |
+Tata Play Fiber | broadband | TPFIBR, TATAFB | tataplayfiber.co.in |
+YOU Broadband | broadband | YOUBRB, YOUBBD | youbroadband.in |
+
+# --- Power, gas, water
+Tata Power | power | TATAPW, TATPWR, TPDDLD, TATAPOWER | tatapower.com, tatapower-ddl.com, cp.tatapower.com |
+MSEDCL | power | MSEDCL, MAHADC, MAHVIT, MAHDIS | mahadiscom.in | mahavitaran, mahadiscom, महावितरण
+Adani Electricity | power | ADANIE, ADNIEL, ADNELE | adanielectricity.com |
+BESCOM | power | BESCOM, BSCOMM | bescom.co.in, bescom.org |
+BSES Rajdhani | power | BSESRP, BSESRJ | bsesdelhi.com | bses
+BSES Yamuna | power | BSESYP, BSESYM | bsesdelhi.com |
+TNEB | power | TNEBLT, TANGED, TNPDCL | tnebnet.org, tangedco.gov.in, tnpdcl.org | tangedco
+TGSPDCL | power | TSSPDC, TGSPDC | tgsouthernpower.org, tssouthernpower.com | tsspdcl
+APSPDCL | power | APSPDC, APEPDC | apspdcl.in, apeasternpower.com |
+KSEB | power | KSEBLT, KSEBIN | kseb.in |
+CESC | power | CESCLT, CESCKO | cesc.co.in |
+WBSEDCL | power | WBSEDC, WBSEDL | wbsedcl.in |
+UPPCL | power | UPPCLT, UPPCLS, UPPCLA | uppcl.org, uppclonline.com |
+PSPCL | power | PSPCLT, PSPCLB | pspcl.in |
+MGVCL | power | MGVCLT, MGVCLG | mgvcl.com |
+DGVCL | power | DGVCLT, DGVCLG | dgvcl.com |
+PGVCL | power | PGVCLT, PGVCLG | pgvcl.com |
+UGVCL | power | UGVCLT, UGVCLG | ugvcl.com |
+Torrent Power | power | TORRNT, TPLAHM, TORPWR | torrentpower.com, connect.torrentpower.com |
+BEST Undertaking | power | BESTUN, BESTMU | bestundertaking.com |
+DHBVN | power | DHBVNL, DHBVNH | dhbvn.org.in |
+JVVNL | power | JVVNLT, JVVNLJ | jvvnl.in |
+MP Electricity | power | MPPKVV, MPMKVV | mpcz.in, mpez.co.in, mpwz.co.in |
+Mahanagar Gas | gas | MGLGAS, MAHGAS, MGLIND | mahanagargas.com | mgl
+Indraprastha Gas | gas | IGLGAS, IGLIND, IGLDEL | iglonline.net | igl
+MNGL | gas | MNGLPN, MNGLGS | mngl.in |
+Gujarat Gas | gas | GUJGAS, GGLGAS | gujaratgas.com |
+Adani Gas | gas | ADNGAS, ADANIG | adanigas.com |
+Indane | gas | INDANE, IOCLTD, INDGAS | cx.indianoil.in, indianoil.in, iocl.com | indane gas
+HP Gas | gas | HPGASS, HPGASC, HPCLTD | myhpgas.in, hindustanpetroleum.com |
+Bharat Gas | gas | BHRTGS, BPCLTD, BHGASS, EBHARA | ebharatgas.com, bharatpetroleum.in | bharatgas
+Delhi Jal Board | water | DJBWTR, DELJAL | djb.gov.in, delhijalboard.nic.in |
+BWSSB | water | BWSSBK, BWSSBW | bwssb.gov.in, bwssb.karnataka.gov.in |
+HMWSSB | water | HMWSSB, HMWSBD | hyderabadwater.gov.in |
+
+# --- Shopping
+Amazon | shop | AMAZON, AMZNIN, AMZIND, AMZNSM, AMAZIN | amazon.in, amazon.com, amzn.in, amzn.to, a.co |
+Flipkart | shop | FLPKRT, FLIPKT, FLKART, FKRTIN, FLPKRTT | flipkart.com, fkrt.it, fkrt.co, dl.flipkart.com |
+Myntra | shop | MYNTRA, MYNTRAA | myntra.com, myntr.it |
+AJIO | shop | AJIOIN, AJIOFS, AJIOLT | ajio.com, ajiio.in |
+Meesho | shop | MEESHO, MEESHOP | meesho.com, msho.in |
+Nykaa | shop | NYKAAA, NYKAAF, NYKAAB, NYKAAI | nykaa.com, nykaafashion.com |
+Tata CLiQ | shop | TATACL, TTCLIQ, TCLIQQ | tatacliq.com |
+Snapdeal | shop | SNPDEL, SNAPDL | snapdeal.com |
+Tata Neu | shop | TATNEU, TATANE | tataneu.com, tatadigital.com |
+Croma | shop | CROMAA, CROMAR, CROMAS | croma.com |
+Reliance Digital | shop | RELDIG, RDIGIT | reliancedigital.in |
+Vijay Sales | shop | VIJAYS, VJSALE | vijaysales.com |
+Decathlon | shop | DCTHLN, DECATH | decathlon.in |
+IKEA | shop | IKEAIN, IKEAAA | ikea.com |
+FirstCry | shop | FRSTCR, FIRSTC | firstcry.com |
+Lenskart | health | LNSKRT, LENSKT, LENSKA | lenskart.com |
+Pepperfry | shop | PPRFRY, PEPRFY | pepperfry.com |
+Reliance Trends | shop | TRENDS, RTREND | reliancetrends.com, trends.ajio.com |
+Westside | shop | WSTSDE, WESTSD | westside.com |
+Pantaloons | shop | PNTLNS, PANTLN | pantaloons.com |
+Shoppers Stop | shop | SHPSTP, SSTOPP, SHOPST | shoppersstop.com |
+Lifestyle | shop | LFSTYL, LIFSTL | lifestylestores.com |
+Max Fashion | shop | MAXFSN, MAXFAS | maxfashion.in |
+Tanishq | shop | TANISH, TNISHQ | tanishq.co.in |
+Kalyan Jewellers | shop | KALYAN, KLYNJW | kalyanjewellers.net |
+Malabar Gold | shop | MALBAR, MALABR | malabargoldanddiamonds.com |
+Titan | shop | TITANW, TITANC | titan.co.in |
+Samsung | tech | SMSUNG, SAMSNG | samsung.com |
+Apple | tech | APPLEI, APPLIN | apple.com, icloud.com |
+Xiaomi | tech | XIAOMI, MIINDI | mi.com |
+OnePlus | tech | ONEPLS, ONEPLU | oneplus.in, oneplus.com |
+boAt | shop | BOATLS, BOATTT | boat-lifestyle.com |
+Mamaearth | shop | MAMERT, MAMAEA | mamaearth.in |
+Bata | shop | BATAIN, BATACL | bata.in, bata.com |
+
+# --- Groceries and food
+DMart | grocery | DMARTR, DMARTT, AVENUE | dmart.in, dmartindia.com |
+BigBasket | grocery | BIGBKT, BGBSKT, BBASKT | bigbasket.com | big basket
+Blinkit | grocery | BLNKIT, BLINKT, GROFER | blinkit.com, grofers.com |
+Zepto | grocery | ZEPTOO, ZEPTON, ZEPTOI | zeptonow.com, zepto.com |
+JioMart | grocery | JIOMRT, JMARTT | jiomart.com |
+Reliance Fresh | grocery | RELFRS, RELSMT | relianceretail.com | reliance smart
+More Supermarket | grocery | MOREST, MORERT | moreretail.in |
+Star Bazaar | grocery | STARBZ, STRBZR | starbazaar.in |
+Spencer's | grocery | SPNCRS, SPENCR | spencers.in |
+Nature's Basket | grocery | NATBSK | naturesbasket.co.in |
+Country Delight | grocery | CNTDLT, CDELIT | countrydelight.in |
+Licious | grocery | LICIUS, LICOUS | licious.in, licious.com |
+FreshToHome | grocery | FRTOHM, FTHOME | freshtohome.com |
+Swiggy | food | SWIGGY, SWGGYY, SWIGYI | swiggy.com, swiggy.in, swig.gy |
+Zomato | food | ZOMATO, ZOMATI, ZMATOO | zomato.com, zoma.to |
+EatSure | food | EATSUR, FAASOS, RBLFDS | eatsure.com, faasos.com |
+Domino's | food | DOMINO, DOMINS, DMNOSP | dominos.co.in, dominos.in, jfl.link | dominos
+Pizza Hut | food | PIZHUT, PZAHUT | pizzahut.co.in |
+McDonald's | food | MCDNLD, MCDELV, MCDIND | mcdelivery.co.in, mcdonalds.co.in, mcdonaldsindia.com | mcdonalds
+KFC | food | KFCIND, KFCINN | kfc.co.in |
+Burger King | food | BRGKNG, BKINDA | burgerking.in |
+Starbucks | food | STRBKS, STRBUX | starbucks.in |
+Haldiram's | food | HALDRM, HLDRMS | haldirams.com |
+EazyDiner | food | EZDINR, EAZYDN | eazydiner.com |
+Dineout | food | DINOUT, DNEOUT | dineout.co.in |
+Magicpin | food | MGCPIN, MAGPIN | magicpin.in |
+
+# --- Couriers
+Delhivery | courier | DLHVRY, DELHVR, DLVERY | delhivery.com, dlv.sh |
+Blue Dart | courier | BLUDRT, BLUEDT, BDCARE | bluedart.com |
+DTDC | courier | DTDCEX, DTDCIN, DTDCCO | dtdc.com, dtdc.in |
+Ekart | courier | EKARTL, EKARTT, EKRTLG | ekartlogistics.com, ekartlogistics.in |
+Ecom Express | courier | ECOMEX, ECMEXP | ecomexpress.in |
+XpressBees | courier | XPBEES, XPRESB, XBEESS | xpressbees.com |
+Shadowfax | courier | SHDWFX, SHADOW, SFXDEL | shadowfax.in |
+India Post | courier | INPOST, INDPST, DOPBNK, INDPOST | indiapost.gov.in, dop.gov.in |
+FedEx | courier | FEDEXI, FEDEXX, FEDXIN | fedex.com |
+DHL | courier | DHLIND, DHLEXP, DHLECO | dhl.com, mydhli.com |
+Gati | courier | GATIKW, GATILT | gati.com |
+Amazon Shipping | courier | ATSAMZ, AMZSHP | amazon.in, track.amazon.in |
+Shiprocket | courier | SHPRKT, SHPROC | shiprocket.in, shiprocket.co |
+Porter | courier | PORTER, PRTRIN | porter.in |
+Dunzo | courier | DUNZOI, DUNZOO | dunzo.com, dunzo.in |
+
+# --- Travel
+IRCTC | rail | IRCTCI, IRCTCX, IRCTCW, IRCTCT, IRTOUR, IRCTCC | irctc.co.in, irctctourism.com, contents.irctc.co.in |
+Indian Railways | rail | IRSMSA, CRISTX, RLWAYS, RAILWY, NTESIN | indianrail.gov.in, indianrailways.gov.in |
+IndiGo | air | INDIGO, GOINDI, INDGOO | goindigo.in, 6e.in | indigo airlines
+Air India | air | AIRIND, AIRIDA, ARINDI | airindia.com, airindia.in |
+Air India Express | air | AIXCON, AIXPRS, AIEXPR | airindiaexpress.com |
+Akasa Air | air | AKASAA, AKASAR | akasaair.com | akasa
+SpiceJet | air | SPCJET, SPICEJ | spicejet.com |
+Vistara | air | VSTARA, VISTRA | airvistara.com |
+DigiYatra | air | DGYTRA, DIGIYT | digiyatra.gov.in, digiyatrafoundation.com |
+MakeMyTrip | travel | MMTRIP, MKMYTP, MMTSMS | makemytrip.com, mmyt.in, applinks.makemytrip.com |
+Goibibo | travel | GOIBIB, GOIBBO, IBIBOO | goibibo.com, go.ibi.bo |
+Yatra | travel | YATRAA, YATRAO, YTRAIN | yatra.com |
+Cleartrip | travel | CLRTRP, CLEART | cleartrip.com |
+EaseMyTrip | travel | EMTRIP, EASEMT | easemytrip.com, emt.bio |
+ixigo | travel | IXIGOO, IXIGOT, IXIGOX | ixigo.com | ixigo trains
+ConfirmTkt | travel | CNFTKT, CONFTK | confirmtkt.com |
+redBus | bus | REDBUS, RDBUSS, REDBSI | redbus.in, redbus.com, r.redbus.in |
+AbhiBus | bus | ABHBUS, ABIBUS | abhibus.com |
+MSRTC | bus | MSRTCB, MSRTCS, MSRTCX | msrtc.maharashtra.gov.in, msrtcors.com |
+KSRTC | bus | KSRTCB, KSRTCS, KSRTCK | ksrtc.in, ksrtc.karnataka.gov.in |
+APSRTC | bus | APSRTC, APSRTO | apsrtconline.in |
+TGSRTC | bus | TSRTCB, TGSRTC, TSRTCO | tgsrtcbus.in, tsrtconline.in | tsrtc
+GSRTC | bus | GSRTCB, GSRTCI | gsrtc.in |
+UPSRTC | bus | UPSRTC, UPSRTX | upsrtconline.co.in |
+TNSTC | bus | TNSTCB, TNSTCO, SETCTN | tnstc.in |
+Uber | cab | UBERIN, UBERRR, UBERIX, UBERXX | uber.com, t.uber.com |
+Ola | cab | OLACAB, OLACBS, OLAMNY, OLAELE | olacabs.com, ola.in, olawebcdn.com | ola cabs
+Rapido | cab | RAPIDO, RAPIDZ, RAPIDX | rapido.bike |
+inDrive | cab | INDRIV, INDRVE | indrive.com |
+Namma Yatri | cab | NMYTRI, NAMYTR | nammayatri.in |
+BluSmart | cab | BLUSMT, BLSMRT | blu-smart.com |
+Zoomcar | cab | ZOOMCR, ZMCARR | zoomcar.com |
+OYO | hotel | OYORMS, OYOROM, OYOHTL | oyorooms.com, oyo.life | oyo rooms
+Taj Hotels | hotel | TAJHTL, IHCLTD | tajhotels.com |
+Airbnb | hotel | AIRBNB | airbnb.co.in, airbnb.com, abnb.me |
+Booking.com | hotel | BOOKNG, BKNGCM | booking.com |
+Delhi Metro | metro | DLMTRO, DMRCLT, DMRCIN | delhimetrorail.com |
+Pune Metro | metro | PUNMTR, MAHMTR | punemetrorail.org |
+Namma Metro | metro | BMRCLB, NMETRO | bmrc.co.in |
+Mumbai Metro | metro | MUMMTR, MMOPLM | mumbaimetrorail.com, reliancemumbaimetro.com |
+FASTag | travel | FASTAG, NETCFT, NHAIFT, IHMCLT | fastag.ihmcl.com, ihmcl.co.in | fastag
+
+# --- Films and events
+BookMyShow | film | BMSHOW, BOOKMY, BKMYSH, BMSTKT | bookmyshow.com, bmsurl.co, in.bookmyshow.com |
+PVR INOX | film | PVRCIN, PVRINX, INOXMV, PVRSMS, PVRTKT | pvrcinemas.com, inoxmovies.com, pvrinox.com | pvr cinemas, inox
+Cinepolis | film | CINPLS, CNPLIS | cinepolisindia.com |
+Miraj Cinemas | film | MIRAJC | mirajcinemas.com |
+District | film | DISTRT, DSTRCT | district.in |
+Paytm Insider | film | INSIDR, INSIDE | insider.in |
+
+# --- Health
+Apollo Clinic | health | APOLLO, APOCLN, APOLCL | apolloclinic.com, apollo247.com, askapollo.com | apollo
+Apollo Hospitals | health | APOHOS, APLHSP | apollohospitals.com, askapollo.com |
+Apollo Pharmacy | health | APOPHR, APLPHM, APO247 | apollopharmacy.in, apollo247.com | apollo 247
+Practo | health | PRACTO, PRCTOO | practo.com |
+Fortis Hospital | health | FORTIS, FORTSH | fortishealthcare.com |
+Max Healthcare | health | MAXHLT, MAXHOS | maxhealthcare.in |
+Manipal Hospitals | health | MANIPL, MNPLHS | manipalhospitals.com |
+Narayana Health | health | NARAYN, NHHOSP | narayanahealth.org |
+Ruby Hall Clinic | health | RUBYHL, RUBYHC | rubyhall.com |
+Tata 1mg | health | ONEMGG, TATAMG, TTAIMG | 1mg.com | 1mg
+PharmEasy | health | PHRMSY, PHARME, PHMEZY | pharmeasy.in |
+Netmeds | health | NETMED, NTMEDS | netmeds.com |
+MedPlus | health | MEDPLS, MDPLUS | medplusmart.com |
+Dr Lal PathLabs | health | LALPTH, LPLLAB, DRLALP | lalpathlabs.com | lal pathlabs
+Metropolis | health | METROP, METLAB | metropolisindia.com |
+Wellness Forever | health | WELFOR | wellnessforever.com |
+Thyrocare | health | THYROC, THYCRE | thyrocare.com |
+Healthians | health | HLTHNS, HLTIAN | healthians.com |
+SRL Diagnostics | health | SRLDIA, AGILUS | agilusdiagnostics.com | agilus
+Cult.fit | health | CULTFT, CUREFT | cult.fit, cure.fit | cultfit
+CoWIN | gov | NHPSMS, COWINN, VACCIN | cowin.gov.in |
+
+# --- Insurance
+LIC | insurance | LICIND, LICOFI, LICINS | licindia.in, licindia.com | lic of india
+HDFC Life | insurance | HDFCLI, HDFLIF, HDLIFE | hdfclife.com |
+HDFC ERGO | insurance | HDFCER, HDERGO, HDFCGI | hdfcergo.com |
+ICICI Lombard | insurance | ICICIL, ILOMBD, ICILOM | icicilombard.com |
+ICICI Prudential Life | insurance | ICICIP, IPRULI, ICIPRU | iciciprulife.com |
+SBI Life | insurance | SBILIF, SBILFE, SBLIFE | sbilife.co.in |
+SBI General | insurance | SBIGIC, SBIGEN | sbigeneral.in |
+Max Life | insurance | MAXLIF, MXLIFE, AXSMAX | maxlifeinsurance.com, axismaxlife.com | axis max life
+Tata AIA | insurance | TATAIA, TAIALF | tataaia.com |
+Tata AIG | insurance | TATAIG, TAIGEN | tataaig.com |
+Bajaj Allianz | insurance | BAJALZ, BAGICL, BALICL | bajajallianz.com, bajajallianzlife.com |
+Star Health | insurance | STARHL, STARHI, STRHLT | starhealth.in |
+Niva Bupa | insurance | NIVABP, NIVABU, MAXBPA | nivabupa.com |
+Care Health | insurance | CAREHL, CAREHI | careinsurance.com |
+ACKO | insurance | ACKOIN, ACKOGI, ACKOOO | acko.com |
+Go Digit | insurance | GODIGT, DIGITG | godigit.com |
+Policybazaar | insurance | PLCYBZ, PBAZAA, POLBAZ | policybazaar.com, pbazaar.com |
+New India Assurance | insurance | NIACLT, NEWIND | newindia.co.in |
+Reliance General Insurance | insurance | RELGIC, RGICLT | reliancegeneral.co.in |
+
+# --- Government
+UIDAI | gov | UIDAIG, AADHAR, UIDAIN, ADHAAR, AADHAAR | uidai.gov.in, myaadhaar.uidai.gov.in | aadhaar
+Income Tax Department | gov | ITDEPT, ITDCPC, INCTAX, ITDEFL | incometax.gov.in, incometaxindia.gov.in | income tax, income tax dept
+EPFO | gov | EPFOHO, EPFIND, EPFOIN | epfindia.gov.in | epf
+GST | gov | GSTIND, GSTNIN, GSTINF | gst.gov.in |
+DigiLocker | gov | DIGLKR, DGLOCK, DIGILO | digilocker.gov.in |
+Parivahan | gov | VAAHAN, PARIVH, SARATH, MORTHI, VAHANN | parivahan.gov.in | vahan, m parivahan, mparivahan, sarathi
+TRAI | gov | TRAIND, TRAIGO, TRAIIN | trai.gov.in |
+DoT | gov | DOTIND, DOTGOI, DOTMOC | dot.gov.in, sancharsaathi.gov.in | sanchar saathi
+RBI | gov | RBISAY, RBIIND, RBISMS | rbi.org.in, rbi.gov.in | reserve bank of india, reserve bank, rbi kehta hai
+NDMA | gov | NDMAIN, NDMAEW, NDMSMS | ndma.gov.in |
+Election Commission of India | gov | ECISVP, ECIIND, ECIVTR | eci.gov.in, voters.eci.gov.in |
+Passport Seva | gov | PASPRT, PSKIND, PSSEVA | passportindia.gov.in | passport office
+MyGov | gov | MYGOVT, MYGOVI, GOIGOV | mygov.in |
+Ayushman Bharat | gov | ABHAIN, PMJAYG, ABDMIN, AYUSHB | pmjay.gov.in, abdm.gov.in, abha.abdm.gov.in | pm jay
+CBSE | school | CBSEIN, CBSEDU, CBSERS | cbse.gov.in, cbseresults.nic.in |
+NTA | school | NTAEXM, NTAIND, NTANIC | nta.ac.in, nta.nic.in |
+UMANG | gov | UMANGG, UMANGI | umang.gov.in, web.umang.gov.in |
+PM-KISAN | gov | PMKISN, PMKSAN | pmkisan.gov.in | pm kisan
+Mumbai Police | gov | MUMPOL, MTPTRF, MTPCHL | mumbaipolice.gov.in, mahatrafficechallan.gov.in |
+Maharashtra Traffic Police | gov | MAHTRF, MAHAEC | mahatrafficechallan.gov.in |
+Pune Municipal Corporation | gov | PMCPUN, PUNEMC, PMCGOV | pmc.gov.in, propertytax.punecorporation.org | pmc
+BMC | gov | BMCMUM, MCGMCO, MYBMCC | mcgm.gov.in, portal.mcgm.gov.in | mcgm
+BBMP | gov | BBMPBG, BBMPGV | bbmp.gov.in |
+
+# --- Tech, media, jobs, home
+Google | tech | GOOGLE, GOOGLI, GGLIND | google.com, g.co, accounts.google.com |
+Microsoft | tech | MICSFT, MSFTIN, MICROS | microsoft.com, live.com |
+WhatsApp | tech | WHTSAP, WHATSA, WHATSAPP | whatsapp.com, wa.me |
+Facebook | tech | FACEBK, FACBOK, FACEBOOK | facebook.com, fb.com, fb.me |
+Instagram | tech | INSTGM, INSTAG, INSTAGRAM | instagram.com, ig.me |
+Telegram | tech | TELGRM, TELEGR, TELEGRAM | telegram.org, t.me |
+X | tech | TWITTR, TWITER, TWITTER | x.com, twitter.com, t.co | twitter
+LinkedIn | tech | LINKDN, LNKDIN, LINKEDIN | linkedin.com, lnkd.in |
+Snapchat | tech | SNPCHT, SNAPCH, SNAPCHAT | snapchat.com |
+Netflix | media | NETFLX, NTFLIX, NETFLIX | netflix.com |
+JioHotstar | media | HOTSTR, HTSTAR, JIOHOT | hotstar.com, jiohotstar.com | hotstar, disney hotstar
+Spotify | media | SPOTFY, SPOTIF, SPOTIFY | spotify.com |
+SonyLIV | media | SONYLV, SONLIV | sonyliv.com |
+ZEE5 | media | ZEEFIV, ZEEFVE | zee5.com |
+Truecaller | tech | TRUCLR, TRUECL | truecaller.com |
+Dream11 | game | DREAMX, DRMELV, DREMXI | dream11.com |
+Naukri | jobs | NAUKRI, NAUKRY | naukri.com |
+Indeed | jobs | INDEED | indeed.com |
+Apna | jobs | APNAJB, APNAHQ | apna.co |
+Urban Company | service | URBNCL, URBANC, URBCMP | urbancompany.com, urbanclap.com, urbn.co | urbanclap
+NoBroker | property | NOBRKR, NBROKR | nobroker.in, nobroker.com |
+MyGate | service | MYGATE, MYGTEE | mygate.com, mygate.in |
+NoBrokerHood | service | NBHOOD | nobrokerhood.com |
+ADDA | service | ADDAIO | adda.io |
+Justdial | service | JSTDAL, JUSTDL | justdial.com, jsdl.in |
+OLX | shop | OLXIND, OLXINN | olx.in |
+Magicbricks | property | MAGICB, MGCBRK | magicbricks.com |
+99acres | property | NNACRE, ACRESN | 99acres.com |
+Housing.com | property | HOUSNG | housing.com |
+CARS24 | service | CARSTF, CARSTW | cars24.com |
+Maruti Suzuki | auto | MARUTI, MSILND, MSUZKI | marutisuzuki.com |
+Hyundai | auto | HYUNDA, HMILIN | hyundai.com, hyundai.co.in |
+Tata Motors | auto | TATAMO, TATMTR | tatamotors.com, cars.tatamotors.com |
+Mahindra | auto | MAHNDR, MMAUTO | mahindra.com |
+Honda | auto | HONDAC, HMSIND, HONDAT | hondacarindia.com, honda2wheelersindia.com |
+Hero MotoCorp | auto | HEROMC, HEROMO | heromotocorp.com |
+TVS Motor | auto | TVSMOT, TVSMTR | tvsmotor.com |
+Royal Enfield | auto | RENFLD, ROYLEN | royalenfield.com |
+Bajaj Auto | auto | BAJAUT, BAJAJA | bajajauto.com |
+Bosch | service | BOSCHI, BSHHOM | bosch-home.in |
+LG Electronics | service | LGELEC, LGINDI, LGSERV | lg.com |
+Whirlpool | service | WHRLPL, WHIRLP | whirlpoolindia.com |
+Voltas | service | VOLTAS, VLTASS | voltas.com, myvoltas.com |
+Godrej | service | GODREJ, GDRJAP | godrej.com |
+Kent RO | service | KENTRO | kent.co.in |
+Eureka Forbes | service | EUREKA, EFLSER | eurekaforbes.com |
+BYJU'S | school | BYJUSS, BYJUSA | byjus.com | byjus
+Unacademy | school | UNACDY, UNACAD | unacademy.com |
+Physics Wallah | school | PWALLA, PHYWLA | pw.live |
+Vedantu | school | VEDNTU | vedantu.com |
+upGrad | school | UPGRAD, UPGRDD | upgrad.com |
+IGNOU | school | IGNOUU, IGNOUD | ignou.ac.in |

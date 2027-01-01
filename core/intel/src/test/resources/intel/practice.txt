@@ -1,0 +1,604 @@
+# Invented messages that only teach the weights (FitWeights): kinds that are easy to mix up. Same form as the other tables.
+## en
+APPOINTMENT~VM-BKTSHW-S~~Your tickets for The Quiet Moon are booked. Cinepolis Aundh, Screen 4, 27 Dec, 9:45 PM. Seats F11, F12.
+APPOINTMENT~AD-SHOWUP-S~~Booking confirmed: Zakir Tribute Concert, 3 Jan, 7 PM, Ganesh Kala Krida. Gate 3 opens at 6. Row C, seats 4-6.
+APPOINTMENT~JD-SHOWUP-S~~Your e-ticket for Standup Night with Rohan J is attached. 28 Dec 8:30 PM, The Loft, Pune. Entry from Gate 2.
+APPOINTMENT~SHOWTIME~~Order 55120: 2 tickets for Lakers vs Bulls, Jan 4, 7:30 PM, Sec 112 Row 8. Doors open at 6.
+APPOINTMENT~VM-MUSEUM-S~~Entry pass for Science Museum: 2 adults, 1 child on 30 Dec, slot 11 AM to 1 PM.
+APPOINTMENT~AX-FUNPRK-S~~Your water park visit is on 2 Jan. Show ticket W88120 at the gate from 10 AM.
+APPOINTMENT~VM-TABLEO-S~~Reservation at Copper Pot for 6 guests, 1 Jan, 1 PM is confirmed. Reply N to cancel.
+APPOINTMENT~JD-MATCHD-S~~T20 match ticket: MCA Stadium, 5 Jan, 7 PM, Stand E, seat 211. Carry photo id.
+APPOINTMENT~AX-BKTSHW-S~~Show time changed: Dusk Line now starts at 8:10 PM on 25 Dec. Same seats H8, H9.
+APPOINTMENT~VM-NORVBK-S~~Our officer will visit your office on 28 Dec at 3 PM for loan papers. Keep PAN and photos ready.
+APPOINTMENT~JD-MARUTX-S~~Your car service costs about Rs 4,200 and is booked for 29 Dec, 10 AM at Karve Road workshop.
+APPOINTMENT~VM-CAREPL-S~~Consultation fee Rs 600 paid. Dr Sana Khan will see you on 26 Dec at 5:20 PM. Token 14.
+APPOINTMENT~TX-LABONE-S~~Full body checkup Rs 1,499 booked for 28 Dec, 7 AM. Our phlebotomist will call before coming.
+TRAVEL~QANTAS~~QF 401 Sydney to Melbourne on 26 Dec is cancelled. We moved you to QF 409 at 9:00. Ref K7PLQ2
+TRAVEL~DELTA~~DL 88 to Boston now leaves from gate B12 at 6:40 PM. Boarding begins 6:05.
+TRAVEL~TRAINLN~~Your 10:03 to London Kings Cross will call at an extra stop and arrive 12 minutes late.
+TRAVEL~RYANAR~~FR 1882 Dublin-Porto: check in online from 24 hours before departure. Booking JX8K2P.
+TRAVEL~VM-SKYBLU-S~~Refund of your flight fare is in process as 6E 88 on 27 Dec was called off. Pick another flight free of cost.
+TRAVEL~JD-RAILGO-S~~Fare Rs 1,245 paid. PNR 4410022911, 12780, 29 Dec, SL, S7 21,22, PUNE to HUBLI.
+TRAVEL~AD-CABBEE-S~~Trip over. You travelled 12 km with Salim for Rs 268. Rate your ride.
+TRAVEL~VM-GOBUSS-S~~Bus ticket Rs 850: Pune to Goa, 30 Dec, 9 PM, seat 12. Boarding Wakad at 8:45 PM.
+TRAVEL~AX-STAYIN-S~~Your room at Palm Court is confirmed from 28 to 30 Dec. Rs 5,400 payable at check-in.
+TRAVEL~JD-HOSTLZ-S~~Bed booked in 6-bed dorm, 2 nights from 29 Dec. Check-in after 1 PM with id.
+TRAVEL~VM-METROQ-S~~Smart card recharged with Rs 200 at Vanaz station. Balance on card Rs 245.
+SERVICE~VM-NORVBK-S~~As per RBI rules, card payments above Rs 15,000 every month need your approval from 1 Jan.
+SERVICE~JD-NORVBK-S~~UPI Lite limit is now Rs 5,000 per day. Update your app to use it.
+SERVICE~AD-NORVBK-S~~Cash withdrawal limit on your debit card is set to Rs 25,000 a day as you requested.
+SERVICE~VK-NORVBK-S~~Charges for SMS alerts will change to Rs 18 per quarter from April. See our website.
+SERVICE~BP-NORVBK-S~~Your cheque book of 25 leaves for a/c XX8841 has been sent by speed post.
+SERVICE~JM-NORVBK-S~~Net banking will not work from 1 AM to 4 AM on Sunday due to system upgrade.
+SERVICE~VM-NORVBK-S~~Your loan application 88120 is under review. We will tell you in 2 working days.
+SERVICE~JD-NORVBK-S~~Beneficiary Meenal Joshi was added to your account at 10:12. You can pay up to Rs 50,000 today.
+SERVICE~AX-NORVBK-S~~Contactless payments are now off for card XX1190. Turn them on in the app at any time.
+SERVICE~TX-NORVBK-S~~Statement of a/c XX8841 for November is sent to your email.
+SERVICE~BX-NORVBK-S~~Locker 114: please complete the new agreement at Kothrud branch before 31 Dec.
+SERVICE~VM-TELEON-S~~Your number is now on the Rs 499 plan. 75 GB a month, unlimited calls.
+SERVICE~JD-TELEON-S~~International roaming is on for your number. Pack Rs 648 gives 1 GB a day for 10 days.
+SERVICE~AD-TELEON-S~~50% of your monthly data is used. Data resets on 1 Jan.
+SERVICE~VK-TELEON-S~~Network work in your area tonight 1 to 4 AM. Calls may drop.
+SERVICE~VM-HOPSHP-S~~We changed the password of your HopShop account. If it was not you, reset it now.
+SERVICE~JD-HOPSHP-S~~How was your order? Tell us in one minute.
+SERVICE~AX-RAILGO-S~~From 1 Jan the ticket refund rules change. Read them on our site before you travel.
+SERVICE~JD-CAREPL-S~~Our clinic will stay closed on 25 and 26 Dec. For emergencies go to the main hospital.
+SERVICE~VM-LABONE-S~~Your test reports are ready. Download them from the app or collect at the centre.
+SERVICE~AD-PMCCOR-G~~Property tax rebate of 5% if you pay the full year before 31 May. Visit ward office.
+SERVICE~JM-PMCCOR-G~~Polio camp on Sunday in all wards, 8 AM to 5 PM. Bring children below 5 years.
+SERVICE~VK-VIJCOM-S~~Power is back in Sector 9. Thank you for your patience.
+SERVICE~BP-INCTAX-G~~Your return for AY 2026-27 is processed. No refund or tax is due.
+SERVICE~VM-INCTAX-G~~Rs 25,000 was reported by your bank as interest income. Check it in your annual statement.
+SERVICE~JD-PFOFFC-G~~Your claim for Rs 42,000 is received and will be settled in 20 days. Claim id 8812.
+SERVICE~AD-POLICE-G~~Road closed near Swargate on 31 Dec from 6 PM. Take the ring road.
+SERVICE~JX-SCHOOL-S~~Class 7 unit test marks are on the portal. Parents may meet teachers on Saturday.
+SERVICE~POLIZEI~~Warning: criminals send fake parcel and bank messages. Never enter your password on unknown sites.
+SERVICE~GOVUK~~Your MOT for AB12 CDE expires on 4 January. Book a test at a garage near you.
+BILL~VM-NORVCC-S~amount=2100~Payment of Rs 2,100 received for your credit card XX1190. Thank you.
+BILL~JD-VIJCOM-S~amount=1430~We have received Rs 1,430 towards your electricity bill for consumer 1700XX. Receipt 88120.
+BILL~AX-TELEON-S~amount=599~Thank you! Rs 599 paid for your postpaid number ending 1200. Next bill on 5 Jan.
+BILL~VM-NORVCC-S~amount=12450~Statement for card XX1190: total due Rs 12,450, minimum Rs 623, due 12 Jan 2027.
+BILL~JD-LOANCO-S~amount=7820~Loan a/c 88XX10: EMI Rs 7,820 is due on 5 Jan. Keep funds in your linked bank a/c.
+BILL~AD-LOANCO-S~amount=7820~We could not collect EMI Rs 7,820 for loan 88XX10. Pay now with late charge Rs 500.
+BILL~VK-TELEON-S~amount=299~Your Rs 299 recharge pack ends tomorrow. Recharge to keep calls and data.
+BILL~JM-INSURE-S~amount=6400~Car insurance for MH12XX4321 ends on 3 Jan. Renew for Rs 6,400.
+BILL~BP-SCHOOL-S~amount=18000~Third term fee Rs 18,000 can be paid till 15 Jan. A fine of Rs 50 a day applies later.
+BILL~TX-GASGRD-S~amount=1880~Your gas bill for 2 months is Rs 1,880. Pay in the app by 14 Jan.
+BILL~VM-PMCCOR-G~amount=4210~Property tax Rs 4,210 for flat 704 is due. Last day without penalty is 31 Dec.
+BILL~COMCAST~amount=79.99~Your bill of $79.99 is ready. AutoPay will run on Jan 6.
+BILL~THAMES~amount=41.20~Your water bill is £41.20. Please pay by 9 January.
+TRANSACTION~VM-NORVBK-S~in=false~Card alert: EUR 42.00 (INR 3,820) at CAFE ROMA, 25 Dec. Card XX1190.
+TRANSACTION~JD-NORVBK-S~in=false~INR 640 swiped at STAR BAZAAR with card XX1190 on 25 Dec 18:02.
+TRANSACTION~AX-NORVBK-S~~Rs 499 for MUSICBOX could not be taken from card XX1190. Update your card in the app.
+TRANSACTION~VK-NORVBK-S~in=true~We returned the late fee of Rs 250 to card XX1190 as a goodwill step.
+TRANSACTION~BP-NORVBK-S~~Rs 20,000 will go to your fixed deposit from a/c XX8841 on 1 Jan at 9 AM.
+TRANSACTION~JM-NORVBK-S~in=false~EMI of Rs 7,820 for loan 88XX10 was taken from a/c XX8841 today.
+TRANSACTION~VM-NORVBK-S~in=false~Electricity bill of Rs 1,430 paid from a/c XX8841 through BillPay. Ref 5512001.
+TRANSACTION~AD-NORVBK-S~in=true~Insurance claim money of Rs 14,000 reached a/c XX8841.
+TRANSACTION~CHASE~in=false~You made a $23.10 debit card transaction with SUNNY DELI on Dec 25.
+TRANSACTION~MONZO~in=false~You spent £8.40 at Pret. Balance £212.10.
+TRANSACTION~QP-NORVBK-S~~Your transfer of Rs 9,000 to Imran is waiting at the other bank. We will confirm in 2 hours.
+OFFER~UBEREX~~We added $10 to your promo wallet. Use code RIDE10 before Jan 5.
+OFFER~VM-HOPSHP-S~~Rs 200 off on your next order above Rs 999. Code BACK200, valid till 31 Dec.
+OFFER~JD-NORVBK-S~~Get 10% instant discount on phones with your card, up to Rs 1,500. Offer ends 2 Jan.
+OFFER~AX-TELEON-S~~Upgrade to 5G at Rs 349 and get 3 months of music free. T&C apply.
+OFFER~VK-SKYBLU-S~~Fly from Rs 1,299 this January. Book by Sunday and save up to 30%.
+OFFER~BP-CAREPL-S~~New year offer: full body checkup at 50% off till 5 Jan. Call to book.
+OFFER~VM-GOBUSS-S~~Save 15% on bus tickets with code BUS15 this week.
+OFFER~AD-BKTSHW-S~~Buy one movie ticket, get one free every Tuesday with your card.
+OFFER~JD-TIFNCO-S~~Lunch sorted! Meals under Rs 99 near you. Order before 2 PM.
+ORDER~VM-HOPSHP-S~~Your order of Rs 1,299 is placed. We will send it by 28 Dec.
+ORDER~JD-HOPSHP-S~~Refund of Rs 899 will start once we pick up the item on 27 Dec.
+ORDER~AD-TIFNCO-S~~Order delivered. You paid Rs 340. Enjoy your meal!
+ORDER~USPS~~USPS: item 9400 1112 0255 is out for delivery and will arrive by 8 PM.
+ORDER~VK-NORVBK-S~~Your new credit card is out for delivery with Blue Dart, AWB 60091177. Show id to receive it.
+OTP~VM-RAILGO-S~~Use 551029 to verify your number for train ticket booking. It works for 5 minutes.
+OTP~JD-CAREPL-S~~662190 is the code to open your lab report. Do not share.
+OTP~AX-HOPSHP-S~~HopShop: 118820 to confirm cash on delivery order of Rs 799.
+OTP~VK-NORVBK-T~~Code 730018 for Rs 2,499 to SKYBLU AIR on card XX1190. Never tell anyone.
+## hinglish
+SERVICE~VM-NORVBK-S~~Aapki UPI limit ab Rs 1 lakh ho gayi hai. App mein badal sakte hain.
+SERVICE~JD-TELEON-S~~Aapka Rs 299 ka plan chalu ho gaya. Roz 1.5 GB data milega.
+APPOINTMENT~AD-BKTSHW-S~~Film ki 2 tickets book ho gayi: 27 Dec raat 9 baje, seat F11 F12.
+TRAVEL~VM-GOBUSS-S~~Pune se Goa bus ka ticket ban gaya, Rs 850. Raat 9 baje Wakad.
+BILL~JD-VIJCOM-S~~Aapka bijli bill Rs 1,430 jama ho gaya. Dhanyavaad.
+OFFER~AX-HOPSHP-S~~Sirf aaj: joote aadhe daam par! Code ADHA50.
+## hi
+SERVICE~VM-NORVBK-S~~नए नियम से ₹15,000 से ऊपर के ऑटोपे के लिए हर बार मंजूरी देनी होगी।
+SERVICE~JD-NORVBK-S~~आपके कार्ड की रोज की सीमा ₹50,000 कर दी गई है।
+SERVICE~AX-TELEON-S~~आपका ₹299 वाला प्लान चालू हो गया है। रोज 1.5 जीबी डेटा मिलेगा।
+SERVICE~VK-CAREPL-S~~आपकी जांच रिपोर्ट तैयार है। ऐप से देखें।
+APPOINTMENT~AD-BKTSHW-S~~फिल्म के 2 टिकट बुक हो गए: 27 दिसंबर, रात 9 बजे, सीट एफ11, एफ12।
+BILL~JD-VIJCOM-S~~बिजली बिल के ₹1,430 मिल गए। धन्यवाद।
+TRAVEL~VM-GOBUSS-S~~पुणे से गोवा की बस का टिकट ₹850 में बुक हुआ। सीट 12, रात 9 बजे।
+OFFER~VM-HOPSHP-S~~आज आधे दाम पर जूते! कोड ADHA50 लगाएं।
+## mr
+SERVICE~VM-NORVBK-S~~तुमच्या कार्डची रोजची मर्यादा ₹50,000 केली आहे.
+SERVICE~JD-CAREPL-S~~तुमचा तपासणी अहवाल तयार आहे. ॲपमध्ये पाहा.
+APPOINTMENT~AD-BKTSHW-S~~चित्रपटाची 2 तिकिटे बुक झाली: 27 डिसेंबर, रात्री 9, आसन F11, F12.
+BILL~JD-VIJCOM-S~~वीज बिलाचे ₹1,430 मिळाले. धन्यवाद.
+## gu
+SERVICE~VM-NORVBK-S~~તમારા કાર્ડની રોજની મર્યાદા ₹50,000 કરી છે.
+SERVICE~JD-CAREPL-S~~તમારો તપાસ રિપોર્ટ તૈયાર છે. એપમાં જુઓ.
+APPOINTMENT~AD-BKTSHW-S~~ફિલ્મની 2 ટિકિટ બુક થઈ: 27 ડિસેમ્બર, રાત્રે 9, સીટ F11, F12.
+BILL~JD-VIJCOM-S~~વીજળી બિલના ₹1,430 મળ્યા. આભાર.
+## bn
+SERVICE~VM-NORVBK-S~~আপনার কার্ডের দৈনিক সীমা ₹50,000 করা হয়েছে।
+SERVICE~JD-CAREPL-S~~আপনার পরীক্ষার রিপোর্ট তৈরি। অ্যাপে দেখুন।
+APPOINTMENT~AD-BKTSHW-S~~সিনেমার 2টি টিকিট বুক হয়েছে: 27 ডিসেম্বর রাত 9টা, সিট F11, F12।
+BILL~JD-VIJCOM-S~~বিদ্যুৎ বিলের ₹1,430 পাওয়া গেছে। ধন্যবাদ।
+## pa
+SERVICE~VM-NORVBK-S~~ਤੁਹਾਡੇ ਕਾਰਡ ਦੀ ਰੋਜ਼ਾਨਾ ਸੀਮਾ ₹50,000 ਕਰ ਦਿੱਤੀ ਹੈ।
+SERVICE~JD-CAREPL-S~~ਤੁਹਾਡੀ ਜਾਂਚ ਰਿਪੋਰਟ ਤਿਆਰ ਹੈ। ਐਪ ਵਿੱਚ ਵੇਖੋ।
+APPOINTMENT~AD-BKTSHW-S~~ਫਿਲਮ ਦੀਆਂ 2 ਟਿਕਟਾਂ ਬੁੱਕ ਹੋ ਗਈਆਂ: 27 ਦਸੰਬਰ, ਰਾਤ 9 ਵਜੇ, ਸੀਟ F11, F12।
+## ta
+SERVICE~VM-NORVBK-S~~உங்கள் கார்டின் தினசரி வரம்பு ₹50,000 ஆக மாற்றப்பட்டது.
+APPOINTMENT~AD-BKTSHW-S~~திரைப்பட டிக்கெட் 2 பதிவு: 27 டிசம்பர், இரவு 9, இருக்கை F11, F12.
+BILL~JD-VIJCOM-S~~மின் கட்டணம் ₹1,430 பெறப்பட்டது. நன்றி.
+## te
+SERVICE~VM-NORVBK-S~~మీ కార్డు రోజువారీ పరిమితి ₹50,000 గా మార్చాం.
+APPOINTMENT~AD-BKTSHW-S~~సినిమా టికెట్లు 2 బుక్ అయ్యాయి: 27 డిసెంబర్, రాత్రి 9, సీట్లు F11, F12.
+BILL~JD-VIJCOM-S~~కరెంటు బిల్లు ₹1,430 అందింది. ధన్యవాదాలు.
+## kn
+SERVICE~VM-NORVBK-S~~ನಿಮ್ಮ ಕಾರ್ಡ್‌ನ ದೈನಂದಿನ ಮಿತಿ ₹50,000 ಆಗಿದೆ.
+APPOINTMENT~AD-BKTSHW-S~~ಸಿನಿಮಾದ 2 ಟಿಕೆಟ್ ಬುಕ್ ಆಗಿದೆ: 27 ಡಿಸೆಂಬರ್, ರಾತ್ರಿ 9, ಸೀಟು F11, F12.
+BILL~JD-VIJCOM-S~~ವಿದ್ಯುತ್ ಬಿಲ್ ₹1,430 ಸ್ವೀಕರಿಸಲಾಗಿದೆ. ಧನ್ಯವಾದ.
+## ml
+SERVICE~VM-NORVBK-S~~നിങ്ങളുടെ കാർഡിന്റെ ദിവസ പരിധി ₹50,000 ആക്കി.
+APPOINTMENT~AD-BKTSHW-S~~സിനിമയുടെ 2 ടിക്കറ്റ് ബുക്ക് ചെയ്തു: 27 ഡിസംബർ, രാത്രി 9, സീറ്റ് F11, F12.
+BILL~JD-VIJCOM-S~~വൈദ്യുതി ബിൽ ₹1,430 ലഭിച്ചു. നന്ദി.
+## en
+ORDER~VM-KAPDAS-S~~Your kurta set is out with Rakesh. Please keep Rs 1,150 in cash for him.
+ORDER~AD-BIGCRT-S~~Total Rs 640 is to be paid to our delivery partner at your door today.
+ORDER~JD-SHOPEE-S~~Order 77120 placed. Amount Rs 2,310, payment method: cash on delivery.
+ORDER~VM-GADGTX-S~~We got your payment of Rs 8,990 for the phone. It leaves our store tomorrow.
+ORDER~AX-FOODIE-S~~Paid Rs 380 online. The kitchen has started on your biryani.
+ORDER~TX-KAPDAS-S~~Thanks! Rs 1,799 received for order KD5512. We will tell you when it ships.
+ORDER~VM-SHOPKR-S~~Your return is on. Our agent comes for the jacket on 27 Dec, refund of Rs 2,199 after the check.
+ORDER~JD-GADGTX-S~~We have picked up the headphones. Rs 1,499 goes back to your card after inspection.
+ORDER~AD-SHOPKR-S~~Exchange for size M accepted. No extra payment needed, new shirt arrives on 30 Dec.
+ORDER~VM-HOMEDC-S~~The lamp you ordered is out of stock. We cancelled the order, Rs 990 will come back in 5 days.
+ORDER~AX-BIGCRT-S~~2 items were missing from your basket. We removed Rs 145 from the total. Rest arrives by 6 PM.
+ORDER~PRCLUK~~Your parcel needs a customs fee of 3.20 before we can bring it on Monday.
+ORDER~VM-BOOKNK-S~~Pre-booked: The Silver River (hardcover). Ships on the day of release, 9 Jan.
+ORDER~JD-FURNIC-S~~The carpenter team comes with your bed on 28 Dec. Balance Rs 6,000 to be given on arrival.
+ORDER~VM-MEDZIP-S~~Medicines worth Rs 720 are packed. Rider reaches in 20 min. Pay by cash or UPI.
+TRANSACTION~VM-GADGTX-S~~Refund of Rs 1,499 for your returned headphones is credited to your card ending 4410.
+TRANSACTION~VM-NORVBK-S~~Rs 2,199 refunded by SHOPKART to your a/c XX5520 on 24 Dec.
+TRANSACTION~AD-NORVBK-S~~You spent Rs 1,799 at KAPDASTORE with card XX4410 on 24 Dec.
+TRANSACTION~JD-NORVBK-S~~INR 2,240 paid to IRCTC from a/c XX5520. UPI ref 635912001177.
+TRANSACTION~VM-NORVBK-S~~Card XX4410 used for 6,350 at SKYBLUE AIR on 23 Dec.
+TRANSACTION~AX-NORVBK-S~~Your electricity bill payment of Rs 1,430 went from a/c XX5520 on 24 Dec. Ref 88120034.
+TRAVEL~VM-SKYBLU-S~~Rs 6,350 received. Your flight 6E 311 Pune to Kochi on 2 Jan is booked, PNR LK8P2Q.
+TRAVEL~JD-BUSGOX-S~~Fare Rs 950 paid. Volvo AC sleeper, Pune to Goa, 29 Dec, 9:30 PM, seat L4.
+TRAVEL~AX-RAILBK-S~~Ticket cancelled. PNR 4418827731. Rs 1,120 will be returned in 5 to 7 days.
+TRAVEL~VM-CABGOO-S~~Trip over. Fare Rs 312, paid by cash. Thank you for riding with Imran.
+TRAVEL~JD-CABGOO-S~~Your cab bill is Rs 540 for 18 km. Rate your driver.
+TRAVEL~AD-SKYBLU-S~~Extra bag of 5 kg added to booking LK8P2Q for Rs 2,250.
+TRAVEL~VM-BUSGOX-S~~Your bus on 30 Dec was called off by the operator. Full fare Rs 950 is on its way back to you.
+TRAVEL~JD-METROC-S~~Rs 60 paid. Two metro rides, Swargate to Vanaz. Scan the QR at the gate.
+BILL~AD-NORVLN-S~~We could not collect your instalment of Rs 7,250 for December. Pay by 28 Dec to avoid a fee.
+BILL~JD-VIJCOM-S~~We received Rs 1,430 for your electricity bill. Consumer 170012. Thank you.
+BILL~VM-SURAKS-S~~Premium Rs 12,400 for policy 88120 got to us on 24 Dec. Receipt by email.
+BILL~AX-JIOTEL-S~~Your 84 day pack is active. Rs 859 paid. Ends on 18 Mar.
+BILL~TX-GYMFIT-S~~Your membership is over on 31 Dec. Renew for Rs 9,000.
+BILL~VM-SOCITY-S~~Maintenance Rs 3,200 for January is open. Pay at the office or by UPI.
+SERVICE~VM-NORVBK-S~~From 1 Apr, savings accounts need an average balance of Rs 5,000. See the new list of charges in the app.
+SERVICE~AD-NORVBK-S~~Cash withdrawals above Rs 10,000 at our ATMs now need a PIN and an OTP.
+SERVICE~JD-NORVBK-S~~UPI Lite: you can now pay up to Rs 1,000 without a PIN. Turn it off in settings.
+SERVICE~VM-NORVBK-S~~ATM charges change on 1 Jan. After 5 free uses each will cost Rs 23.
+SERVICE~AX-NORVBK-S~~As per RBI, cheques above Rs 50,000 need your confirmation before we clear them.
+SERVICE~JD-NORVBK-S~~We raised the limit of card XX4410 to Rs 2,00,000. Call us if you do not want it.
+SERVICE~VM-VIJCOM-S~~Your new connection file 88120451 is with the section office. Expect a call in 3 days.
+SERVICE~AD-MAHGOV-G~~Your application 5512087 for a ration card moved to the tehsil office. Track it on the portal.
+SERVICE~VM-NORVBK-S~~Beware of calls that promise a refund of Rs 5,000. Our staff never ask for PIN or OTP.
+SERVICE~JD-JIOTEL-S~~Complaint 77120043 closed. Was the problem solved? Reply 1 for yes, 2 for no.
+OFFER~VM-NORVCD-S~~Turn your Rs 18,000 purchase into 6 small EMIs at 1% a month. Open the app.
+OFFER~AD-SHOPKR-S~~You have 350 coins. Use them before 31 Dec for Rs 350 off.
+OFFER~JD-SKYBLU-S~~Fly to Goa from Rs 1,999. Seats at this price end tonight.
+OFFER~VM-FOODIE-S~~Hungry? Dessert is free with each pizza today. Code SWEET.
+## hi
+ORDER~VM-KAPDAS-S~~आपका पैकेट आज पहुँचेगा। डिलीवरी वाले को ₹1,150 नकद दें।
+ORDER~AD-GADGTX-S~~वापसी के लिए हेडफोन ले लिया गया। जाँच के बाद ₹1,499 लौटेंगे।
+ORDER~JD-SHOPKR-S~~₹899 मिल गए। ऑर्डर KP8821 कल भेजा जाएगा।
+TRAVEL~AX-RAILBK-S~~टिकट रद्द हुआ, PNR 4418827731। ₹1,120 सात दिन में लौटेंगे।
+BILL~AD-NORVLN-S~~दिसंबर की किस्त ₹7,250 नहीं मिल पाई। 28 दिसंबर तक चुकाएं।
+SERVICE~VM-NORVBK-S~~1 अप्रैल से खाते में कम से कम ₹2,500 रखना जरूरी होगा।
+TRANSACTION~VM-NORVBK-S~~खाता XX5520 में ₹1,499 का रिफंड आया।
+## mr
+ORDER~VM-KAPDAS-S~~तुमचे पार्सल आज येईल. डिलिव्हरी बॉयला ₹1,150 रोख द्या.
+ORDER~JD-SHOPKR-S~~परत दिलेले शूज आम्ही घेतले. तपासणीनंतर ₹1,499 परत मिळतील.
+TRAVEL~AX-RAILBK-S~~तिकीट रद्द झाले, PNR 4418827731. ₹1,120 सात दिवसांत परत येतील.
+SERVICE~VM-NORVBK-S~~1 एप्रिलपासून खात्यात किमान ₹2,500 ठेवणे आवश्यक आहे.
+TRANSACTION~VM-NORVBK-S~~खाते XX5520 मध्ये ₹1,499 परतावा जमा.
+## gu
+ORDER~VM-KAPDAS-S~~તમારું પાર્સલ આજે આવશે. ડિલિવરી વખતે ₹1,150 રોકડા આપજો.
+ORDER~JD-SHOPKR-S~~પરત કરેલા જૂતા લઈ લીધા. તપાસ પછી ₹1,499 પાછા મળશે.
+TRAVEL~AX-RAILBK-S~~ટિકિટ રદ થઈ, PNR 4418827731. ₹1,120 સાત દિવસમાં પાછા આવશે.
+SERVICE~VM-NORVBK-S~~1 એપ્રિલથી ખાતામાં ઓછામાં ઓછા ₹2,500 રાખવા પડશે.
+TRANSACTION~VM-NORVBK-S~~ખાતા XX5520 માં ₹1,499 નું રિફંડ જમા.
+## bn
+ORDER~VM-KAPDAS-S~~আপনার পার্সেল আজ আসবে। ডেলিভারির সময় ₹1,150 নগদ দিন।
+ORDER~JD-SHOPKR-S~~ফেরত দেওয়া জুতো নেওয়া হয়েছে। পরীক্ষার পর ₹1,499 ফেরত পাবেন।
+TRAVEL~AX-RAILBK-S~~টিকিট বাতিল হয়েছে, PNR 4418827731। ₹1,120 সাত দিনে ফেরত আসবে।
+SERVICE~VM-NORVBK-S~~1 এপ্রিল থেকে অ্যাকাউন্টে কমপক্ষে ₹2,500 রাখতে হবে।
+TRANSACTION~VM-NORVBK-S~~অ্যাকাউন্ট XX5520-এ ₹1,499 রিফান্ড জমা হয়েছে।
+## pa
+ORDER~VM-KAPDAS-S~~ਤੁਹਾਡਾ ਪਾਰਸਲ ਅੱਜ ਆਵੇਗਾ। ਡਿਲੀਵਰੀ ਵੇਲੇ ₹1,150 ਨਕਦ ਦਿਓ।
+ORDER~JD-SHOPKR-S~~ਵਾਪਸ ਕੀਤੇ ਬੂਟ ਲੈ ਲਏ ਹਨ। ਜਾਂਚ ਤੋਂ ਬਾਅਦ ₹1,499 ਵਾਪਸ ਮਿਲਣਗੇ।
+TRAVEL~AX-RAILBK-S~~ਟਿਕਟ ਰੱਦ ਹੋ ਗਈ, PNR 4418827731। ₹1,120 ਸੱਤ ਦਿਨਾਂ ਵਿੱਚ ਵਾਪਸ ਆਉਣਗੇ।
+SERVICE~VM-NORVBK-S~~1 ਅਪ੍ਰੈਲ ਤੋਂ ਖਾਤੇ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ₹2,500 ਰੱਖਣੇ ਪੈਣਗੇ।
+TRANSACTION~VM-NORVBK-S~~ਖਾਤੇ XX5520 ਵਿੱਚ ₹1,499 ਰਿਫੰਡ ਜਮ੍ਹਾਂ।
+## ta
+ORDER~VM-KAPDAS-S~~உங்கள் பார்சல் இன்று வரும். டெலிவரியின் போது ₹1,150 ரொக்கமாக கொடுங்கள்.
+ORDER~JD-SHOPKR-S~~திருப்பி அனுப்பிய காலணி பெறப்பட்டது. சோதனைக்குப் பின் ₹1,499 திரும்ப வரும்.
+TRAVEL~AX-RAILBK-S~~டிக்கெட் ரத்து செய்யப்பட்டது, PNR 4418827731. ₹1,120 ஏழு நாட்களில் திரும்ப வரும்.
+SERVICE~VM-NORVBK-S~~ஏப்ரல் 1 முதல் கணக்கில் குறைந்தபட்சம் ₹2,500 இருக்க வேண்டும்.
+TRANSACTION~VM-NORVBK-S~~கணக்கு XX5520-ல் ₹1,499 ரீஃபண்ட் வரவு.
+## te
+ORDER~VM-KAPDAS-S~~మీ పార్సిల్ ఈరోజు వస్తుంది. డెలివరీ సమయంలో ₹1,150 నగదు ఇవ్వండి.
+ORDER~JD-SHOPKR-S~~మీరు తిరిగి ఇచ్చిన బూట్లు తీసుకున్నాం. పరిశీలన తర్వాత ₹1,499 తిరిగి వస్తాయి.
+TRAVEL~AX-RAILBK-S~~టికెట్ రద్దు అయింది, PNR 4418827731. ₹1,120 ఏడు రోజుల్లో తిరిగి వస్తాయి.
+SERVICE~VM-NORVBK-S~~ఏప్రిల్ 1 నుండి ఖాతాలో కనీసం ₹2,500 ఉండాలి.
+TRANSACTION~VM-NORVBK-S~~ఖాతా XX5520 లో ₹1,499 రీఫండ్ జమ అయింది.
+## kn
+ORDER~VM-KAPDAS-S~~ನಿಮ್ಮ ಪಾರ್ಸೆಲ್ ಇಂದು ಬರುತ್ತದೆ. ಡೆಲಿವರಿ ಸಮಯದಲ್ಲಿ ₹1,150 ನಗದು ಕೊಡಿ.
+ORDER~JD-SHOPKR-S~~ನೀವು ಹಿಂತಿರುಗಿಸಿದ ಶೂ ಪಡೆದಿದ್ದೇವೆ. ಪರಿಶೀಲನೆ ನಂತರ ₹1,499 ಮರಳಿ ಬರುತ್ತದೆ.
+TRAVEL~AX-RAILBK-S~~ಟಿಕೆಟ್ ರದ್ದಾಗಿದೆ, PNR 4418827731. ₹1,120 ಏಳು ದಿನಗಳಲ್ಲಿ ಮರಳಿ ಬರುತ್ತದೆ.
+SERVICE~VM-NORVBK-S~~ಏಪ್ರಿಲ್ 1 ರಿಂದ ಖಾತೆಯಲ್ಲಿ ಕನಿಷ್ಠ ₹2,500 ಇರಬೇಕು.
+TRANSACTION~VM-NORVBK-S~~ಖಾತೆ XX5520 ಗೆ ₹1,499 ಮರುಪಾವತಿ ಜಮೆ.
+## ml
+ORDER~VM-KAPDAS-S~~നിങ്ങളുടെ പാഴ്സൽ ഇന്ന് എത്തും. ഡെലിവറി സമയത്ത് ₹1,150 പണമായി നൽകുക.
+ORDER~JD-SHOPKR-S~~നിങ്ങൾ തിരികെ നൽകിയ ഷൂ എടുത്തു. പരിശോധനയ്ക്ക് ശേഷം ₹1,499 തിരികെ ലഭിക്കും.
+TRAVEL~AX-RAILBK-S~~ടിക്കറ്റ് റദ്ദാക്കി, PNR 4418827731. ₹1,120 ഏഴു ദിവസത്തിനുള്ളിൽ തിരികെ വരും.
+SERVICE~VM-NORVBK-S~~ഏപ്രിൽ 1 മുതൽ അക്കൗണ്ടിൽ കുറഞ്ഞത് ₹2,500 വേണം.
+TRANSACTION~VM-NORVBK-S~~അക്കൗണ്ട് XX5520-ൽ ₹1,499 റീഫണ്ട് വരവ്.
+## hinglish
+ORDER~VM-KAPDAS-S~~Aapka parcel aaj aayega. Rider ko Rs 1,150 cash de dena.
+ORDER~JD-SHOPKR-S~~Wapas kiye joote mil gaye. Check ke baad Rs 1,499 laut aayenge.
+TRAVEL~AX-RAILBK-S~~Ticket cancel ho gaya, PNR 4418827731. Rs 1,120 saat din mein wapas aayenge.
+SERVICE~VM-NORVBK-S~~1 April se khate mein kam se kam Rs 2,500 rakhna zaroori hoga.
+TRANSACTION~VM-NORVBK-S~~Khata XX5520 mein Rs 1,499 refund aaya.
+## other
+ORDER~TIENDA~~Tu pedido 55120 llega mañana. Prepara 24,90 € para el repartidor.
+ORDER~LADEN24~~Ihre Bestellung 55120 kommt am Montag. Bitte 24,90 € bar bereithalten.
+ORDER~BOUTIK~~Votre retour est bien arrivé. Remboursement de 24,90 € après contrôle.
+ORDER~LOJABR~~Seu pedido 55120 saiu para entrega. Pague R$ 89,90 ao entregador.
+ORDER~TOKOID~~Pesanan 55120 sedang diantar. Siapkan Rp 150.000 untuk kurir.
+TRAVEL~TRENES~~Tu tren AVE 3142 sale a las 9:05 del andén 4. Coche 7, plaza 12A.
+TRAVEL~BAHNDE~~ICE 612 nach Berlin fällt aus. Ihr Ticket gilt für alle Züge heute.
+TRAVEL~VOLFR~~Vol AF 1180 annulé. Remboursement du billet sous 7 jours.
+BILL~LUZES~~Tu factura de luz de 48,20 € se cargará el 5 de enero.
+BILL~STROMDE~~Ihre Rechnung über 62,40 € wird am 3. Januar abgebucht.
+BILL~ENERFR~~Votre facture de 54,10 € sera prélevée le 6 janvier.
+TRANSACTION~BANCOES~~Has pagado 24,90 € con la tarjeta *4410 en Mercado Sol.
+TRANSACTION~BANKDE~~Zahlung von 24,90 € mit Karte *4410 bei Markt Sonne.
+TRANSACTION~BANQFR~~Vous avez reçu 120,00 € de L. Martin sur le compte *5520.
+SERVICE~BANCOES~~Desde el 1 de abril la cuenta tendrá una comisión de 3 € al mes. Más datos en la app.
+SERVICE~WASSER~~Am 28.12. von 9 bis 12 Uhr wird das Wasser in Ihrer Straße abgestellt.
+SERVICE~MAIRIE~~Votre demande de passeport est enregistrée sous le numéro 5512087.
+## en
+SERVICE~VM-NORVBK-S~~Your request for a new cheque book on a/c XX5520 is with us. It costs Rs 90 after the first 20 leaves.
+SERVICE~AD-NORVBK-S~~Interest rate on savings a/c XX5520 is now 3% for balances up to Rs 1,00,000.
+SERVICE~JD-NORVBK-S~~Card XX4410 is switched on for use abroad. Daily limit Rs 50,000.
+SERVICE~VM-NORVBK-S~~Beneficiary R Nair added to your account. You can send up to Rs 25,000 in the first 24 hours.
+SERVICE~AX-NORVBK-S~~Your fixed deposit FD8812 of Rs 50,000 matures on 9 Jan. Tell us if you want to renew it.
+SERVICE~TX-NORVBK-S~~Interest certificate for a/c XX5520 is ready. Download it in the app.
+SERVICE~VM-NORVBK-S~~We could not verify your PAN for a/c XX5520. Visit a branch with the original by 31 Dec.
+SERVICE~JD-NORVCD-S~~Your credit limit can go up from Rs 80,000 to Rs 1,20,000. Reply YES if you agree.
+SERVICE~VM-NORVBK-S~~A new device signed in to your account at 10:12. If this was not you, block access in the app.
+SERVICE~AD-NORVPF-G~~Your PF passbook for November is updated. Member id 88120. See it on the portal.
+SERVICE~VM-NORVBK-S~~Nominee for a/c XX5520 changed on 24 Dec. Call us if you did not ask for this.
+SERVICE~JD-NORVWA-S~~Your wallet KYC ends on 31 Dec. Without it you can keep only Rs 10,000.
+SERVICE~AX-NORVBK-S~~The Karve Road branch is closed on 26 Dec. ATMs work as usual.
+SERVICE~VM-VIJCOM-S~~New rates from 1 Jan: Rs 5.10 for each unit up to 100 units.
+SERVICE~TX-NORVBK-S~~Dispute 88120 about Rs 1,250 at QuickMart is open. We answer within 7 days.
+SERVICE~VM-NORVBK-S~~Your loan request of Rs 3,00,000 is under review. We will write to you by Friday.
+SERVICE~JD-SURAKS-S~~Claim 77120 for Rs 18,400 reached us. Please upload the hospital bills.
+BILL~VM-NORVCD-S~~Your December statement for card XX4410 is here. Total Rs 14,220, least amount Rs 720, pay before 12 Jan.
+BILL~AD-NORVCD-S~~Thank you, Rs 14,220 reached your credit card XX4410 bill on 24 Dec.
+BILL~JD-NORVCD-S~~Card XX4410: Rs 14,220 is still open. Late fee Rs 500 from 13 Jan.
+BILL~VM-GASNEX-S~~Piped gas: 21 units, Rs 1,012. Last day 8 Jan.
+BILL~TX-JIOTEL-S~~Your mobile bill for December is Rs 588. It is not paid yet.
+BILL~AX-VIDYAL-S~~Second term fee of Rs 22,000 for Anvi is open. Counter works till 4 PM.
+BILL~VM-JALSEV-S~~Water tax receipt: Rs 1,860 paid on 24 Dec for house 14B.
+BILL~JD-SURAKS-S~~Your policy 88120 stops on 5 Jan if the premium of Rs 12,400 is not paid.
+BILL~VM-STREMX-S~~Your plan renews on 2 Jan for Rs 499. Cancel before that if you do not want it.
+ORDER~VM-CHQDSP-S~~Your debit card left our centre by Speed Post EW881204412IN. It takes 5 to 7 days.
+ORDER~JD-SHOPKR-S~~Good choice! Rs 2,310 paid by card. We are packing order KP8812.
+ORDER~AX-FOODIE-S~~Rs 380 refunded in part because one item was missing. The rest of your food is on its way.
+ORDER~VM-BIGCRT-S~~We could not take payment for order 77120. Pay again in 30 min or it is cancelled.
+SCAM~+919000000117~~Your bank account is held. Send Rs 10 to 9000000118 to open it again and read us the code you get.
+SCAM~+919000000119~~Rs 25,000 was sent to you by error from my GPay. Kindly send it back on this number, my mother is in hospital.
+TRANSACTION~VM-NORVBK-S~~Not your payment? Rs 1,250 went to QuickMart from a/c XX5520 on 24 Dec.
+TRANSACTION~AD-NORVBK-S~~Rs 4,000 from ATM Baner with card XX4410. Balance Rs 11,300.
+TRANSACTION~JD-NORVBK-S~~SIP of Rs 2,000 will go from a/c XX5520 on 5 Jan.
+TRANSACTION~VM-NORVBK-S~~We held Rs 3,000 on card XX4410 for Hotel Lake View. It is freed after you check out.
+## hi
+SERVICE~VM-NORVBK-S~~चेकबुक का अनुरोध मिला। पहले 20 पन्नों के बाद ₹90 लगेंगे।
+SERVICE~AD-NORVBK-S~~आपके कार्ड XX4410 की रोज की सीमा अब ₹50,000 है।
+SERVICE~JD-NORVBK-S~~₹1,250 की शिकायत 88120 दर्ज है। 7 दिन में जवाब मिलेगा।
+BILL~VM-NORVCD-S~~क्रेडिट कार्ड XX4410 का दिसंबर बिल ₹14,220 है। 12 जनवरी से पहले भरें।
+BILL~TX-GASNEX-S~~गैस बिल ₹1,012 जमा हो गया। धन्यवाद।
+ORDER~AX-FOODIE-S~~₹380 मिल गए। आपका खाना बन रहा है।
+## mr
+SERVICE~VM-NORVBK-S~~चेकबुकची विनंती मिळाली. पहिल्या 20 पानांनंतर ₹90 लागतील.
+SERVICE~JD-NORVBK-S~~₹1,250 ची तक्रार 88120 नोंदवली आहे. 7 दिवसांत उत्तर मिळेल.
+BILL~VM-NORVCD-S~~क्रेडिट कार्ड XX4410 चे डिसेंबरचे बिल ₹14,220. 12 जानेवारीपूर्वी भरा.
+ORDER~AX-FOODIE-S~~₹380 मिळाले. तुमचे जेवण तयार होत आहे.
+## gu
+SERVICE~VM-NORVBK-S~~ચેકબુકની વિનંતી મળી. પહેલાં 20 પાનાં પછી ₹90 લાગશે.
+SERVICE~JD-NORVBK-S~~₹1,250 ની ફરિયાદ 88120 નોંધાઈ. 7 દિવસમાં જવાબ મળશે.
+BILL~VM-NORVCD-S~~ક્રેડિટ કાર્ડ XX4410 નું ડિસેમ્બરનું બિલ ₹14,220. 12 જાન્યુઆરી પહેલાં ભરો.
+ORDER~AX-FOODIE-S~~₹380 મળ્યા. તમારું જમવાનું બની રહ્યું છે.
+## bn
+SERVICE~VM-NORVBK-S~~চেকবইয়ের অনুরোধ পেয়েছি। প্রথম 20 পাতার পরে ₹90 লাগবে।
+SERVICE~JD-NORVBK-S~~₹1,250 নিয়ে অভিযোগ 88120 নেওয়া হয়েছে। 7 দিনে উত্তর পাবেন।
+BILL~VM-NORVCD-S~~ক্রেডিট কার্ড XX4410-এর ডিসেম্বরের বিল ₹14,220। 12 জানুয়ারির আগে দিন।
+ORDER~AX-FOODIE-S~~₹380 পেয়েছি। আপনার খাবার তৈরি হচ্ছে।
+## pa
+SERVICE~VM-NORVBK-S~~ਚੈੱਕਬੁੱਕ ਦੀ ਬੇਨਤੀ ਮਿਲੀ। ਪਹਿਲੇ 20 ਪੰਨਿਆਂ ਤੋਂ ਬਾਅਦ ₹90 ਲੱਗਣਗੇ।
+SERVICE~JD-NORVBK-S~~₹1,250 ਦੀ ਸ਼ਿਕਾਇਤ 88120 ਦਰਜ ਹੈ। 7 ਦਿਨਾਂ ਵਿੱਚ ਜਵਾਬ ਮਿਲੇਗਾ।
+BILL~VM-NORVCD-S~~ਕ੍ਰੈਡਿਟ ਕਾਰਡ XX4410 ਦਾ ਦਸੰਬਰ ਦਾ ਬਿੱਲ ₹14,220। 12 ਜਨਵਰੀ ਤੋਂ ਪਹਿਲਾਂ ਭਰੋ।
+ORDER~AX-FOODIE-S~~₹380 ਮਿਲ ਗਏ। ਤੁਹਾਡਾ ਖਾਣਾ ਬਣ ਰਿਹਾ ਹੈ।
+## ta
+SERVICE~VM-NORVBK-S~~காசோலை புத்தக கோரிக்கை கிடைத்தது. முதல் 20 தாள்களுக்குப் பிறகு ₹90 ஆகும்.
+SERVICE~JD-NORVBK-S~~₹1,250 பற்றிய புகார் 88120 பதிவாகியுள்ளது. 7 நாட்களில் பதில் வரும்.
+BILL~VM-NORVCD-S~~கிரெடிட் கார்டு XX4410 டிசம்பர் பில் ₹14,220. ஜனவரி 12க்கு முன் செலுத்தவும்.
+ORDER~AX-FOODIE-S~~₹380 கிடைத்தது. உங்கள் உணவு தயாராகிறது.
+## te
+SERVICE~VM-NORVBK-S~~చెక్‌బుక్ అభ్యర్థన అందింది. మొదటి 20 పేజీల తర్వాత ₹90 పడుతుంది.
+SERVICE~JD-NORVBK-S~~₹1,250 పై ఫిర్యాదు 88120 నమోదైంది. 7 రోజుల్లో సమాధానం వస్తుంది.
+BILL~VM-NORVCD-S~~క్రెడిట్ కార్డు XX4410 డిసెంబర్ బిల్లు ₹14,220. జనవరి 12 లోపు చెల్లించండి.
+ORDER~AX-FOODIE-S~~₹380 అందింది. మీ భోజనం తయారవుతోంది.
+## kn
+SERVICE~VM-NORVBK-S~~ಚೆಕ್‌ಬುಕ್ ವಿನಂತಿ ಬಂದಿದೆ. ಮೊದಲ 20 ಹಾಳೆಗಳ ನಂತರ ₹90 ಆಗುತ್ತದೆ.
+SERVICE~JD-NORVBK-S~~₹1,250 ಬಗ್ಗೆ ದೂರು 88120 ದಾಖಲಾಗಿದೆ. 7 ದಿನಗಳಲ್ಲಿ ಉತ್ತರ ಬರುತ್ತದೆ.
+BILL~VM-NORVCD-S~~ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ XX4410 ಡಿಸೆಂಬರ್ ಬಿಲ್ ₹14,220. ಜನವರಿ 12 ರ ಮೊದಲು ಪಾವತಿಸಿ.
+ORDER~AX-FOODIE-S~~₹380 ಬಂದಿದೆ. ನಿಮ್ಮ ಊಟ ತಯಾರಾಗುತ್ತಿದೆ.
+## ml
+SERVICE~VM-NORVBK-S~~ചെക്ക് ബുക്ക് അപേക്ഷ ലഭിച്ചു. ആദ്യ 20 താളുകൾക്ക് ശേഷം ₹90 ആകും.
+SERVICE~JD-NORVBK-S~~₹1,250 സംബന്ധിച്ച പരാതി 88120 രജിസ്റ്റർ ചെയ്തു. 7 ദിവസത്തിനുള്ളിൽ മറുപടി ലഭിക്കും.
+BILL~VM-NORVCD-S~~ക്രെഡിറ്റ് കാർഡ് XX4410 ഡിസംബർ ബിൽ ₹14,220. ജനുവരി 12ന് മുമ്പ് അടയ്ക്കുക.
+ORDER~AX-FOODIE-S~~₹380 ലഭിച്ചു. നിങ്ങളുടെ ഭക്ഷണം തയ്യാറാകുന്നു.
+## hinglish
+SERVICE~VM-NORVBK-S~~Chequebook ki request mil gayi. Pehle 20 panno ke baad Rs 90 lagenge.
+SERVICE~JD-NORVBK-S~~Rs 1,250 wali shikayat 88120 darj hai. 7 din mein jawab milega.
+BILL~VM-NORVCD-S~~Credit card XX4410 ka December bill Rs 14,220 hai. 12 Jan se pehle bhar dein.
+ORDER~AX-FOODIE-S~~Rs 380 mil gaye. Aapka khana ban raha hai.
+## other
+SERVICE~BANCOES~~Hemos recibido su reclamación 88120 por 24,90 €. Respondemos en 7 días.
+SERVICE~BANKDE~~Ihr Kartenlimit liegt jetzt bei 2.000 € am Tag.
+SERVICE~BANQFR~~Votre demande de chéquier est en cours. Elle coûte 5 €.
+SERVICE~BANCAIT~~Il limite della carta *4410 è ora di 1.500 € al giorno.
+SERVICE~BANKID~~Permintaan buku cek Anda sedang diproses. Biaya Rp 25.000.
+BILL~TARJETA~~Su extracto de diciembre: total 214,50 €, pago mínimo 20 €, vence el 12 de enero.
+BILL~KARTEDE~~Kreditkartenabrechnung Dezember: 214,50 €, fällig am 12. Januar.
+BILL~CARTEFR~~Relevé de carte de décembre : 214,50 € à payer avant le 12 janvier.
+BILL~CARTAIT~~Bolletta gas di dicembre: 61,20 €, scade il 10 gennaio.
+BILL~LISTRIK~~Tagihan listrik Desember Rp 312.000, jatuh tempo 10 Jan.
+BILL~CONTABR~~Sua fatura de R$ 214,50 vence em 12/01.
+BILL~KAHRBA~~فاتورة الكهرباء لشهر ديسمبر 214 ريال، آخر موعد 10 يناير.
+TRANSACTION~BANCAIT~~Hai ricevuto 120,00 € da M. Rossi sul conto *5520.
+TRANSACTION~BANKID~~Rp 150.000 terkirim ke Budi dari rekening *5520.
+TRANSACTION~BANCOBR~~Pix de R$ 80,00 enviado para Ana Lima. Conta *5520.
+TRANSACTION~BANKSA~~تم إيداع 1,200 ريال في حسابك *5520.
+TRAVEL~GARUDA~~Penerbangan GA 402 ke Denpasar tertunda, berangkat 14:20 dari gerbang 7.
+TRAVEL~TRENIT~~Il treno 9612 per Milano parte alle 8:05 dal binario 6. Carrozza 4, posto 11C.
+TRAVEL~SAUDIA~~رحلتك SV 1024 إلى جدة تأخرت، الإقلاع 18:40 من البوابة 5.
+ORDER~PACCOIT~~Il tuo pacco è in consegna oggi tra le 10 e le 13.
+ORDER~TAWSIL~~شحنتك 88120 خرجت للتوصيل اليوم.
+## en
+TRANSACTION~VM-NORVBK-S~~Asha Nair asks you for Rs 450 on UPI. Open the app to pay or decline.
+TRANSACTION~AX-NORVWA-S~~Imran wants Rs 1,200 from you for "trip". Approve it with your UPI PIN or ignore it.
+TRANSACTION~JD-NORVBK-S~~The hold of Rs 1,500 on card XX4410 is gone. The money is free to use again.
+TRANSACTION~VM-NORVBK-S~~Your chargeback is approved. Rs 1,250 stays in a/c XX5520.
+## hi
+TRANSACTION~VM-NORVBK-S~~आशा आपसे यूपीआई पर ₹450 मांग रही हैं। ऐप में हाँ या ना करें।
+## mr
+TRANSACTION~VM-NORVBK-S~~आशाने तुमच्याकडे ₹450 मागितले आहेत. ॲपमध्ये मंजूर करा.
+## gu
+TRANSACTION~VM-NORVBK-S~~આશાએ તમારી પાસે ₹450 માગ્યા છે. ઍપમાં મંજૂર કરો.
+## bn
+TRANSACTION~VM-NORVBK-S~~আশা আপনার কাছে ₹450 চেয়েছেন। অ্যাপে অনুমোদন করুন।
+## pa
+TRANSACTION~VM-NORVBK-S~~ਆਸ਼ਾ ਨੇ ਤੁਹਾਡੇ ਕੋਲੋਂ ₹450 ਮੰਗੇ ਹਨ। ਐਪ ਵਿੱਚ ਹਾਂ ਕਰੋ।
+## ta
+TRANSACTION~VM-NORVBK-S~~ஆஷா உங்களிடம் ₹450 கேட்கிறார். ஆப்பில் அனுமதிக்கவும்.
+## te
+TRANSACTION~VM-NORVBK-S~~ఆశ మీ నుండి ₹450 అడిగారు. యాప్‌లో ఆమోదించండి.
+## kn
+TRANSACTION~VM-NORVBK-S~~ಆಶಾ ನಿಮ್ಮಿಂದ ₹450 ಕೇಳಿದ್ದಾರೆ. ಆಪ್‌ನಲ್ಲಿ ಒಪ್ಪಿಗೆ ನೀಡಿ.
+## ml
+TRANSACTION~VM-NORVBK-S~~ആശ നിങ്ങളോട് ₹450 ചോദിച്ചു. ആപ്പിൽ അംഗീകരിക്കുക.
+## hinglish
+TRANSACTION~VM-NORVBK-S~~Asha aapse UPI par Rs 450 maang rahi hain. App mein approve karein.
+## en
+SERVICE~AD-MAHPOL-G~~Police advice: nobody needs your UPI PIN to give you money. Report fraud on 1930.
+SERVICE~VM-NORVBK-S~~Stay safe: you enter a PIN to pay, not to get money. Do not scan a QR code from strangers.
+SERVICE~SAFEBK~~We will never ask you to move money to another account. Hang up and call the number on your card.
+TRAVEL~JETSTR~~JQ 511 SYD-MEL on 27 Dec is cancelled. Choose another flight free of charge in the app. Ref QX71KD
+TRAVEL~EMIRAT~~EK 507 on 28 Dec will not operate. We rebooked you on EK 509. Ref LM4K2Z
+## hi
+SERVICE~AD-MAHPOL-G~~सावधान: पैसे पाने के लिए यूपीआई पिन नहीं डालना पड़ता। ठगी की शिकायत 1930 पर करें।
+## mr
+SERVICE~AD-MAHPOL-G~~सावध रहा: पैसे मिळवण्यासाठी पिन टाकावा लागत नाही. फसवणुकीची तक्रार 1930 वर करा.
+## gu
+SERVICE~AD-MAHPOL-G~~સાવધાન: પૈસા મેળવવા માટે પિન નાખવો પડતો નથી. છેતરપિંડીની ફરિયાદ 1930 પર કરો.
+## bn
+SERVICE~AD-MAHPOL-G~~সাবধান: টাকা পেতে পিন দিতে হয় না। প্রতারণার অভিযোগ 1930 নম্বরে করুন।
+## pa
+SERVICE~AD-MAHPOL-G~~ਸਾਵਧਾਨ: ਪੈਸੇ ਲੈਣ ਲਈ ਪਿੰਨ ਨਹੀਂ ਪਾਉਣਾ ਪੈਂਦਾ। ਠੱਗੀ ਦੀ ਸ਼ਿਕਾਇਤ 1930 ਤੇ ਕਰੋ।
+## ta
+SERVICE~AD-MAHPOL-G~~எச்சரிக்கை: பணம் பெற பின் தேவையில்லை. மோசடி புகாருக்கு 1930 அழைக்கவும்.
+## te
+SERVICE~AD-MAHPOL-G~~జాగ్రత్త: డబ్బు పొందడానికి పిన్ అవసరం లేదు. మోసం జరిగితే 1930 కు ఫిర్యాదు చేయండి.
+## kn
+SERVICE~AD-MAHPOL-G~~ಎಚ್ಚರ: ಹಣ ಪಡೆಯಲು ಪಿನ್ ಬೇಕಿಲ್ಲ. ವಂಚನೆ ದೂರಿಗೆ 1930 ಗೆ ಕರೆ ಮಾಡಿ.
+## ml
+SERVICE~AD-MAHPOL-G~~ജാഗ്രത: പണം ലഭിക്കാൻ പിൻ ആവശ്യമില്ല. തട്ടിപ്പ് പരാതിക്ക് 1930 വിളിക്കുക.
+## hinglish
+SERVICE~AD-MAHPOL-G~~Savdhan: paise lene ke liye PIN daalne ki zaroorat nahi. Thagi ki shikayat 1930 par karein.
+## other
+SERVICE~POLICIA~~La Policía avisa: ningún banco pide su clave por SMS. No pulse enlaces de paquetes falsos.
+SERVICE~POLIZEI~~Achtung Betrug: Falsche SMS über Pakete im Umlauf. Klicken Sie auf keinen Link.
+SERVICE~GENDARM~~Attention aux faux SMS de colis. Ne donnez jamais votre code de carte.
+TRAVEL~LUFTHA~~LH 178 nach Hamburg am 28.12. wurde gestrichen. Neue Buchung kostenlos in der App.
+TRAVEL~AIRFRA~~Le vol AF 7702 du 28/12 est annulé. Changez de vol sans frais.
+# Round 5: rules of a bank that start on a day, orders against bills and trips, money that goes or comes by the account word.
+## en
+SERVICE~VM-NORVBK-S~~From 1 March, more than 4 cash withdrawals in a month will cost Rs 21 each.
+SERVICE~AX-NORVBK-S~~The yearly fee of your debit card goes from Rs 199 to Rs 249 with effect from 1 April.
+SERVICE~JD-NORVBK-S~~If you ask for a second cheque book in a year, Rs 100 will apply from 15 Jan.
+SERVICE~VK-NORVBK-S~~SMS alerts will cost Rs 15 per quarter starting 1 Feb. Email alerts stay free.
+ORDER~VM-KARTIO-S~~Order KT4410 is placed and paid, Rs 2,199. We send the invoice when it ships.
+ORDER~AX-KARTIO-S~~Your basket of 9 items (Rs 640) is confirmed for tonight, 8 to 9 pm.
+ORDER~JD-KARTIO-S~~The study chair is late by two days. It now comes on 30 Dec. You can still cancel.
+ORDER~VK-KARTIO-S~~The seller has no stock of the blue backpack, so we removed it from order KT4431.
+TRAVEL~VM-CABGO-S~~Your ride to Baner is over. Fare Rs 186, paid by cash.
+TRAVEL~AX-INDIGO-S~~Payment done. You fly Pune to Kochi on 4 Jan, 7:25 am, 6E 712, booking code K8TR4P.
+TRANSACTION~VM-NORVBK-S~~Cheque 204 for Rs 5,600 was passed today in A/c 7061.
+SERVICE~AD-ORCINS-S~~Your claim papers are with our medical team. You will hear from us by 5 Jan.
+SERVICE~MCGMWR~~No garbage collection on 26 January. The van comes on the 27th.
+BILL~VM-BESCOM-S~~Bill of Rs 1,120 for consumer 88120 is due on 4 Jan. After that Rs 20 late fee.
+BILL~VM-MSEDCL-S~~We received Rs 990 for consumer 77120, November bill. Thank you.
+## hinglish
+SERVICE~VM-NORVBK-S~~1 April se ATM se 5 se zyada baar paise nikalne par 21 rupaye lagenge.
+SERVICE~AX-NORVBK-S~~Cheque book ke liye ab 1 Jan se Rs 75 charge lagega.
+ORDER~VM-KARTIO-S~~Aapki kursi wapas mil gayi. Check karne ke baad 2,300 rupaye laut aayenge.
+TRANSACTION~VM-NORVBK-S~~Khate 7061 se Rs 480 Sai Medical ko gaye.
+## hi
+SERVICE~VM-NORVBK-S~~1 मार्च से महीने में 4 से ज्यादा बार पैसे निकालने पर ₹21 लगेंगे।
+SERVICE~AX-NORVBK-S~~डेबिट कार्ड का सालाना शुल्क 1 अप्रैल से ₹249 होगा।
+ORDER~VM-KARTIO-S~~आपका पंखा गोदाम से निकल गया है और परसों तक मिल जाएगा।
+BILL~VM-MSEDCL-S~~बिजली का बिल ₹1,120 है, 4 जनवरी तक भरें। बाद में ₹20 विलंब शुल्क।
+TRANSACTION~VM-NORVBK-S~~खाते 7061 से ₹480 साईं मेडिकल को गए।
+## mr
+SERVICE~VM-NORVBK-S~~1 मार्चपासून महिन्यात 4 पेक्षा जास्त वेळा पैसे काढल्यास ₹21 लागतील.
+SERVICE~AX-NORVBK-S~~चेकबुकसाठी 1 एप्रिलपासून ₹75 शुल्क लागेल.
+ORDER~VM-KARTIO-S~~तुमचा पंखा गोदामातून निघाला आहे, परवा मिळेल.
+BILL~VM-MSEDCL-S~~वीज बिल ₹1,120, 4 जानेवारीपर्यंत भरा. नंतर ₹20 विलंब शुल्क.
+## gu
+SERVICE~VM-NORVBK-S~~1 માર્ચથી મહિનામાં 4 થી વધુ વખત પૈસા ઉપાડવા પર ₹21 લાગશે.
+SERVICE~AX-NORVBK-S~~ચેકબુક માટે 1 એપ્રિલથી ₹75 ચાર્જ લાગશે.
+ORDER~VM-KARTIO-S~~તમારો પંખો ગોદામમાંથી નીકળી ગયો છે, પરમ દિવસે મળશે.
+BILL~VM-TORENT-S~~વીજળી બિલ ₹1,120, 4 જાન્યુઆરી સુધીમાં ભરો.
+TRANSACTION~VM-NORVBK-S~~ખાતા 7061 માંથી ₹480 સાઈ મેડિકલને ગયા.
+## bn
+SERVICE~VM-NORVBK-S~~1 মার্চ থেকে মাসে 4 বারের বেশি টাকা তুললে ₹21 লাগবে।
+SERVICE~AX-NORVBK-S~~চেকবইয়ের জন্য 1 এপ্রিল থেকে ₹75 চার্জ লাগবে।
+ORDER~VM-KARTIO-S~~আপনার পাখা গুদাম থেকে রওনা হয়েছে, পরশু পাবেন।
+BILL~VM-WBSEDC-S~~বিদ্যুৎ বিল ₹1,120, 4 জানুয়ারির মধ্যে দিন।
+## pa
+SERVICE~VM-NORVBK-S~~1 ਮਾਰਚ ਤੋਂ ਮਹੀਨੇ ਵਿੱਚ 4 ਤੋਂ ਵੱਧ ਵਾਰ ਪੈਸੇ ਕਢਵਾਉਣ 'ਤੇ ₹21 ਲੱਗਣਗੇ।
+ORDER~VM-KARTIO-S~~ਤੁਹਾਡਾ ਪੱਖਾ ਗੋਦਾਮ ਤੋਂ ਨਿਕਲ ਗਿਆ ਹੈ, ਪਰਸੋਂ ਮਿਲੇਗਾ।
+BILL~VM-PSPCLT-S~~ਬਿਜਲੀ ਬਿੱਲ ₹1,120, 4 ਜਨਵਰੀ ਤੱਕ ਭਰੋ।
+## ta
+SERVICE~VM-NORVBK-S~~மார்ச் 1 முதல் மாதத்தில் 4 முறைக்கு மேல் பணம் எடுத்தால் ₹21 வசூலிக்கப்படும்.
+SERVICE~AX-NORVBK-S~~காசோலை புத்தகத்திற்கு ஏப்ரல் 1 முதல் ₹75 கட்டணம் வசூலிக்கப்படும்.
+ORDER~VM-KARTIO-S~~உங்கள் மின்விசிறி கிடங்கிலிருந்து கிளம்பியது, நாளை மறுநாள் வந்து சேரும்.
+BILL~VM-TNEBNL-S~~மின் கட்டணம் ₹1,120, ஜனவரி 4க்குள் செலுத்தவும்.
+TRANSACTION~VM-NORVBK-S~~கணக்கு 7061 இலிருந்து ₹480 சாய் மெடிக்கலுக்குச் சென்றது.
+## te
+SERVICE~VM-NORVBK-S~~మార్చి 1 నుండి నెలలో 4 సార్లకు మించి డబ్బు తీస్తే ₹21 వసూలు చేస్తాం.
+SERVICE~AX-NORVBK-S~~చెక్‌బుక్‌కు ఏప్రిల్ 1 నుండి ₹75 ఛార్జీ వర్తిస్తుంది.
+ORDER~VM-KARTIO-S~~మీ ఫ్యాన్ గోదాం నుండి బయలుదేరింది, ఎల్లుండి అందుతుంది.
+BILL~VM-TSSPDC-S~~కరెంటు బిల్లు ₹1,120, జనవరి 4 లోపు చెల్లించండి.
+TRANSACTION~VM-NORVBK-S~~ఖాతా 7061 నుండి ₹480 సాయి మెడికల్‌కు వెళ్లింది.
+## kn
+SERVICE~VM-NORVBK-S~~ಮಾರ್ಚ್ 1 ರಿಂದ ತಿಂಗಳಲ್ಲಿ 4 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಬಾರಿ ಹಣ ತೆಗೆದರೆ ₹21 ವಿಧಿಸಲಾಗುತ್ತದೆ.
+ORDER~VM-KARTIO-S~~ನಿಮ್ಮ ಫ್ಯಾನ್ ಗೋದಾಮಿನಿಂದ ಹೊರಟಿದೆ, ನಾಡಿದ್ದು ತಲುಪುತ್ತದೆ.
+BILL~VM-BESCOM-S~~ವಿದ್ಯುತ್ ಬಿಲ್ ₹1,120, ಜನವರಿ 4 ರೊಳಗೆ ಪಾವತಿಸಿ.
+TRANSACTION~VM-NORVBK-S~~ಖಾತೆ 7061 ರಿಂದ ₹480 ಸಾಯಿ ಮೆಡಿಕಲ್‌ಗೆ ಹೋಗಿದೆ.
+## ml
+SERVICE~VM-NORVBK-S~~മാർച്ച് 1 മുതൽ മാസത്തിൽ 4 തവണയിൽ കൂടുതൽ പണം പിൻവലിച്ചാൽ ₹21 ഈടാക്കും.
+ORDER~VM-KARTIO-S~~നിങ്ങളുടെ ഫാൻ ഗോഡൗണിൽ നിന്ന് പുറപ്പെട്ടു, മറ്റന്നാൾ എത്തും.
+BILL~VM-KSEBLT-S~~വൈദ്യുതി ബിൽ ₹1,120, ജനുവരി 4 നകം അടയ്ക്കുക.
+TRANSACTION~VM-NORVBK-S~~അക്കൗണ്ട് 7061 ൽ നിന്ന് ₹480 സായ് മെഡിക്കലിലേക്ക് പോയി.
+## other
+SERVICE~BANCOSOL~~Desde el 1 de marzo, sacar efectivo más de 4 veces al mes costará 1,50 €.
+SERVICE~SPARKASSE~~Ab dem 1. März kosten mehr als 4 Abhebungen im Monat je 1,50 €.
+SERVICE~BNPINFO~~À partir du 1er mars, plus de 4 retraits par mois seront facturés 1 €.
+APPOINTMENT~PRAXIS~~Ihr Termin bei Dr. Lang: 9. Januar, 10:30 Uhr. Bitte seien Sie pünktlich.
+APPOINTMENT~TANDART~~Uw afspraak bij de tandarts is op 9 januari om 10:30 uur.
+TRANSACTION~SPARKASSE~~80,00 € wurden von Ihrem Konto 7061 an Stadtwerke überwiesen.
+TRANSACTION~BANCOSOL~~Han llegado 120,00 € a tu cuenta 7061 de Marta Ruiz.
+SERVICE~INGBANK~~Uw wachtwoord is gewijzigd. Heeft u dit niet gedaan? Bel ons direct.
+# Round 5, second part: a shop number with a payment, things that are out of stock, a visit without anybody at home, small charges, a look at care and trips.
+## en
+ORDER~VM-KARTIO-S~~KT6102 is booked in, we have your Rs 540. Expect the curtains on Tuesday.
+ORDER~AX-GRONOW-S~~Sorry, the spinach was sold out. We removed it; your total is now Rs 288.
+ORDER~JD-ZIPSHP-S~~Nobody was home at 11 am. Choose another day for ZS4410981 in the app.
+ORDER~VK-KARTIO-S~~Exchange approved for the kurta. Keep the old piece packed, we collect it with the new one.
+ORDER~PARCLGO~~Your parcel is under the mat, photo in the app.
+SERVICE~VM-NORVBK-S~~A demand draft will cost Rs 60 as of 1 June, up from Rs 45.
+SERVICE~AX-NORVBK-S~~Accounts below Rs 3,000 pay Rs 90 each quarter from April.
+SERVICE~JD-NORVBK-S~~A returned cheque will cost Rs 200 starting 1 May.
+SERVICE~VM-ORCINS-S~~Request LC8810 is registered. We reply within 5 working days.
+TRANSACTION~VM-NORVBK-S~~TX88120: Rs 700 went from your account 7061 to Metro Card.
+APPOINTMENT~VM-VISNEY-S~~Come on an empty stomach. Your blood test is on Friday at 8 am.
+APPOINTMENT~AX-SCISSR-S~~Tara does your hair on 30 Dec at 5 pm. Reply N if you can't come.
+## hinglish
+ORDER~VM-KARTIO-S~~KT6102 darj ho gaya, Rs 540 mil gaye. Parde Mangalvar ko aayenge.
+ORDER~AX-GRONOW-S~~Palak khatam ho gaya, hata diya hai. Total ab Rs 288.
+ORDER~JD-ZIPSHP-S~~11 baje ghar par koi nahi tha. ZS4410981 ke liye doosra din chunein.
+SERVICE~VM-NORVBK-S~~Rs 3,000 se kam balance par April se har timahi Rs 90 lagenge.
+SERVICE~JD-NORVBK-S~~1 May se cheque return hone par Rs 200 lagenge.
+## hi
+ORDER~VM-KARTIO-S~~KT6102 दर्ज है, ₹540 मिल गए। परदे मंगलवार को आएंगे।
+ORDER~AX-GRONOW-S~~पालक खत्म हो गया, इसे हटा दिया। कुल अब ₹288।
+ORDER~JD-ZIPSHP-S~~11 बजे घर पर कोई नहीं था। ZS4410981 के लिए दूसरा दिन चुनें।
+TRANSACTION~VM-NORVBK-S~~टोल के लिए वॉलेट से ₹85 गए।
+APPOINTMENT~AX-SCISSR-S~~तारा 30 दिसंबर को 5 बजे आपके बाल काटेगी।
+## mr
+ORDER~VM-KARTIO-S~~KT6102 नोंदवली, ₹540 मिळाले. पडदे मंगळवारी येतील.
+ORDER~AX-GRONOW-S~~पालक संपला, काढून टाकला. एकूण आता ₹288.
+ORDER~JD-ZIPSHP-S~~11 वाजता घरी कोणी नव्हते. ZS4410981 साठी दुसरा दिवस निवडा.
+TRANSACTION~VM-NORVBK-S~~रवीने पाठवलेले ₹900 तुमच्या खात्यात आले.
+APPOINTMENT~VM-VISNEY-S~~उपाशी पोटी या. शुक्रवारी सकाळी 8 ला रक्त तपासणी आहे.
+## gu
+ORDER~VM-KARTIO-S~~KT6102 નોંધાયો, ₹540 મળ્યા. પડદા મંગળવારે આવશે.
+ORDER~AX-GRONOW-S~~પાલક ખતમ થઈ ગઈ, કાઢી નાખી. કુલ હવે ₹288.
+ORDER~JD-ZIPSHP-S~~11 વાગ્યે ઘરે કોઈ નહોતું. ZS4410981 માટે બીજો દિવસ પસંદ કરો.
+APPOINTMENT~AX-SCISSR-S~~તારા 30 ડિસેમ્બરે 5 વાગ્યે તમારા વાળ કાપશે.
+## bn
+ORDER~VM-KARTIO-S~~KT6102 নথিভুক্ত, ₹540 পেয়েছি। পর্দা মঙ্গলবার আসবে।
+ORDER~AX-GRONOW-S~~পালং শেষ হয়ে গেছে, বাদ দিয়েছি। মোট এখন ₹288।
+ORDER~JD-ZIPSHP-S~~11টায় বাড়িতে কেউ ছিল না। ZS4410981-এর জন্য অন্য দিন বাছুন।
+APPOINTMENT~VM-VISNEY-S~~খালি পেটে আসুন। শুক্রবার সকাল 8টায় রক্ত পরীক্ষা।
+## pa
+ORDER~VM-KARTIO-S~~KT6102 ਦਰਜ ਹੈ, ₹540 ਮਿਲ ਗਏ। ਪਰਦੇ ਮੰਗਲਵਾਰ ਨੂੰ ਆਉਣਗੇ।
+ORDER~AX-GRONOW-S~~ਪਾਲਕ ਖਤਮ ਹੋ ਗਿਆ, ਹਟਾ ਦਿੱਤਾ। ਕੁੱਲ ਹੁਣ ₹288।
+ORDER~JD-ZIPSHP-S~~11 ਵਜੇ ਘਰ ਕੋਈ ਨਹੀਂ ਸੀ। ZS4410981 ਲਈ ਹੋਰ ਦਿਨ ਚੁਣੋ।
+APPOINTMENT~AX-SCISSR-S~~ਤਾਰਾ 30 ਦਸੰਬਰ ਨੂੰ 5 ਵਜੇ ਤੁਹਾਡੇ ਵਾਲ ਕੱਟੇਗੀ।
+## ta
+ORDER~VM-KARTIO-S~~KT6102 பதிவாகியுள்ளது, ₹540 கிடைத்தது. திரைச்சீலை செவ்வாய் வரும்.
+ORDER~AX-GRONOW-S~~கீரை தீர்ந்துவிட்டது, நீக்கிவிட்டோம். மொத்தம் இப்போது ₹288.
+ORDER~JD-ZIPSHP-S~~11 மணிக்கு வீட்டில் யாரும் இல்லை. ZS4410981 க்கு வேறு நாளைத் தேர்ந்தெடுக்கவும்.
+SERVICE~AX-NORVBK-S~~₹3,000க்குக் குறைவான இருப்புக்கு ஏப்ரல் முதல் காலாண்டுக்கு ₹90 வசூலிக்கப்படும்.
+TRANSACTION~VM-NORVBK-S~~ரவி உங்கள் வாலட்டில் ₹900 போட்டார்.
+## te
+ORDER~VM-KARTIO-S~~KT6102 నమోదైంది, ₹540 అందాయి. కర్టెన్లు మంగళవారం వస్తాయి.
+ORDER~AX-GRONOW-S~~పాలకూర అయిపోయింది, తొలగించాం. మొత్తం ఇప్పుడు ₹288.
+ORDER~JD-ZIPSHP-S~~11 గంటలకు ఇంట్లో ఎవరూ లేరు. ZS4410981 కోసం మరో రోజు ఎంచుకోండి.
+SERVICE~AX-NORVBK-S~~₹3,000 కంటే తక్కువ బ్యాలెన్స్‌కు ఏప్రిల్ నుండి త్రైమాసికానికి ₹90 పడుతుంది.
+## kn
+ORDER~VM-KARTIO-S~~KT6102 ದಾಖಲಾಗಿದೆ, ₹540 ಬಂದಿದೆ. ಪರದೆಗಳು ಮಂಗಳವಾರ ಬರಲಿವೆ.
+ORDER~AX-GRONOW-S~~ಪಾಲಕ್ ಮುಗಿದಿದೆ, ತೆಗೆದುಹಾಕಿದ್ದೇವೆ. ಒಟ್ಟು ಈಗ ₹288.
+ORDER~JD-ZIPSHP-S~~11 ಗಂಟೆಗೆ ಮನೆಯಲ್ಲಿ ಯಾರೂ ಇರಲಿಲ್ಲ. ZS4410981 ಗೆ ಬೇರೆ ದಿನ ಆರಿಸಿ.
+SERVICE~AX-NORVBK-S~~₹3,000 ಕ್ಕಿಂತ ಕಡಿಮೆ ಬ್ಯಾಲೆನ್ಸ್‌ಗೆ ಏಪ್ರಿಲ್‌ನಿಂದ ತ್ರೈಮಾಸಿಕಕ್ಕೆ ₹90 ಬೀಳುತ್ತದೆ.
+## ml
+ORDER~VM-KARTIO-S~~KT6102 രേഖപ്പെടുത്തി, ₹540 കിട്ടി. കർട്ടൻ ചൊവ്വാഴ്ച വരും.
+ORDER~AX-GRONOW-S~~ചീര തീർന്നു, നീക്കി. ആകെ ഇപ്പോൾ ₹288.
+ORDER~JD-ZIPSHP-S~~11 മണിക്ക് വീട്ടിൽ ആരും ഇല്ലായിരുന്നു. ZS4410981 ന് മറ്റൊരു ദിവസം തിരഞ്ഞെടുക്കുക.
+SERVICE~AX-NORVBK-S~~₹3,000 ൽ കുറഞ്ഞ ബാലൻസിന് ഏപ്രിൽ മുതൽ പാദത്തിൽ ₹90 ഈടാക്കും.
+## other
+APPOINTMENT~CLINSOL~~Nos vemos el jueves 7 de enero a las 12:00 en la clínica.
+APPOINTMENT~PRZYCH~~Zapraszamy na wizytę 7 stycznia o 12:00.
+APPOINTMENT~SALONNL~~We zien je donderdag om 12:00 voor kleuren.
+APPOINTMENT~STUDIOR~~La aspettiamo giovedì 7 gennaio alle 12:00.
+ORDER~HERMESD~~Ihr Paket liegt im Paketshop Lindenweg bereit.
+ORDER~CORREOS~~Tu paquete te espera en la oficina de Calle Mayor hasta el 5 de enero.
+ORDER~LOGGIBR~~Seu pacote ficou na portaria com o Sr. Paulo.
+TRANSACTION~BANCOSOL~~Han salido 48,00 € de tu cuenta hacia Gimnasio Norte.
+TRANSACTION~BNPINFO~~22,00 € ont quitté votre compte 7061 pour Boulangerie Paul.

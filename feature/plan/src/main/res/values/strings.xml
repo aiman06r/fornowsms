@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plan_not_recognised">Not recognised</string>
+
+    <!-- Dates and times -->
+    <!-- When a bill is due: "In 3 days". -->
+    <plurals name="plan_in_days">
+        <item quantity="one">In %1$d day</item>
+        <item quantity="other">In %1$d days</item>
+    </plurals>
+    <!-- Read aloud for a day: "2 reminders". -->
+    <plurals name="plan_reminder_count">
+        <item quantity="one">%1$d reminder</item>
+        <item quantity="other">%1$d reminders</item>
+    </plurals>
+
+    <!-- Problems -->
+    <string name="plan_failed">Could not open this page</string>
+    <string name="plan_not_saved">Not saved. Try again.</string>
+    <string name="plan_no_sms">This app may not read your SMS</string>
+    <string name="plan_no_notifications">Notifications are off</string>
+    <string name="plan_ask_alarms">Allow alarms, so that your reminders ring on time?</string>
+    <string name="plan_set_default">Set as SMS app</string>
+    <!-- The first reading: "Sorting 41,200 of 1,00,000 SMS". -->
+    <string name="plan_reading_count">Sorting %1$s of %2$s SMS</string>
+
+    <!-- Reminders -->
+    <!-- Tab with the reminders that are still to come. -->
+    <string name="plan_upcoming">Upcoming</string>
+    <string name="plan_done">Done</string>
+    <!-- A parcel has arrived: button and stamp on its card. -->
+    <string name="plan_parcel_received">Received</string>
+    <!-- The Done tab with its number of reminders. -->
+    <string name="plan_done_count">Done %1$d</string>
+    <string name="plan_add_reminder">Add reminder</string>
+    <string name="plan_add">Add</string>
+    <string name="plan_no_reminders">No reminders</string>
+    <string name="plan_nothing_on_day">Nothing on this day</string>
+    <string name="plan_nothing_done">Nothing done yet</string>
+    <!-- Stands beside the sum of all open bills: "3 bills to pay". -->
+    <plurals name="plan_bills_to_pay">
+        <item quantity="one">%1$d bill to pay</item>
+        <item quantity="other">%1$d bills to pay</item>
+    </plurals>
+    <!-- Read aloud: what a tap on "3 bills to pay" does. -->
+    <string name="plan_first_bill">Go to the first bill</string>
+    <string name="plan_edit">Edit</string>
+    <!-- Read aloud. A finished reminder: "Move Airtel back to Upcoming". -->
+    <string name="plan_move_back">Move %1$s back to Upcoming</string>
+    <!-- Read aloud: "Mark Tata Power as paid". -->
+    <string name="plan_mark_paid_named">Mark %1$s as paid</string>
+    <!-- A payment of the same amount was found. -->
+    <string name="plan_already_paid">Already paid?</string>
+    <string name="plan_yes">Yes</string>
+    <!-- Read aloud for the button No: "Tata Power is not paid". -->
+    <string name="plan_not_paid_named">%1$s is not paid</string>
+    <string name="plan_mark_done">Mark done</string>
+    <!-- Read aloud: "Mark Dr Mehta done". -->
+    <string name="plan_mark_done_named">Mark %1$s done</string>
+    <string name="plan_snooze_hour">Snooze 1 hour</string>
+    <string name="plan_snooze_tomorrow">Snooze until tomorrow</string>
+    <!-- A day and a time: "Snoozed until 26 Dec, 6:00 PM". -->
+    <string name="plan_snoozed_until">Snoozed until %1$s</string>
+    <!-- The smallest amount a credit card takes, inside a line: "In 8 days, minimum ₹716". -->
+    <string name="plan_minimum_due">minimum %1$s</string>
+    <string name="plan_paid">Paid</string>
+    <!-- A day: "Paid 23 Dec". -->
+    <string name="plan_paid_on">Paid %1$s</string>
+    <!-- A day: "Received 23 Dec". -->
+    <string name="plan_received_on">Received %1$s</string>
+    <!-- A trip that was cancelled. Its day: "Cancelled 26 Dec". -->
+    <string name="plan_cancelled_on">Cancelled %1$s</string>
+    <!-- A parcel that went back. A day: "Returned 24 Dec". -->
+    <string name="plan_returned_on">Returned %1$s</string>
+    <!-- A parcel that never said it arrived. A day: "Expected 24 Dec". -->
+    <string name="plan_expected_on">Expected %1$s</string>
+    <!-- A day: "Done 23 Dec". -->
+    <string name="plan_done_on">Done %1$s</string>
+    <string name="plan_show_all">Show all</string>
+    <string name="plan_older_message">Older message</string>
+    <string name="plan_newer_message">Newer message</string>
+    <string name="plan_open_message">Open message</string>
+
+    <string name="plan_card_bill">Card bill</string>
+    <string name="plan_call_back">Call back</string>
+    <!-- The sender, when the message names no biller: "POWERCO bill". -->
+    <string name="plan_bill_from">%1$s bill</string>
+    <!-- The sender: "Parcel from Amazon". -->
+    <string name="plan_parcel_from">Parcel from %1$s</string>
+
+    <!-- Trips and parcels -->
+    <string name="plan_coach">Coach</string>
+    <!-- RAC of Indian Railways: a seat that two passengers share. Keep the letters. -->
+    <string name="plan_trip_rac">RAC</string>
+    <string name="plan_send_ticket">Send my ticket</string>
+    <!-- One line of an SMS with a ticket. A name and a value: "Coach C2", "Seat 41". -->
+    <string name="plan_fact">%1$s %2$s</string>
+    <!-- Menu of a parcel: sends its delivery code to somebody who is at home. -->
+    <string name="plan_send_to">Send to…</string>
+    <!-- Read aloud: what a long press on the delivery code does. -->
+    <string name="plan_show_code">Show the code large</string>
+    <!-- Read aloud, digit by digit: "Copy delivery code 6 0 7 1". -->
+    <string name="plan_copy_code">Copy delivery code %1$s</string>
+    <!-- Read aloud: "Copied delivery code 6 0 7 1". -->
+    <string name="plan_copied_code">Copied delivery code %1$s</string>
+
+    <!-- Edit a reminder -->
+    <string name="plan_title">Title</string>
+    <string name="plan_title_hint">What to remember</string>
+    <string name="plan_any_time">Any time</string>
+    <string name="plan_day_earlier">One day earlier</string>
+    <string name="plan_day_later">One day later</string>
+    <string name="plan_choose_date">Choose a date</string>
+    <string name="plan_alert">Alert</string>
+    <!-- When the alert comes: "3 days before". -->
+    <plurals name="plan_days_before">
+        <item quantity="one">%1$d day before</item>
+        <item quantity="other">%1$d days before</item>
+    </plurals>
+    <!-- When the alert comes: "3 hours before". -->
+    <plurals name="plan_hours_before">
+        <item quantity="one">%1$d hour before</item>
+        <item quantity="other">%1$d hours before</item>
+    </plurals>
+    <!-- When the alert comes: "90 min before". -->
+    <plurals name="plan_minutes_before">
+        <item quantity="one">%1$d min before</item>
+        <item quantity="other">%1$d min before</item>
+    </plurals>
+    <string name="plan_repeat">Repeat</string>
+    <string name="plan_yearly">Yearly</string>
+    <!-- 28 and 84 days are the usual length of a prepaid recharge. -->
+    <string name="plan_every_28_days">Every 28 days</string>
+    <string name="plan_every_84_days">Every 84 days</string>
+    <string name="plan_snooze">Snooze</string>
+    <string name="plan_hour">1 hour</string>
+    <string name="plan_tonight">Tonight</string>
+    <string name="plan_other_time">Other time</string>
+    <!-- Button. A day and a time: "Snooze until tomorrow, 6:00 PM". -->
+    <string name="plan_snooze_until">Snooze until %1$s</string>
+    <string name="plan_next_week">Next week</string>
+
+    <!-- Money -->
+    <string name="plan_all">All</string>
+    <string name="plan_show_amounts">Show amounts</string>
+    <string name="plan_hide_amounts">Hide amounts</string>
+    <string name="plan_statement">Open statement</string>
+    <!-- A payment that the bank will take by itself, and too little money for it. Name, amount, bank, its last balance and the day of that: "EMI ₹8,450 tomorrow. HDFC Bank had ₹3,120 on 24 Dec." -->
+    <string name="plan_low_tomorrow">%1$s %2$s tomorrow. %3$s had %4$s on %5$s.</string>
+    <!-- The same for today: "EMI ₹8,450 today. HDFC Bank had ₹3,120 on 24 Dec." -->
+    <string name="plan_low_today">%1$s %2$s today. %3$s had %4$s on %5$s.</string>
+    <string name="plan_savings_accounts">Savings accounts</string>
+    <string name="plan_current_accounts">Current accounts</string>
+    <string name="plan_other_accounts">Other accounts</string>
+    <string name="plan_credit_cards">Credit cards</string>
+    <string name="plan_debit_cards">Debit cards</string>
+    <string name="plan_wallets">Wallets</string>
+    <string name="plan_loans">Loans</string>
+    <string name="plan_closed_accounts">Closed accounts</string>
+    <string name="plan_closed">Closed</string>
+    <string name="plan_arrange">Arrange sections</string>
+    <string name="plan_change_type">Change type</string>
+    <!-- %1$s is a type of account, or "not in your messages" -->
+    <string name="plan_automatic">Automatic: %1$s</string>
+    <string name="plan_type_unknown">not in your messages</string>
+    <string name="plan_recent">Recent</string>
+    <string name="plan_show_more">Show more</string>
+    <string name="plan_no_money">No payments found</string>
+    <string name="plan_no_payments">No payments</string>
+    <string name="plan_account_gone">This account is gone</string>
+    <string name="plan_rename">Rename</string>
+    <string name="plan_hide_account">Hide account</string>
+    <string name="plan_show_account">Show account</string>
+    <string name="plan_hidden">Hidden accounts</string>
+    <string name="plan_open_play">Open SpendSense Pro on Google Play</string>
+
+    <!-- Corrections -->
+    <string name="plan_change_category">Change category</string>
+    <!-- Read aloud: payee, then its category now. -->
+    <string name="plan_change_category_of">Change category of %1$s, now %2$s</string>
+    <string name="plan_which_amount">Which number is the amount?</string>
+    <string name="plan_direction">Direction</string>
+    <!-- A shop, person or bank: "Remember for DMart". -->
+    <string name="plan_remember_for">Remember for %1$s</string>
+    <!-- Button, the answer about a bank message that was not recognised: "Yes, paid ₹640". -->
+    <string name="plan_yes_paid">Yes, paid %1$s</string>
+    <!-- Button, the answer about a bank message that was not recognised: "Yes, received ₹640". -->
+    <string name="plan_yes_received">Yes, received %1$s</string>
+    <!-- Read aloud for the button Paid: "Paid ₹640". -->
+    <string name="plan_paid_amount">Paid %1$s</string>
+    <!-- Read aloud for the button Received: "Received ₹640". -->
+    <string name="plan_received_amount">Received %1$s</string>
+    <string name="plan_not_money">Not money</string>
+    <!-- All messages that were not recognised: "See all 4". -->
+    <string name="plan_see_all">See all %1$d</string>
+    <string name="plan_corrections">Corrections</string>
+    <!-- Read aloud: "Forget the correction for DMart". -->
+    <string name="plan_forget_named">Forget the correction for %1$s</string>
+    <string name="plan_all_recognised">Everything is recognised</string>
+    <string name="plan_track">Track</string>
+    <string name="plan_review_messages">Review messages</string>
+</resources>
